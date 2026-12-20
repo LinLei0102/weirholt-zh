@@ -2,15 +2,21 @@
 
 面向在线文字 RPG **Weirholt**（<https://weirholt.com/>）的本地资料归档与 Tampermonkey 客户端汉化工程。
 
-- 当前版本：**v1.0.21（reviewed）**
+- 当前版本：**v1.0.22（reviewed）**
+- GitHub：<https://github.com/LinLei0102/weirholt-zh>
+- ScriptCat（脚本猫）：<https://scriptcat.org/zh-CN/script-show-page/9764>（脚本 ID `9764`）
+- 直链安装：<https://raw.githubusercontent.com/LinLei0102/weirholt-zh/main/userscript/weirholt-zh.user.js>
 - 汉化方式：Tampermonkey 用户脚本，在浏览器里做 DOM 文本替换与结构化内容渲染；不修改游戏服务器、不拦截网络请求
 - 覆盖率：**可翻译语义单元 11911 / 11911 = 100%**
 - 快照日期：2026-12-18；最近实机巡检：2026-12-20（Asia/Shanghai）
 
-## 快速使用（Tampermonkey）
+## 快速使用（Tampermonkey / ScriptCat）
 
-1. 在浏览器中安装 **Tampermonkey** 扩展。
-2. 打开 [userscript/weirholt-zh.user.js](userscript/weirholt-zh.user.js)，把全文粘贴进 Tampermonkey 的新建脚本并保存；也可以在扩展管理页选择“导入”或直接打开该文件安装。
+1. 在浏览器中安装 **Tampermonkey**（篡改猴）或 **ScriptCat**（脚本猫）扩展。
+2. 选择任意一种安装方式：
+   - ScriptCat 脚本页：<https://scriptcat.org/zh-CN/script-show-page/9764>
+   - 直链安装（raw）：<https://raw.githubusercontent.com/LinLei0102/weirholt-zh/main/userscript/weirholt-zh.user.js>
+   - 本地文件：打开 [userscript/weirholt-zh.user.js](userscript/weirholt-zh.user.js)，把全文粘贴进新建脚本并保存，或在扩展管理页选择“导入”/直接打开该文件安装。
 3. 访问 <https://weirholt.com/> 并刷新页面。导航、登录/注册、百科/更新日志和游戏内界面都会显示简体中文。
 4. 在 Tampermonkey 的扩展菜单中可使用：
    - **切换中文 / 显示英文原文**：即时还原/恢复翻译
@@ -146,6 +152,8 @@ screenshots/                      登录页、游戏内、百科、更新日志�
 
 - **v1.0.21 修复（任务对白、场景名、生物描述、空装备槽位、饱食提示、采集经验/打断/返回与采集进度条提示）**：针对用户一次性给出的 9 张截图补漏翻。新增精确词条：`Old Ysolde` 任务完成对白 → **树会自己结疤的，亲爱的。樵夫会很高兴的。拿着这个，这本来是那片林子会让他们损失的数目。**、`Brannoc` 对白 → **不错，够尖。给，你不在的时候我做了这副。反正也没别人可送。**、`Aspen Stand` → **白杨林**、`A Timber Wolf` 描述 → **一头大灰狼，因寒冬将至而身形消瘦。它并非独自一只。**、`Gather bar` 提示与标签 → **采集进度条：每次行动在进度条蓄满时产出。战斗会暂停它；离开房间则会中止它。** / **采集进度条**。动态规则补齐：`Nothing worn in your <slot> slot` 槽位名翻译（→ **手部装备栏为空** 等，修复原规则只翻 `hands` 后残留英文槽位名）、`<speaker>: "<quote>"` 冒号引号整句对白、`You're already in fine shape. Save the <food> for later.` → **你的状态已经很好。把面包留到以后吧。**、`<proficiency> XP (+/-N)` → **挖掘 经验 +1**、`The fight interrupts your <node> work.` → **战斗打断了你的泥土坑采集工作。**、`You go back to the <node>.` → **你回到了泥土坑。**；同时收紧 `actMatch` 动词模板，未命中目标名时短路返回 `null`，避免把 `Gather bar: …` 误拼成「采集bar: …」。实机探针 `scripts/probe-v1021-release.mjs` 在真实页面打开任务面板读取 Old Ysolde 对白，原始页与覆盖层对照确认 **老伊索尔德：“法杖、小玩意儿……”** 样式保留，并在真实覆盖层页面注入其余 9 类文本验证译文、class 与开关往返（`work/dynamic-capture/v1021-release-overlay.json`，`ok: true`、`errors: []`）。词库 4327 → **4333 条**（+6），规则仍 72 条；派生动态样例 +20 至 **648 = 201 实机捕获 + 447 派生**，语义覆盖 **11911/11911 = 100%**；`test-validation.mjs` 增至 **105/105 通过，0 页面错误**。最终产物 **v1.0.21，541,523 字节**，SHA-256 `af8c3d7338291024b5962340fa7df4465ba8bb4e82be9425b06cf7671d41aabe`。
 
+- **v1.0.22 发布（GitHub 仓库、ScriptCat 上架与自动同步）**：脚本头部新增 `@homepageURL` / `@supportURL` / `@updateURL` / `@downloadURL`（均指向 `https://raw.githubusercontent.com/LinLei0102/weirholt-zh/main/userscript/weirholt-zh.user.js`）/ `@icon`（复用游戏 `apple-touch-icon` PNG 直链）/ `@license MIT`，并在 `scripts/verify.mjs` 中校验这些元数据。项目已推送到公开仓库 <https://github.com/LinLei0102/weirholt-zh>，脚本猫条目 ID `9764`（<https://scriptcat.org/zh-CN/script-show-page/9764>），同步地址绑定到本仓库 raw 直链并设置 `sync_mode: 1`（自动）。发布工具链：`tools/scriptcat-sync.mjs`（从 Skill 文档读 Key、比对远程版本后 `PUT /api/v2/scripts/9764/code`，日志打码）、`tools/pre-commit.mjs` / `tools/pre-push.mjs`（`.githooks`：提交前校验构建哈希、版本号与语法，推送 `main` 且脚本有变动时自动同步）、`.github/workflows/release-sync.yml`（云端用仓库 Secret `SCRIPT_CAT_KEY` 同步）。词库 4333 条、规则 72 条、语义覆盖 11911/11911 = 100% 不变；`verify.mjs` 31 项通过。最终产物 **v1.0.22，541,994 字节**，SHA-256 `a2becc52236019bec090a4c0d634f6070730d9baa0fe95f18d7cd7185b220647`（`generatedAt: 2026-12-20T08:04:59.552Z`）。
+
 ## 测试状态（2026-12-20）
 
 - `extract/userscript-test-report.json`：**16/16 通过，0 个页面错误**；覆盖匿名登录页、标题/导航/表单、主 HUD、动态打开背包、服务端推送聊天日志、关闭还原英文、重新开启、723 物品大型百科页。
@@ -153,6 +161,15 @@ screenshots/                      登录页、游戏内、百科、更新日志�
 - `extract/content-test-report.json`：**20/20 通过，0 个页面错误**；覆盖 723 物品列表、物品详情、149 任务、81 配方、138 条更新日志全文与日期、关闭/恢复原文、分类筛选视图。
 - `extract/validation-test-report.json`：**105/105 通过，0 个页面错误**；v1.0.21 新增任务完成对白（`Old Ysolde`/`Brannoc`）、`Aspen Stand`、`Timber Wolf` 描述、`hands` 空槽位、饱食留食提示、`Digging XP`、采集打断/返回与 `Gather bar` tooltip 的纯文本断言，以及 `#wh-v121-wrap` 真实 DOM 注入（对白两节点、标题、生物描述、各日志 class 与 `title` 属性）的 class 保留、英文还原与重开中文化断言；v1.0.20 新增「下一步」交付提示的 `?` 占位、数字 7、无括号与 `Brannoc`/`Marta` 参数化断言，以及 `#wh-v120-wrap` 真实 DOM 注入（`Next` 标签、`?` 标记、数字 7、夹带零宽空格的标记）的 class 保留、英文还原与重开中文化断言；v1.0.19 新增自动刷怪双姿态提示、still-on 警告、already 状态与无目标 `/stop` 状态的纯文本断言，以及 `#wh-v119-wrap` 注入后日志类/内层 `<span>` 保留、关闭英文还原与重开中文化的往返断言；v1.0.18 新增小数秒眩晕时长、命名生物冠词回退、整数回归，以及注入彩色日志的 class/子节点保留和关闭/重开往返断言；覆盖注册/登录全部动态提示、注册中……/登录中……按钮状态、角色列表等级职业地点标签，以及实机捕获与动态注入的阶位提升、属性提升、战斗伤害、怪物伤害、击杀、经验、掉落、卡牌掉落、升级、房间描述、NPC 对话、任务接取/完成、奖励发放、商店买卖、采集开始/结算、制作面板与制作日志模板，以及 NPC 称谓、房间标签、商店/制作/狩猎/地图提示、卡牌图鉴文案，以及出口、在线名单、背包/装备、技能、队伍、地下城、公会排行和各类命令错误提示；v1.0.17 新增原生 `confirm` 的洗点/快捷键/仓库/放弃任务/删除角色译文、未知消息透传、关闭英文与重开恢复，以及蓝色 `Lynx Pelt` 和捕兽者小屋标题/描写的 DOM 注入与样式恢复断言；并覆盖 `damage-number` 嵌套伤害数字的混合 DOM 日志翻译与开关恢复；v1.0.6 新增熟练度提升（武器/采集/制作/魔法）、技能命中（含嵌套伤害数字）与狩猎解锁的实机断言、动态注入断言和富 DOM 伤害 span 保留断言；v1.0.7 新增任务交付提示（6 种输入）、`Completed` 状态大小写、minimap 4 种组合的纯文本断言，以及带定位图标 span 的交付提示、`Completed` 状态节点与 minimap `title` 属性的实机动态注入断言；v1.0.8 新增角色/任务筛选、`(lv N 职业)` 选项、动作栏说明与堆叠选项、`viciously nips` 富 DOM 伤害日志、任务/物品计数完整与拆句变体、真实 DOM 注入及 optgroup `label`/计数文本的开关还原断言；v1.0.9 新增目标 HUD 的 `Target: … (fighting)` 整句、纯括号战斗状态、`Level N (matchup)` 提示、`N of M health`、快捷键别名、拆分 span 样式保留、`aria-valuetext` 与移动端 `N creature(s) here, no target yet.` 单复数断言，并在真实 DOM 注入中验证中英切换后样式/图标/属性完整还原与再次本地化。v1.0.10 新增鉴定/穿脱装备日志、装备位置与职业限制属性、`Swing time`、工具栏位/背包/卸下/空状态与材料 `Hare Pelt`、频道 `broadcast`、技能循环规则/条件构造器及效果选择、动作栏 `Bash: …` 完整悬浮提示、伤害统计空状态/底注/行标题与治疗对称项的 `translateCore` 断言，以及真实 DOM 注入、英文原文/属性完整恢复和二次本地化断言；同时加固 `scripts/test-game-panels.mjs` 的面板打开重试，消除 LiveView 响应较慢导致的瞬时误报；v1.0.11 新增公会金库引导、带 `invite <name>` span 的队伍提示、战斗冲锋/卷入整句与拆句、七项被动名称/说明/每阶效果、解锁状态与两处空状态提示的纯文本断言，以及真实 DOM 注入、英文原文与 span 样式完整还原、二次本地化断言；v1.0.12 新增任务奖励与 NPC 称谓/对话、自动刷怪开关状态及中英日志、死亡倒计时/返回地点/冥界文案、任务提示与错误攻击动词的纯文本断言，并验证真实 DOM 注入后英文原文完整恢复、徽标 `on`/`off` 与奖励分隔符等再次本地化；v1.0.13 新增全部 49 个新地名的 `translateCore` 对照、含/不含冠词与两类句末标点的怪物入侵句、产物任务标记片段及商家的纯文本断言，并以真实 DOM 注入验证区域标题/入侵日志保留原有节点与样式、任务 `title`/文本在英文还原与二次本地化间往返；v1.0.14 新增 `logT17` 对任务进行中状态、`underway` 连写、带/不带句号的交付提示、复活绿字与灰烬荒原标题/描写的直接断言，并在真实页面注入完整 Next-step 面板、12 种同族提示及房间/复活日志，验证标题与文本、图标、`role=status` 及颜色样式保留，关闭时英文原文完整恢复、再开启重新中文化；v1.0.15 新增 `logT18` 对任务进度日志的原始截图句、三类任务动作、四类扩展动作、独立动作、首尾标点、空白计数及 11 个新增基础名词作纯文本断言，并在真实 DOM 注入 `#wh-v115-wrap` 的 Slay / Bring / Talk to 彩色日志及 Collect / Gather / Find / Use 行，验证计数与句末标点位置、橙色粗体/琥珀色/翠绿色/天蓝色类名与标题内层 span 保留，关闭后完整恢复英文结构与文本，再开启重新中文化；v1.0.16 新增 `logT19` 对资源不足错误、技能保存、受伤/濒危鉴定、出现、技能类型选项、学习与页脚、暴击/怪物暴击、任务完成、进食/饱腹、眩晕及 21 项原始地点标题/描写作纯文本断言，并以 `#wh-v116-wrap` 真实 DOM 注入核对全部输出、彩色类名、嵌套伤害数字、六项技能选项及 API 还原/再本地化。
 - `node scripts/verify.mjs`：**31 项结构/覆盖率/构建/测试报告校验全部通过**；语义覆盖率 **11911/11911 = 100%**。
+
+## 发布与 ScriptCat 自动同步
+
+- 仓库：<https://github.com/LinLei0102/weirholt-zh>（公开，`main` 分支）
+- 脚本猫条目：ID `9764`，主页 <https://scriptcat.org/zh-CN/script-show-page/9764>
+- 同步设置：`sync_url` = 本仓库 `userscript/weirholt-zh.user.js` raw 直链，`sync_mode = 1`（自动），说明页取自 `tools/scriptcat-content.md` raw 直链。
+- 本地钩子：`git config core.hooksPath .githooks` 已启用；`pre-commit` 校验 `@version`、内嵌版本、`package.json`、`locales/zh-CN.json`、`build-info.json` 哈希与 `node --check`；`pre-push` 仅在 `main` 且 `userscript/weirholt-zh.user.js` 有变化时调用 `tools/scriptcat-sync.mjs`。
+- 云端同步：`.github/workflows/release-sync.yml` 在脚本文件/说明/同步工具变动时用仓库 Secret `SCRIPT_CAT_KEY` 调用同一脚本，`concurrency` 串行防并发覆盖。Key 不写入任何入库文件；本地脚本优先读环境变量 `SCRIPT_CAT_KEY`，未设置时从本机 `game-localization` Skill 的发布手册读取。
+- 手动补发：`node tools/scriptcat-sync.mjs`（远程已是当前版本会跳过；`SCRIPT_CAT_CHANGELOG` 可自定义更新说明）。
 
 ## 继续维护
 

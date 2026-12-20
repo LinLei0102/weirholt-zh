@@ -17,7 +17,7 @@
 
 1. 安装 [Tampermonkey](https://www.tampermonkey.net/) 或 [ScriptCat](https://scriptcat.org/) 浏览器扩展。
 2. 选择任一安装方式：
-   - ScriptCat 脚本页：<https://scriptcat.org/zh-CN/script-show-page/__SCRIPT_CAT_ID__>
+   - ScriptCat 脚本页：<https://scriptcat.org/zh-CN/script-show-page/9764>
    - 直接安装（raw）：<https://raw.githubusercontent.com/LinLei0102/weirholt-zh/main/userscript/weirholt-zh.user.js>
 3. 打开或刷新 <https://weirholt.com/>，界面即显示简体中文。
 4. 需要对照英文原文时，在扩展菜单中点击「切换中文 / 显示英文原文」。

@@ -36,6 +36,6 @@ jobs:
       - name: Sync main to ScriptCat
         env:
           SCRIPT_CAT_KEY: ${{ secrets.SCRIPT_CAT_KEY }}
-          SCRIPT_CAT_ID: '__SCRIPT_CAT_ID__'
+          SCRIPT_CAT_ID: '9764'
           SCRIPT_CAT_CHANGELOG: '自动同步自 GitHub main'
         run: node tools/scriptcat-sync.mjs

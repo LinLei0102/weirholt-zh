@@ -8,7 +8,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const scriptPath = path.join(root, 'userscript', 'weirholt-zh.user.js');
 const contentPath = path.join(root, 'tools', 'scriptcat-content.md');
 const API = 'https://scriptcat.org/api/v2';
-const ID = process.env.SCRIPT_CAT_ID || '__SCRIPT_CAT_ID__';
+const ID = process.env.SCRIPT_CAT_ID || '9764';
 
 function readKeyFromSkill() {
   const candidates = [

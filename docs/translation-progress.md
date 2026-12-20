@@ -1,7 +1,7 @@
 # 翻译进度与质量报告
 
 更新时间：2026-12-20（Asia/Shanghai）  
-版本：**v1.0.21（reviewed）**  
+版本：**v1.0.22（reviewed）**  
 结论：**可翻译语义单元 11911 / 11911 = 100% 有效覆盖；未覆盖 0。**
 
 ## 1. 提取与内容规模
@@ -404,6 +404,13 @@
 - **回归验证**：`scripts/test-validation.mjs` 新增 `logT24` 纯文本断言（含拆句/引号/首字母变体）与 `#wh-v121-wrap` 真实 DOM 注入（带 speaker span 的两段对白、场景标题、森林狼描述、手部空槽、饱食留食、挖掘经验、采集打断/返回、`Gather bar` 的 `title` 属性与文本），验证 class 与内层 span 保留、`title` 属性翻译、关闭后还原英文、再开启重新中文化；**105/105 通过，0 页面错误**。其余 content **20/20**（首次运行更新日志切换用例偶发超时，重跑通过）、userscript **16/16**、gamePanels **17/17**（研究角色此前交任务后无进行中任务，先接取「环剥松林」恢复进行中状态后通过），`scripts/verify.mjs` **31 项通过，failed: []**。
 - **实机探针与证据边界**：`scripts/probe-v1021-release.mjs` 在未加载覆盖层的原始页与加载最终产物的真实页面分别打开 Hollowbrook 任务面板：原始 `Old Ysolde: "Staves, trinkets, things that hum at night…"` → 覆盖层 **老伊索尔德：“法杖、小玩意儿，还有夜里会嗡嗡响的东西……”**，speaker 的 `font-semibold not-italic text-base-content` 与 `rounded-lg` 样式保留；其余 9 类截图文本在真实覆盖层页面以 DOM 注入验证译文、class、`title` 属性以及关闭英文还原/重开中文化全部通过。证据 `work/dynamic-capture/v1021-release-overlay.json`（`ok: true`、`errors: []`，截图 `v1021-{raw,overlay-zh,overlay-en,overlay-rezh}.png`）。**边界**：`Aspen Stand`、`Timber Wolf` 描述、`Gather bar` 等在本次实机位置未自然出现，属真实页面 DOM 注入验证；原生自然观测到的是任务面板中的 Old Ysolde 实时对白。
 - **构建产物**：最终 `userscript/weirholt-zh.user.js` v1.0.21，**541,523 字节**，SHA-256 `af8c3d7338291024b5962340fa7df4465ba8bb4e82be9425b06cf7671d41aabe`，`generatedAt: 2026-12-20T07:47:07.827Z`；词条 4333、规则 72、更新日志 138。
+### v1.0.22 发布（GitHub 仓库与 ScriptCat 上架/自动同步）
+
+- **发布元数据**：`scripts/build-userscript.mjs` 元数据头新增 `@homepageURL`、`@supportURL`、`@updateURL`、`@downloadURL`（指向 `https://raw.githubusercontent.com/LinLei0102/weirholt-zh/main/userscript/weirholt-zh.user.js`）、`@icon`（`https://weirholt.com/images/apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png?vsn=d`，已验证 `Content-Type: image/png`）与 `@license MIT`；`scripts/verify.mjs` 同步校验版本 `1.0.22` 与这些元数据。
+- **GitHub**：初始化 git 仓库并推送到公开仓库 <https://github.com/LinLei0102/weirholt-zh>（`main` 分支；`private/`、`node_modules/`、`.workbuddy/`、`*.log` 不入库）。
+- **ScriptCat**：通过 API 创建脚本条目 ID **9764**（<https://scriptcat.org/zh-CN/script-show-page/9764>），初始版本 1.0.22；`PUT /api/v2/scripts/9764/sync` 绑定 `sync_url` 为上述 raw 直链、`content_url` 为 `tools/scriptcat-content.md` raw 直链、`sync_mode: 1`（自动）。
+- **同步工具链**：新增 `tools/scriptcat-sync.mjs`（环境变量 `SCRIPT_CAT_KEY` 优先，否则从本机 Skill 发布手册读取；比对远程版本，落后才 `PUT /api/v2/scripts/9764/code`，错误日志打码）、`tools/pre-commit.mjs`、`tools/pre-push.mjs`、`.githooks/`、`.github/workflows/release-sync.yml`（push `main` 且脚本相关文件变动时用仓库 Secret `SCRIPT_CAT_KEY` 同步）、`tools/scriptcat-content.md` 与 `LICENSE`。Key/Secret 均不入库。
+- **构建产物**：最终 `userscript/weirholt-zh.user.js` v1.0.22，**541,994 字节**，SHA-256 `a2becc52236019bec090a4c0d634f6070730d9baa0fe95f18d7cd7185b220647`，`generatedAt: 2026-12-20T08:04:59.552Z`；词条 4333、规则 72、更新日志 138 不变，语义覆盖 11911/11911 = 100%，`verify.mjs` 31 项通过。
 ## 6. 后续维护建议
 
 1. 游戏更新后运行提取脚本，用 `scripts/semantic-coverage.mjs` 查看是否有新未覆盖项；`verify.mjs` 会在覆盖率非 100% 时直接失败。
