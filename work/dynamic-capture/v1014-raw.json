@@ -1,0 +1,244 @@
+{
+  "capturedAt": "2026-12-19T11:45:55.835Z",
+  "errors": [],
+  "data": {
+    "url": "https://weirholt.com/play/634",
+    "title": "Wayfareradte",
+    "nextHtml": null,
+    "nextText": "",
+    "nextVisible": false,
+    "nextButtons": [],
+    "logTail": [
+      "Black spruce, close and dark, hung with old man's beard.",
+      "Spruce Wood",
+      "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+      "Adventurers online: 1.",
+      "Welcome to Weirholt, Wayfareradte."
+    ],
+    "bodyTail": "Weirholt · Wayfareradte Ranks Meter Teleport More Latency: 754 ms Updates New Wiki Discord Quit Weirholt Welcome, Wayfareradte. Tamarack Reach · 1 adventurer online VITALS: WAYFARERADTE 66 / 66 0 / 100 59.05% CHARACTER Main Guild Effects Group Level 2 Warrior Exp 124 (59.05%) Next level 210 1 stat point to spend CHARACTER Strength 16 Constitution 14 Agility 11 Intelligence 6 Wisdom 7 Charisma 9 Damage 8 - 15 Armor 13 Weapon Rusty Longsword Atk Speed 4.3s Accuracy 74 Dodge 10% Crit 5% Gold 14 MENU Inventory Character 2 points to spend Quests Examine NO SPELL EFFECTS Spruce Wood north south east west Black spruce, close and dark, hung with old man's beard. Spruce Wood Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button). Adventurers online: 1. Welcome to Weirholt, Wayfareradte. GAINS THIS SESSION Loot, gold and experience add up here. 1 Attack Stop Aggressive Defensive Auto-grind OFF Rotation 1 ability point to spend skill: Bash 10 rage Input (default channel: say) Say BCast Group Guild GAME MAP Tamarack Reach 14, 10 ▼ Spruce Wood N W E S U D No Target ROOM TARGETS Nobody else is here.",
+    "topButtons": [
+      {
+        "id": "leaderboard-button",
+        "text": "Ranks",
+        "title": "The leaderboards: who stands where (R)",
+        "phx": "ranks_toggle"
+      },
+      {
+        "id": "meter-button",
+        "text": "Meter",
+        "title": "The damage meter: you and your group (M)",
+        "phx": "meter_toggle"
+      },
+      {
+        "id": "teleport-button",
+        "text": "Teleport",
+        "title": "Teleport to a town you have unlocked (T)",
+        "phx": "teleport_toggle"
+      },
+      {
+        "id": "more-tools-button",
+        "text": "More",
+        "title": "More windows",
+        "phx": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+      },
+      {
+        "id": "welcome-dismiss",
+        "text": "",
+        "title": null,
+        "phx": "[[\"hide\",{\"to\":\"#welcome\",\"transition\":[[\"ease-in\",\"duration-200\"],[\"opacity-100\"],[\"opacity-0\",\"-translate-y-2\"]]}],[\"push\",{\"event\":\"welcome_dismiss\"}]]"
+      },
+      {
+        "id": "stat-points-hint",
+        "text": "1 stat point to spend CHARACTER",
+        "title": null,
+        "phx": "open_level_up"
+      },
+      {
+        "id": "inventory-button",
+        "text": "Inventory",
+        "title": null,
+        "phx": "open_inventory"
+      },
+      {
+        "id": "level-up-button",
+        "text": "Character 2 points to spend",
+        "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+        "phx": "open_level_up"
+      },
+      {
+        "id": "quests-button",
+        "text": "Quests",
+        "title": "Your quests, and what the people here ask of you",
+        "phx": "open_quests"
+      },
+      {
+        "id": "examine-button",
+        "text": "Examine",
+        "title": "Look at your target",
+        "phx": "examine_target"
+      },
+      {
+        "id": "",
+        "text": "north",
+        "title": "Move north",
+        "phx": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "",
+        "text": "south",
+        "title": "Move south",
+        "phx": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "",
+        "text": "east",
+        "title": "Move east",
+        "phx": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "",
+        "text": "west",
+        "title": "Move west",
+        "phx": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "edit-hotbar",
+        "text": "",
+        "title": "Choose what's on the action bar",
+        "phx": "open_hotbar"
+      },
+      {
+        "id": "hotbar-1",
+        "text": "1",
+        "title": "Empty slot: click to choose",
+        "phx": "hotbar"
+      },
+      {
+        "id": "attack-button",
+        "text": "Attack",
+        "title": "Auto-attack your target",
+        "phx": "attack_target"
+      },
+      {
+        "id": "stop-attack-button",
+        "text": "Stop",
+        "title": null,
+        "phx": "stop_attack"
+      },
+      {
+        "id": "auto-stance-aggressive",
+        "text": "Aggressive",
+        "title": "Aggressive: fight whatever is in the room",
+        "phx": "rotation_stance"
+      },
+      {
+        "id": "auto-stance-defensive",
+        "text": "Defensive",
+        "title": "Defensive: only fight what attacks you",
+        "phx": "rotation_stance"
+      },
+      {
+        "id": "auto-grind-button",
+        "text": "Auto-grind OFF",
+        "title": "Fight for you and cast your rotation, until you turn it off",
+        "phx": "rotation_toggle_auto"
+      },
+      {
+        "id": "rotation-button",
+        "text": "Rotation",
+        "title": "Set what auto-grind casts, and when",
+        "phx": "rotation_open"
+      },
+      {
+        "id": "ability-points-hint",
+        "text": "1 ability point to spend",
+        "title": null,
+        "phx": "open_level_up"
+      },
+      {
+        "id": "ability-bash",
+        "text": "skill: Bash 10 rage",
+        "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+        "phx": "use_ability"
+      },
+      {
+        "id": "ability-info-bash",
+        "text": "",
+        "title": "About Bash",
+        "phx": "show_ability"
+      },
+      {
+        "id": "display-button-console",
+        "text": "",
+        "title": "Display: what the log shows, and the chat window",
+        "phx": "display_open"
+      },
+      {
+        "id": "",
+        "text": "Say",
+        "title": "Send plain text to Say",
+        "phx": "set_channel"
+      },
+      {
+        "id": "",
+        "text": "BCast",
+        "title": "Send plain text to BCast",
+        "phx": "set_channel"
+      },
+      {
+        "id": "",
+        "text": "Group",
+        "title": "Join a group first",
+        "phx": "set_channel"
+      },
+      {
+        "id": "",
+        "text": "Guild",
+        "title": "Join a guild first",
+        "phx": "set_channel"
+      },
+      {
+        "id": "",
+        "text": "N",
+        "title": "Move north",
+        "phx": "move"
+      },
+      {
+        "id": "",
+        "text": "W",
+        "title": "Move west",
+        "phx": "move"
+      },
+      {
+        "id": "",
+        "text": "",
+        "title": "Look",
+        "phx": "command"
+      },
+      {
+        "id": "",
+        "text": "E",
+        "title": "Move east",
+        "phx": "move"
+      },
+      {
+        "id": "",
+        "text": "S",
+        "title": "Move south",
+        "phx": "move"
+      },
+      {
+        "id": "",
+        "text": "U",
+        "title": "Move up",
+        "phx": "move"
+      },
+      {
+        "id": "",
+        "text": "D",
+        "title": "Move down",
+        "phx": "move"
+      }
+    ]
+  }
+}

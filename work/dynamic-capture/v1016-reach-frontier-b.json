@@ -1,0 +1,381 @@
+{
+  "startedAt": "2026-12-19T13:20:26.944Z",
+  "seed": 1616,
+  "steps": 21,
+  "nodes": {
+    "Tamarack Reach|16, 15|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "16, 15",
+      "seen": 1
+    },
+    "Tamarack Reach|17, 15|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "17, 15",
+      "seen": 1
+    },
+    "Tamarack Reach|17, 14|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "17, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|16, 14|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "16, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|15, 14|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "15, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|15, 15|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "15, 15",
+      "seen": 1
+    },
+    "Tamarack Reach|14, 15|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 15",
+      "seen": 1
+    },
+    "Tamarack Reach|14, 14|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|13, 14|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "13, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|12, 14|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "12, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|11, 14|The Burnt Stand": {
+      "scene": "The Burnt Stand",
+      "desc": "Charred trunks stand in rows. A ditch has been dug all the way round.",
+      "zone": "Tamarack Reach",
+      "coords": "11, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|11, 15|The Burnt Stand": {
+      "scene": "The Burnt Stand",
+      "desc": "Charred trunks stand in rows. A ditch has been dug all the way round.",
+      "zone": "Tamarack Reach",
+      "coords": "11, 15",
+      "seen": 1
+    },
+    "Tamarack Reach|10, 15|The Burnt Stand": {
+      "scene": "The Burnt Stand",
+      "desc": "Charred trunks stand in rows. A ditch has been dug all the way round.",
+      "zone": "Tamarack Reach",
+      "coords": "10, 15",
+      "seen": 1
+    },
+    "Tamarack Reach|9, 15|Frosted Clearing": {
+      "scene": "Frosted Clearing",
+      "desc": "Dead grass and fireweed stalks, white with frost.",
+      "zone": "Tamarack Reach",
+      "coords": "9, 15",
+      "seen": 1
+    },
+    "Tamarack Reach|8, 15|Frosted Clearing": {
+      "scene": "Frosted Clearing",
+      "desc": "Dead grass and fireweed stalks, white with frost.",
+      "zone": "Tamarack Reach",
+      "coords": "8, 15",
+      "seen": 1
+    },
+    "Tamarack Reach|7, 15|Frosted Clearing": {
+      "scene": "Frosted Clearing",
+      "desc": "Dead grass and fireweed stalks, white with frost.",
+      "zone": "Tamarack Reach",
+      "coords": "7, 15",
+      "seen": 1
+    },
+    "Tamarack Reach|7, 14|Frosted Clearing": {
+      "scene": "Frosted Clearing",
+      "desc": "Dead grass and fireweed stalks, white with frost.",
+      "zone": "Tamarack Reach",
+      "coords": "7, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|6, 14|Tamarack Muskeg": {
+      "scene": "Tamarack Muskeg",
+      "desc": "Gold-needled tamarack over moss that gives underfoot like a mattress.",
+      "zone": "Tamarack Reach",
+      "coords": "6, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|5, 14|Tamarack Muskeg": {
+      "scene": "Tamarack Muskeg",
+      "desc": "Gold-needled tamarack over moss that gives underfoot like a mattress.",
+      "zone": "Tamarack Reach",
+      "coords": "5, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|4, 14|Tamarack Muskeg": {
+      "scene": "Tamarack Muskeg",
+      "desc": "Gold-needled tamarack over moss that gives underfoot like a mattress.",
+      "zone": "Tamarack Reach",
+      "coords": "4, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|4, 13|Tamarack Muskeg": {
+      "scene": "Tamarack Muskeg",
+      "desc": "Gold-needled tamarack over moss that gives underfoot like a mattress.",
+      "zone": "Tamarack Reach",
+      "coords": "4, 13",
+      "seen": 1
+    }
+  },
+  "edges": {
+    "Tamarack Reach|16, 15|Spruce Wood": {
+      "west": "Tamarack Reach|17, 15|Spruce Wood"
+    },
+    "Tamarack Reach|17, 15|Spruce Wood": {
+      "north": "Tamarack Reach|17, 14|Spruce Wood"
+    },
+    "Tamarack Reach|17, 14|Spruce Wood": {
+      "west": "Tamarack Reach|16, 14|Spruce Wood"
+    },
+    "Tamarack Reach|16, 14|Spruce Wood": {
+      "west": "Tamarack Reach|15, 14|Spruce Wood"
+    },
+    "Tamarack Reach|15, 14|Spruce Wood": {
+      "south": "Tamarack Reach|15, 15|Spruce Wood"
+    },
+    "Tamarack Reach|15, 15|Spruce Wood": {
+      "west": "Tamarack Reach|14, 15|Spruce Wood"
+    },
+    "Tamarack Reach|14, 15|Spruce Wood": {
+      "north": "Tamarack Reach|14, 14|Spruce Wood"
+    },
+    "Tamarack Reach|14, 14|Spruce Wood": {
+      "west": "Tamarack Reach|13, 14|Spruce Wood"
+    },
+    "Tamarack Reach|13, 14|Spruce Wood": {
+      "west": "Tamarack Reach|12, 14|Spruce Wood"
+    },
+    "Tamarack Reach|12, 14|Spruce Wood": {
+      "west": "Tamarack Reach|11, 14|The Burnt Stand"
+    },
+    "Tamarack Reach|11, 14|The Burnt Stand": {
+      "south": "Tamarack Reach|11, 15|The Burnt Stand"
+    },
+    "Tamarack Reach|11, 15|The Burnt Stand": {
+      "west": "Tamarack Reach|10, 15|The Burnt Stand"
+    },
+    "Tamarack Reach|10, 15|The Burnt Stand": {
+      "west": "Tamarack Reach|9, 15|Frosted Clearing"
+    },
+    "Tamarack Reach|9, 15|Frosted Clearing": {
+      "west": "Tamarack Reach|8, 15|Frosted Clearing"
+    },
+    "Tamarack Reach|8, 15|Frosted Clearing": {
+      "west": "Tamarack Reach|7, 15|Frosted Clearing"
+    },
+    "Tamarack Reach|7, 15|Frosted Clearing": {
+      "north": "Tamarack Reach|7, 14|Frosted Clearing"
+    },
+    "Tamarack Reach|7, 14|Frosted Clearing": {
+      "west": "Tamarack Reach|6, 14|Tamarack Muskeg"
+    },
+    "Tamarack Reach|6, 14|Tamarack Muskeg": {
+      "west": "Tamarack Reach|5, 14|Tamarack Muskeg"
+    },
+    "Tamarack Reach|5, 14|Tamarack Muskeg": {
+      "west": "Tamarack Reach|4, 14|Tamarack Muskeg"
+    },
+    "Tamarack Reach|4, 14|Tamarack Muskeg": {
+      "north": "Tamarack Reach|4, 13|Tamarack Muskeg"
+    }
+  },
+  "scenes": {
+    "Spruce Wood": {
+      "descs": {
+        "Black spruce, close and dark, hung with old man's beard.": 10
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    },
+    "The Burnt Stand": {
+      "descs": {
+        "Charred trunks stand in rows. A ditch has been dug all the way round.": 3
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    },
+    "Frosted Clearing": {
+      "descs": {
+        "Dead grass and fireweed stalks, white with frost.": 4
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    },
+    "Tamarack Muskeg": {
+      "descs": {
+        "Gold-needled tamarack over moss that gives underfoot like a mattress.": 4
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "step": 1,
+      "via": "west",
+      "key": "Tamarack Reach|17, 15|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 2,
+      "via": "north",
+      "key": "Tamarack Reach|17, 14|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 3,
+      "via": "west",
+      "key": "Tamarack Reach|16, 14|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 4,
+      "via": "west",
+      "key": "Tamarack Reach|15, 14|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 5,
+      "via": "south",
+      "key": "Tamarack Reach|15, 15|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 6,
+      "via": "west",
+      "key": "Tamarack Reach|14, 15|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 7,
+      "via": "north",
+      "key": "Tamarack Reach|14, 14|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 8,
+      "via": "west",
+      "key": "Tamarack Reach|13, 14|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 9,
+      "via": "west",
+      "key": "Tamarack Reach|12, 14|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 10,
+      "via": "west",
+      "key": "Tamarack Reach|11, 14|The Burnt Stand",
+      "dead": false
+    },
+    {
+      "step": 11,
+      "via": "south",
+      "key": "Tamarack Reach|11, 15|The Burnt Stand",
+      "dead": false
+    },
+    {
+      "step": 12,
+      "via": "west",
+      "key": "Tamarack Reach|10, 15|The Burnt Stand",
+      "dead": false
+    },
+    {
+      "step": 13,
+      "via": "west",
+      "key": "Tamarack Reach|9, 15|Frosted Clearing",
+      "dead": false
+    },
+    {
+      "step": 14,
+      "via": "west",
+      "key": "Tamarack Reach|8, 15|Frosted Clearing",
+      "dead": false
+    },
+    {
+      "step": 15,
+      "via": "west",
+      "key": "Tamarack Reach|7, 15|Frosted Clearing",
+      "dead": false
+    },
+    {
+      "step": 16,
+      "via": "north",
+      "key": "Tamarack Reach|7, 14|Frosted Clearing",
+      "dead": false
+    },
+    {
+      "step": 17,
+      "via": "west",
+      "key": "Tamarack Reach|6, 14|Tamarack Muskeg",
+      "dead": false
+    },
+    {
+      "step": 18,
+      "via": "west",
+      "key": "Tamarack Reach|5, 14|Tamarack Muskeg",
+      "dead": false
+    },
+    {
+      "step": 19,
+      "via": "west",
+      "key": "Tamarack Reach|4, 14|Tamarack Muskeg",
+      "dead": false
+    },
+    {
+      "step": 20,
+      "via": "north",
+      "key": "Tamarack Reach|4, 13|Tamarack Muskeg",
+      "dead": false
+    },
+    {
+      "step": 21,
+      "via": "west",
+      "key": null,
+      "dead": true
+    }
+  ],
+  "errors": [],
+  "endedAt": "2026-12-19T13:21:28.980Z",
+  "elapsedMs": 61708
+}

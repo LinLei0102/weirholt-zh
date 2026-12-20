@@ -1,0 +1,1179 @@
+{
+  "capturedAt": "2026-12-19T02:47:38.461Z",
+  "initial": {
+    "label": "initial",
+    "url": "https://weirholt.com/play/634",
+    "title": "Wayfareradte",
+    "scene": "Marta's General Goods",
+    "desc": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+    "zone": "Hollowbrook",
+    "coords": "3, 0",
+    "body": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 505 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\n\nWeirholt\n\nWelcome, Wayfareradte.\n\nHollowbrook · 2 adventurers online\n\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n3.81%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n8 (3.81%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nMarta is here and has work for you.\nTalk\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nHas a quest for you\nMarta\nMarta's General Goods\nShop\nQuest",
+    "tail": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 505 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\n\nWeirholt\n\nWelcome, Wayfareradte.\n\nHollowbrook · 2 adventurers online\n\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n3.81%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n8 (3.81%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nMarta is here and has work for you.\nTalk\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nHas a quest for you\nMarta\nMarta's General Goods\nShop\nQuest",
+    "logs": [
+      {
+        "n": 12623,
+        "text": "Welcome to Weirholt, Wayfareradte."
+      },
+      {
+        "n": 12624,
+        "text": "Adventurers online: 2."
+      },
+      {
+        "n": 12625,
+        "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+      },
+      {
+        "n": 12626,
+        "text": "Marta's General Goods"
+      },
+      {
+        "n": 12627,
+        "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+      },
+      {
+        "n": 12628,
+        "text": "Marta, Marta's General Goods, is here."
+      },
+      {
+        "n": 12629,
+        "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+      }
+    ],
+    "all": [
+      {
+        "tag": "BUTTON",
+        "id": "leaderboard-button",
+        "text": "Ranks",
+        "aria": null,
+        "title": "The leaderboards: who stands where (R)",
+        "click": "ranks_toggle",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "meter-button",
+        "text": "Meter",
+        "aria": null,
+        "title": "The damage meter: you and your group (M)",
+        "click": "meter_toggle",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "teleport-button",
+        "text": "Teleport",
+        "aria": null,
+        "title": "Teleport to a town you have unlocked (T)",
+        "click": "teleport_toggle",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "more-tools-button",
+        "text": "More",
+        "aria": null,
+        "title": "More windows",
+        "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs gap-1 border-base-content/10 transition duration-150 active:scale-95 max-lg:hidden"
+      },
+      {
+        "tag": "A",
+        "id": "changelog-link",
+        "text": "Updates\nNew",
+        "aria": null,
+        "title": "New updates since you last looked",
+        "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs relative gap-1"
+      },
+      {
+        "tag": "A",
+        "id": "wiki-link",
+        "text": "Wiki",
+        "aria": null,
+        "title": "Wiki: every item in the game",
+        "click": null,
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs gap-1"
+      },
+      {
+        "tag": "A",
+        "id": "discord-link",
+        "text": "Discord",
+        "aria": null,
+        "title": "Join the community on Discord",
+        "click": null,
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs gap-1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "text": "Quit",
+        "aria": null,
+        "title": null,
+        "click": null,
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "welcome-dismiss",
+        "text": "Dismiss",
+        "aria": "Dismiss",
+        "title": null,
+        "click": "[[\"hide\",{\"to\":\"#welcome\",\"transition\":[[\"ease-in\",\"duration-200\"],[\"opacity-100\"],[\"opacity-0\",\"-translate-y-2\"]]}],[\"push\",{\"event\":\"welcome_dismiss\"}]]",
+        "value": null,
+        "disabled": false,
+        "cls": "shrink-0 rounded p-0.5 sm:self-start text-base-content/40 transition-colors group-hover:text-base-content/80"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Main",
+        "aria": null,
+        "title": null,
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs flex-1 px-1 btn-primary"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Guild",
+        "aria": null,
+        "title": null,
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs flex-1 px-1 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Effects",
+        "aria": null,
+        "title": null,
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs flex-1 px-1 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Group",
+        "aria": null,
+        "title": null,
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs flex-1 px-1 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": "stat-points-hint",
+        "text": "1 stat point to spend\nCHARACTER",
+        "aria": null,
+        "title": null,
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false,
+        "cls": "flex w-full items-center gap-1 rounded border border-amber-400/40 bg-amber-400/10 px-1.5 py-0.5 text-left text-amber-300"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "inventory-button",
+        "text": "Inventory",
+        "aria": null,
+        "title": null,
+        "click": "open_inventory",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-sm"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "level-up-button",
+        "text": "Character\n2\npoints to spend",
+        "aria": null,
+        "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-sm relative btn-accent"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "quests-button",
+        "text": "Quests",
+        "aria": null,
+        "title": "Your quests, and what the people here ask of you",
+        "click": "open_quests",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-sm btn-warning"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "examine-button",
+        "text": "Examine",
+        "aria": null,
+        "title": "Look at your target",
+        "click": "examine_target",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-sm"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "south",
+        "aria": null,
+        "title": "Move south",
+        "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+        "value": null,
+        "disabled": false,
+        "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text-cyan-300 transition"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "next-step-talk",
+        "text": "Talk",
+        "aria": null,
+        "title": null,
+        "click": "[[\"push\",{\"value\":{\"npc\":2},\"event\":\"open_quests\"}]]",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-primary btn-xs shrink-0"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "edit-hotbar",
+        "text": "Edit the action bar",
+        "aria": "Edit the action bar",
+        "title": "Choose what's on the action bar",
+        "click": "open_hotbar",
+        "value": null,
+        "disabled": false,
+        "cls": "flex w-6 shrink-0 items-center justify-center rounded border border-base-content/10 text-base-content/40 transition hove"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "hotbar-1",
+        "text": "1",
+        "aria": null,
+        "title": "Empty slot: click to choose",
+        "click": "hotbar",
+        "value": null,
+        "disabled": false,
+        "cls": "group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] "
+      },
+      {
+        "tag": "BUTTON",
+        "id": "attack-button",
+        "text": "Attack",
+        "aria": null,
+        "title": "Auto-attack your target",
+        "click": "attack_target",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-xs btn-error h-auto"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "stop-attack-button",
+        "text": "Stop",
+        "aria": null,
+        "title": null,
+        "click": "stop_attack",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-xs h-auto"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "auto-stance-aggressive",
+        "text": "Aggressive",
+        "aria": null,
+        "title": "Aggressive: fight whatever is in the room",
+        "click": "rotation_stance",
+        "value": null,
+        "disabled": false,
+        "cls": "flex items-center justify-center gap-1 rounded-sm px-2 py-1 text-[11px] font-semibold transition duration-150 active:sca"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "auto-stance-defensive",
+        "text": "Defensive",
+        "aria": null,
+        "title": "Defensive: only fight what attacks you",
+        "click": "rotation_stance",
+        "value": null,
+        "disabled": false,
+        "cls": "flex items-center justify-center gap-1 rounded-sm px-2 py-1 text-[11px] font-semibold transition duration-150 active:sca"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "auto-grind-button",
+        "text": "Auto-grind\nOFF",
+        "aria": null,
+        "title": "Fight for you and cast your rotation, until you turn it off",
+        "click": "rotation_toggle_auto",
+        "value": null,
+        "disabled": false,
+        "cls": "group flex min-w-0 flex-1 items-center justify-center gap-1.5 rounded border px-2 py-1 text-xs font-semibold transition "
+      },
+      {
+        "tag": "BUTTON",
+        "id": "rotation-button",
+        "text": "Rotation",
+        "aria": null,
+        "title": "Set what auto-grind casts, and when",
+        "click": "rotation_open",
+        "value": null,
+        "disabled": false,
+        "cls": "flex items-center gap-1 rounded border border-base-content/15 bg-base-200 px-2 py-1 text-xs font-semibold transition dur"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ability-points-hint",
+        "text": "1 ability point to spend",
+        "aria": null,
+        "title": null,
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false,
+        "cls": "flex items-center gap-1 rounded border border-amber-400/40 bg-amber-400/10 px-1.5 py-0.5 font-sans text-amber-600 transi"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ability-bash",
+        "text": "skill:\nBash\n10 rage",
+        "aria": null,
+        "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+        "click": "use_ability",
+        "value": null,
+        "disabled": false,
+        "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition hover:bg-primary/20"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ability-info-bash",
+        "text": "",
+        "aria": null,
+        "title": "About Bash",
+        "click": "show_ability",
+        "value": "4",
+        "disabled": false,
+        "cls": "shrink-0 border-l border-base-content/10 px-0.5 text-base-content/30 transition hover:bg-base-300 hover:text-base-conten"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "display-button-console",
+        "text": "Display settings",
+        "aria": "Display settings",
+        "title": "Display: what the log shows, and the chat window",
+        "click": "display_open",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs btn-square"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Say",
+        "aria": null,
+        "title": "Send plain text to Say",
+        "click": "set_channel",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs btn-primary"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "BCast",
+        "aria": null,
+        "title": "Send plain text to BCast",
+        "click": "set_channel",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Group",
+        "aria": null,
+        "title": "Join a group first",
+        "click": "set_channel",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-xs "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Guild",
+        "aria": null,
+        "title": "Join a guild first",
+        "click": "set_channel",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-xs "
+      },
+      {
+        "tag": "INPUT",
+        "id": "command-input",
+        "text": "",
+        "aria": null,
+        "title": null,
+        "click": null,
+        "value": null,
+        "disabled": false,
+        "cls": "input input-sm w-full font-mono max-lg:text-base"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "N",
+        "aria": "Move north",
+        "title": "Move north",
+        "click": "move",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "W",
+        "aria": "Move west",
+        "title": "Move west",
+        "click": "move",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Look around",
+        "aria": "Look around",
+        "title": "Look",
+        "click": "command",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-square btn-sm btn-ghost"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "E",
+        "aria": "Move east",
+        "title": "Move east",
+        "click": "move",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "S",
+        "aria": "Move south",
+        "title": "Move south",
+        "click": "move",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "U",
+        "aria": "Move up",
+        "title": "Move up",
+        "click": "move",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "D",
+        "aria": "Move down",
+        "title": "Move down",
+        "click": "move",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": "station-hearth",
+        "text": "Hearth\nCOOKING\nCRAFT",
+        "aria": null,
+        "title": "Hearth: Cooking. Click to craft.",
+        "click": "craft_open",
+        "value": null,
+        "disabled": false,
+        "cls": "flex w-full items-center gap-1.5 rounded border border-base-content/10 px-1.5 py-1 text-left text-xs transition duration"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "npc-shop-marta",
+        "text": "Shop",
+        "aria": null,
+        "title": "Trade with Marta",
+        "click": "open_shop",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs h-5 min-h-0 gap-0.5 px-1.5 transition hover:border-amber-400/60 hover:text-amber-300"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "npc-quest-marta",
+        "text": "Quest",
+        "aria": null,
+        "title": "Has a quest for you: talk to Marta",
+        "click": "open_quests",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs h-5 min-h-0 gap-0.5 px-1.5 transition border-amber-400/50 bg-amber-400/15 text-amber-600 hover:bg-amber-400/3"
+      }
+    ]
+  },
+  "questPanel": {
+    "label": "questPanel",
+    "url": "https://weirholt.com/play/634",
+    "title": "Wayfareradte",
+    "scene": "Marta's General Goods",
+    "desc": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+    "zone": "Hollowbrook",
+    "coords": "3, 0",
+    "body": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 253 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n3.81%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n8 (3.81%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nMarta is here and has work for you.\nTalk\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nHas a quest for you\nMarta\nMarta's General Goods\nShop\nQuest\nQuests · Marta\nMarta\nJournal\n\nMarta: \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nAVAILABLE\nEmpty Larder\nLv 1\n\nMarta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.\n\nBring Raw Meat\n×6\n\n24 experience · 15 gold · 2 Bread\n\nAccept\nHands for the Harvest\nLv 1\n\nMarta's cousin knows every root and bulb in the Reach and will not work on an empty stomach. Bring meat for the pot and feathers for a bed, and there will be roots and greens on Marta's shelves again.\n\nBring Raw Meat\n×4\nBring Grouse Feather\n×4\n\n20 experience · 15 gold\n\nAccept\nKills count as you make them; things to bring are taken when you hand the quest in.\nAll quests",
+    "tail": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 253 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n3.81%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n8 (3.81%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nMarta is here and has work for you.\nTalk\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nHas a quest for you\nMarta\nMarta's General Goods\nShop\nQuest\nQuests · Marta\nMarta\nJournal\n\nMarta: \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nAVAILABLE\nEmpty Larder\nLv 1\n\nMarta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.\n\nBring Raw Meat\n×6\n\n24 experience · 15 gold · 2 Bread\n\nAccept\nHands for the Harvest\nLv 1\n\nMarta's cousin knows every root and bulb in the Reach and will not work on an empty stomach. Bring meat for the pot and feathers for a bed, and there will be roots and greens on Marta's shelves again.\n\nBring Raw Meat\n×4\nBring Grouse Feather\n×4\n\n20 experience · 15 gold\n\nAccept\nKills count as you make them; things to bring are taken when you hand the quest in.\nAll quests",
+    "logs": [
+      {
+        "n": 12623,
+        "text": "Welcome to Weirholt, Wayfareradte."
+      },
+      {
+        "n": 12624,
+        "text": "Adventurers online: 2."
+      },
+      {
+        "n": 12625,
+        "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+      },
+      {
+        "n": 12626,
+        "text": "Marta's General Goods"
+      },
+      {
+        "n": 12627,
+        "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+      },
+      {
+        "n": 12628,
+        "text": "Marta, Marta's General Goods, is here."
+      },
+      {
+        "n": 12629,
+        "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+      }
+    ],
+    "all": [
+      {
+        "tag": "BUTTON",
+        "id": "leaderboard-button",
+        "text": "Ranks",
+        "aria": null,
+        "title": "The leaderboards: who stands where (R)",
+        "click": "ranks_toggle",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "meter-button",
+        "text": "Meter",
+        "aria": null,
+        "title": "The damage meter: you and your group (M)",
+        "click": "meter_toggle",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "teleport-button",
+        "text": "Teleport",
+        "aria": null,
+        "title": "Teleport to a town you have unlocked (T)",
+        "click": "teleport_toggle",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "more-tools-button",
+        "text": "More",
+        "aria": null,
+        "title": "More windows",
+        "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs gap-1 border-base-content/10 transition duration-150 active:scale-95 max-lg:hidden"
+      },
+      {
+        "tag": "A",
+        "id": "changelog-link",
+        "text": "Updates\nNew",
+        "aria": null,
+        "title": "New updates since you last looked",
+        "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs relative gap-1"
+      },
+      {
+        "tag": "A",
+        "id": "wiki-link",
+        "text": "Wiki",
+        "aria": null,
+        "title": "Wiki: every item in the game",
+        "click": null,
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs gap-1"
+      },
+      {
+        "tag": "A",
+        "id": "discord-link",
+        "text": "Discord",
+        "aria": null,
+        "title": "Join the community on Discord",
+        "click": null,
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs gap-1"
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "text": "Quit",
+        "aria": null,
+        "title": null,
+        "click": null,
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Main",
+        "aria": null,
+        "title": null,
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs flex-1 px-1 btn-primary"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Guild",
+        "aria": null,
+        "title": null,
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs flex-1 px-1 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Effects",
+        "aria": null,
+        "title": null,
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs flex-1 px-1 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Group",
+        "aria": null,
+        "title": null,
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs flex-1 px-1 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": "stat-points-hint",
+        "text": "1 stat point to spend\nCHARACTER",
+        "aria": null,
+        "title": null,
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false,
+        "cls": "flex w-full items-center gap-1 rounded border border-amber-400/40 bg-amber-400/10 px-1.5 py-0.5 text-left text-amber-300"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "inventory-button",
+        "text": "Inventory",
+        "aria": null,
+        "title": null,
+        "click": "open_inventory",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-sm"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "level-up-button",
+        "text": "Character\n2\npoints to spend",
+        "aria": null,
+        "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-sm relative btn-accent"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "quests-button",
+        "text": "Quests",
+        "aria": null,
+        "title": "Your quests, and what the people here ask of you",
+        "click": "open_quests",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-sm btn-warning"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "examine-button",
+        "text": "Examine",
+        "aria": null,
+        "title": "Look at your target",
+        "click": "examine_target",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-sm"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "south",
+        "aria": null,
+        "title": "Move south",
+        "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+        "value": null,
+        "disabled": false,
+        "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text-cyan-300 transition"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "next-step-talk",
+        "text": "Talk",
+        "aria": null,
+        "title": null,
+        "click": "[[\"push\",{\"value\":{\"npc\":2},\"event\":\"open_quests\"}]]",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-primary btn-xs shrink-0"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "edit-hotbar",
+        "text": "Edit the action bar",
+        "aria": "Edit the action bar",
+        "title": "Choose what's on the action bar",
+        "click": "open_hotbar",
+        "value": null,
+        "disabled": false,
+        "cls": "flex w-6 shrink-0 items-center justify-center rounded border border-base-content/10 text-base-content/40 transition hove"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "hotbar-1",
+        "text": "1",
+        "aria": null,
+        "title": "Empty slot: click to choose",
+        "click": "hotbar",
+        "value": null,
+        "disabled": false,
+        "cls": "group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] "
+      },
+      {
+        "tag": "BUTTON",
+        "id": "attack-button",
+        "text": "Attack",
+        "aria": null,
+        "title": "Auto-attack your target",
+        "click": "attack_target",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-xs btn-error h-auto"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "stop-attack-button",
+        "text": "Stop",
+        "aria": null,
+        "title": null,
+        "click": "stop_attack",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-xs h-auto"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "auto-stance-aggressive",
+        "text": "Aggressive",
+        "aria": null,
+        "title": "Aggressive: fight whatever is in the room",
+        "click": "rotation_stance",
+        "value": null,
+        "disabled": false,
+        "cls": "flex items-center justify-center gap-1 rounded-sm px-2 py-1 text-[11px] font-semibold transition duration-150 active:sca"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "auto-stance-defensive",
+        "text": "Defensive",
+        "aria": null,
+        "title": "Defensive: only fight what attacks you",
+        "click": "rotation_stance",
+        "value": null,
+        "disabled": false,
+        "cls": "flex items-center justify-center gap-1 rounded-sm px-2 py-1 text-[11px] font-semibold transition duration-150 active:sca"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "auto-grind-button",
+        "text": "Auto-grind\nOFF",
+        "aria": null,
+        "title": "Fight for you and cast your rotation, until you turn it off",
+        "click": "rotation_toggle_auto",
+        "value": null,
+        "disabled": false,
+        "cls": "group flex min-w-0 flex-1 items-center justify-center gap-1.5 rounded border px-2 py-1 text-xs font-semibold transition "
+      },
+      {
+        "tag": "BUTTON",
+        "id": "rotation-button",
+        "text": "Rotation",
+        "aria": null,
+        "title": "Set what auto-grind casts, and when",
+        "click": "rotation_open",
+        "value": null,
+        "disabled": false,
+        "cls": "flex items-center gap-1 rounded border border-base-content/15 bg-base-200 px-2 py-1 text-xs font-semibold transition dur"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ability-points-hint",
+        "text": "1 ability point to spend",
+        "aria": null,
+        "title": null,
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false,
+        "cls": "flex items-center gap-1 rounded border border-amber-400/40 bg-amber-400/10 px-1.5 py-0.5 font-sans text-amber-600 transi"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ability-bash",
+        "text": "skill:\nBash\n10 rage",
+        "aria": null,
+        "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+        "click": "use_ability",
+        "value": null,
+        "disabled": false,
+        "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition hover:bg-primary/20"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ability-info-bash",
+        "text": "",
+        "aria": null,
+        "title": "About Bash",
+        "click": "show_ability",
+        "value": "4",
+        "disabled": false,
+        "cls": "shrink-0 border-l border-base-content/10 px-0.5 text-base-content/30 transition hover:bg-base-300 hover:text-base-conten"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "display-button-console",
+        "text": "Display settings",
+        "aria": "Display settings",
+        "title": "Display: what the log shows, and the chat window",
+        "click": "display_open",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs btn-square"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Say",
+        "aria": null,
+        "title": "Send plain text to Say",
+        "click": "set_channel",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs btn-primary"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "BCast",
+        "aria": null,
+        "title": "Send plain text to BCast",
+        "click": "set_channel",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Group",
+        "aria": null,
+        "title": "Join a group first",
+        "click": "set_channel",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-xs "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Guild",
+        "aria": null,
+        "title": "Join a guild first",
+        "click": "set_channel",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-xs "
+      },
+      {
+        "tag": "INPUT",
+        "id": "command-input",
+        "text": "",
+        "aria": null,
+        "title": null,
+        "click": null,
+        "value": null,
+        "disabled": false,
+        "cls": "input input-sm w-full font-mono max-lg:text-base"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "N",
+        "aria": "Move north",
+        "title": "Move north",
+        "click": "move",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "W",
+        "aria": "Move west",
+        "title": "Move west",
+        "click": "move",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Look around",
+        "aria": "Look around",
+        "title": "Look",
+        "click": "command",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-square btn-sm btn-ghost"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "E",
+        "aria": "Move east",
+        "title": "Move east",
+        "click": "move",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "S",
+        "aria": "Move south",
+        "title": "Move south",
+        "click": "move",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "U",
+        "aria": "Move up",
+        "title": "Move up",
+        "click": "move",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "D",
+        "aria": "Move down",
+        "title": "Move down",
+        "click": "move",
+        "value": null,
+        "disabled": true,
+        "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": "station-hearth",
+        "text": "Hearth\nCOOKING\nCRAFT",
+        "aria": null,
+        "title": "Hearth: Cooking. Click to craft.",
+        "click": "craft_open",
+        "value": null,
+        "disabled": false,
+        "cls": "flex w-full items-center gap-1.5 rounded border border-base-content/10 px-1.5 py-1 text-left text-xs transition duration"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "npc-shop-marta",
+        "text": "Shop",
+        "aria": null,
+        "title": "Trade with Marta",
+        "click": "open_shop",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs h-5 min-h-0 gap-0.5 px-1.5 transition hover:border-amber-400/60 hover:text-amber-300"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "npc-quest-marta",
+        "text": "Quest",
+        "aria": null,
+        "title": "Has a quest for you: talk to Marta",
+        "click": "open_quests",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs h-5 min-h-0 gap-0.5 px-1.5 transition border-amber-400/50 bg-amber-400/15 text-amber-600 hover:bg-amber-400/3"
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "text": "Close",
+        "aria": "Close",
+        "title": null,
+        "click": "close_quests",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-sm btn-square"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "quest-tabs-npc-2",
+        "text": "Marta",
+        "aria": null,
+        "title": null,
+        "click": "quest_tab",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs flex-1 px-1 btn-primary"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "quest-tabs-journal",
+        "text": "Journal",
+        "aria": null,
+        "title": null,
+        "click": "quest_tab",
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-xs flex-1 px-1 "
+      },
+      {
+        "tag": "BUTTON",
+        "id": "quest-accept-empty-larder",
+        "text": "Accept",
+        "aria": null,
+        "title": null,
+        "click": "quest_accept",
+        "value": "5",
+        "disabled": false,
+        "cls": "btn btn-xs btn-primary"
+      },
+      {
+        "tag": "BUTTON",
+        "id": "quest-accept-hands-for-the-harvest",
+        "text": "Accept",
+        "aria": null,
+        "title": null,
+        "click": "quest_accept",
+        "value": "10",
+        "disabled": false,
+        "cls": "btn btn-xs btn-primary"
+      },
+      {
+        "tag": "A",
+        "id": "quests-wiki-link",
+        "text": "All quests",
+        "aria": null,
+        "title": "Every quest in the wiki, with the ones you haven't done",
+        "click": null,
+        "value": null,
+        "disabled": false,
+        "cls": "btn btn-ghost btn-xs shrink-0 gap-1"
+      }
+    ]
+  },
+  "questHtml": "<div class=\"shrink-0\">\n          <button phx-r=\"\" id=\"quest-accept-empty-larder\" type=\"button\" phx-click=\"quest_accept\" phx-value-id=\"5\" phx-value-npc=\"2\" class=\"btn btn-xs btn-primary\">\n            Accept\n          </button>\n        </div>"
+}

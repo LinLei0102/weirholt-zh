@@ -1,0 +1,17 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const id=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1100}});const page=await ctx.newPage();
+await page.goto('https://weirholt.com/play/'+id,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000});await page.waitForTimeout(2200);
+const clean=s=>(s||'').replace(/\u00a0/g,' ').replace(/[ \t]+/g,' ').replace(/\n{2,}/g,'\n').trim();
+async function snap(label){return await page.evaluate((label)=>{const t=s=>(s||'').replace(/\u00a0/g,' ').replace(/[ \t]+/g,' ').trim();const vis=e=>{const r=e.getBoundingClientRect();const s=getComputedStyle(e);return r.width>0&&r.height>0&&s.visibility!=='hidden'&&s.display!=='none';};const all=[...document.querySelectorAll('button,a,input,select,[role=button]')].filter(vis).map(e=>({tag:e.tagName,id:e.id||null,text:t(e.innerText||e.value||e.getAttribute('aria-label')||'').slice(0,180),aria:e.getAttribute('aria-label'),title:e.getAttribute('title'),click:e.getAttribute('phx-click'),value:e.getAttribute('phx-value-id')||e.getAttribute('phx-value-item')||e.getAttribute('phx-value-quest')||e.value||null,disabled:e.disabled||false,cls:String(e.className||'').slice(0,120)}));const logs=[...document.querySelectorAll('#console p')].map(p=>({n:Number((p.id.match(/\d+$/)||[0])[0]),text:t(p.innerText)})).filter(x=>x.text).sort((a,b)=>a.n-b.n);return {label,url:location.href,title:document.title,scene:t(document.querySelector('#scene-name')?.innerText),desc:t(document.querySelector('#scene-description')?.innerText),zone:t(document.querySelector('#zone-name')?.innerText),coords:t(document.querySelector('#coordinates')?.innerText),body:document.body.innerText,tail:document.body.innerText.slice(-3500),logs,all};},label);}
+const out={capturedAt:new Date().toISOString(),initial:await snap('initial')};
+// open quest panel via the visible Quests button
+const qbtn=page.locator('#next-step-talk, #npc-quest-marta, #quests-button').first();
+try{await qbtn.click({timeout:5000});await page.waitForTimeout(1500);}catch(e){out.questClickError=e.message;}
+out.questPanel=await snap('questPanel');
+out.questHtml=await page.evaluate(()=>{const e=[...document.querySelectorAll('div,section,aside')].filter(x=>/available|accept|quest|Marta/i.test(x.innerText||'')&&x.querySelectorAll('button').length>0&&x.querySelectorAll('button').length<20).sort((a,b)=>a.innerText.length-b.innerText.length)[0];return e?e.outerHTML.slice(0,18000):null;});
+fs.writeFileSync('work/dynamic-capture/probe-quests.json',JSON.stringify(out,null,2)+'\n');
+console.log(JSON.stringify({initial:{scene:out.initial.scene,logs:out.initial.logs.slice(-8)},questClickError:out.questClickError,questPanel:{scene:out.questPanel.scene,logs:out.questPanel.logs.slice(-12),tail:out.questPanel.tail,buttons:out.questPanel.all.filter(b=>/quest|accept|complete|turn|marta|abandon|close/i.test((b.id||'')+' '+(b.text||'')+' '+(b.click||''))) ,count:out.questPanel.all.length},htmlLen:out.questHtml?.length||0},null,2));
+await browser.close();

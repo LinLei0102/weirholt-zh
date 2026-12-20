@@ -1,0 +1,189 @@
+{
+  "capturedAt": "2026-12-19T03:06:52.472Z",
+  "timeline": [
+    {
+      "t": "2026-12-19T03:06:52.474Z",
+      "phase": "init",
+      "n": 13025,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-19T03:06:52.474Z",
+      "phase": "init",
+      "n": 13026,
+      "text": "Adventurers online: 2."
+    },
+    {
+      "t": "2026-12-19T03:06:52.474Z",
+      "phase": "init",
+      "n": 13027,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-19T03:06:52.474Z",
+      "phase": "init",
+      "n": 13028,
+      "text": "Cold Creek"
+    },
+    {
+      "t": "2026-12-19T03:06:52.474Z",
+      "phase": "init",
+      "n": 13029,
+      "text": "Still black water, skinned with ice at the edges."
+    },
+    {
+      "t": "2026-12-19T03:06:58.294Z",
+      "phase": "poll1-16",
+      "n": 13030,
+      "text": "You start mining the Coal Seam."
+    },
+    {
+      "t": "2026-12-19T03:07:06.970Z",
+      "phase": "poll1-44",
+      "n": 13032,
+      "text": "You get 1 Coal. (+1 Mining XP)"
+    }
+  ],
+  "initial": {
+    "scene": "Cold Creek",
+    "coords": "19, 9",
+    "nodeButtons": [
+      {
+        "id": "stop-attack-button",
+        "text": "Stop",
+        "title": null,
+        "click": "stop_attack",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": "ability-bash",
+        "text": "skill:\nBash\n10 rage",
+        "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+        "click": "use_ability",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "node-9",
+        "text": "Coal Seam\nMINING\n99/100",
+        "title": "Mining: gives Coal. Click to gather.",
+        "click": "gather",
+        "value": "9",
+        "disabled": false
+      }
+    ],
+    "tail": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 1747 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n19, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nCoal Seam\nMINING\n99/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT"
+  },
+  "actions": [
+    {
+      "click": 1,
+      "newLogs": [
+        "You start mining the Coal Seam.",
+        "You get 1 Coal. (+1 Mining XP)"
+      ],
+      "nodeButtons": [
+        {
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "click": "stop_attack",
+          "value": null,
+          "disabled": true
+        },
+        {
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "click": "use_ability",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "id": "node-9",
+          "text": "Coal Seam\nMINING\n99/100",
+          "title": "Mining: gives Coal. Click to gather.",
+          "click": "gather",
+          "value": "9",
+          "disabled": false
+        }
+      ],
+      "tail": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 1747 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n19, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nCoal Seam\nMINING\n99/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT",
+      "at": 539,
+      "tailAfter": "eirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 11402 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou start mining the Coal Seam.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\nClear\nCoal\n×1\nMining XP\n+1\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n19, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nCoal Seam\n3.0s\nSTOP\nCoal Seam\nMINING\n 1\n99/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT"
+    }
+  ],
+  "final": {
+    "scene": "Cold Creek",
+    "desc": "Still black water, skinned with ice at the edges.",
+    "zone": "Tamarack Reach",
+    "coords": "19, 9",
+    "logs": [
+      {
+        "n": 13025,
+        "text": "Welcome to Weirholt, Wayfareradte."
+      },
+      {
+        "n": 13026,
+        "text": "Adventurers online: 2."
+      },
+      {
+        "n": 13027,
+        "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+      },
+      {
+        "n": 13028,
+        "text": "Cold Creek"
+      },
+      {
+        "n": 13029,
+        "text": "Still black water, skinned with ice at the edges."
+      },
+      {
+        "n": 13030,
+        "text": "You start mining the Coal Seam."
+      },
+      {
+        "n": 13032,
+        "text": "You get 1 Coal. (+1 Mining XP)"
+      }
+    ],
+    "nodeButtons": [
+      {
+        "id": "stop-attack-button",
+        "text": "Stop",
+        "title": null,
+        "click": "stop_attack",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": "ability-bash",
+        "text": "skill:\nBash\n10 rage",
+        "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+        "click": "use_ability",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "gather-stop",
+        "text": "STOP",
+        "title": "Stop gathering",
+        "click": "stop_gathering",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "node-9",
+        "text": "Coal Seam\nMINING\n 1\n98/100",
+        "title": "Mining: gives Coal. Click to gather.",
+        "click": "gather",
+        "value": "9",
+        "disabled": false
+      }
+    ],
+    "tail": "eirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 11402 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou start mining the Coal Seam.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\nClear\nCoal\n×1\nMining XP\n+1\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n19, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nCoal Seam\n3.0s\nSTOP\nCoal Seam\nMINING\n 1\n98/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT",
+    "body": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 11402 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou start mining the Coal Seam.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\nClear\nCoal\n×1\nMining XP\n+1\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n19, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nCoal Seam\n3.0s\nSTOP\nCoal Seam\nMINING\n 1\n98/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT",
+    "newLogs": []
+  }
+}

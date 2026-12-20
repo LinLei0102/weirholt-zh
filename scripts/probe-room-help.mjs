@@ -1,0 +1,13 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const id=(char.url.match(/id=(\d+)/)||[])[1];
+const edge='C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const browser=await chromium.launch({executablePath:edge,headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1000}});const page=await ctx.newPage();
+await page.goto('https://weirholt.com/play/'+id,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000});await page.waitForTimeout(2200);
+const initialText=await page.locator('body').innerText();
+const dom=await page.evaluate(()=>{const clean=s=>(s||'').replace(/\s+/g,' ').trim();const descEl=[...document.querySelectorAll('main *')].find(el=>clean(el.textContent)==='A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.');const titleEl=[...document.querySelectorAll('main *')].find(el=>clean(el.textContent)==='The Clear Well'&&el.children.length===0);return {desc:descEl?descEl.parentElement.parentElement.outerHTML.slice(0,1600):null,title:titleEl?titleEl.parentElement.parentElement.outerHTML.slice(0,1200):null,mainTail:document.querySelector('main')?.innerHTML.slice(-5000)?.length};});
+await page.fill('#command-input','/help');await page.locator('#command-input').press('Enter');await page.waitForTimeout(1600);
+const afterHelp=await page.locator('body').innerText();
+const beforeLines=new Set(initialText.split('\n').map(s=>s.trim()).filter(Boolean));const newLines=afterHelp.split('\n').map(s=>s.trim()).filter(Boolean).filter(s=>!beforeLines.has(s));
+console.log(JSON.stringify({dom,afterHelpTail:afterHelp.slice(-5000),newLines},null,2));await page.screenshot({path:'screenshots/probe-help-output.png',fullPage:false});await browser.close();

@@ -1,0 +1,49 @@
+Weirholt
+Wiki
+Changelog
+Register
+Log in
+What's new
+Changelog
+Every update to the world, newest first.
+Search the changelog
+All
+New
+Balance
+Fix
+Interface
+5 updates match.
+Nothing matches that. Try another word or category.
+Fix
+27 Nov 2026
+Word Downstream points you to the ferryman
+Brother Halvard's Word Downstream now tells you to speak to the ferryman at Sallow Ferry before you go on to Brother Wystan. Wystan can't take the quest in until you have.
+Already on it and stuck at Wystan? Head back to the ferry, open Hob's tab in the quest window, then return to Wystan.
+Fix
+27 Nov 2026
+Defensive auto-grind leaves bystanders alone
+In the defensive stance, auto-grind's spells and skills that hit every enemy in the room now hit only the creatures already fighting you. Creatures that cower from you, or are minding their own business, are left alone.
+The rotation's enemies condition counts only the creatures fighting you, too.
+Casting one yourself still hits everything in the room.
+Fix
+24 Nov 2026
+Your buffs come with you into the next zone
+Buffs no longer vanish when you change zones.
+Walking into another zone, teleporting, or going into or out of a dungeon keeps your buffs, weapon coatings such as Deadly Poison, wards and heals over time, with the time they had left.
+Harmful effects such as poisons and debuffs on you stay behind.
+Logging out, dying or stepping into the arena still clears them.
+Fix
+20 Nov 2026
+Auto-grind gives you a moment after you walk off mid-cast
+Walking out of a room in the middle of a cast loses the spell, as before. Now auto-grind also waits two seconds before it casts again, so it no longer starts the next spell the instant you arrive and you can keep walking.
+It only waits when your step interrupted a spell. Your weapon keeps swinging and auto-grind still picks its fights meanwhile.
+Spells you cast by hand are not held back.
+Fix
+19 Nov 2026
+Debuffs are one per target; Wither keeps its debuff
+Some debuffs are now one per target: a new cast replaces anyone else's copy instead of stacking. Ice Storm's slow and Wither's armour and accuracy break work this way. Damage over time still stacks across players.
+Wither's damage over time no longer wipes out its own debuff; both show as separate chips on the target.
+We can't find the internet
+Attempting to reconnect
+Something went wrong!
+Attempting to reconnect

@@ -1,0 +1,1363 @@
+{
+  "startedAt": "2026-12-19T13:07:58.673Z",
+  "seed": 424242,
+  "steps": 155,
+  "nodes": {
+    "Tamarack Reach|23, 10|Edge of the Reach": {
+      "scene": "Edge of the Reach",
+      "desc": "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+      "zone": "Tamarack Reach",
+      "coords": "23, 10",
+      "seen": 1
+    },
+    "Hollowbrook|0, 3|West Gate": {
+      "scene": "West Gate",
+      "desc": "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+      "zone": "Hollowbrook",
+      "coords": "0, 3",
+      "seen": 2
+    },
+    "Hollowbrook|0, 4|The Carter's Yard": {
+      "scene": "The Carter's Yard",
+      "desc": "Harness hangs on the wall. There is no cart and no horse. Ruts lead out toward the West Gate.",
+      "zone": "Hollowbrook",
+      "coords": "0, 4",
+      "seen": 5
+    },
+    "Hollowbrook|2, 3|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "2, 3",
+      "seen": 10
+    },
+    "Hollowbrook|1, 3|Cobbled Street": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "1, 3",
+      "seen": 4
+    },
+    "Hollowbrook|1, 4|Cobbled Street": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "1, 4",
+      "seen": 2
+    },
+    "Hollowbrook|1, 2|Cobbled Street": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "1, 2",
+      "seen": 5
+    },
+    "Hollowbrook|0, 2|The Gatekeeper's House": {
+      "scene": "The Gatekeeper's House",
+      "desc": "A ring of keys hangs on its hook. The hook beside it is empty.",
+      "zone": "Hollowbrook",
+      "coords": "0, 2",
+      "seen": 2
+    },
+    "Hollowbrook|2, 2|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "2, 2",
+      "seen": 11
+    },
+    "Hollowbrook|2, 1|Cobbled Street": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "2, 1",
+      "seen": 8
+    },
+    "Hollowbrook|3, 1|Cobbled Street": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "3, 1",
+      "seen": 6
+    },
+    "Hollowbrook|3, 0|Marta's General Goods": {
+      "scene": "Marta's General Goods",
+      "desc": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+      "zone": "Hollowbrook",
+      "coords": "3, 0",
+      "seen": 2
+    },
+    "Hollowbrook|3, 2|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "3, 2",
+      "seen": 21
+    },
+    "Hollowbrook|4, 2|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "4, 2",
+      "seen": 6
+    },
+    "Hollowbrook|4, 3|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "4, 3",
+      "seen": 11
+    },
+    "Hollowbrook|3, 3|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "3, 3",
+      "seen": 24
+    },
+    "Hollowbrook|2, 4|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "2, 4",
+      "seen": 3
+    },
+    "Hollowbrook|3, 4|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "3, 4",
+      "seen": 10
+    },
+    "Hollowbrook|4, 4|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "4, 4",
+      "seen": 3
+    },
+    "Hollowbrook|5, 3|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "5, 3",
+      "seen": 2
+    },
+    "Hollowbrook|5, 4|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "5, 4",
+      "seen": 3
+    },
+    "Hollowbrook|6, 4|Town Square": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "6, 4",
+      "seen": 1
+    },
+    "Hollowbrook|5, 5|The Capped Drain": {
+      "scene": "The Capped Drain",
+      "desc": "There was a grate in the street here. The hole has been filled with pale new mortar, trowelled smooth.",
+      "zone": "Hollowbrook",
+      "coords": "5, 5",
+      "seen": 1
+    },
+    "Hollowbrook|4, 5|Cobbled Street": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "4, 5",
+      "seen": 2
+    },
+    "Hollowbrook|4, 6|The Tanner's House": {
+      "scene": "The Tanner's House",
+      "desc": "Every cup, jug and basin in the house has been turned upside down.",
+      "zone": "Hollowbrook",
+      "coords": "4, 6",
+      "seen": 1
+    },
+    "Hollowbrook|3, 5|Cobbled Street": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "3, 5",
+      "seen": 3
+    },
+    "Hollowbrook|3, 6|The Curio Stall": {
+      "scene": "The Curio Stall",
+      "desc": "Feathers, bones and polished stones dangle from the awning. Something on a shelf is ticking.",
+      "zone": "Hollowbrook",
+      "coords": "3, 6",
+      "seen": 2
+    },
+    "Hollowbrook|2, 5|Cobbled Street": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "2, 5",
+      "seen": 1
+    },
+    "Hollowbrook|4, 1|Cobbled Street": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "4, 1",
+      "seen": 2
+    },
+    "Hollowbrook|2, 0|The Cooper's House": {
+      "scene": "The Cooper's House",
+      "desc": "A table laid for four. The bread has gone hard but not green.",
+      "zone": "Hollowbrook",
+      "coords": "2, 0",
+      "seen": 2
+    }
+  },
+  "edges": {
+    "Tamarack Reach|23, 10|Edge of the Reach": {
+      "east": "Hollowbrook|0, 3|West Gate"
+    },
+    "Hollowbrook|0, 3|West Gate": {
+      "south": "Hollowbrook|0, 4|The Carter's Yard"
+    },
+    "Hollowbrook|0, 4|The Carter's Yard": {
+      "east": "Hollowbrook|1, 3|Cobbled Street"
+    },
+    "Hollowbrook|2, 3|Town Square": {
+      "west": "Hollowbrook|1, 3|Cobbled Street",
+      "south": "Hollowbrook|2, 4|Town Square",
+      "east": "Hollowbrook|3, 3|Town Square",
+      "north": "Hollowbrook|2, 2|Town Square"
+    },
+    "Hollowbrook|1, 3|Cobbled Street": {
+      "south": "Hollowbrook|1, 4|Cobbled Street",
+      "north": "Hollowbrook|1, 2|Cobbled Street"
+    },
+    "Hollowbrook|1, 4|Cobbled Street": {
+      "west": "Hollowbrook|0, 3|West Gate"
+    },
+    "Hollowbrook|1, 2|Cobbled Street": {
+      "west": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "east": "Hollowbrook|2, 2|Town Square",
+      "south": "Hollowbrook|1, 3|Cobbled Street"
+    },
+    "Hollowbrook|0, 2|The Gatekeeper's House": {
+      "south": "Hollowbrook|1, 2|Cobbled Street"
+    },
+    "Hollowbrook|2, 2|Town Square": {
+      "west": "Hollowbrook|1, 2|Cobbled Street",
+      "north": "Hollowbrook|2, 1|Cobbled Street",
+      "south": "Hollowbrook|2, 1|Cobbled Street",
+      "east": "Hollowbrook|3, 2|Town Square"
+    },
+    "Hollowbrook|2, 1|Cobbled Street": {
+      "south": "Hollowbrook|2, 2|Town Square",
+      "east": "Hollowbrook|2, 0|The Cooper's House"
+    },
+    "Hollowbrook|3, 1|Cobbled Street": {
+      "north": "Hollowbrook|3, 0|Marta's General Goods",
+      "south": "Hollowbrook|3, 2|Town Square",
+      "west": "Hollowbrook|2, 1|Cobbled Street"
+    },
+    "Hollowbrook|3, 0|Marta's General Goods": {
+      "south": "Hollowbrook|3, 2|Town Square"
+    },
+    "Hollowbrook|3, 2|Town Square": {
+      "east": "Hollowbrook|4, 2|Town Square",
+      "south": "Hollowbrook|3, 3|Town Square",
+      "west": "Hollowbrook|2, 2|Town Square",
+      "north": "Hollowbrook|3, 1|Cobbled Street"
+    },
+    "Hollowbrook|4, 2|Town Square": {
+      "south": "Hollowbrook|4, 3|Town Square",
+      "west": "Hollowbrook|3, 2|Town Square"
+    },
+    "Hollowbrook|4, 3|Town Square": {
+      "south": "Hollowbrook|3, 3|Town Square",
+      "east": "Hollowbrook|3, 3|Town Square",
+      "north": "Hollowbrook|4, 2|Town Square",
+      "west": "Hollowbrook|3, 2|Town Square"
+    },
+    "Hollowbrook|3, 3|Town Square": {
+      "west": "Hollowbrook|2, 3|Town Square",
+      "south": "Hollowbrook|3, 4|Town Square",
+      "east": "Hollowbrook|4, 3|Town Square",
+      "north": "Hollowbrook|3, 2|Town Square"
+    },
+    "Hollowbrook|2, 4|Town Square": {
+      "west": "Hollowbrook|2, 3|Town Square",
+      "east": "Hollowbrook|3, 4|Town Square"
+    },
+    "Hollowbrook|3, 4|Town Square": {
+      "north": "Hollowbrook|3, 3|Town Square",
+      "east": "Hollowbrook|3, 3|Town Square",
+      "south": "Hollowbrook|3, 5|Cobbled Street",
+      "west": "Hollowbrook|3, 3|Town Square"
+    },
+    "Hollowbrook|4, 4|Town Square": {
+      "north": "Hollowbrook|4, 3|Town Square",
+      "west": "Hollowbrook|3, 4|Town Square"
+    },
+    "Hollowbrook|5, 3|Town Square": {
+      "south": "Hollowbrook|5, 4|Town Square"
+    },
+    "Hollowbrook|5, 4|Town Square": {
+      "west": "Hollowbrook|4, 4|Town Square",
+      "east": "Hollowbrook|6, 4|Town Square",
+      "south": "Hollowbrook|5, 5|The Capped Drain"
+    },
+    "Hollowbrook|6, 4|Town Square": {
+      "west": "Hollowbrook|5, 4|Town Square"
+    },
+    "Hollowbrook|5, 5|The Capped Drain": {
+      "west": "Hollowbrook|4, 5|Cobbled Street"
+    },
+    "Hollowbrook|4, 5|Cobbled Street": {
+      "south": "Hollowbrook|4, 6|The Tanner's House",
+      "west": "Hollowbrook|3, 5|Cobbled Street"
+    },
+    "Hollowbrook|4, 6|The Tanner's House": {
+      "north": "Hollowbrook|4, 5|Cobbled Street"
+    },
+    "Hollowbrook|3, 5|Cobbled Street": {
+      "south": "Hollowbrook|2, 5|Cobbled Street"
+    },
+    "Hollowbrook|3, 6|The Curio Stall": {
+      "north": "Hollowbrook|3, 4|Town Square"
+    },
+    "Hollowbrook|2, 5|Cobbled Street": {
+      "north": "Hollowbrook|2, 4|Town Square"
+    },
+    "Hollowbrook|4, 1|Cobbled Street": {
+      "west": "Hollowbrook|3, 1|Cobbled Street"
+    },
+    "Hollowbrook|2, 0|The Cooper's House": {
+      "south": "Hollowbrook|2, 1|Cobbled Street"
+    }
+  },
+  "scenes": {
+    "Edge of the Reach": {
+      "descs": {
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.": 1
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    },
+    "West Gate": {
+      "descs": {
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Carter's Yard": {
+      "descs": {
+        "Harness hangs on the wall. There is no cart and no horse. Ruts lead out toward the West Gate.": 5
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "Town Square": {
+      "descs": {
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.": 105
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "Cobbled Street": {
+      "descs": {
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.": 33
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Gatekeeper's House": {
+      "descs": {
+        "A ring of keys hangs on its hook. The hook beside it is empty.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "Marta's General Goods": {
+      "descs": {
+        "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Capped Drain": {
+      "descs": {
+        "There was a grate in the street here. The hole has been filled with pale new mortar, trowelled smooth.": 1
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Tanner's House": {
+      "descs": {
+        "Every cup, jug and basin in the house has been turned upside down.": 1
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Curio Stall": {
+      "descs": {
+        "Feathers, bones and polished stones dangle from the awning. Something on a shelf is ticking.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Cooper's House": {
+      "descs": {
+        "A table laid for four. The bread has gone hard but not green.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "step": 1,
+      "via": "Move east",
+      "key": "Hollowbrook|0, 3|West Gate",
+      "dead": false
+    },
+    {
+      "step": 2,
+      "via": "Move south",
+      "key": "Hollowbrook|0, 4|The Carter's Yard",
+      "dead": false
+    },
+    {
+      "step": 3,
+      "via": "Move east",
+      "key": "Hollowbrook|0, 4|The Carter's Yard",
+      "dead": false
+    },
+    {
+      "step": 4,
+      "via": "Move north",
+      "key": "Hollowbrook|0, 4|The Carter's Yard",
+      "dead": false
+    },
+    {
+      "step": 5,
+      "via": "Move east",
+      "key": "Hollowbrook|2, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 6,
+      "via": "Move west",
+      "key": "Hollowbrook|1, 3|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 7,
+      "via": "Move south",
+      "key": "Hollowbrook|1, 4|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 8,
+      "via": "Move north",
+      "key": "Hollowbrook|1, 4|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 9,
+      "via": "Move west",
+      "key": "Hollowbrook|0, 3|West Gate",
+      "dead": false
+    },
+    {
+      "step": 10,
+      "via": "Move south",
+      "key": "Hollowbrook|0, 4|The Carter's Yard",
+      "dead": false
+    },
+    {
+      "step": 11,
+      "via": "Move north",
+      "key": "Hollowbrook|0, 4|The Carter's Yard",
+      "dead": false
+    },
+    {
+      "step": 12,
+      "via": "Move east",
+      "key": "Hollowbrook|1, 3|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 13,
+      "via": "Move north",
+      "key": "Hollowbrook|1, 2|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 14,
+      "via": "Move west",
+      "key": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "dead": false
+    },
+    {
+      "step": 15,
+      "via": "Move east",
+      "key": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "dead": false
+    },
+    {
+      "step": 16,
+      "via": "Move south",
+      "key": "Hollowbrook|1, 2|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 17,
+      "via": "Move east",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 18,
+      "via": "Move west",
+      "key": "Hollowbrook|1, 2|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 19,
+      "via": "Move south",
+      "key": "Hollowbrook|1, 3|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 20,
+      "via": "Move north",
+      "key": "Hollowbrook|1, 2|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 21,
+      "via": "Move east",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 22,
+      "via": "Move north",
+      "key": "Hollowbrook|2, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 23,
+      "via": "Move south",
+      "key": "Hollowbrook|2, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 24,
+      "via": "Move north",
+      "key": "Hollowbrook|2, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 25,
+      "via": "Move south",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 26,
+      "via": "Move north",
+      "key": "Hollowbrook|2, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 27,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 28,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 0|Marta's General Goods",
+      "dead": false
+    },
+    {
+      "step": 29,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 0|Marta's General Goods",
+      "dead": false
+    },
+    {
+      "step": 30,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 31,
+      "via": "Move east",
+      "key": "Hollowbrook|4, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 32,
+      "via": "Move south",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 33,
+      "via": "Move west",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 34,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 35,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 36,
+      "via": "Move south",
+      "key": "Hollowbrook|2, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 37,
+      "via": "Move north",
+      "key": "Hollowbrook|2, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 38,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 39,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 40,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 41,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 42,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 43,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 44,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 45,
+      "via": "Move east",
+      "key": "Hollowbrook|4, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 46,
+      "via": "Move north",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 47,
+      "via": "Move east",
+      "key": "Hollowbrook|5, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 48,
+      "via": "Move south",
+      "key": "Hollowbrook|5, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 49,
+      "via": "Move west",
+      "key": "Hollowbrook|4, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 50,
+      "via": "Move north",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 51,
+      "via": "Move east",
+      "key": "Hollowbrook|5, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 52,
+      "via": "Move south",
+      "key": "Hollowbrook|5, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 53,
+      "via": "Move east",
+      "key": "Hollowbrook|6, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 54,
+      "via": "Move west",
+      "key": "Hollowbrook|5, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 55,
+      "via": "Move south",
+      "key": "Hollowbrook|5, 5|The Capped Drain",
+      "dead": false
+    },
+    {
+      "step": 56,
+      "via": "Move west",
+      "key": "Hollowbrook|4, 5|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 57,
+      "via": "Move south",
+      "key": "Hollowbrook|4, 6|The Tanner's House",
+      "dead": false
+    },
+    {
+      "step": 58,
+      "via": "Move north",
+      "key": "Hollowbrook|4, 5|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 59,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 5|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 60,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 6|The Curio Stall",
+      "dead": false
+    },
+    {
+      "step": 61,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 6|The Curio Stall",
+      "dead": false
+    },
+    {
+      "step": 62,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 63,
+      "via": "Move east",
+      "key": "Hollowbrook|4, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 64,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 65,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 5|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 66,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 5|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 67,
+      "via": "Move south",
+      "key": "Hollowbrook|2, 5|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 68,
+      "via": "Move north",
+      "key": "Hollowbrook|2, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 69,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 70,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 71,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 72,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 73,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 74,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 75,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 76,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 77,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 78,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 79,
+      "via": "Move east",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 80,
+      "via": "Move north",
+      "key": "Hollowbrook|4, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 81,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 82,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 83,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 84,
+      "via": "Move north",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 85,
+      "via": "Move south",
+      "key": "Hollowbrook|2, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 86,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 87,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 88,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 89,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 90,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 91,
+      "via": "Move east",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 92,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 93,
+      "via": "Move east",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 94,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 95,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 4|Town Square",
+      "dead": false
+    },
+    {
+      "step": 96,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 97,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 98,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 99,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 100,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 101,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 102,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 103,
+      "via": "Move east",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 104,
+      "via": "Move west",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 105,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 106,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 107,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 108,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 109,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 110,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 111,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 112,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 113,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 114,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 115,
+      "via": "Move south",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 116,
+      "via": "Move east",
+      "key": "Hollowbrook|2, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 117,
+      "via": "Move west",
+      "key": "Hollowbrook|1, 3|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 118,
+      "via": "Move north",
+      "key": "Hollowbrook|1, 2|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 119,
+      "via": "Move east",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 120,
+      "via": "Move north",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 121,
+      "via": "Move south",
+      "key": "Hollowbrook|2, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 122,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 123,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 124,
+      "via": "Move east",
+      "key": "Hollowbrook|4, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 125,
+      "via": "Move south",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 126,
+      "via": "Move north",
+      "key": "Hollowbrook|4, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 127,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 128,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 129,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 130,
+      "via": "Move north",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 131,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 132,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 133,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 134,
+      "via": "Move south",
+      "key": "Hollowbrook|4, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 135,
+      "via": "Move north",
+      "key": "Hollowbrook|4, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 136,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 137,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 138,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 139,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 140,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 141,
+      "via": "Move east",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 142,
+      "via": "Move north",
+      "key": "Hollowbrook|4, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 143,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 144,
+      "via": "Move east",
+      "key": "Hollowbrook|4, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 145,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 146,
+      "via": "Move south",
+      "key": "Hollowbrook|3, 3|Town Square",
+      "dead": false
+    },
+    {
+      "step": 147,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 148,
+      "via": "Move east",
+      "key": "Hollowbrook|4, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 149,
+      "via": "Move west",
+      "key": "Hollowbrook|3, 2|Town Square",
+      "dead": false
+    },
+    {
+      "step": 150,
+      "via": "Move north",
+      "key": "Hollowbrook|3, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 151,
+      "via": "Move west",
+      "key": "Hollowbrook|2, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 152,
+      "via": "Move north",
+      "key": "Hollowbrook|2, 1|Cobbled Street",
+      "dead": false
+    },
+    {
+      "step": 153,
+      "via": "Move east",
+      "key": "Hollowbrook|2, 0|The Cooper's House",
+      "dead": false
+    },
+    {
+      "step": 154,
+      "via": "Move south",
+      "key": "Hollowbrook|2, 0|The Cooper's House",
+      "dead": false
+    },
+    {
+      "step": 155,
+      "via": "Move south",
+      "key": "Hollowbrook|2, 1|Cobbled Street",
+      "dead": false
+    }
+  ],
+  "errors": [],
+  "endedAt": "2026-12-19T13:10:58.448Z"
+}

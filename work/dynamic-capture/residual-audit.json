@@ -1,0 +1,2484 @@
+{
+  "capturedAt": "2026-12-19T04:00:24.196Z",
+  "sections": [
+    {
+      "label": "room-base",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14833",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14828",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14826",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "shop",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14843",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14838",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14836",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "craft-hearth",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14854",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14849",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14847",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "inventory",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14875",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14870",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14868",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "背包 · Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "inventory-title",
+          "cls": "truncate"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "quests",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14886",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14881",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14879",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "rotation",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14898",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14893",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14891",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "keys",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14908",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14903",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14901",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "点击一个栏位，然后按下想绑定的按键。按 Esc 取消。光标位于输入行时，普通按键不会触发快捷键；Ctrl 与 Alt 组合键仍会触发。",
+          "kind": "text",
+          "attr": null,
+          "tag": "P",
+          "id": "keybindings",
+          "cls": "px-4 pt-3 text-xs text-base-content/60"
+        },
+        {
+          "text": "Num8",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-move_north-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Num2",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-move_south-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Num4",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-move_west-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Num6",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-move_east-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "PgUp",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-move_up-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Num9",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-move_up-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "PgDn",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-move_down-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Num3",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-move_down-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Num5",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-look-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+1",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_1-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+Num1",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_1-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+2",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_2-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+Num2",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_2-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+3",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_3-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+Num3",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_3-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+4",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_4-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+Num4",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_4-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+5",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_5-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+Num5",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_5-1",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Shift+`",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-target_previous-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Ctrl+A",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-attack-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "Enter",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-focus_chat-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "I",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-inventory-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "L",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-level_up-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "B",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-shop-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "J",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-quests-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "M",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-meter-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "R",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-leaderboard-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "K",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-cards-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "T",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "binding-teleport-0",
+          "cls": "h-7 w-full truncate rounded border px-1.5 font-mono text-xs transition duration-"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "display",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14919",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14914",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14912",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "进入每个房间时的描述段落。输入 /look 仍会显示。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "display-filter-room_desc",
+          "cls": "block text-xs text-base-content/55"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "cards",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14930",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14925",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14923",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "storage",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14941",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14936",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14934",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "hunt",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14951",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14946",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14944",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "autogather",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14963",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14958",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14956",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "teleport",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14974",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14969",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14967",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "或输入：teleport <城镇名>",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "teleport",
+          "cls": "text-xs text-base-content/60"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    },
+    {
+      "label": "character",
+      "rows": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppe"
+        },
+        {
+          "text": "LinLei 站在这里。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14984",
+          "cls": ""
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14979",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-14977",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "LinLei",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "target-635",
+          "cls": "min-w-0 flex-1 truncate font-semibold"
+        },
+        {
+          "text": "角色面板 · Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "level-up-dialog-title",
+          "cls": "truncate"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-c"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Ctrl+1 or Ctrl+Num1",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "KBD",
+          "id": "target-635",
+          "cls": "mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px"
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

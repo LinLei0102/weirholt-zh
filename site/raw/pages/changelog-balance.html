@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="JR0pBz4cFFAEARwAWTgGOmMAFCEWEQgfLyKJwtl81jHYmRKb6DFcXGNu">
+    <link rel="icon" href="/favicon-b973150a2c1888e8765163127335d40c.ico?vsn=d" sizes="48x48">
+    <link rel="icon" href="/images/favicon-8a54dd45355c459e0bdf55f1a217444c.svg?vsn=d" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png?vsn=d">
+    <title phx-r data-default="Weirholt">Changelog</title>
+    <link phx-track-static rel="stylesheet" href="/assets/css/app-0da2253e99492c69af8f837748c153f7.css?vsn=d">
+    <script defer phx-track-static type="text/javascript" src="/assets/js/app-818495310f94009ad8ac8df0756abe88.js?vsn=d">
+    </script>
+    <script>
+      (() => {
+        const systemTheme = () => matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+
+        const setTheme = (theme) => {
+          if (theme === "system") {
+            localStorage.removeItem("phx:theme");
+            document.documentElement.setAttribute("data-theme", systemTheme());
+            document.documentElement.setAttribute("data-theme-source", "system");
+          } else {
+            localStorage.setItem("phx:theme", theme);
+            document.documentElement.setAttribute("data-theme", theme);
+            document.documentElement.setAttribute("data-theme-source", "user");
+          }
+        };
+        if (!document.documentElement.hasAttribute("data-theme")) {
+          setTheme(localStorage.getItem("phx:theme") || "system");
+        }
+        window.addEventListener("storage", (e) => e.key === "phx:theme" && setTheme(e.newValue || "system"));
+        window.addEventListener("phx:set-theme", (e) => setTheme(e.target.dataset.phxTheme));
+
+        matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+          if (document.documentElement.getAttribute("data-theme-source") === "system") {
+            document.documentElement.setAttribute("data-theme", systemTheme());
+          }
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="phx-GPJcDSOEFL7CoUhR" data-phx-main data-phx-session="SFMyNTY.g2gDaAJhBnQAAAAIdwJpZG0AAAAUcGh4LUdQSmNEU09FRkw3Q29VaFJ3B3Nlc3Npb250AAAAAHcEdmlld3cbRWxpeGlyLlJwZ1dlYi5DaGFuZ2Vsb2dMaXZldwpwYXJlbnRfcGlkdwNuaWx3BnJvdXRlcncURWxpeGlyLlJwZ1dlYi5Sb3V0ZXJ3CHJvb3RfcGlkdwNuaWx3CXJvb3Rfdmlld3cbRWxpeGlyLlJwZ1dlYi5DaGFuZ2Vsb2dMaXZldxFsaXZlX3Nlc3Npb25fbmFtZXcMY3VycmVudF91c2VybgYAZ4RViaIBYgABUYA.5Gg2flmWiIA6yODIZVePmMXsqvwD_kbNnzpJWb0W4Fk" data-phx-static="SFMyNTY.g2gDaAJhBnQAAAADdwJpZG0AAAAUcGh4LUdQSmNEU09FRkw3Q29VaFJ3BWZsYXNodAAAAAB3CmFzc2lnbl9uZXdsAAAAAXcNY3VycmVudF9zY29wZWpuBgBnhFWJogFiAAFRgA.EAanBkI_Hp3XjzybEoAyO5pn1PR5oUe292yOmWTGEXc"><header phx-r class="navbar flex-wrap gap-x-2 gap-y-0 px-4 sm:px-6 lg:px-8 border-b border-base-300">
+  <div class="flex-1">
+    <a phx-r href="/" data-phx-link="redirect" data-phx-link-state="push" class="flex w-fit items-center gap-2 font-semibold tracking-wide">
+      <svg phx-r id="nav-logo" class="size-7 shrink-0 text-primary" viewBox="0 0 32 32" fill="none" role="img" aria-label="Weirholt" xmlns="http://www.w3.org/2000/svg">
+  <path fill="currentColor" d="M3 20.5C6.5 14.5 10.5 12 16 12s9.5 2.5 13 8.5Z"></path>
+  <path fill="currentColor" d="M11.5 4.5 15 13H8Z"></path>
+  <path fill="currentColor" d="M19.5 2 23.6 12.5h-8.2Z"></path>
+  <path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 23.5H29"></path>
+  <path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4.5 28.5q2.75-2.4 5.5 0t5.5 0t5.5 0t5.5 0"></path>
+</svg>
+      <span phx-r id="nav-brand">Weirholt</span>
+    </a>
+  </div>
+
+  <input id="nav-menu-toggle" type="checkbox" class="peer sr-only sm:hidden" aria-label="Menu">
+  <label id="nav-menu-button" for="nav-menu-toggle" class="btn btn-ghost btn-sm btn-square transition-colors peer-checked:bg-base-200 peer-focus-visible:outline-2 peer-focus-visible:outline-primary sm:hidden" aria-hidden="true">
+    <span phx-r class="hero-bars-3 size-5"></span>
+  </label>
+
+  <nav id="nav-links" class="hidden w-full peer-checked:block sm:block sm:w-auto" aria-label="Main">
+    <ul class="flex flex-col gap-1 border-t border-base-300 py-2 text-sm sm:flex-row sm:flex-wrap sm:items-center sm:justify-end sm:border-0 sm:px-1 sm:py-0 [&_.btn]:w-full [&_.btn]:justify-start sm:[&_.btn]:w-auto sm:[&_.btn]:justify-center">
+      <li>
+        <a phx-r href="/wiki" data-phx-link="redirect" data-phx-link-state="push" id="nav-wiki" class="btn btn-ghost btn-sm">
+          Wiki
+        </a>
+      </li>
+
+      <li>
+        <a phx-r href="/changelog" data-phx-link="redirect" data-phx-link-state="push" id="nav-changelog" class="btn btn-ghost btn-sm">
+          Changelog
+        </a>
+      </li>
+
+      
+        <li>
+          <a phx-r href="/users/register" class="btn btn-ghost btn-sm">Register</a>
+        </li>
+
+        <li>
+          <a phx-r href="/users/log-in" class="btn btn-ghost btn-sm">Log in</a>
+        </li>
+      
+
+      <li class="px-3 pt-1 sm:px-0 sm:pt-0">
+        <div class="w-fit"><div phx-r class="card relative flex flex-row items-center border-2 border-base-300 bg-base-300 rounded-full">
+  <div class="absolute w-1/3 h-full rounded-full border-1 border-base-200 bg-base-100 brightness-200 left-0 [[data-theme=light]_&]:left-1/3 [[data-theme=dark]_&]:left-2/3 [[data-theme-source=system]_&]:!left-0 transition-[left]"></div>
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="system">
+    <span phx-r class="hero-computer-desktop-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="light">
+    <span phx-r class="hero-sun-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="dark">
+    <span phx-r class="hero-moon-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+</div></div>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main phx-r class="px-4 py-12 sm:px-6 lg:px-8">
+  <div class="mx-auto space-y-4 max-w-2xl">
+    
+  <header phx-r class="mb-2">
+    <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">What's new</p>
+    <h1 class="mt-1 text-3xl font-bold tracking-tight">Changelog</h1>
+    <p class="mt-2 text-sm text-base-content/60">
+      Every update to the world, newest first.
+    </p>
+  </header>
+
+  <div phx-r class="sticky top-0 z-10 -mx-4 space-y-3 bg-base-100/90 px-4 py-3 backdrop-blur">
+    <form phx-r phx-submit="search" phx-change="search" id="changelog-search">
+  
+  
+  
+      <label phx-r class="relative block">
+        <span class="sr-only">Search the changelog</span>
+        <span phx-r class="hero-magnifying-glass pointer-events-none absolute left-3 top-1/2 size-4 -translate-y-1/2 text-base-content/40"></span>
+        <input type="search" id="changelog-search-input" name="q" value="" placeholder="Search updates, e.g. debuff, king, cards" autocomplete="off" phx-debounce="250" class="w-full rounded-xl border border-base-300 bg-base-100 py-2.5 pl-9 pr-3 text-sm shadow-sm transition focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20">
+      </label>
+    
+</form>
+
+    <nav id="changelog-categories" class="flex flex-wrap gap-1.5" aria-label="Filter by category">
+      <a phx-r href="/changelog" data-phx-link="patch" data-phx-link-state="push" id="category-all" class="rounded-full border px-3 py-1 text-xs font-medium transition-colors duration-150 border-base-300 text-base-content/70 hover:border-primary/50 hover:text-base-content">
+        All
+      </a><a phx-r href="/changelog?category=feature" data-phx-link="patch" data-phx-link-state="push" id="category-feature" class="rounded-full border px-3 py-1 text-xs font-medium transition-colors duration-150 border-base-300 text-base-content/70 hover:border-primary/50 hover:text-base-content">
+        New
+      </a><a phx-r href="/changelog?category=balance" data-phx-link="patch" data-phx-link-state="push" id="category-balance" class="rounded-full border px-3 py-1 text-xs font-medium transition-colors duration-150 border-primary bg-primary text-primary-content" aria-current="page">
+        Balance
+      </a><a phx-r href="/changelog?category=fix" data-phx-link="patch" data-phx-link-state="push" id="category-fix" class="rounded-full border px-3 py-1 text-xs font-medium transition-colors duration-150 border-base-300 text-base-content/70 hover:border-primary/50 hover:text-base-content">
+        Fix
+      </a><a phx-r href="/changelog?category=ui" data-phx-link="patch" data-phx-link-state="push" id="category-ui" class="rounded-full border px-3 py-1 text-xs font-medium transition-colors duration-150 border-base-300 text-base-content/70 hover:border-primary/50 hover:text-base-content">
+        Interface
+      </a>
+    </nav>
+  </div>
+
+  <p phx-r id="changelog-count" class="text-xs text-base-content/50" aria-live="polite">
+    
+        19 updates match.
+      
+  </p>
+
+  <ol phx-r id="changelog-entries" phx-update="stream" class="relative space-y-4">
+    <li id="changelog-empty" class="hidden rounded-2xl border border-dashed border-base-300 px-6 py-12 text-center text-sm text-base-content/50 only:block">
+      <span phx-r class="hero-document-magnifying-glass mx-auto mb-2 size-8 opacity-50"></span>
+      Nothing matches that. Try another word or category.
+    </li>
+    <li id="entry-185" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-12-16T12:00:00Z" class="ml-auto tabular-nums">
+            16 Dec 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          The Underwell opens at level 12
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>The Underwell, through the First Arch at the bottom of the Deep Workings, can now be entered from level 12 instead of 19.</p>
+    
+  
+</div>
+      </article>
+    </li><li id="entry-181" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-12-09T12:00:00Z" class="ml-auto tabular-nums">
+            9 Dec 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Levelling takes longer
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>Quests and kills now pay less experience, so reaching the higher levels takes more hunting between quests.</p>
+    
+  
+    
+        <ul class="ml-4 list-disc space-y-1 marker:text-primary/60">
+          <li>Quests pay 40% of the experience they used to.</li><li>Kills pay 5% less.</li>
+        </ul>
+      
+  
+</div>
+      </article>
+    </li><li id="entry-131" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-12-03T12:00:00Z" class="ml-auto tabular-nums">
+            3 Dec 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Higher ranks of a spell cost more mana
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>Each rank of a spell above the first now costs 20% more of its rank 1 mana, so rank 10 costs 2.8 times as much: Taint goes from 5 to 14 mana, Fireball from 15 to 42. The spell&#39;s tooltip shows it with its other rank bonuses.</p>
+    
+  
+    
+        <p>Energy abilities cost the same as before.</p>
+    
+  
+</div>
+      </article>
+    </li><li id="entry-130" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-12-03T12:00:00Z" class="ml-auto tabular-nums">
+            3 Dec 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Each level takes longer than the last
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>The experience for your next level now grows by 5% each level on top of the old amount: 608 instead of 500 at level 5, 1,551 instead of 1,000 at level 10, and 5,054 instead of 2,000 at level 20. Level 1 still takes 100.</p>
+    
+  
+    
+        <p>Experience you already have stays. Gathering and crafting skills level as before.</p>
+    
+  
+</div>
+      </article>
+    </li><li id="entry-129" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-12-03T12:00:00Z" class="ml-auto tabular-nums">
+            3 Dec 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Nothing comes back in Hell
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>While you wait in Hell, your health, mana and energy no longer recover. You still come back with half your health.</p>
+    
+  
+</div>
+      </article>
+    </li><li id="entry-128" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-12-03T12:00:00Z" class="ml-auto tabular-nums">
+            3 Dec 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Stolen silver, the Deep Workings and less experience
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <ul class="ml-4 list-disc space-y-1 marker:text-primary/60">
+          <li><strong class="font-semibold text-base-content">Nobody&#39;s Asked for It</strong> (level 7): Old Ysolde wants 25 pieces of Stolen Silver back from the gang under Rimefall Hollow.</li><li><strong class="font-semibold text-base-content">Stolen Silver</strong> now drops only on Rimefall Hollow&#39;s lower floor, from Ice-Pick Bruisers, Hedge-Mages and Dask the Quartermaster.</li><li><strong class="font-semibold text-base-content">Hired Sellswords</strong> have all moved to the upper floor, round the head of the stair.</li><li><strong class="font-semibold text-base-content">Toll in Silver</strong> asks for 20 Hoarfrost Deserters and no silver. If you&#39;re on it, silver you&#39;re already carrying stays in your bags for Old Ysolde.</li><li>Creatures give <strong class="font-semibold text-base-content">5% less experience</strong>.</li><li>The creatures of <strong class="font-semibold text-base-content">the Deep Workings</strong> hit 5% softer.</li>
+        </ul>
+      
+  
+</div>
+      </article>
+    </li><li id="entry-126" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-12-03T12:00:00Z" class="ml-auto tabular-nums">
+            3 Dec 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Every weapon swings more slowly
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>Every weapon now takes about 43% longer between swings. The Mage&#39;s and Spiritmancer&#39;s starting staves swing every <strong class="font-semibold text-base-content">4.0 seconds</strong> instead of 2.8. A 1.5-second dagger now takes 2.1 seconds, and a 3.0-second hammer 4.3. Weapon damage is unchanged, so auto-attacks deal less damage per second.</p>
+    
+  
+</div>
+      </article>
+    </li><li id="entry-85" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-27T12:00:00Z" class="ml-auto tabular-nums">
+            27 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Longer chases, and creatures that cower
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <ul class="ml-4 list-disc space-y-1 marker:text-primary/60">
+          <li>A creature fighting you now chases you <strong class="font-semibold text-base-content">up to eight rooms</strong> from where the chase began, up from three.</li><li>Creatures that attack on sight leave you alone if they are <strong class="font-semibold text-base-content">6 or more levels below you</strong>. They <strong class="font-semibold text-base-content">cower</strong> instead, and you&#39;ll see it in the log. You can still attack them, and they fight back.</li><li>Bosses never cower.</li><li>When a creature attacks you, you&#39;re held in place for <strong class="font-semibold text-base-content">1 second</strong> before you can move away, down from 2.5 seconds.</li>
+        </ul>
+      
+  
+</div>
+      </article>
+    </li><li id="entry-67" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-24T12:00:00Z" class="ml-auto tabular-nums">
+            24 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Cards drop far more often, and you level up on your own
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>Collectible cards are much easier to come by, and levelling up no longer waits for you.</p>
+    
+  
+    
+        <ul class="ml-4 list-disc space-y-1 marker:text-primary/60">
+          <li>A kill now drops the creature&#39;s card 1 in 50 times, up from 1 in 250.</li><li>Rare spawns, the lone creatures that are slow to come back, drop theirs 1 in 100 times. The Bull Moose and the Works Hound are rare spawns.</li><li>You level up the moment your experience bar fills, with a full heal and your new points ready to spend. Leftover experience carries into the next level.</li><li>Since you can&#39;t sit on a full bar any more, the old rule that halved your experience gains while you did is gone.</li>
+        </ul>
+      
+  
+</div>
+      </article>
+    </li><li id="entry-61" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-23T12:00:00Z" class="ml-auto tabular-nums">
+            23 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Cards drop much more often
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>Collectible cards are now far easier to find: a kill drops the creature&#39;s card 1 in 250 times, up from 1 in 700.</p>
+    
+  
+    
+        <ul class="ml-4 list-disc space-y-1 marker:text-primary/60">
+          <li>Everything else about cards is unchanged: the card still goes to whoever struck the killing blow, and a card you already own never drops again.</li>
+        </ul>
+      
+  
+</div>
+      </article>
+    </li><li id="entry-53" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-21T12:00:00Z" class="ml-auto tabular-nums">
+            21 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Cards drop more often
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>Collectible cards are a little less rare: a kill now drops the creature&#39;s card 1 in 700 times, up from 1 in 1,000.</p>
+    
+  
+    
+        <ul class="ml-4 list-disc space-y-1 marker:text-primary/60">
+          <li>Everything else about cards is unchanged: the card still goes to whoever struck the killing blow, and a card you already own never drops again.</li>
+        </ul>
+      
+  
+</div>
+      </article>
+    </li><li id="entry-46" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-21T02:52:44Z" class="ml-auto tabular-nums">
+            21 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Sitting on a level earns less experience
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>Experience you hold past what your next level needs now slows down what you earn, until you level up.</p>
+    
+  
+    
+        <ul class="ml-4 list-disc space-y-1 marker:text-primary/60">
+          <li>At 115% of what the level needs, kills and quests give half their experience.</li><li>Every 15% more halves it again: a quarter at 130%, an eighth at 145%, and so on.</li><li>Levelling up ends it at once. What you already hold is yours to keep and carries over as before.</li><li>The console says when a gain was cut, and the Character Sheet shows a warning by the experience bar.</li><li>Gold, loot and your guild&#39;s experience are not affected, and neither is anyone at the top level.</li>
+        </ul>
+      
+  
+</div>
+      </article>
+    </li><li id="entry-44" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-21T00:54:31Z" class="ml-auto tabular-nums">
+            21 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Healing draws attention
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>Mobs now notice who is keeping their target alive.</p>
+    
+  
+    
+        <ul class="ml-4 list-disc space-y-1 marker:text-primary/60">
+          <li><strong class="font-semibold text-base-content">Healing is threat.</strong> Every point of health a heal gives back counts for half a point of threat, with every mob that is fighting whoever was healed.</li><li><strong class="font-semibold text-base-content">Heals over time are quieter.</strong> Each tick counts for half as much as a heal of the same size: a quarter of a point for each point of health.</li><li>Only health that was actually missing counts: topping up someone who is already full draws nothing.</li><li>Healing yourself counts with whatever is fighting you.</li><li>Restoring mana and casting buffs cause no threat.</li>
+        </ul>
+      
+  
+    
+        <p>A healer who out-heals what the tank is doing will find the mob turning on them, so tanks: keep hitting, and Taunt when it turns.</p>
+    
+  
+</div>
+      </article>
+    </li><li id="entry-41" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-20T12:00:00Z" class="ml-auto tabular-nums">
+            20 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Constitution and Charisma now do something
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>The two attributes that did nothing have a job.</p>
+    
+  
+    
+        <ul class="ml-4 list-disc space-y-1 marker:text-primary/60">
+          <li><strong class="font-semibold text-base-content">Constitution</strong>: each point above 10 adds 2 maximum health. Every character with more than 10 is a little tougher from today, and gear that gives Constitution now counts.</li><li><strong class="font-semibold text-base-content">Charisma</strong>: each point above 10 gives everything you summon 2% more health and 1% harder blows. Today that means the Spiritmancer&#39;s spirits; it will apply to the pet classes to come.</li>
+        </ul>
+      
+  
+    
+        <p>The attribute tooltips on the character sheet say what each adds for you.</p>
+    
+  
+</div>
+      </article>
+    </li><li id="entry-21" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-19T12:00:00Z" class="ml-auto tabular-nums">
+            19 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          An even shorter pause between steps
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>The pause after each step is down to 0.1 seconds. Being pinned by a mob&#39;s attack still holds you for 2.5 seconds.</p>
+    
+  
+</div>
+      </article>
+    </li><li id="entry-16" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-19T12:00:00Z" class="ml-auto tabular-nums">
+            19 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          A shorter pause between steps
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>The pause after each step is down to 0.3 seconds, and it no longer fills the console when you move too soon: the movement pad&#39;s bar shows it. Being pinned by a mob&#39;s attack (2.5 seconds) still tells you.</p>
+    
+  
+</div>
+      </article>
+    </li><li id="entry-15" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-19T12:00:00Z" class="ml-auto tabular-nums">
+            19 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Movement takes a moment; mobs can pin you
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>You can no longer sprint through a zone in an instant.</p>
+    
+  
+    
+        <ul class="ml-4 list-disc space-y-1 marker:text-primary/60">
+          <li>Each step needs about three quarters of a second before the next.</li><li>When a mob attacks you, you&#39;re pinned for 2.5 seconds before you can move. Only the first attack after each step pins you, so you can always break away.</li><li>The movement pad dims while you wait and shows a bar that drains, amber when you&#39;re pinned.</li><li>Followers catch up with their leader as soon as they can move.</li>
+        </ul>
+      
+  
+</div>
+      </article>
+    </li><li id="entry-10" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-18T12:00:00Z" class="ml-auto tabular-nums">
+            18 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Attack speed now matches your character sheet
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>Swings used to lose a little time every attack waiting for the next combat tick, so a 500 ms swing really landed every 600 ms. Leftover time now carries over, so your attacks (and mobs&#39; attacks) come exactly as fast as your stats say.</p>
+    
+  
+</div>
+      </article>
+    </li><li id="entry-4" class="group rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:border-primary/40 hover:shadow-md">
+      <article>
+        <div class="flex flex-wrap items-center gap-2 text-xs text-base-content/50">
+          <span phx-r class="inline-flex items-center gap-1 whitespace-nowrap rounded-full px-2 py-0.5 text-[11px] font-semibold uppercase tracking-wide bg-amber-500/15 text-amber-600 dark:text-amber-400">
+  <span phx-r class="hero-scale-micro size-3"></span>
+  Balance
+</span>
+          
+          <time datetime="2026-11-14T12:00:00Z" class="ml-auto tabular-nums">
+            14 Nov 2026
+          </time>
+        </div>
+        <h2 class="mt-2 text-lg font-semibold leading-snug">
+          
+          Death sends you to Hell for a while
+        </h2>
+        <div phx-r class="space-y-2 text-sm leading-relaxed text-base-content/75 mt-2">
+  
+    
+        <p>A slain character waits in Hell for 30 seconds plus a second per level, then returns to the zone&#39;s spawn room with half health. Closing the tab doesn&#39;t skip the wait.</p>
+    
+  
+</div>
+      </article>
+    </li>
+  </ol>
+
+  </div>
+</main>
+<div phx-r id="flash-group" aria-live="polite">
+   
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div></div>
+  </body>
+</html>

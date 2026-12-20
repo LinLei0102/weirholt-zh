@@ -1,0 +1,12 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const BASE='https://weirholt.com';const edge='C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const cid=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:edge,headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1000}});const page=await ctx.newPage();
+const out={capturedAt:new Date().toISOString(),errors:[]};page.on('pageerror',e=>out.errors.push(e.message));
+await page.goto(BASE+'/play/'+cid,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000}).catch(()=>{});await page.waitForTimeout(2600);
+const data=await page.evaluate(()=>{const main=document.querySelector('[data-phx-main]');const vis=el=>!!(el.offsetWidth||el.offsetHeight||el.getClientRects().length);const clean=s=>(s||'').replace(/\s+/g,' ').trim();return {url:location.href,body:document.body.innerText,mainHtml:main?.outerHTML||'',buttons:[...document.querySelectorAll('button')].map(b=>({id:b.id,text:clean(b.innerText).slice(0,160),title:b.title||null,aria:b.getAttribute('aria-label'),phx:b.getAttribute('phx-click'),val:b.getAttribute('phx-value-name')||b.getAttribute('phx-value-action')||b.getAttribute('phx-value-id')||b.getAttribute('phx-value-channel')||null,vis:vis(b)})).filter(b=>b.id||b.title||b.phx||b.text),sections:[...document.querySelectorAll('[id]')].map(e=>({id:e.id,tag:e.tagName,cls:(e.className||'').toString().slice(0,100),text:clean(e.innerText).slice(0,140)})),inputs:[...document.querySelectorAll('input,select')].map(e=>({tag:e.tagName,id:e.id,name:e.getAttribute('name'),type:e.getAttribute('type'),phx:e.getAttribute('phx-click')||null,phxChange:e.getAttribute('phx-change')||null,aria:e.getAttribute('aria-label'),placeholder:e.getAttribute('placeholder')})).slice(0,80)};});
+out.data=data;fs.writeFileSync('work/dynamic-capture/v1012-raw.json',JSON.stringify(out,null,2));fs.writeFileSync('work/dynamic-capture/v1012-raw.html',data.mainHtml);
+console.log(JSON.stringify({url:data.url,bodyTail:data.body.slice(-3800),buttons:data.buttons.filter(b=>b.vis).slice(0,120)},null,1));
+await browser.close();

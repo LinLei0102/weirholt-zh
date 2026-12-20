@@ -1,0 +1,152 @@
+Weirholt
+· Wayfareradte
+Ranks
+Meter
+Teleport
+More
+Latency: 515 ms
+Updates
+New
+Wiki
+Discord
+Quit
+VITALS: WAYFARERADTE
+58 / 58
+0 / 100
+0.00%
+CHARACTER
+Main
+Guild
+Effects
+Group
+Level 1
+Warrior
+Exp
+0 (0.00%)
+Next level
+100
+1 stat point to spend
+CHARACTER
+Strength
+15
+Constitution
+14
+Agility
+11
+Intelligence
+6
+Wisdom
+7
+Charisma
+9
+Damage
+8 - 15
+Armor
+13
+Weapon
+Rusty Longsword
+Atk Speed
+4.3s
+Accuracy
+72
+Dodge
+10%
+Crit
+5%
+Gold
+0
+MENU
+Inventory
+Character
+2
+points to spend
+Quests
+Examine
+NO SPELL EFFECTS
+The Clear Well
+north
+south
+east
+west
+
+A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.
+
+NEXT
+Marta has work for you: look for the ! on the map.
+Quests
+
+The Clear Well
+
+Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).
+
+Adventurers online: 1.
+
+Welcome to Weirholt, Wayfareradte.
+
+GAINS THIS SESSION
+
+Loot, gold and experience add up here.
+
+1
+Attack
+Stop
+Aggressive
+Defensive
+Auto-grind
+OFF
+Rotation
+1 ability point to spend
+skill:
+Bash
+10 rage
+Input (default channel: say)
+Say
+BCast
+Group
+Guild
+GAME MAP
+Hollowbrook
+6, 3
+!
+▼
+The Clear Well
+N
+W
+E
+S
+U
+D
+No Target
+ROOM TARGETS
+
+Nobody else is here.
+
+Display
+CHAT
+Chat in its own window
+Say, broadcast, group and guild messages go to a window you can move, hide and type in. The log keeps everything else.
+SHOW IN THE LOG
+Room descriptions
+The paragraph about each room you walk into. Typing /look still shows it.
+Exits
+The list of exits when you look around.
+Who and what is here
+The people, creatures and adventurers listed when you enter a room.
+What people say
+Greetings and words from the people of the world.
+Comings and goings
+Others arriving in and leaving your room.
+Your attacks
+The damage you deal.
+Hits you take
+The damage dealt to you.
+Other fights
+Blows traded by everyone else in the room.
+Heals and spells
+Healing, buffs and spells being cast.
+Loot and experience
+Experience, gold, items and gathered materials you gain.
+Server news
+Others reaching a new level or finding a card.
+
+Errors, quests, deaths and hints always show. Changes apply to new lines.

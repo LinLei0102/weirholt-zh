@@ -1,0 +1,131 @@
+{
+  "capturedAt": "2026-12-19T02:47:57.769Z",
+  "actions": [
+    {
+      "action": "open_quests",
+      "newLogs": [
+        "Welcome to Weirholt, Wayfareradte.",
+        "Adventurers online: 2.",
+        "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+        "Marta's General Goods",
+        "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+        "Marta, Marta's General Goods, is here.",
+        "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+      ],
+      "hasDialog": true,
+      "questTail": "Quests · Marta\nMarta\nJournal\n\nMarta: \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nAVAILABLE\nEmpty Larder\nLv 1\n\nMarta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.\n\nBring Raw Meat\n×6\n\n24 experience · 15 gold · 2 Bread\n\nAccept\nHands for the Harvest\nLv 1\n\nMarta's cousin knows every root and bulb in the Reach and will not work on an empty stomach. Bring meat for the pot and feathers for a bed, and there will be roots and greens on Marta's shelves again.\n\nBring Raw Meat\n×4\nBring Grouse Feather\n×4\n\n20 experience · 15 gold\n\nAccept\nKills count as you make them; things to bring are taken when you hand the quest in.\nAll quests"
+    },
+    {
+      "action": "accept_empty_larder",
+      "newLogs": [
+        "Quest accepted: Empty Larder."
+      ],
+      "hasDialog": true,
+      "questTail": "Quests · Marta\nMarta\nJournal\n\nMarta: \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nAVAILABLE\nHands for the Harvest\nLv 1\n\nMarta's cousin knows every root and bulb in the Reach and will not work on an empty stomach. Bring meat for the pot and feathers for a bed, and there will be roots and greens on Marta's shelves again.\n\nBring Raw Meat\n×4\nBring Grouse Feather\n×4\n\n20 experience · 15 gold\n\nAccept\nIN PROGRESS\nEmpty Larder\nLv 1\n\nMarta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.\n\nBring Raw Meat\n4/6\n\n24 experience · 15 gold · 2 Bread\n\nKills count as you make them; things to bring are taken when you hand the quest in.\nAll quests"
+    },
+    {
+      "action": "journal_tab",
+      "newLogs": [],
+      "questTail": "Quests · Journal\nMarta\nJournal\nACTIVE\n1/20\nEmpty Larder\nLv 1\n\nMarta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.\n\nBring Raw Meat\n4/6\n\n24 experience · 15 gold · 2 Bread\n\nHand in to Marta (Marta's General Goods)\n\nAbandon\nKills count as you make them; things to bring are taken when you hand the quest in.\nAll quests"
+    }
+  ],
+  "timeline": [
+    {
+      "t": "2026-12-19T02:47:57.772Z",
+      "phase": "init",
+      "n": 12631,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-19T02:47:57.772Z",
+      "phase": "init",
+      "n": 12632,
+      "text": "Adventurers online: 2."
+    },
+    {
+      "t": "2026-12-19T02:47:57.772Z",
+      "phase": "init",
+      "n": 12633,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-19T02:47:57.772Z",
+      "phase": "init",
+      "n": 12634,
+      "text": "Marta's General Goods"
+    },
+    {
+      "t": "2026-12-19T02:47:57.772Z",
+      "phase": "init",
+      "n": 12635,
+      "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+    },
+    {
+      "t": "2026-12-19T02:47:57.772Z",
+      "phase": "init",
+      "n": 12636,
+      "text": "Marta, Marta's General Goods, is here."
+    },
+    {
+      "t": "2026-12-19T02:47:57.772Z",
+      "phase": "init",
+      "n": 12637,
+      "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+    },
+    {
+      "t": "2026-12-19T02:47:58.719Z",
+      "phase": "wait",
+      "n": 12631,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-19T02:47:58.719Z",
+      "phase": "wait",
+      "n": 12632,
+      "text": "Adventurers online: 2."
+    },
+    {
+      "t": "2026-12-19T02:47:58.719Z",
+      "phase": "wait",
+      "n": 12633,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-19T02:47:58.719Z",
+      "phase": "wait",
+      "n": 12634,
+      "text": "Marta's General Goods"
+    },
+    {
+      "t": "2026-12-19T02:47:58.719Z",
+      "phase": "wait",
+      "n": 12635,
+      "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+    },
+    {
+      "t": "2026-12-19T02:47:58.719Z",
+      "phase": "wait",
+      "n": 12636,
+      "text": "Marta, Marta's General Goods, is here."
+    },
+    {
+      "t": "2026-12-19T02:47:58.719Z",
+      "phase": "wait",
+      "n": 12637,
+      "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+    },
+    {
+      "t": "2026-12-19T02:48:00.360Z",
+      "phase": "wait",
+      "n": 12638,
+      "text": "Quest accepted: Empty Larder."
+    }
+  ],
+  "acceptVisible": 1,
+  "final": {
+    "scene": "Marta's General Goods",
+    "coords": "3, 0",
+    "body": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 280 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n3.81%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n8 (3.81%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nMarta is here and has work for you.\nTalk\n\nQuest accepted: Empty Larder.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nHas a quest for you\nMarta\nMarta's General Goods\nShop\nQuest\nQuests · Journal\nMarta\nJournal\nACTIVE\n1/20\nEmpty Larder\nLv 1\n\nMarta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.\n\nBring Raw Meat\n4/6\n\n24 experience · 15 gold · 2 Bread\n\nHand in to Marta (Marta's General Goods)\n\nAbandon\nKills count as you make them; things to bring are taken when you hand the quest in.\nAll quests",
+    "newLogs": []
+  }
+}

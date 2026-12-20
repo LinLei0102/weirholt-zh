@@ -1,0 +1,544 @@
+{
+  "startedAt": "2026-12-19T03:12:57.417Z",
+  "scanned": [
+    {
+      "key": "Tamarack Reach|18, 10|Log Bridge",
+      "scene": "Log Bridge",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|19, 10|Cart Trail",
+      "scene": "Cart Trail",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|20, 10|Cart Trail",
+      "scene": "Cart Trail",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|21, 10|Cart Trail",
+      "scene": "Cart Trail",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|22, 10|Cart Trail",
+      "scene": "Cart Trail",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|23, 10|Edge of the Reach",
+      "scene": "Edge of the Reach",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|23, 9|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|23, 8|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|23, 7|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|23, 6|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|23, 5|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|22, 5|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|22, 6|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|22, 7|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|22, 8|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|22, 9|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|21, 9|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|21, 8|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|21, 7|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|20, 8|Cold Creek",
+      "scene": "Cold Creek",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|20, 9|Cold Creek",
+      "scene": "Cold Creek",
+      "nodes": [
+        {
+          "id": "node-19",
+          "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+          "title": "Digging: gives Sand. Click to gather.",
+          "value": "19",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "key": "Tamarack Reach|19, 9|Cold Creek",
+      "scene": "Cold Creek",
+      "nodes": [
+        {
+          "id": "node-9",
+          "text": "Coal Seam\nMINING\n94/100",
+          "title": "Mining: gives Coal. Click to gather.",
+          "value": "9",
+          "disabled": false
+        }
+      ]
+    },
+    {
+      "key": "Tamarack Reach|22, 11|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|23, 11|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|23, 12|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "The Low Road|0, 0|Creekside Path",
+      "scene": "Creekside Path",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|22, 12|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|22, 13|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|21, 13|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|21, 12|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|21, 11|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|20, 11|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|20, 12|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|19, 11|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    },
+    {
+      "key": "Tamarack Reach|21, 6|Spruce Wood",
+      "scene": "Spruce Wood",
+      "nodes": []
+    }
+  ],
+  "moves": [
+    {
+      "from": "Tamarack Reach|18, 10|Log Bridge",
+      "dir": "east",
+      "to": "Tamarack Reach|19, 10|Cart Trail",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|19, 10|Cart Trail",
+      "dir": "east",
+      "to": "Tamarack Reach|20, 10|Cart Trail",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|20, 10|Cart Trail",
+      "dir": "east",
+      "to": "Tamarack Reach|21, 10|Cart Trail",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|21, 10|Cart Trail",
+      "dir": "east",
+      "to": "Tamarack Reach|22, 10|Cart Trail",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 10|Cart Trail",
+      "dir": "east",
+      "to": "Tamarack Reach|23, 10|Edge of the Reach",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|23, 10|Edge of the Reach",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 9|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|23, 9|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 8|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|23, 8|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 7|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|23, 7|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 6|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|23, 6|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 5|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|23, 5|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|22, 5|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 5|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 6|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 6|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 7|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 7|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 8|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 8|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 9|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 9|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|21, 9|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|21, 9|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|21, 8|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|21, 8|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|21, 7|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|21, 7|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|21, 8|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|21, 8|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|20, 8|Cold Creek",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|20, 8|Cold Creek",
+      "dir": "south",
+      "to": "Tamarack Reach|20, 9|Cold Creek",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|20, 9|Cold Creek",
+      "dir": "west",
+      "to": "Tamarack Reach|19, 9|Cold Creek",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|19, 9|Cold Creek",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 6|Spruce Wood",
+      "moved": true,
+      "via": "reload"
+    },
+    {
+      "from": "Tamarack Reach|22, 6|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 7|Spruce Wood",
+      "moved": true,
+      "via": "reload"
+    },
+    {
+      "from": "Tamarack Reach|22, 7|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 8|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 8|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 9|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 9|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 10|Cart Trail",
+      "moved": true,
+      "via": "retry"
+    },
+    {
+      "from": "Tamarack Reach|22, 10|Cart Trail",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 11|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 11|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|23, 11|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|23, 11|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|23, 12|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|23, 12|Spruce Wood",
+      "dir": "south",
+      "to": "The Low Road|0, 0|Creekside Path",
+      "moved": true,
+      "via": "cmd"
+    },
+    {
+      "from": "The Low Road|0, 0|Creekside Path",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 12|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|23, 12|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|22, 12|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 12|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 13|Spruce Wood",
+      "moved": true,
+      "via": "cmd"
+    },
+    {
+      "from": "Tamarack Reach|22, 13|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|21, 13|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|21, 13|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|21, 12|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 12|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|22, 11|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|22, 11|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|21, 11|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|21, 11|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|20, 11|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|20, 11|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|20, 12|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|20, 12|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|20, 11|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|20, 11|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|19, 11|Spruce Wood",
+      "moved": true,
+      "via": "reload"
+    },
+    {
+      "from": "Tamarack Reach|19, 11|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|20, 11|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|20, 11|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|21, 11|Spruce Wood",
+      "moved": true,
+      "via": "retry"
+    },
+    {
+      "from": "Tamarack Reach|21, 11|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|21, 10|Cart Trail",
+      "moved": true,
+      "via": "reload"
+    },
+    {
+      "from": "Tamarack Reach|21, 10|Cart Trail",
+      "dir": "north",
+      "to": "Tamarack Reach|21, 9|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|21, 9|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|21, 8|Spruce Wood",
+      "moved": true,
+      "via": "cmd"
+    },
+    {
+      "from": "Tamarack Reach|21, 8|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|21, 7|Spruce Wood",
+      "moved": true,
+      "via": "button"
+    },
+    {
+      "from": "Tamarack Reach|21, 7|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|21, 6|Spruce Wood",
+      "moved": true,
+      "via": "retry"
+    }
+  ],
+  "found": null,
+  "lastNodeRoom": null,
+  "current": "Tamarack Reach|21, 6|Spruce Wood"
+}

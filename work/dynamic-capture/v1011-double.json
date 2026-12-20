@@ -1,0 +1,71 @@
+{
+  "capturedAt": "2026-12-19T09:57:09.997Z",
+  "errors": [],
+  "passive": {
+    "double-attack": {
+      "active": "Double Attack\nPASSIVE\nLv 20\nRank 1/10",
+      "details": "Double Attack\nPASSIVE\nLv 20\nRank 1/10\n\nOne swing becomes two: +2% chance for each rank that an auto-attack, with either hand, is followed at once by a second.\n\nEach rank: +2% double attack\n\nUnlocks at level 20",
+      "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" data-slug=\"double-attack\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\">\n      \n      <div data-phx-id=\"m146-phx-GPKfMCAdQh4P8Flx\" phx-r=\"\" id=\"ability-details-double-attack\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Double Attack</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 20\n    </span>\n    <span id=\"rank-double-attack\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/10\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    One swing becomes two: +2% chance for each rank that an auto-attack, with either hand, is followed at once by a second.\n  </p>\n  <p id=\"rank-info-double-attack\" class=\"text-xs text-info/80\">\n    Each rank: +2% double attack\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 20\n  </p>\n  \n  \n  \n  \n</div>\n    </div>"
+    },
+    "riposte": {
+      "active": "Riposte\nPASSIVE\nLv 20\nRank 1/10",
+      "details": "Riposte\nPASSIVE\nLv 20\nRank 1/10\n\nStrike straight back after a parry with a normal swing of your weapon: +4% chance for each rank, and 1% more for every 5 points of strength and constitution together above 20. Needs Parry at rank 5.\n\nEach rank: +4% riposte\n\nUnlocks at level 20",
+      "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" data-slug=\"riposte\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\">\n      \n      <div data-phx-id=\"m146-phx-GPKfMCAdQh4P8Flx\" phx-r=\"\" id=\"ability-details-riposte\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Riposte</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 20\n    </span>\n    <span id=\"rank-riposte\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/10\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    Strike straight back after a parry with a normal swing of your weapon: +4% chance for each rank, and 1% more for every 5 points of strength and constitution together above 20. Needs Parry at rank 5.\n  </p>\n  <p id=\"rank-info-riposte\" class=\"text-xs text-info/80\">\n    Each rank: +4% riposte\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 20\n  </p>\n  \n  \n  \n  \n</div>\n    </div>"
+    },
+    "parry": {
+      "active": "Parry\nPASSIVE\nLv 5\nRank 1/10",
+      "details": "Parry\nPASSIVE\nLv 5\nRank 1/10\n\nTurn a blow aside with your weapon so it does no damage: +2% chance to parry a melee attack for each rank, and 1% more for every 5 strength above 10. Needs a weapon in hand.\n\nEach rank: +2% parry\n\nUnlocks at level 5",
+      "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" data-slug=\"parry\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\">\n      \n      <div data-phx-id=\"m146-phx-GPKfMCAdQh4P8Flx\" phx-r=\"\" id=\"ability-details-parry\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Parry</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 5\n    </span>\n    <span id=\"rank-parry\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/10\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    Turn a blow aside with your weapon so it does no damage: +2% chance to parry a melee attack for each rank, and 1% more for every 5 strength above 10. Needs a weapon in hand.\n  </p>\n  <p id=\"rank-info-parry\" class=\"text-xs text-info/80\">\n    Each rank: +2% parry\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 5\n  </p>\n  \n  \n  \n  \n</div>\n    </div>"
+    },
+    "battle-fervor": {
+      "active": "Battle Fervor\nPASSIVE\nLv 10\nRank 1/5",
+      "details": "Battle Fervor\nPASSIVE\nLv 10\nRank 1/5\n\nEvery blow you land steels you: 4% of the damage you do becomes a shield that soaks up damage taken, for each rank. The shield can grow as large as your maximum health. Once the fighting stops it fades, but never below a tenth of your maximum health: that much you keep for the next fight.\n\nEach rank: +4% absorb\n\nUnlocks at level 10",
+      "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" data-slug=\"battle-fervor\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\">\n      \n      <div data-phx-id=\"m146-phx-GPKfMCAdQh4P8Flx\" phx-r=\"\" id=\"ability-details-battle-fervor\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Battle Fervor</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 10\n    </span>\n    <span id=\"rank-battle-fervor\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/5\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    Every blow you land steels you: 4% of the damage you do becomes a shield that soaks up damage taken, for each rank. The shield can grow as large as your maximum health. Once the fighting stops it fades, but never below a tenth of your maximum health: that much you keep for the next fight.\n  </p>\n  <p id=\"rank-info-battle-fervor\" class=\"text-xs text-info/80\">\n    Each rank: +4% absorb\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 10\n  </p>\n  \n  \n  \n  \n</div>\n    </div>"
+    }
+  },
+  "candidates": [
+    {
+      "path": "/guild",
+      "status": 404,
+      "len": 9,
+      "strongroom": false,
+      "title": ""
+    },
+    {
+      "path": "/guilds",
+      "status": 404,
+      "len": 9,
+      "strongroom": false,
+      "title": ""
+    },
+    {
+      "path": "/strongroom",
+      "status": 404,
+      "len": 9,
+      "strongroom": false,
+      "title": ""
+    },
+    {
+      "path": "/guild-strongroom",
+      "status": 404,
+      "len": 9,
+      "strongroom": false,
+      "title": ""
+    },
+    {
+      "path": "/wiki/guilds",
+      "status": 404,
+      "len": 9,
+      "strongroom": false,
+      "title": ""
+    },
+    {
+      "path": "/group",
+      "status": 404,
+      "len": 9,
+      "strongroom": false,
+      "title": ""
+    }
+  ],
+  "statesLearned": "rience fills the bar.\n\nAttributes\n1 stat point to spend\nSTRENGTH\n16\nCONSTITUTION\n14\nAGILITY\n11\nINTELLIGENCE\n6\nWISDOM\n7\nCHARISMA\n9\nProficiencies\nTrained by use · +0.1% a level\nSWORD\n+0.1%\n1\nGathering proficiencies\nTrained by gathering · top level 50\nWOODCUTTING\n1\n0 / 100 exp\nMINING\n1\n6 / 100 exp\nDIGGING\n1\n0 / 100 exp\nHERBALISM\n1\n0 / 100 exp\nCrafting proficiencies\nTrained at a furnace, anvil or other station · top level 50\nSMELTING\n1\n0 / 100 exp\nSMITHING\n1\n0 / 100 exp\nCARPENTRY\n1\n0 / 100 exp\nMASONRY\n1\n0 / 100 exp\nLEATHERWORKING\n1\n0 / 100 exp\nTAILORING\n1\n0 / 100 exp\nALCHEMY\n1\n0 / 100 exp\nCOOKING\n1\n0 / 100 exp\nSkills & spells\n1 ability point to spend\nSkill\nSpell\nPassive\nAll\nLearned\nLEVEL 1\nSword Mastery\nReady to unlock for an ability point\nLEVEL 5\nOutrage\nUnlocks at level 5\nParry\nUnlocks at level 5\nLEVEL 10\nBattle Fervor\nUnlocks at level 10\nLEVEL 20\nDouble Attack\nUnlocks at level 20\nRiposte\nUnlocks at level 20\nLEVEL 25\nSeasoned Fighter\nUnlocks at level 25\nBattle Fervor\nPASSIVE\nLv 10\nRank 1/5\n\nEvery blow you land steels you: 4% of the damage you do becomes a shield that soaks up damage taken, for each rank. The shield can grow as large as your maximum health. Once the fighting stops it fades, but never below a tenth of your maximum health: that much you keep for the next fight.\n\nEach rank: +4% absorb\n\nUnlocks at level 10\n\nChanged your mind? A respec refunds every point, free.\nRespec"
+}

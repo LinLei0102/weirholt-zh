@@ -1,0 +1,1749 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="AAYjEQlYLhMpG0JdKR5_e1YKJ0U3VEAUywsvM4CuApooqK-Kgyehrat_">
+    <link rel="icon" href="/favicon-b973150a2c1888e8765163127335d40c.ico?vsn=d" sizes="48x48">
+    <link rel="icon" href="/images/favicon-8a54dd45355c459e0bdf55f1a217444c.svg?vsn=d" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png?vsn=d">
+    <title phx-r data-default="Weirholt">Recipes · Wiki</title>
+    <link phx-track-static rel="stylesheet" href="/assets/css/app-0da2253e99492c69af8f837748c153f7.css?vsn=d">
+    <script defer phx-track-static type="text/javascript" src="/assets/js/app-818495310f94009ad8ac8df0756abe88.js?vsn=d">
+    </script>
+    <script>
+      (() => {
+        const systemTheme = () => matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+
+        const setTheme = (theme) => {
+          if (theme === "system") {
+            localStorage.removeItem("phx:theme");
+            document.documentElement.setAttribute("data-theme", systemTheme());
+            document.documentElement.setAttribute("data-theme-source", "system");
+          } else {
+            localStorage.setItem("phx:theme", theme);
+            document.documentElement.setAttribute("data-theme", theme);
+            document.documentElement.setAttribute("data-theme-source", "user");
+          }
+        };
+        if (!document.documentElement.hasAttribute("data-theme")) {
+          setTheme(localStorage.getItem("phx:theme") || "system");
+        }
+        window.addEventListener("storage", (e) => e.key === "phx:theme" && setTheme(e.newValue || "system"));
+        window.addEventListener("phx:set-theme", (e) => setTheme(e.target.dataset.phxTheme));
+
+        matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+          if (document.documentElement.getAttribute("data-theme-source") === "system") {
+            document.documentElement.setAttribute("data-theme", systemTheme());
+          }
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="phx-GPJcDJEULmrCoUeh" data-phx-main data-phx-session="SFMyNTY.g2gDaAJhBnQAAAAIdwJpZG0AAAAUcGh4LUdQSmNESkVVTG1yQ29VZWh3B3Nlc3Npb250AAAAAHcEdmlld3ceRWxpeGlyLlJwZ1dlYi5XaWtpTGl2ZS5SZWNpcGVzdwpwYXJlbnRfcGlkdwNuaWx3BnJvdXRlcncURWxpeGlyLlJwZ1dlYi5Sb3V0ZXJ3CHJvb3RfcGlkdwNuaWx3CXJvb3Rfdmlld3ceRWxpeGlyLlJwZ1dlYi5XaWtpTGl2ZS5SZWNpcGVzdxFsaXZlX3Nlc3Npb25fbmFtZXcMY3VycmVudF91c2VybgYA0XpViaIBYgABUYA.paH2Oh8fG2JEM7JQy517YE4aIGwc_kS3YS1BygU7q3c" data-phx-static="SFMyNTY.g2gDaAJhBnQAAAADdwJpZG0AAAAUcGh4LUdQSmNESkVVTG1yQ29VZWh3BWZsYXNodAAAAAB3CmFzc2lnbl9uZXdsAAAAAXcNY3VycmVudF9zY29wZWpuBgDRelWJogFiAAFRgA.E7l2-EdecwHITvtCR6i4x4o_5b9fd7aWwyvFR63qOik"><header phx-r class="navbar flex-wrap gap-x-2 gap-y-0 px-4 sm:px-6 lg:px-8 border-b border-base-300">
+  <div class="flex-1">
+    <a phx-r href="/" data-phx-link="redirect" data-phx-link-state="push" class="flex w-fit items-center gap-2 font-semibold tracking-wide">
+      <svg phx-r id="nav-logo" class="size-7 shrink-0 text-primary" viewBox="0 0 32 32" fill="none" role="img" aria-label="Weirholt" xmlns="http://www.w3.org/2000/svg">
+  <path fill="currentColor" d="M3 20.5C6.5 14.5 10.5 12 16 12s9.5 2.5 13 8.5Z"></path>
+  <path fill="currentColor" d="M11.5 4.5 15 13H8Z"></path>
+  <path fill="currentColor" d="M19.5 2 23.6 12.5h-8.2Z"></path>
+  <path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 23.5H29"></path>
+  <path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4.5 28.5q2.75-2.4 5.5 0t5.5 0t5.5 0t5.5 0"></path>
+</svg>
+      <span phx-r id="nav-brand">Weirholt</span>
+    </a>
+  </div>
+
+  <input id="nav-menu-toggle" type="checkbox" class="peer sr-only sm:hidden" aria-label="Menu">
+  <label id="nav-menu-button" for="nav-menu-toggle" class="btn btn-ghost btn-sm btn-square transition-colors peer-checked:bg-base-200 peer-focus-visible:outline-2 peer-focus-visible:outline-primary sm:hidden" aria-hidden="true">
+    <span phx-r class="hero-bars-3 size-5"></span>
+  </label>
+
+  <nav id="nav-links" class="hidden w-full peer-checked:block sm:block sm:w-auto" aria-label="Main">
+    <ul class="flex flex-col gap-1 border-t border-base-300 py-2 text-sm sm:flex-row sm:flex-wrap sm:items-center sm:justify-end sm:border-0 sm:px-1 sm:py-0 [&_.btn]:w-full [&_.btn]:justify-start sm:[&_.btn]:w-auto sm:[&_.btn]:justify-center">
+      <li>
+        <a phx-r href="/wiki" data-phx-link="redirect" data-phx-link-state="push" id="nav-wiki" class="btn btn-ghost btn-sm">
+          Wiki
+        </a>
+      </li>
+
+      <li>
+        <a phx-r href="/changelog" data-phx-link="redirect" data-phx-link-state="push" id="nav-changelog" class="btn btn-ghost btn-sm">
+          Changelog
+        </a>
+      </li>
+
+      
+        <li>
+          <a phx-r href="/users/register" class="btn btn-ghost btn-sm">Register</a>
+        </li>
+
+        <li>
+          <a phx-r href="/users/log-in" class="btn btn-ghost btn-sm">Log in</a>
+        </li>
+      
+
+      <li class="px-3 pt-1 sm:px-0 sm:pt-0">
+        <div class="w-fit"><div phx-r class="card relative flex flex-row items-center border-2 border-base-300 bg-base-300 rounded-full">
+  <div class="absolute w-1/3 h-full rounded-full border-1 border-base-200 bg-base-100 brightness-200 left-0 [[data-theme=light]_&]:left-1/3 [[data-theme=dark]_&]:left-2/3 [[data-theme-source=system]_&]:!left-0 transition-[left]"></div>
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="system">
+    <span phx-r class="hero-computer-desktop-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="light">
+    <span phx-r class="hero-sun-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="dark">
+    <span phx-r class="hero-moon-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+</div></div>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main phx-r class="px-4 py-12 sm:px-6 lg:px-8">
+  <div class="mx-auto space-y-4 max-w-2xl">
+    
+  <header phx-r id="wiki-header" class="mb-2">
+  <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Wiki</p>
+  <h1 class="mt-1 text-3xl font-bold tracking-tight">Recipes</h1>
+  <p class="mt-2 text-sm text-base-content/60">What each crafting station makes, and what it takes.</p>
+
+  <nav id="wiki-nav" class="mt-4 flex flex-wrap gap-1 border-b border-base-300" aria-label="Wiki sections">
+    <a phx-r href="/wiki" data-phx-link="redirect" data-phx-link-state="push" id="wiki-nav-index" class="-mb-px flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors duration-150 border-transparent text-base-content/60 hover:border-base-300 hover:text-base-content">
+      <span phx-r class="hero-book-open size-4"></span>
+      Overview
+    </a><a phx-r href="/wiki/items" data-phx-link="redirect" data-phx-link-state="push" id="wiki-nav-items" class="-mb-px flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors duration-150 border-transparent text-base-content/60 hover:border-base-300 hover:text-base-content">
+      <span phx-r class="hero-archive-box size-4"></span>
+      Items
+    </a><a phx-r href="/wiki/recipes" data-phx-link="redirect" data-phx-link-state="push" id="wiki-nav-recipes" class="-mb-px flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors duration-150 border-primary text-primary" aria-current="page">
+      <span phx-r class="hero-wrench-screwdriver size-4"></span>
+      Recipes
+    </a><a phx-r href="/wiki/quests" data-phx-link="redirect" data-phx-link-state="push" id="wiki-nav-quests" class="-mb-px flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors duration-150 border-transparent text-base-content/60 hover:border-base-300 hover:text-base-content">
+      <span phx-r class="hero-clipboard-document-list size-4"></span>
+      Quests
+    </a>
+  </nav>
+</header>
+
+  <nav phx-r id="recipe-stations" class="mb-4 flex flex-wrap gap-1.5 text-xs">
+    <a href="#station-furnace" class="rounded-full border border-base-300 px-2.5 py-1 transition hover:border-primary/40 hover:bg-base-200">
+      Furnace
+    </a><a href="#station-anvil" class="rounded-full border border-base-300 px-2.5 py-1 transition hover:border-primary/40 hover:bg-base-200">
+      Anvil
+    </a><a href="#station-sawpit" class="rounded-full border border-base-300 px-2.5 py-1 transition hover:border-primary/40 hover:bg-base-200">
+      Sawpit
+    </a><a href="#station-workbench" class="rounded-full border border-base-300 px-2.5 py-1 transition hover:border-primary/40 hover:bg-base-200">
+      Workbench
+    </a><a href="#station-kiln" class="rounded-full border border-base-300 px-2.5 py-1 transition hover:border-primary/40 hover:bg-base-200">
+      Kiln
+    </a><a href="#station-mason_bench" class="rounded-full border border-base-300 px-2.5 py-1 transition hover:border-primary/40 hover:bg-base-200">
+      Mason&#39;s Bench
+    </a><a href="#station-tanning_rack" class="rounded-full border border-base-300 px-2.5 py-1 transition hover:border-primary/40 hover:bg-base-200">
+      Tanning Rack
+    </a><a href="#station-loom" class="rounded-full border border-base-300 px-2.5 py-1 transition hover:border-primary/40 hover:bg-base-200">
+      Loom
+    </a><a href="#station-alchemy_bench" class="rounded-full border border-base-300 px-2.5 py-1 transition hover:border-primary/40 hover:bg-base-200">
+      Alchemy Bench
+    </a><a href="#station-hearth" class="rounded-full border border-base-300 px-2.5 py-1 transition hover:border-primary/40 hover:bg-base-200">
+      Hearth
+    </a>
+  </nav>
+
+  <section phx-r id="station-furnace" class="mb-6 scroll-mt-20">
+    <h2 class="mb-2 text-lg font-semibold">Furnace</h2>
+    <div class="overflow-x-auto rounded-2xl border border-base-300 bg-base-100">
+      <table class="w-full text-sm">
+        <thead class="bg-base-200/60 text-left text-[11px] uppercase tracking-wide text-base-content/50">
+          <tr>
+            <th class="px-3 py-2">Recipe</th>
+            <th class="px-3 py-2">Needs</th>
+            <th class="px-3 py-2">Takes</th>
+            <th class="px-3 py-2">Makes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="recipe-copper-bar" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Copper Bar</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smelting 1
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Coal, 2 Copper Ore
+            </td>
+            <td class="px-3 py-2">
+              
+                1 Copper Bar
+              
+            </td>
+          </tr><tr id="recipe-bronze-bar" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Bar</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smelting 5
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Coal, 1 Copper Ore, 1 Tin Ore
+            </td>
+            <td class="px-3 py-2">
+              
+                1 Bronze Bar
+              
+            </td>
+          </tr><tr id="recipe-iron-bar" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Bar</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smelting 15
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Coal, 2 Iron Ore
+            </td>
+            <td class="px-3 py-2">
+              
+                1 Iron Bar
+              
+            </td>
+          </tr><tr id="recipe-steel-bar" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Bar</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smelting 25
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Coal, 1 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                1 Steel Bar
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section><section phx-r id="station-anvil" class="mb-6 scroll-mt-20">
+    <h2 class="mb-2 text-lg font-semibold">Anvil</h2>
+    <div class="overflow-x-auto rounded-2xl border border-base-300 bg-base-100">
+      <table class="w-full text-sm">
+        <thead class="bg-base-200/60 text-left text-[11px] uppercase tracking-wide text-base-content/50">
+          <tr>
+            <th class="px-3 py-2">Recipe</th>
+            <th class="px-3 py-2">Needs</th>
+            <th class="px-3 py-2">Takes</th>
+            <th class="px-3 py-2">Makes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="recipe-nails" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Nails</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 1
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Copper Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                5 Nails
+              
+            </td>
+          </tr><tr id="recipe-rivets" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Rivets</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 5
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Bronze Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                5 Rivets
+              
+            </td>
+          </tr><tr id="recipe-bronze-dagger" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Dagger</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 6
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Bronze Bar, 1 Grips
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-dagger" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Dagger
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-axe" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Axe</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 8
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Handles
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-axe" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Axe
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-chisel" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Chisel</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 8
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Handles
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-chisel" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Chisel
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-hammer" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Hammer</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 8
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Handles
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-hammer" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Hammer
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-knife" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Knife</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 8
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Handles
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-knife" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Knife
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-needle" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Needle</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 8
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Handles
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-needle" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Needle
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-pestle" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Pestle</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 8
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Handles
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-pestle" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Pestle
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-pickaxe" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Pickaxe</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 8
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Handles
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-pickaxe" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Pickaxe
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-saw" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Saw</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 8
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Handles
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-saw" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Saw
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-shovel" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Shovel</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 8
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Handles
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-shovel" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Shovel
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-sickle" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Sickle</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 8
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Handles
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-sickle" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Sickle
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-sword" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Sword</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 10
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 1 Grips, 2 Rivets
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-sword" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Sword
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-hinges" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Hinges</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 10
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Bronze Bar, 2 Rivets
+            </td>
+            <td class="px-3 py-2">
+              
+                1 Hinges
+              
+            </td>
+          </tr><tr id="recipe-bronze-helm" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Helm</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 12
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bronze Bar, 2 Rivets, 1 Straps
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-helm" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Helm
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-bronze-gauntlets" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bronze Gauntlets</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 14
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Bronze Bar, 1 Leather, 2 Rivets
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/bronze-gauntlets" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Bronze Gauntlets
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-axe" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Axe</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 18
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-axe" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Axe
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-chisel" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Chisel</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 18
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-chisel" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Chisel
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-hammer" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Hammer</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 18
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-hammer" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Hammer
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-knife" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Knife</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 18
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-knife" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Knife
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-needle" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Needle</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 18
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-needle" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Needle
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-pestle" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Pestle</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 18
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-pestle" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Pestle
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-pickaxe" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Pickaxe</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 18
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-pickaxe" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Pickaxe
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-saw" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Saw</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 18
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-saw" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Saw
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-shovel" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Shovel</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 18
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-shovel" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Shovel
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-sickle" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Sickle</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 18
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Iron Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-sickle" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Sickle
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-sword" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Sword</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 20
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Grips, 3 Iron Bar, 2 Rivets
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-sword" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Sword
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-iron-helm" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Iron Helm</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 22
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Iron Bar, 2 Rivets, 1 Straps
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/iron-helm" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Iron Helm
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-chainmail-shirt" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Chainmail Shirt</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 25
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              5 Iron Bar, 1 Linen, 10 Rivets
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/chainmail-shirt" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Chainmail Shirt
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-steel-axe" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Axe</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 28
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Steel Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/steel-axe" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Steel Axe
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-steel-chisel" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Chisel</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 28
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Steel Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/steel-chisel" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Steel Chisel
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-steel-hammer" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Hammer</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 28
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Steel Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/steel-hammer" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Steel Hammer
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-steel-knife" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Knife</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 28
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Steel Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/steel-knife" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Steel Knife
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-steel-needle" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Needle</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 28
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Steel Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/steel-needle" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Steel Needle
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-steel-pestle" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Pestle</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 28
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Steel Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/steel-pestle" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Steel Pestle
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-steel-pickaxe" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Pickaxe</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 28
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Steel Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/steel-pickaxe" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Steel Pickaxe
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-steel-saw" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Saw</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 28
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Steel Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/steel-saw" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Steel Saw
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-steel-shovel" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Shovel</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 28
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Steel Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/steel-shovel" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Steel Shovel
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-steel-sickle" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Steel Sickle</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Smithing 28
+              <span class="text-base-content/50">
+                · hammer
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Handles, 3 Steel Bar
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/steel-sickle" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Steel Sickle
+                </a>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section><section phx-r id="station-sawpit" class="mb-6 scroll-mt-20">
+    <h2 class="mb-2 text-lg font-semibold">Sawpit</h2>
+    <div class="overflow-x-auto rounded-2xl border border-base-300 bg-base-100">
+      <table class="w-full text-sm">
+        <thead class="bg-base-200/60 text-left text-[11px] uppercase tracking-wide text-base-content/50">
+          <tr>
+            <th class="px-3 py-2">Recipe</th>
+            <th class="px-3 py-2">Needs</th>
+            <th class="px-3 py-2">Takes</th>
+            <th class="px-3 py-2">Makes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="recipe-pine-planks" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Pine Planks</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 1
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Pine Logs
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Planks
+              
+            </td>
+          </tr><tr id="recipe-spruce-planks" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Spruce Planks</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 5
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Spruce Logs
+            </td>
+            <td class="px-3 py-2">
+              
+                3 Planks
+              
+            </td>
+          </tr><tr id="recipe-spruce-beam" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Spruce Beam</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 8
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              4 Spruce Logs
+            </td>
+            <td class="px-3 py-2">
+              
+                1 Beams
+              
+            </td>
+          </tr><tr id="recipe-tamarack-beams" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Tamarack Beams</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 15
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Tamarack Logs
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Beams
+              
+            </td>
+          </tr><tr id="recipe-oak-planks" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Oak Planks</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 30
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Oak Logs
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Oak Planks
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section><section phx-r id="station-workbench" class="mb-6 scroll-mt-20">
+    <h2 class="mb-2 text-lg font-semibold">Workbench</h2>
+    <div class="overflow-x-auto rounded-2xl border border-base-300 bg-base-100">
+      <table class="w-full text-sm">
+        <thead class="bg-base-200/60 text-left text-[11px] uppercase tracking-wide text-base-content/50">
+          <tr>
+            <th class="px-3 py-2">Recipe</th>
+            <th class="px-3 py-2">Needs</th>
+            <th class="px-3 py-2">Takes</th>
+            <th class="px-3 py-2">Makes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="recipe-pine-handles" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Pine Handles</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 3
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Pine Logs
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Handles
+              
+            </td>
+          </tr><tr id="recipe-training-shield" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Training Shield</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 4
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              4 Nails, 3 Planks
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/training-shield" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Training Shield
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-tanning-bark" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Tanning Bark</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 6
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Spruce Logs
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Tanning Bark
+              
+            </td>
+          </tr><tr id="recipe-pine-shield" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Pine Shield</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 10
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              6 Nails, 4 Planks, 1 Straps
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/pine-shield" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Pine Shield
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-hazel-handles" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Hazel Handles</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 20
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Hazel Rods
+            </td>
+            <td class="px-3 py-2">
+              
+                4 Handles
+              
+            </td>
+          </tr><tr id="recipe-kite-shield" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Kite Shield</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Carpentry 32
+              <span class="text-base-content/50">
+                · saw
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Iron Bar, 4 Oak Planks, 6 Rivets, 1 Straps
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/kite-shield" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Kite Shield
+                </a>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section><section phx-r id="station-kiln" class="mb-6 scroll-mt-20">
+    <h2 class="mb-2 text-lg font-semibold">Kiln</h2>
+    <div class="overflow-x-auto rounded-2xl border border-base-300 bg-base-100">
+      <table class="w-full text-sm">
+        <thead class="bg-base-200/60 text-left text-[11px] uppercase tracking-wide text-base-content/50">
+          <tr>
+            <th class="px-3 py-2">Recipe</th>
+            <th class="px-3 py-2">Needs</th>
+            <th class="px-3 py-2">Takes</th>
+            <th class="px-3 py-2">Makes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="recipe-charcoal" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Charcoal</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Masonry 1
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Pine Logs
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Charcoal
+              
+            </td>
+          </tr><tr id="recipe-bricks" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Bricks</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Masonry 8
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Charcoal, 2 Clay
+            </td>
+            <td class="px-3 py-2">
+              
+                4 Bricks
+              
+            </td>
+          </tr><tr id="recipe-clay-vials" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Clay Vials</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Masonry 12
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Charcoal, 1 Clay, 1 Sand
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Clay Vials
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section><section phx-r id="station-mason_bench" class="mb-6 scroll-mt-20">
+    <h2 class="mb-2 text-lg font-semibold">Mason&#39;s Bench</h2>
+    <div class="overflow-x-auto rounded-2xl border border-base-300 bg-base-100">
+      <table class="w-full text-sm">
+        <thead class="bg-base-200/60 text-left text-[11px] uppercase tracking-wide text-base-content/50">
+          <tr>
+            <th class="px-3 py-2">Recipe</th>
+            <th class="px-3 py-2">Needs</th>
+            <th class="px-3 py-2">Takes</th>
+            <th class="px-3 py-2">Makes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="recipe-cut-stone" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Cut Stone</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Masonry 1
+              <span class="text-base-content/50">
+                · chisel
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Stone
+            </td>
+            <td class="px-3 py-2">
+              
+                1 Cut Stone
+              
+            </td>
+          </tr><tr id="recipe-mortar" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Mortar</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Masonry 5
+              <span class="text-base-content/50">
+                · chisel
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Clay, 1 Dirt, 1 Sand
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Mortar
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section><section phx-r id="station-tanning_rack" class="mb-6 scroll-mt-20">
+    <h2 class="mb-2 text-lg font-semibold">Tanning Rack</h2>
+    <div class="overflow-x-auto rounded-2xl border border-base-300 bg-base-100">
+      <table class="w-full text-sm">
+        <thead class="bg-base-200/60 text-left text-[11px] uppercase tracking-wide text-base-content/50">
+          <tr>
+            <th class="px-3 py-2">Recipe</th>
+            <th class="px-3 py-2">Needs</th>
+            <th class="px-3 py-2">Takes</th>
+            <th class="px-3 py-2">Makes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="recipe-boar-leather" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Boar Leather</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Leatherworking 1
+              <span class="text-base-content/50">
+                · knife
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Boar Hide, 1 Tanning Bark
+            </td>
+            <td class="px-3 py-2">
+              
+                1 Leather
+              
+            </td>
+          </tr><tr id="recipe-straps" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Straps</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Leatherworking 3
+              <span class="text-base-content/50">
+                · knife
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Leather
+            </td>
+            <td class="px-3 py-2">
+              
+                3 Straps
+              
+            </td>
+          </tr><tr id="recipe-leather-gloves" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Leather Gloves</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Leatherworking 4
+              <span class="text-base-content/50">
+                · knife
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Leather, 1 Linen Thread
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/leather-gloves" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Leather Gloves
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-wolf-leather" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Wolf Leather</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Leatherworking 5
+              <span class="text-base-content/50">
+                · knife
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Tanning Bark, 2 Wolf Pelt
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Leather
+              
+            </td>
+          </tr><tr id="recipe-leather-cap" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Leather Cap</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Leatherworking 6
+              <span class="text-base-content/50">
+                · knife
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Leather, 1 Linen Thread
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/leather-cap" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Leather Cap
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-grips" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Grips</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Leatherworking 8
+              <span class="text-base-content/50">
+                · knife
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Leather
+            </td>
+            <td class="px-3 py-2">
+              
+                3 Grips
+              
+            </td>
+          </tr><tr id="recipe-leather-leggings" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Leather Leggings</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Leatherworking 10
+              <span class="text-base-content/50">
+                · knife
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Leather, 2 Linen Thread
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/leather-leggings" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Leather Leggings
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-deer-leather" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Deer Leather</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Leatherworking 12
+              <span class="text-base-content/50">
+                · knife
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Red Deer Hide, 1 Tanning Bark
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Leather
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section><section phx-r id="station-loom" class="mb-6 scroll-mt-20">
+    <h2 class="mb-2 text-lg font-semibold">Loom</h2>
+    <div class="overflow-x-auto rounded-2xl border border-base-300 bg-base-100">
+      <table class="w-full text-sm">
+        <thead class="bg-base-200/60 text-left text-[11px] uppercase tracking-wide text-base-content/50">
+          <tr>
+            <th class="px-3 py-2">Recipe</th>
+            <th class="px-3 py-2">Needs</th>
+            <th class="px-3 py-2">Takes</th>
+            <th class="px-3 py-2">Makes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="recipe-linen-thread" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Linen Thread</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Tailoring 1
+              <span class="text-base-content/50">
+                · needle
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Flax
+            </td>
+            <td class="px-3 py-2">
+              
+                2 Linen Thread
+              
+            </td>
+          </tr><tr id="recipe-rope" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Rope</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Tailoring 3
+              <span class="text-base-content/50">
+                · needle
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Nettle
+            </td>
+            <td class="px-3 py-2">
+              
+                1 Rope
+              
+            </td>
+          </tr><tr id="recipe-linen" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Linen</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Tailoring 5
+              <span class="text-base-content/50">
+                · needle
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Linen Thread
+            </td>
+            <td class="px-3 py-2">
+              
+                1 Linen
+              
+            </td>
+          </tr><tr id="recipe-novice-robe" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Novice Robe</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Tailoring 8
+              <span class="text-base-content/50">
+                · needle
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Linen, 2 Linen Thread
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/novice-robe" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Novice Robe
+                </a>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section><section phx-r id="station-alchemy_bench" class="mb-6 scroll-mt-20">
+    <h2 class="mb-2 text-lg font-semibold">Alchemy Bench</h2>
+    <div class="overflow-x-auto rounded-2xl border border-base-300 bg-base-100">
+      <table class="w-full text-sm">
+        <thead class="bg-base-200/60 text-left text-[11px] uppercase tracking-wide text-base-content/50">
+          <tr>
+            <th class="px-3 py-2">Recipe</th>
+            <th class="px-3 py-2">Needs</th>
+            <th class="px-3 py-2">Takes</th>
+            <th class="px-3 py-2">Makes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="recipe-minor-healing-potion" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Minor Healing Potion</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Alchemy 1
+              <span class="text-base-content/50">
+                · pestle
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Clay Vials, 3 Nettle
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/minor-healing-potion" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Minor Healing Potion
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-minor-mana-potion" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Minor Mana Potion</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Alchemy 5
+              <span class="text-base-content/50">
+                · pestle
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Clay Vials, 1 Nettle, 1 Slime Gel
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/minor-mana-potion" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Minor Mana Potion
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-healing-potion" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Healing Potion</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Alchemy 15
+              <span class="text-base-content/50">
+                · pestle
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Bog Myrtle, 1 Clay Vials, 2 Slime Gel, 4 Yarrow
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/healing-potion" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Healing Potion
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-mana-potion" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Mana Potion</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Alchemy 20
+              <span class="text-base-content/50">
+                · pestle
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              3 Bog Myrtle, 1 Clay Vials, 2 Slime Gel, 2 Yarrow
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/mana-potion" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Mana Potion
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-greater-healing-potion" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Greater Healing Potion</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Alchemy 30
+              <span class="text-base-content/50">
+                · pestle
+              </span>
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Bear Claw, 2 Bog Myrtle, 1 Clay Vials, 3 Wintergreen
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/greater-healing-potion" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Greater Healing Potion
+                </a>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section><section phx-r id="station-hearth" class="mb-6 scroll-mt-20">
+    <h2 class="mb-2 text-lg font-semibold">Hearth</h2>
+    <div class="overflow-x-auto rounded-2xl border border-base-300 bg-base-100">
+      <table class="w-full text-sm">
+        <thead class="bg-base-200/60 text-left text-[11px] uppercase tracking-wide text-base-content/50">
+          <tr>
+            <th class="px-3 py-2">Recipe</th>
+            <th class="px-3 py-2">Needs</th>
+            <th class="px-3 py-2">Takes</th>
+            <th class="px-3 py-2">Makes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr id="recipe-roast-meat" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Roast Meat</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Cooking 1
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Pine Logs, 1 Raw Meat
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/roast-meat" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Roast Meat
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-nettle-soup" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Nettle Soup</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Cooking 5
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Nettle, 1 Pine Logs, 1 Raw Meat
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/nettle-soup" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Nettle Soup
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-venison-roast" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Venison Roast</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Cooking 8
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              1 Pine Logs, 1 Venison
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/roast-meat" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  2 Roast Meat
+                </a>
+              
+            </td>
+          </tr><tr id="recipe-myrtle-smoked-venison" class="border-t border-base-300/70 transition hover:bg-base-200/40">
+            <td class="px-3 py-2 font-semibold">Myrtle-Smoked Venison</td>
+            <td class="whitespace-nowrap px-3 py-2 text-base-content/70">
+              Cooking 18
+              
+            </td>
+            <td class="px-3 py-2 text-base-content/70">
+              2 Bog Myrtle, 1 Charcoal, 1 Venison
+            </td>
+            <td class="px-3 py-2">
+              
+                <a phx-r href="/wiki/items/myrtle-smoked-venison" data-phx-link="redirect" data-phx-link-state="push" class="text-primary hover:underline">
+                  1 Myrtle-Smoked Venison
+                </a>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  </div>
+</main>
+<div phx-r id="flash-group" aria-live="polite">
+   
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div></div>
+  </body>
+</html>

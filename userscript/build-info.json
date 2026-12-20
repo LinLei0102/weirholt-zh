@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-12-20T08:04:59.552Z",
+  "locale": "zh-CN",
+  "version": "1.0.22",
+  "dictionaryEntries": 4333,
+  "patternRules": 72,
+  "changelogEntries": 138,
+  "output": "userscript/weirholt-zh.user.js",
+  "bytes": 541994,
+  "sha256": "a2becc52236019bec090a4c0d634f6070730d9baa0fe95f18d7cd7185b220647"
+}

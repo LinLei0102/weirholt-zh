@@ -1,0 +1,231 @@
+{
+  "source": "https://weirholt.com",
+  "generatedAt": "2026-12-18T13:53:13.625Z",
+  "states": [
+    {
+      "name": "characters",
+      "label": "characters",
+      "url": "https://weirholt.com/characters",
+      "title": "Characters",
+      "textLen": 369,
+      "stringCount": 31,
+      "attrCount": 6
+    },
+    {
+      "name": "characters-selected",
+      "label": "characters-selected",
+      "url": "https://weirholt.com/characters?id=634",
+      "title": "Characters",
+      "textLen": 369,
+      "stringCount": 31,
+      "attrCount": 6
+    },
+    {
+      "name": "characters-new",
+      "label": "characters-new",
+      "url": "https://weirholt.com/characters?new",
+      "title": "Characters",
+      "textLen": 1735,
+      "stringCount": 56,
+      "attrCount": 6
+    },
+    {
+      "name": "settings",
+      "label": "settings",
+      "url": "https://weirholt.com/users/log-in",
+      "title": "Log in · Weirholt",
+      "textLen": 442,
+      "stringCount": 32,
+      "attrCount": 4
+    },
+    {
+      "name": "play-initial",
+      "label": "Initial game screen / Hollowbrook room",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1298,
+      "stringCount": 130,
+      "attrCount": 88
+    },
+    {
+      "name": "play-ranks",
+      "label": "Ranks / leaderboard panel",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 2187,
+      "stringCount": 204,
+      "attrCount": 90
+    },
+    {
+      "name": "play-meter",
+      "label": "Damage/combat meter panel",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1403,
+      "stringCount": 137,
+      "attrCount": 96
+    },
+    {
+      "name": "play-teleport",
+      "label": "Teleport destinations panel",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1796,
+      "stringCount": 149,
+      "attrCount": 89
+    },
+    {
+      "name": "play-inventory",
+      "label": "Inventory panel",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 2159,
+      "stringCount": 181,
+      "attrCount": 99
+    },
+    {
+      "name": "play-character",
+      "label": "Character / level-up panel",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 2728,
+      "stringCount": 215,
+      "attrCount": 129
+    },
+    {
+      "name": "play-quests",
+      "label": "Quests panel",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1418,
+      "stringCount": 135,
+      "attrCount": 89
+    },
+    {
+      "name": "play-examine",
+      "label": "Examine panel",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1298,
+      "stringCount": 130,
+      "attrCount": 88
+    },
+    {
+      "name": "play-rotation",
+      "label": "Rotation editor",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1918,
+      "stringCount": 136,
+      "attrCount": 89
+    },
+    {
+      "name": "play-ability-bash",
+      "label": "Bash ability info",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1526,
+      "stringCount": 133,
+      "attrCount": 88
+    },
+    {
+      "name": "play-cards",
+      "label": "Cards tool",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 9649,
+      "stringCount": 572,
+      "attrCount": 379
+    },
+    {
+      "name": "play-storage",
+      "label": "Storage tool",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 2365,
+      "stringCount": 201,
+      "attrCount": 93
+    },
+    {
+      "name": "play-compound",
+      "label": "Compound tool",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1352,
+      "stringCount": 131,
+      "attrCount": 88
+    },
+    {
+      "name": "play-hunt",
+      "label": "Hunt tool",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1592,
+      "stringCount": 134,
+      "attrCount": 89
+    },
+    {
+      "name": "play-autogather",
+      "label": "Auto-gather tool",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1726,
+      "stringCount": 134,
+      "attrCount": 89
+    },
+    {
+      "name": "play-keys",
+      "label": "Keybindings tool",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 2348,
+      "stringCount": 214,
+      "attrCount": 92
+    },
+    {
+      "name": "play-display",
+      "label": "Display settings tool",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 2149,
+      "stringCount": 154,
+      "attrCount": 88
+    },
+    {
+      "name": "play-chat-help",
+      "label": "Chat command help output",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1325,
+      "stringCount": 131,
+      "attrCount": 88
+    },
+    {
+      "name": "play-stats-guild",
+      "label": "Character side panel: Guild tab",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1194,
+      "stringCount": 97,
+      "attrCount": 87
+    },
+    {
+      "name": "play-stats-effects",
+      "label": "Character side panel: Effects tab",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1071,
+      "stringCount": 96,
+      "attrCount": 87
+    },
+    {
+      "name": "play-stats-group",
+      "label": "Character side panel: Group tab",
+      "url": "https://weirholt.com/play/634",
+      "title": "Wayfareradte",
+      "textLen": 1298,
+      "stringCount": 130,
+      "attrCount": 88
+    }
+  ]
+}

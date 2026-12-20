@@ -1,0 +1,461 @@
+{
+  "source": "https://weirholt.com",
+  "generatedAt": "2026-12-20T08:04:59.962Z",
+  "counts": {
+    "pages": 13,
+    "assets": 5,
+    "itemSummaries": 723,
+    "itemDetailPages": 723,
+    "recipes": 81,
+    "recipeStations": 10,
+    "quests": 149,
+    "changelogEntries": 138,
+    "uniqueDomStrings": 4878,
+    "uniqueDomAttributes": 10
+  },
+  "archive": {
+    "publicSiteBytes": 70300482,
+    "publicSiteFiles": 1539
+  },
+  "coverage": {
+    "totalStrings": 6375,
+    "engineCovered": 5078,
+    "structuredChangelog": 1257,
+    "intentionalKeeps": 40,
+    "effectiveCovered": 6375,
+    "uncovered": 0,
+    "effectivePercent": 100,
+    "attributes": {
+      "total": 435,
+      "engineCovered": 435,
+      "intentionalKeeps": 0,
+      "uncovered": 0
+    },
+    "leftover": [],
+    "attributeLeftover": []
+  },
+  "contentDomains": {
+    "items": {
+      "total": 723,
+      "name": 723,
+      "subtitle": 723,
+      "description": 723,
+      "missing": []
+    },
+    "quests": {
+      "total": 149,
+      "names": 149,
+      "descriptions": 149,
+      "givers": 149,
+      "places": 149,
+      "asksTotal": 233,
+      "asksCovered": 233,
+      "rewardsTotal": 419,
+      "rewardsCovered": 419
+    },
+    "recipes": {
+      "total": 81,
+      "fieldsTotal": 324,
+      "fieldsCovered": 324,
+      "missing": []
+    },
+    "changelog": {
+      "entries": 138,
+      "translatedEntries": 138,
+      "titles": 138,
+      "blocks": 260,
+      "paragraphs": 151,
+      "listItems": 481,
+      "missing": []
+    },
+    "cards": {
+      "total": 304,
+      "translated": 302,
+      "kept": 2,
+      "covered": 304,
+      "missing": []
+    },
+    "validationMessages": {
+      "total": 10,
+      "covered": 10,
+      "missing": []
+    },
+    "gameLogMessages": {
+      "total": 648,
+      "covered": 648,
+      "missing": []
+    }
+  },
+  "overallCoverage": {
+    "totalUnits": 11911,
+    "coveredUnits": 11911,
+    "percent": 100
+  },
+  "locale": {
+    "locale": "zh-CN",
+    "version": "1.0.22",
+    "status": "reviewed",
+    "entries": 4333,
+    "patterns": 72,
+    "changelogEntries": 138
+  },
+  "userscript": {
+    "path": "userscript/weirholt-zh.user.js",
+    "version": "1.0.22",
+    "bytes": 541994,
+    "sha256": "a2becc52236019bec090a4c0d634f6070730d9baa0fe95f18d7cd7185b220647"
+  },
+  "testReports": {
+    "userscript": {
+      "ok": true,
+      "summary": {
+        "checks": 16,
+        "failed": 0,
+        "errors": 0
+      }
+    },
+    "gamePanels": {
+      "ok": true,
+      "summary": {
+        "cases": 17,
+        "failed": 0,
+        "errors": 0
+      }
+    },
+    "content": {
+      "ok": true,
+      "summary": {
+        "checks": 20,
+        "failed": 0,
+        "errors": 0
+      }
+    },
+    "validation": {
+      "ok": true,
+      "summary": {
+        "checks": 105,
+        "failed": 0,
+        "errors": 0
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "manifest has no extraction failures",
+      "ok": true,
+      "detail": {
+        "failures": 0
+      }
+    },
+    {
+      "name": "manifest counts match datasets",
+      "ok": true,
+      "detail": {
+        "pages": 13,
+        "assets": 5,
+        "itemSummaries": 723,
+        "itemDetailPages": 723,
+        "recipes": 81,
+        "recipeStations": 10,
+        "quests": 149,
+        "changelogEntries": 138,
+        "uniqueDomStrings": 4878,
+        "uniqueDomAttributes": 10
+      }
+    },
+    {
+      "name": "structured datasets lengths",
+      "ok": true,
+      "detail": {
+        "items": 723,
+        "recipes": 81,
+        "quests": 149,
+        "changelog": 138
+      }
+    },
+    {
+      "name": "all item details parsed",
+      "ok": true,
+      "detail": {
+        "missing": []
+      }
+    },
+    {
+      "name": "all manifest assets exist locally",
+      "ok": true,
+      "detail": [
+        {
+          "path": "site\\raw\\favicon.ico",
+          "bytes": 4665
+        },
+        {
+          "path": "site\\raw\\images\\favicon-8a54dd45355c459e0bdf55f1a217444c.svg",
+          "bytes": 616
+        },
+        {
+          "path": "site\\raw\\images\\apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png",
+          "bytes": 6587
+        },
+        {
+          "path": "site\\raw\\assets\\css\\app-0da2253e99492c69af8f837748c153f7.css",
+          "bytes": 364860
+        },
+        {
+          "path": "site\\raw\\assets\\js\\app-818495310f94009ad8ac8df0756abe88.js",
+          "bytes": 160672
+        }
+      ]
+    },
+    {
+      "name": "all manifest pages exist locally",
+      "ok": true,
+      "detail": 13
+    },
+    {
+      "name": "file exists: site/raw/details/bronze-sword.html",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "file exists: site/raw/items/bronze-sword.html.gz",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "file exists: site/raw/pages/wiki-items.html",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "file exists: site/raw/assets/js/app-818495310f94009ad8ac8df0756abe88.js",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "file exists: site/raw/assets/css/app-0da2253e99492c69af8f837748c153f7.css",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "file exists: site/raw/images/favicon-8a54dd45355c459e0bdf55f1a217444c.svg",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "file exists: site/raw/images/apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "archive file counts are complete",
+      "ok": true,
+      "detail": {
+        "detailsCount": 723,
+        "gzCount": 723
+      }
+    },
+    {
+      "name": "recipes cover 10 stations and 81 rows",
+      "ok": true,
+      "detail": {
+        "stations": [
+          "Furnace",
+          "Anvil",
+          "Sawpit",
+          "Workbench",
+          "Kiln",
+          "Mason's Bench",
+          "Tanning Rack",
+          "Loom",
+          "Alchemy Bench",
+          "Hearth"
+        ]
+      }
+    },
+    {
+      "name": "quests have structured asks and rewards",
+      "ok": true,
+      "detail": {
+        "missingAsks": 0
+      }
+    },
+    {
+      "name": "changelog entries have category/date/title/body",
+      "ok": true,
+      "detail": {
+        "first": {
+          "category": "Interface",
+          "date": "2026-12-17T12:00:00Z",
+          "title": "Join us on Discord"
+        }
+      }
+    },
+    {
+      "name": "origin HTML references one missing favicon only",
+      "ok": true,
+      "detail": [
+        {
+          "url": "https://weirholt.com/favicon-b973150a2c1888e8765163127335d40c.ico?vsn=d",
+          "status": 404,
+          "note": "Referenced by origin HTML but missing on origin"
+        }
+      ]
+    },
+    {
+      "name": "locale has complete dictionary/rules",
+      "ok": true,
+      "detail": {
+        "entries": 4333,
+        "patterns": 72
+      }
+    },
+    {
+      "name": "locale values are non-empty strings",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "all locale regexes compile",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "changelog pack has 138 localized entries",
+      "ok": true,
+      "detail": {
+        "entries": 138
+      }
+    },
+    {
+      "name": "semantic coverage is 100% of translatable units",
+      "ok": true,
+      "detail": {
+        "totalUnits": 11911,
+        "coveredUnits": 11911,
+        "percent": 100
+      }
+    },
+    {
+      "name": "all content domains complete",
+      "ok": true,
+      "detail": {
+        "items": {
+          "total": 723,
+          "name": 723,
+          "subtitle": 723,
+          "description": 723,
+          "missing": []
+        },
+        "quests": {
+          "total": 149,
+          "names": 149,
+          "descriptions": 149,
+          "givers": 149,
+          "places": 149,
+          "asksTotal": 233,
+          "asksCovered": 233,
+          "rewardsTotal": 419,
+          "rewardsCovered": 419
+        },
+        "recipes": {
+          "total": 81,
+          "fieldsTotal": 324,
+          "fieldsCovered": 324,
+          "missing": []
+        },
+        "changelog": {
+          "entries": 138,
+          "translatedEntries": 138,
+          "titles": 138,
+          "blocks": 260,
+          "paragraphs": 151,
+          "listItems": 481,
+          "missing": []
+        },
+        "cards": {
+          "total": 304,
+          "translated": 302,
+          "kept": 2,
+          "covered": 304,
+          "missing": []
+        },
+        "validationMessages": {
+          "total": 10,
+          "covered": 10,
+          "missing": []
+        },
+        "gameLogMessages": {
+          "total": 648,
+          "covered": 648,
+          "missing": []
+        }
+      }
+    },
+    {
+      "name": "userscript build hash matches build-info",
+      "ok": true,
+      "detail": {
+        "sha256": "a2becc52236019bec090a4c0d634f6070730d9baa0fe95f18d7cd7185b220647",
+        "bytes": 541994
+      }
+    },
+    {
+      "name": "userscript metadata valid",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "locale entries match build",
+      "ok": true,
+      "detail": {
+        "build": {
+          "entries": 4333,
+          "patterns": 72,
+          "changelogEntries": 138
+        },
+        "locale": {
+          "entries": 4333,
+          "patterns": 72,
+          "changelogEntries": 138
+        }
+      }
+    },
+    {
+      "name": "browser userscript test report is green",
+      "ok": true,
+      "detail": {
+        "checks": 16,
+        "failed": 0,
+        "errors": 0
+      }
+    },
+    {
+      "name": "live game panel test report is green",
+      "ok": true,
+      "detail": {
+        "cases": 17,
+        "failed": 0,
+        "errors": 0
+      }
+    },
+    {
+      "name": "content pages localization test report is green",
+      "ok": true,
+      "detail": {
+        "checks": 20,
+        "failed": 0,
+        "errors": 0
+      }
+    },
+    {
+      "name": "validation message localization test report is green",
+      "ok": true,
+      "detail": {
+        "checks": 105,
+        "failed": 0,
+        "errors": 0
+      }
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,162 @@
+[
+  {
+    "severity": "medium",
+    "location": "items-c:tanners-tally",
+    "original": "A stick notched in fives along its length. The last notches are cut deeper, by somebody else's hand.",
+    "translation": "一根沿长度每五道刻一痕的木签。最后几道刻痕更深，出自另一个人的手。",
+    "issue": "description。notched in fives 指刻痕按五道一组来刻，是五进制计数木签；译文“每五道刻一痕”变成每五下才刻一道，把刻法说错了，也与后面“最后几道刻痕更深”对不上。",
+    "suggestion": "一根沿杆身以五道为一组刻痕的木签。最后几道刻痕更深，出自另一个人的手。"
+  },
+  {
+    "severity": "medium",
+    "location": "items-c:crown-velvet-slippers",
+    "original": "Soft-soled, for galleries and long corridors. They make no sound at all.",
+    "translation": "软底便鞋，适合画廊与长廊里穿。走起来悄无声息。",
+    "issue": "description。galleries 在宫廷宅邸语境指廊道、游廊（cards.json 的 Gallery Catcher 即译“廊道捕手”），不是陈列画作的“画廊”；“画廊与长廊”并列也语义重复，并会把场景误导到艺术展厅。",
+    "suggestion": "软底便鞋，适合在廊道与长廊里穿。走起来悄无声息。"
+  },
+  {
+    "severity": "medium",
+    "location": "items-c:sallow-slatebacks-eye",
+    "original": "Slateback's Eye",
+    "translation": "岩背之眼",
+    "issue": "name。该物品由 Old Slateback 掉落，description 也点明卵石来自海鸥巢；cards.json 中 Old Slateback 统一译作“灰背老鸥”，是一名海鸥首领。将 Slateback 译成“岩背”与既有专名及掉落来源不符。",
+    "suggestion": "灰背老鸥之眼（或“灰背之眼”）"
+  },
+  {
+    "severity": "medium",
+    "location": "items-c:sallow-arch-wardens-lantern",
+    "original": "The Arch-Warden's Lantern",
+    "translation": "苍柳拱廊守卫长的提灯",
+    "issue": "name/description。该物品由 The Arch-Warden 掉落；quests-b.json 中对应任务 The Long Arches（长拱渠）把地点 the arches 译作“拱渠”、把首领译作“拱渠看守长”，cards.json 亦作“总守卫长”。译文把 arches 误作“拱廊”并自行加上“苍柳”，导致物品名与任务里的首领、地点对不上；description 的“巡过拱廊顶部”同误。",
+    "suggestion": "name 改“拱渠看守长的提灯”；description 末句改“多年来，它每晚都由人提着巡过拱渠顶部。”"
+  },
+  {
+    "severity": "medium",
+    "location": "items-c:sallow-queens-cutlass",
+    "original": "A short curved sword with a gilt basket hilt, taken off a revenue cutter by the woman who wore it after.",
+    "translation": "它原是一位女士从缉私巡艇上夺来的，镀金的篮形护手，此后她便一直佩着它。",
+    "issue": "description。“镀金的篮形护手”这一名词短语直接夹在两个分句之间，没有谓语，也接不上“它原是……夺来的”与“此后……佩着它”，整句结构断裂，是明显病句。",
+    "suggestion": "这把短弯刀配着镀金的篮形护手，原是一位女士从缉私巡艇上夺来的，此后她便一直佩着它。"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:precentors-pitch-pipe",
+    "original": "The Precentor's Pitch-Pipe",
+    "translation": "领唱人的定音笛",
+    "issue": "name。该物品由 The Precentor 掉落，cards.json 中该首领译作“唱诗长”；“领唱人”又被用来译另一位首领 The Cantor（见 cantors-knife），两个不同首领的武器因此同名，专名失去区分度。",
+    "suggestion": "唱诗长的定音笛"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:cantors-knife",
+    "original": "The Cantor's Knife",
+    "translation": "领唱人的小刀",
+    "issue": "name。该物品由 The Cantor 掉落，cards.json 中该首领统一译作“领唱者”，此处作“领唱人”，与既定专名不一致，也与 precentors-pitch-pipe 的译名混同。",
+    "suggestion": "领唱者的小刀"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:tups-horn-helm",
+    "original": "Tup's Horn Helm",
+    "translation": "公羊角盔",
+    "issue": "name。items-b.json 中另一件不同装备 Ram's Horn Helm（27 级，洗羊池公羊掉落）已译作“公羊角盔”；本件 Tup's Horn Helm 为 36 级、由 Old Tup（cards.json 作“老种公羊”）掉落，两件装备译名完全相同，无法区分。",
+    "suggestion": "种公羊角盔（或“老种公羊角盔”）"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:outrider-captains-sabre",
+    "original": "The Outrider Captain's Sabre",
+    "translation": "斥候队长的马刀",
+    "issue": "name。该物品由 The Outrider Captain 掉落；items-b.json 的 outriders-lance、outriders-plumed-helm 均将 Outrider 译作“游骑兵”，cards.json 作“游骑队长”，术语统一规则也定为“游骑兵队长”。此处“斥候队长”与既有译名不一致，且易与侦察兵混淆。",
+    "suggestion": "游骑兵队长的马刀"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:scorched-apron",
+    "original": "The Battery-Master's Apron",
+    "translation": "炮台长的围裙",
+    "issue": "name/description。该物品由 The Battery-Master 掉落，cards.json 与 quests-b.json（Copse Hill 任务）均将该首领译作“炮阵统领”，同组 battery-masters-rod 也作“炮台长的法杖”，与既定专名不一致；“It smells of the battery”的 battery 亦应作“炮阵”。另外“里面罩着上等羊毛长袍”语序别扭，原意是皮围裙穿在羊毛长袍外面。",
+    "suggestion": "name 改“炮阵统领的围裙”，同组 battery-masters-rod 改“炮阵统领的法杖”；description 改“皮围裙罩在一件上等羊毛长袍外面，前襟已烧得乌黑。围裙上满是炮阵的气味。”"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:kindlers-primer",
+    "original": "The Kindlers' Primer",
+    "translation": "燃火会启蒙读本",
+    "issue": "name/description。该物品由 The Kindler-Abbess 掉落；The Kindlers 在 cards.json 作“投火者”、items-b.json 作“燃火者法杖”，术语统一规则将各变体归并为“司火者”，此处另译“燃火会”，同一修会译名不统一。同组 abbess-hood、abbess-robe、abbess-staff 只称“女院长”，而该首领既定译名为“司火女院长”（原“投火女院长”），也丢了修会限定词；description 中的“燃火会弟子”“女院长”同此。",
+    "suggestion": "name 改“司火者启蒙读本”，description 中“燃火会弟子”改“司火者”、“女院长”改“司火女院长”；abbess 三件相应改“司火女院长的兜帽／长袍／法杖”（abbess-robe 的“燃火会女院长”一并统一）。"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:menders-lamp",
+    "original": "The Mender's Lamp",
+    "translation": "疗伤者的油灯",
+    "issue": "name/description。The Menders 在 cards.json 统一译作“医者”，术语统一规则亦将“疗伤者”改为“医者”，此处未跟进；hospice 在 quests-b.json 的 The Hospice／The Menders' Hospice 中固定译“收容所”，此处及 switchback-blade 的“安养院里备了两把”却作“安养院”。末句“the Mother of the hospice”的 Mother 是修会／院方头衔（quests-b.json 的 Mother Elspeth、Mother Isolde 均作“嬷嬷”），“安养院的母亲”是生硬直译，容易误解为亲属关系。",
+    "suggestion": "name 改“医者的油灯”；description 改“一盏小陶灯，医者巡行病床之间时常带这种灯；这是收容所的嬷嬷送给你的。只需一点油，它就能亮很久。”；switchback-blade 的“安养院”改“收容所”。"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:keepers-gauge-rod",
+    "original": "The Keeper's Gauge-Rod",
+    "translation": "水政官的量水铁杆",
+    "issue": "name/description。该物品由 The Sub-Prior 掉落，与 sub-priors-habit、sub-priors-seal 同属一人；三件里 Keeper 这一头衔在 sub-priors-seal 作“御水守护官”，在本件和 sub-priors-habit 却作“水政官”，cards/quests 中 The Keepers 又统称“守护者／看守”，同一头衔多译并存。",
+    "suggestion": "三处统一为“御水守护官的量水铁杆”“御水守护官的职务链”“御水守护官印信”（至少保持同一人物掉落组内一致）。"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:postern-key",
+    "original": "There are only three, and Captain Harrow had one of them made for you.",
+    "translation": "这样的钥匙只有三把，而哈罗队长特意命人为你打了一把。",
+    "issue": "description。授钥人 Captain Harrow 即 quests-b.json 中的伊内丝·哈罗，所有任务条目均译作“哈罗上尉”，此处作“哈罗队长”，同一人物称谓不一致。",
+    "suggestion": "这样的钥匙只有三把，而哈罗上尉特意命人为你打了一把。"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:wyrmkeepers-crook",
+    "original": "A keeper's crook, for turning a wyrm's head without getting in front of it.",
+    "translation": "驯龙人的牧杖，用来拨转蛟龙的头，又不至于让自己挡在它正前方。",
+    "issue": "description。物品名与同组 wyrmkeepers-gauntlets、quests-a2.json 奖励都作“蛟龙看守”，本句却把 keeper 改称“驯龙人”，并把 crook 从“曲杖”换成“牧杖”，前后称谓不一，也把看守的职责误写成驯龙。",
+    "suggestion": "蛟龙看守的曲杖，用来拨转蛟龙的头，又不至于让自己挡在它正前方。她在蛟龙坑里备了许多根这样的杖。"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:wardens-glaive",
+    "original": "The Bridge-Warden kept it oiled and kept it out of the rain, which on the Brede is an achievement.",
+    "translation": "桥守卫把它擦得油亮，从不叫它淋雨——在布雷德河上，这可不容易。",
+    "issue": "description。掉落者 The Bridge-Warden 在 cards.json 中译作“守桥者”，此处作“桥守卫”，与专名不一致；物品名“The Warden's Glaive”译成泛称“守卫的长柄刀”也丢了对该首领的指涉。",
+    "suggestion": "name 改“守桥者的长柄刀”；description 中“桥守卫”改“守桥者”。"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:vanguard-ration",
+    "original": "Hard bread, hard cheese and an onion, the King's issue for a day's march.",
+    "translation": "硬面包、硬奶酪和一头洋葱，是国王配给的一天行军口粮。",
+    "issue": "description。量词“头”用于洋葱搭配不当（汉语说“一头蒜”，不说“一头洋葱”），应作“一颗／一个洋葱”。",
+    "suggestion": "硬面包、硬奶酪和一颗洋葱，是国王配给的一天行军口粮。它随着大车越过了隘口。"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:vanguard-dirk",
+    "original": "A long dirk with a brass guard, carried by the King's scouts in the Ashmark, where it is quiet and you want to stay quiet.",
+    "translation": "一把黄铜护手的长短匕，是国王的斥候在灰烬领的随身之物；那里万籁俱寂，而你也想保持安静。",
+    "issue": "description。“长短匕”不是固定名词，读起来像“长／短匕”或笔误；dirk 就是长匕首，此处应作“长匕首”（或“长柄短剑”）。",
+    "suggestion": "一把带黄铜护手的长匕首，是国王的斥候在灰烬领的随身之物；那里万籁俱寂，而你也想保持安静。"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:sallow-water-gate-key",
+    "original": "A long iron key of the order's one pattern. It would open the Water Gate's grille, if the grille had a lock on this side.",
+    "translation": "一把很长的铁钥匙，是修会统一形制。要是格栅这一面装有锁，它便能打开水门的格栅。",
+    "issue": "description。“一把……铁钥匙，是修会统一形制”主宾搭配不当：钥匙本身不是“形制”，句子缺“按／依照……打造”的结构，读来像残句。",
+    "suggestion": "一把很长的铁钥匙，按修会统一的形制打造。要是格栅这一侧装有锁，它就能打开水门的格栅。"
+  },
+  {
+    "severity": "low",
+    "location": "items-c:porters-boots",
+    "original": "Hobnailed, and set straight in the row by the door every night for years.",
+    "translation": "鞋底钉着平头钉；多年来，它们每晚都被摆得整整齐齐，紧靠着门边那一排。",
+    "issue": "description。“紧靠着门边那一排”缺中心语，与前句“摆得整整齐齐”的衔接也杂糅；原意是每晚被摆正、放在紧靠门边的那一排靴子里。",
+    "suggestion": "鞋底钉着平头钉；多年来，它们每晚都被摆正，放在紧靠门边的那一排里。"
+  }
+]

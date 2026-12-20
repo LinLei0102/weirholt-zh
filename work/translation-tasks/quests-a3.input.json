@@ -1,0 +1,430 @@
+{
+  "task": "quests-a3",
+  "goal": "Simplified Chinese (zh-CN) localization for Weirholt, a browser MMORPG.",
+  "style": "Natural, literary yet concise game Chinese. Faithful to meaning; no omissions, no summaries. Consistent terminology per docs/glossary.md and existing locales/zh-CN.json.",
+  "output": "Write only valid UTF-8 JSON to the assigned output file. Do not edit any shared project files.",
+  "instructions": [
+    "Translate each quest name and description into natural Simplified Chinese.",
+    "Translate giver names and place strings into Chinese consistently; use standard transliterations for personal names and semantic names already listed in docs/glossary.md for places/factions. For place use format like \"幽溪镇：玛塔杂货铺\" (keep the colon).",
+    "Translate each asks item into Chinese, e.g. \"Bring Raw Meat ×6\" -> \"带来生肉 ×6\"; keep × and numbers. Use common verbs Bring=带来, Slay=击杀, Talk to=与…交谈, Collect=收集.",
+    "Translate each rewards item: numeric XP -> \"60 经验\" (or \"60 点经验\"), gold -> \"15 金币\"; item names -> Chinese item names. Keep numbers exact.",
+    "Keep every array length and entry order unchanged.",
+    "Output JSON shape: {\"quests\":{\"<slug>\":{\"name\":\"...\",\"description\":\"...\",\"giver\":\"...\",\"place\":\"...\",\"asks\":[\"...\"],\"rewards\":[\"...\"]}},\"names\":{\"<English proper name>\":\"<Chinese>\"}}",
+    "Put every personal/place name you translated into the top-level names map (only unique new names) so the integrator can enforce consistency.",
+    "Do not translate the slug. Return only the JSON file content written to your assigned path; reply with a short summary and any uncertain proper names."
+  ],
+  "quests": [
+    {
+      "slug": "the-leat-banks",
+      "name": "The Leat Banks",
+      "giver": "Dafydd Lew",
+      "place": "Hagg End: The Pen",
+      "level": "Level 27",
+      "description": "Voles are into the leat banks and the stoats are after the voles. A bank gives way, the water goes down the hill instead of along it, and I've a bog where I had grazing. Not that anybody's grazing. Thin them anyway. It's what we do.",
+      "asks": [
+        "Slay Water Voles ×8",
+        "Slay Stoat ×6"
+      ],
+      "rewards": [
+        "5000 XP",
+        "350 gold",
+        "3 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "hospital-corners",
+      "name": "Hospital Corners",
+      "giver": "The Duty Roster",
+      "place": "The Bracken Fells: The Leat-Keepers' Bothy",
+      "level": "Level 28",
+      "description": "The bothy's duty roster: every leat-keeper of the fells, his leat and his days. Against every name, the same three words in the same ink. Ivo Hagg at the inn will know the names. Take it down to him.",
+      "asks": [
+        "Talk to Ivo Hagg"
+      ],
+      "rewards": [
+        "5500 XP",
+        "400 gold",
+        "Leat-Keeper's Roster"
+      ]
+    },
+    {
+      "slug": "keep-the-fold",
+      "name": "Keep the Fold",
+      "giver": "Goodwife Annis",
+      "place": "Clowder Fold: The Fold Well",
+      "level": "Level 29",
+      "description": "The hounds are back at the hens, and the crows with them. We're very well here.",
+      "asks": [
+        "Slay Barrow Hound ×6",
+        "Slay Moor Wight-Crow ×6"
+      ],
+      "rewards": [
+        "3000 XP",
+        "250 gold"
+      ]
+    },
+    {
+      "slug": "very-well-here",
+      "name": "Very Well Here",
+      "giver": "Goodwife Annis",
+      "place": "Clowder Fold: The Fold Well",
+      "level": "Level 29",
+      "description": "You'll want water after that climb. There's a cup on the well. While you're here: the hounds have been at the hens again, and the crows at whatever the hounds leave. We'd be grateful. We're very well here, otherwise.",
+      "asks": [
+        "Slay Barrow Hound ×6",
+        "Slay Moor Wight-Crow ×8"
+      ],
+      "rewards": [
+        "6000 XP",
+        "450 gold",
+        "Bracken Ring"
+      ]
+    },
+    {
+      "slug": "rows",
+      "name": "Rows",
+      "giver": "Goodwife Annis",
+      "place": "Clowder Fold: The Fold Well",
+      "level": "Level 30",
+      "description": "The brothers come up from the valley in the spring to see to the cairns on the moor. They count them. They're late this year. Would you count them for us? It's only rows.",
+      "asks": [
+        "Talk to The Cairns"
+      ],
+      "rewards": [
+        "6500 XP",
+        "450 gold",
+        "4 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "upside-down",
+      "name": "Upside Down",
+      "giver": "An Iron-Bound Chest",
+      "place": "The Bracken Fells: The Barrow Chamber",
+      "level": "Level 30",
+      "description": "A tally stick notched in fives, in an iron-bound chest under the last cairn of the last row. Most of the notches are old. The last ones are cut by a different hand. Brother Wystan in Sallowford counts things. He will want to read it.",
+      "asks": [
+        "Talk to Brother Wystan"
+      ],
+      "rewards": [
+        "6000 XP",
+        "400 gold",
+        "The Tanner's Tally"
+      ]
+    },
+    {
+      "slug": "bats-in-the-swallets",
+      "name": "Bats in the Swallets",
+      "giver": "Goodman Garth",
+      "place": "Clowder Fold: Garth's House",
+      "level": "Level 31",
+      "description": "Bats come up out of the swallow holes at dusk, more every night, and the eels come up the leats in the dark after them. You'll want water after that. We're very well here.",
+      "asks": [
+        "Slay Swallow-Hole Bats ×8",
+        "Slay Blind Eel ×6"
+      ],
+      "rewards": [
+        "6500 XP",
+        "450 gold",
+        "3 Greater Healing Potion",
+        "3 Mana Potion"
+      ]
+    },
+    {
+      "slug": "thrown-outward",
+      "name": "Thrown Outward",
+      "giver": "Goodwife Annis",
+      "place": "Clowder Fold: The Fold Well",
+      "level": "Level 31",
+      "description": "There are barrows on the moor older than anybody. Some of them are open now. We don't go out after dark. Something walks the heather at night, going east, and it doesn't stop for the wall. Would you see to it? We're very well here.",
+      "asks": [
+        "Slay Barrow-Walker ×8",
+        "Slay The First Out"
+      ],
+      "rewards": [
+        "7000 XP",
+        "500 gold",
+        "Howe Ring"
+      ]
+    },
+    {
+      "slug": "grey-iron",
+      "name": "Grey Iron",
+      "giver": "Morwen Hagg",
+      "place": "Hagg End: Morwen's Smithy",
+      "level": "Level 32",
+      "description": "The leat-keepers used to bring me grey iron cramps to straighten. I never made one. I can't, and nobody in the valley can either. It's harder than steel and it doesn't rust. They came from somewhere in the Scar, where the leat goes into the ground. Find the forge and bring me cramps from it.",
+      "asks": [
+        "Slay The Founder",
+        "Bring Grey Iron Cramp ×4"
+      ],
+      "rewards": [
+        "7500 XP",
+        "550 gold",
+        "Grey Iron Mace"
+      ]
+    },
+    {
+      "slug": "the-bed-of-the-ossuary-leat",
+      "name": "The Bed of the Ossuary Leat",
+      "giver": "Morwen Hagg",
+      "place": "Hagg End: Morwen's Smithy",
+      "level": "Level 32",
+      "description": "There's a side channel in the Scar caves. The keepers' lad found it once, behind the falls, and came down here white as a sheet. He said its bed was laid with something. Bring me some of what it's laid with. I want to see it for myself.",
+      "asks": [
+        "Slay The Bed-Raker",
+        "Bring Pouch of the Leat Bed"
+      ],
+      "rewards": [
+        "7500 XP",
+        "550 gold",
+        "Raker's Gloves"
+      ]
+    },
+    {
+      "slug": "scree-wolves",
+      "name": "Scree Wolves",
+      "giver": "Goodman Garth",
+      "place": "Clowder Fold: Garth's House",
+      "level": "Level 33",
+      "description": "Wolves come down off the scree at the corrie and take whatever is out. The pike in the tarn take the ducks. We're very well here. Would you see to them?",
+      "asks": [
+        "Slay Scree Wolf ×8",
+        "Slay Ice-Tarn Pike ×4"
+      ],
+      "rewards": [
+        "8000 XP",
+        "600 gold",
+        "Scree-Hide Hood"
+      ]
+    },
+    {
+      "slug": "the-carts-go-up",
+      "name": "The Carts Go Up",
+      "giver": "Twelve Carts",
+      "place": "The Bracken Fells: The Cart Stand",
+      "level": "Level 33",
+      "description": "Twelve carts at the foot of the pass, the Sallowford wheelwright's mark on every tailboard, the beds swept clean. Their carters stand by them, waiting to go up. Whoever bought them keeps a ledger. Find the cart-master, then go down to Sallowford and tell Joss Arden where his carts have got to.",
+      "asks": [
+        "Slay Quiet Carter ×6",
+        "Slay The Cart-Master"
+      ],
+      "rewards": [
+        "8500 XP",
+        "700 gold",
+        "Carter's Coat"
+      ]
+    },
+    {
+      "slug": "the-lower-turns",
+      "name": "The Lower Turns",
+      "giver": "Ida Garrow",
+      "place": "The High Coll: The Foot of the Coll",
+      "level": "Level 35",
+      "description": "Ida Garrow carries the hospice's stores up the Coll twice a week, with a mule called Bess. This week the rams are down on the road, and the keepers in the shelter huts, who used to come out with a lamp, come out with the poker instead. Bess won't go past the first bend. Clear the turns.",
+      "asks": [
+        "Slay Snow Ram ×8",
+        "Slay Shelter-Keeper ×4"
+      ],
+      "rewards": [
+        "9000 XP",
+        "500 gold",
+        "Carrier's Boots"
+      ]
+    },
+    {
+      "slug": "shelter-stores",
+      "name": "Shelter Stores",
+      "giver": "Brother Aidan",
+      "place": "The High Coll: The Warming Room",
+      "level": "Level 36",
+      "description": "Every hut on the Coll is kept stocked and swept, for carters caught by the weather, and the huts on the turns are running short. Bring Aidan meat and pelts from the snow rams below. He'll salt the one and send the other down for bedding.",
+      "asks": [
+        "Bring Raw Meat ×10",
+        "Bring Rimed Pelt ×5"
+      ],
+      "rewards": [
+        "4000 XP",
+        "300 gold",
+        "3 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "the-gallery",
+      "name": "The Gallery",
+      "giver": "Ida Garrow",
+      "place": "The High Coll: The Foot of the Coll",
+      "level": "Level 36",
+      "description": "Above the turns the road goes in under a stone roof, for the snow, and something lies up on the roof beams in the dark. Ida won't take Bess through it. Clear the gallery, then go on up to the hospice and tell Brother Aidan that the stores are coming.",
+      "asks": [
+        "Slay Gallery Lurker ×8"
+      ],
+      "rewards": [
+        "10000 XP",
+        "560 gold",
+        "Gallery Lantern"
+      ]
+    },
+    {
+      "slug": "the-frozen-carters",
+      "name": "The Frozen Carters",
+      "giver": "Brother Aidan",
+      "place": "The High Coll: The Warming Room",
+      "level": "Level 37",
+      "description": "Below the hospice the road climbs beside the Ice Falls, and a line of carts was caught there by the weather. The drivers are still sitting up on the boxes. They don't like to be moved, Aidan says, and he would not ask anyone to go down there who hadn't come up through the gallery. Clear the road, and the man on the first cart first of all.",
+      "asks": [
+        "Slay Frozen Carter ×8",
+        "Slay The Lead Carter"
+      ],
+      "rewards": [
+        "11000 XP",
+        "620 gold",
+        "Icefall Greaves"
+      ]
+    },
+    {
+      "slug": "the-knife-ridge",
+      "name": "The Knife Ridge",
+      "giver": "Brother Aidan",
+      "place": "The High Coll: The Warming Room",
+      "level": "Level 38",
+      "description": "Above the hospice the road runs out along the Knife Ridge, with the order's ring-stones beside it every hundred paces. The men who keep the stones upright have stopped coming down for their bread, and they turn back anyone who goes up. The eagles have begun taking travellers off the ridge. Aidan wants the road kept open, whoever is on it.",
+      "asks": [
+        "Slay Ridge Eagle ×8",
+        "Slay Stone-Setter ×6"
+      ],
+      "rewards": [
+        "12500 XP",
+        "700 gold",
+        "Knife Ridge Band"
+      ]
+    },
+    {
+      "slug": "a-cup-of-clear-water",
+      "name": "A Cup of Clear Water",
+      "giver": "Prior Malachy",
+      "place": "Tarnholm: The Prior's Room",
+      "level": "Level 39",
+      "description": "You have something of mine, I think. A cup, from the bottom of a well a long way from here. Would you give it to me? You needn't. Nobody needs to do anything. I only ask.",
+      "asks": [
+        "Bring A Cup of Clear Water"
+      ],
+      "rewards": [
+        "6000 XP",
+        "1000 gold"
+      ]
+    },
+    {
+      "slug": "deep-beds",
+      "name": "Deep Beds",
+      "giver": "Gethin Marl",
+      "place": "Tarnholm: The Cart Sheds",
+      "level": "Level 39",
+      "description": "Twelve new carts came up from Sallowford in the spring, good deep beds, a wheelwright's mark on every shaft. Fine work. Go down and tell the man they got here, all twelve. A maker likes to know.",
+      "asks": [
+        "Talk to Joss Arden"
+      ],
+      "rewards": [
+        "6000 XP",
+        "400 gold"
+      ]
+    },
+    {
+      "slug": "over-the-top",
+      "name": "Over the Top",
+      "giver": "Brother Aidan",
+      "place": "The High Coll: The Warming Room",
+      "level": "Level 39",
+      "description": "At the top of the pass is the Tarn Gate, and below it Tarnholm on its lake. Aidan has written a line to Brother Piran, the porter, to expect you. The wardens on the gate road will let you by, he says. If they don't, go through them, and their captain in the tower, and give Piran the letter.",
+      "asks": [
+        "Slay Tarn Gate Warden ×6",
+        "Slay The Captain of the Gate"
+      ],
+      "rewards": [
+        "15000 XP",
+        "900 gold",
+        "Climber's Helm"
+      ]
+    },
+    {
+      "slug": "the-lantern-round",
+      "name": "The Lantern Round",
+      "giver": "Nell Rook",
+      "place": "Tarnholm: The Bell Tower",
+      "level": "Level 39",
+      "description": "Every lantern in Tarnholm is lit, day and night, and somebody has to ask after the oil. Go round the ferryman, the Coles and the reeve, and ask whether they're short.",
+      "asks": [
+        "Talk to Abner Teague",
+        "Talk to Mags Cole",
+        "Talk to Gethin Marl"
+      ],
+      "rewards": [
+        "3000 XP",
+        "150 gold"
+      ]
+    },
+    {
+      "slug": "the-morning-catch",
+      "name": "The Morning Catch",
+      "giver": "Mags Cole",
+      "place": "Tarnholm: The Coles' House",
+      "level": "Level 39",
+      "description": "The Lantern takes my first char every morning, smoked, and Jory pays on the day. Carry a basket up to him, would you, and mind you don't stop to paddle.",
+      "asks": [
+        "Talk to Jory Wheal"
+      ],
+      "rewards": [
+        "2000 XP",
+        "120 gold",
+        "2 Smoked Tarn Char"
+      ]
+    },
+    {
+      "slug": "the-registry-of-waters",
+      "name": "The Registry of Waters",
+      "giver": "Mother Elspeth",
+      "place": "Tarnholm: The Registry of Waters",
+      "level": "Level 39",
+      "description": "Hollowbrook's roll came up the water with most of its names struck through and nothing in the margin. The Registry does not strike a name without a reason in the margin. There is a registrar in Sallowford who keeps the town's own rolls, and keeps them current. Go down and ask her for every name, and I will finish ours.",
+      "asks": [
+        "Talk to Registrar Odalys"
+      ],
+      "rewards": [
+        "20000 XP",
+        "1500 gold",
+        "5 Superior Healing Potion"
+      ]
+    },
+    {
+      "slug": "the-same-answer",
+      "name": "The Same Answer",
+      "giver": "Agnes Thorne",
+      "place": "Tarnholm: The Schoolroom",
+      "level": "Level 39",
+      "description": "Every slate in my room has the same answer on it, and it's the right one. Twenty-six children. Take a slate down to the brother at the Hall who likes sums, and ask him if he's ever seen the like.",
+      "asks": [
+        "Talk to Brother Wystan"
+      ],
+      "rewards": [
+        "6000 XP",
+        "400 gold"
+      ]
+    },
+    {
+      "slug": "an-empty-cell",
+      "name": "An Empty Cell",
+      "giver": "Brother Wystan",
+      "place": "Tarnholm: The Keepers' Hall",
+      "level": "Level 40",
+      "description": "I went up to the Fount this morning to count the brothers who sat down. There is a brother sitting in every cell but one. The Sub-Prior's cell is swept and empty, and the Long Rest's book is gone from its shelf: the book with the names. He was not in the Fount when you went up. Where does a man go from here without being seen? Down. The Conduit leaves the lake at the Gauging House, below the boathouse, and the brother there writes down everything that goes down it. Ask Brother Gamel.",
+      "asks": [
+        "Talk to Brother Gamel"
+      ],
+      "rewards": [
+        "24000 XP",
+        "2000 gold",
+        "3 Superior Healing Potion"
+      ]
+    }
+  ]
+}

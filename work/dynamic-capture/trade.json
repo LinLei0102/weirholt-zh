@@ -1,0 +1,546 @@
+{
+  "capturedAt": "2026-12-19T02:49:33.067Z",
+  "timeline": [
+    {
+      "t": "2026-12-19T02:49:33.072Z",
+      "phase": "init",
+      "n": 12672,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-19T02:49:33.072Z",
+      "phase": "init",
+      "n": 12673,
+      "text": "Adventurers online: 2."
+    },
+    {
+      "t": "2026-12-19T02:49:33.072Z",
+      "phase": "init",
+      "n": 12674,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-19T02:49:33.072Z",
+      "phase": "init",
+      "n": 12675,
+      "text": "Marta's General Goods"
+    },
+    {
+      "t": "2026-12-19T02:49:33.072Z",
+      "phase": "init",
+      "n": 12676,
+      "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+    },
+    {
+      "t": "2026-12-19T02:49:33.072Z",
+      "phase": "init",
+      "n": 12677,
+      "text": "Marta, Marta's General Goods, is here."
+    },
+    {
+      "t": "2026-12-19T02:49:33.072Z",
+      "phase": "init",
+      "n": 12678,
+      "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+    },
+    {
+      "t": "2026-12-19T02:49:35.270Z",
+      "phase": "buyWait",
+      "n": 12679,
+      "text": "You buy Baked Potato for 4 gold."
+    }
+  ],
+  "buyButtons": [
+    {
+      "id": "buy-baked-potato",
+      "text": "Buy",
+      "click": "buy",
+      "value": "20",
+      "disabled": false
+    },
+    {
+      "id": "buy-5-baked-potato",
+      "text": "×5",
+      "click": "buy",
+      "value": "20",
+      "disabled": true
+    },
+    {
+      "id": "buy-worn-boots",
+      "text": "Buy",
+      "click": "buy",
+      "value": "45",
+      "disabled": false
+    },
+    {
+      "id": "buy-leather-cap",
+      "text": "Buy",
+      "click": "buy",
+      "value": "19",
+      "disabled": false
+    },
+    {
+      "id": "buy-roast-meat",
+      "text": "Buy",
+      "click": "buy",
+      "value": "51",
+      "disabled": false
+    },
+    {
+      "id": "buy-5-roast-meat",
+      "text": "×5",
+      "click": "buy",
+      "value": "51",
+      "disabled": true
+    },
+    {
+      "id": "buy-bread",
+      "text": "Buy",
+      "click": "buy",
+      "value": "22",
+      "disabled": false
+    },
+    {
+      "id": "buy-5-bread",
+      "text": "×5",
+      "click": "buy",
+      "value": "22",
+      "disabled": true
+    },
+    {
+      "id": "buy-leather-gloves",
+      "text": "Buy",
+      "click": "buy",
+      "value": "2",
+      "disabled": true
+    },
+    {
+      "id": "buy-minor-healing-potion",
+      "text": "Buy",
+      "click": "buy",
+      "value": "33",
+      "disabled": true
+    },
+    {
+      "id": "buy-5-minor-healing-potion",
+      "text": "×5",
+      "click": "buy",
+      "value": "33",
+      "disabled": true
+    },
+    {
+      "id": "buy-minor-mana-potion",
+      "text": "Buy",
+      "click": "buy",
+      "value": "43",
+      "disabled": true
+    },
+    {
+      "id": "buy-5-minor-mana-potion",
+      "text": "×5",
+      "click": "buy",
+      "value": "43",
+      "disabled": true
+    },
+    {
+      "id": "buy-leather-leggings",
+      "text": "Buy",
+      "click": "buy",
+      "value": "47",
+      "disabled": true
+    },
+    {
+      "id": "buy-healing-potion",
+      "text": "Buy",
+      "click": "buy",
+      "value": "37",
+      "disabled": true
+    }
+  ],
+  "afterBuy": {
+    "newLogs": [
+      "You buy Baked Potato for 4 gold."
+    ],
+    "tail": "t\n5%\nGold\n11\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\nYou buy Baked Potato for 4 gold.\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\nMarta, Marta's General Goods, is here.\nMarta's General Goods\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\nAdventurers online: 2.\nWelcome to Weirholt, Wayfareradte.\nGAINS THIS SESSION\nLoot, gold and experience add up here.\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest\nMarta · Marta's General Goods\n11\nMarta: \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\nBuy\nSell\nBaked Potato\nrestores 12 health\n4g\nBuy\n×5\nWorn Boots\n1 armor\n6g\nBuy\nLeather Cap\n1 armor\n8g\nBuy\nRoast Meat\nrestores 22 health\n8g\nBuy\n×5\nBread\nrestores 30 health\n10g\nBuy\n×5\nLeather Gloves\n1 armor\n20g\nBuy\nMinor Healing Potion\nrestores 35 health\n25g\nBuy\n×5\nMinor Mana Potion\nrestores 25 mana\n25g\nBuy\n×5\nLeather Leggings\n2 armor\n35g\nBuy\nHealing Potion\nrestores 80 health\n70g\nBuy\n×5"
+  },
+  "sellButtonsBefore": [],
+  "sellTail": "FARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n11\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\nYou buy Baked Potato for 4 gold.\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\nMarta, Marta's General Goods, is here.\nMarta's General Goods\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\nAdventurers online: 2.\nWelcome to Weirholt, Wayfareradte.\nGAINS THIS SESSION\nLoot, gold and experience add up here.\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest\nMarta · Marta's General Goods\n11\nMarta: \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\nBuy\nSell\nMarta pays 40% of what things are worth. Worn gear isn't for sale: take it off first. \"All\" sells every plain copy at once; gear with affixes is only ever sold one piece at a time.\nBACKPACK\nBaked Potato\n1g\nSell\nLeather Cap\n3g\nSell\nMATERIALS\nFox Pelt ×2\n3g\nSell\nAll ×2",
+  "sellEnabledCount": 0,
+  "final": {
+    "scene": "Marta's General Goods",
+    "body": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 255 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n11\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou buy Baked Potato for 4 gold.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest\nMarta · Marta's General Goods\n11\n\nMarta: \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nBuy\nSell\n\nMarta pays 40% of what things are worth. Worn gear isn't for sale: take it off first. \"All\" sells every plain copy at once; gear with affixes is only ever sold one piece at a time.\n\nBACKPACK\nBaked Potato\n1g\nSell\nLeather Cap\n3g\nSell\nMATERIALS\nFox Pelt ×2\n3g\nSell\nAll ×2",
+    "logs": [
+      {
+        "n": 12672,
+        "text": "Welcome to Weirholt, Wayfareradte."
+      },
+      {
+        "n": 12673,
+        "text": "Adventurers online: 2."
+      },
+      {
+        "n": 12674,
+        "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+      },
+      {
+        "n": 12675,
+        "text": "Marta's General Goods"
+      },
+      {
+        "n": 12676,
+        "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+      },
+      {
+        "n": 12677,
+        "text": "Marta, Marta's General Goods, is here."
+      },
+      {
+        "n": 12678,
+        "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+      },
+      {
+        "n": 12679,
+        "text": "You buy Baked Potato for 4 gold."
+      }
+    ],
+    "btn": [
+      {
+        "id": "leaderboard-button",
+        "text": "Ranks",
+        "click": "ranks_toggle",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "meter-button",
+        "text": "Meter",
+        "click": "meter_toggle",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "teleport-button",
+        "text": "Teleport",
+        "click": "teleport_toggle",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "more-tools-button",
+        "text": "More",
+        "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": null,
+        "text": "Main",
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": null,
+        "text": "Guild",
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": null,
+        "text": "Effects",
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": null,
+        "text": "Group",
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "stat-points-hint",
+        "text": "1 stat point to spend\nCHARACTER",
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "inventory-button",
+        "text": "Inventory",
+        "click": "open_inventory",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "level-up-button",
+        "text": "Character\n2\npoints to spend",
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "quests-button",
+        "text": "Quests",
+        "click": "open_quests",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "examine-button",
+        "text": "Examine",
+        "click": "examine_target",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": null,
+        "text": "south",
+        "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "next-step-quests",
+        "text": "Quests",
+        "click": "toggle_quests",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "edit-hotbar",
+        "text": "",
+        "click": "open_hotbar",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "hotbar-1",
+        "text": "1",
+        "click": "hotbar",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "attack-button",
+        "text": "Attack",
+        "click": "attack_target",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": "stop-attack-button",
+        "text": "Stop",
+        "click": "stop_attack",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": "auto-stance-aggressive",
+        "text": "Aggressive",
+        "click": "rotation_stance",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "auto-stance-defensive",
+        "text": "Defensive",
+        "click": "rotation_stance",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "auto-grind-button",
+        "text": "Auto-grind\nOFF",
+        "click": "rotation_toggle_auto",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "rotation-button",
+        "text": "Rotation",
+        "click": "rotation_open",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "ability-points-hint",
+        "text": "1 ability point to spend",
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "ability-bash",
+        "text": "skill:\nBash\n10 rage",
+        "click": "use_ability",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "ability-info-bash",
+        "text": "",
+        "click": "show_ability",
+        "value": "4",
+        "disabled": false
+      },
+      {
+        "id": "display-button-console",
+        "text": "",
+        "click": "display_open",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": null,
+        "text": "Say",
+        "click": "set_channel",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": null,
+        "text": "BCast",
+        "click": "set_channel",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": null,
+        "text": "Group",
+        "click": "set_channel",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": null,
+        "text": "Guild",
+        "click": "set_channel",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": null,
+        "text": "N",
+        "click": "move",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": null,
+        "text": "W",
+        "click": "move",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": null,
+        "text": "",
+        "click": "command",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": null,
+        "text": "E",
+        "click": "move",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": null,
+        "text": "S",
+        "click": "move",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": null,
+        "text": "U",
+        "click": "move",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": null,
+        "text": "D",
+        "click": "move",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "id": "station-hearth",
+        "text": "Hearth\nCOOKING\nCRAFT",
+        "click": "craft_open",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "npc-shop-marta",
+        "text": "Shop",
+        "click": "open_shop",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "npc-quest-marta",
+        "text": "Quest",
+        "click": "open_quests",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": null,
+        "text": "",
+        "click": "close_shop",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "shop-tabs-buy",
+        "text": "Buy",
+        "click": "shop_tab",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "shop-tabs-sell",
+        "text": "Sell",
+        "click": "shop_tab",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "sell-16665",
+        "text": "Sell",
+        "click": "sell_item",
+        "value": "16665",
+        "disabled": false
+      },
+      {
+        "id": "sell-16637",
+        "text": "Sell",
+        "click": "sell_item",
+        "value": "16637",
+        "disabled": false
+      },
+      {
+        "id": "sell-1-fox_pelt",
+        "text": "Sell",
+        "click": "sell_material",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "id": "sell-all-fox_pelt",
+        "text": "All ×2",
+        "click": "sell_all_material",
+        "value": null,
+        "disabled": false
+      }
+    ],
+    "newLogs": []
+  }
+}

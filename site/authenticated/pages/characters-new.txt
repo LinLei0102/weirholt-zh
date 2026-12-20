@@ -1,0 +1,94 @@
+Weirholt
+Wiki
+Changelog
+Wayfindera4e1d29d
+Characters
+Settings
+Log out
+Your characters
+
+Pick a character to enter the world, or make a new one.
+
+1 / 7
+Wayfareradte
+Level 1 Warrior
+New character
+New character
+1 Class
+2 Name
+3 Into the Reach
+Class
+Warrior
+
+A brawler with a two-handed blade who wades in and holds the enemy's eye, and fights on rage: every blow given or taken stokes it. Hits harder than a Paladin, but has no shield to hide behind.
+
+Health
+30
+Rage
+100
+Best at
+Strength, Constitution
+Mage
+
+A scholar of the arcane who bends fire and frost to their will. Fragile, but deadly from afar.
+
+Health
+16
+Mana
+30
+Best at
+Intelligence, Wisdom
+Priest
+
+A servant of the light who fights in mail with a mace, and heals and blesses whoever fights beside them. Every group wants one.
+
+Health
+26
+Mana
+20
+Best at
+Strength, Wisdom
+Dikles
+
+A keeper of the slow cycle of rot and renewal. Dikles wither foes with poisons that pile up and linger, and can turn that rot into healing for whoever needs it most. Patient, but relentless.
+
+Health
+20
+Mana
+26
+Best at
+Wisdom, Intelligence
+Assassin
+
+A killer who fights with a dagger in each hand and coats both in poison. Quick and hard to hit, but lightly armoured: the venom does the work.
+
+Health
+22
+Energy
+100
+Best at
+Agility, Strength
+
+Wields two weapons
+
+Spiritmancer
+
+A medium who calls spirits to fight in their place. Each one stays only a short while and attacks whatever you attack. Frail alone, but never alone for long.
+
+Health
+18
+Mana
+30
+Best at
+Intelligence, Wisdom
+Paladin
+
+A sworn protector behind a shield, with a hammer for those who test it. Blocks blows, mends between them and holds the enemy's eye so others don't have to.
+
+Health
+28
+Mana
+12
+Best at
+Constitution, Strength
+Next

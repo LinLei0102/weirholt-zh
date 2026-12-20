@@ -1,0 +1,203 @@
+{
+  "capturedAt": "2026-12-19T10:37:38.876Z",
+  "cid": "634",
+  "states": {
+    "api": {
+      "version": "1.0.12",
+      "enabled": true
+    },
+    "base": {
+      "logs": {
+        "text": "雪鞋兔 在这里。\n\n云杉林\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：1 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。",
+        "tail": [
+          "雪鞋兔 在这里。",
+          "黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。",
+          "云杉林",
+          "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "当前在线冒险者：1 人。",
+          "欢迎来到维尔霍尔特，Wayfareradte。"
+        ]
+      },
+      "auto": {
+        "pressed": "false",
+        "text": "自动刷怪 关",
+        "state": "关"
+      },
+      "gains": {
+        "text": "本次登录收获 战利品、金币和经验会汇总在这里。",
+        "hasClear": false
+      },
+      "bodyTail": "维尔霍尔特\n· Wayfareradte\n排行榜\n统计\n传送\n更多\n延迟：762 毫秒\n更新\n新\n百科\nDiscord\n退出\n\n维尔霍尔特\n\n欢迎， Wayfareradte.\n\n落叶松原 · 1 名冒险者在线\n\n状态：WAYFARERADTE\n66 / 66\n0 / 100\n55.24%\n角色\n概览\n公会\n效果\n队伍\n2 级\n战士\n经验\n116 (55.24%)\n下一级\n210\n1 点属性可分配\n角色\n力量\n16\n体质\n14\n敏捷\n11\n智力\n6\n智慧\n7\n魅力\n9\n伤害\n8 - 15\n护甲\n13\n武器\n生锈长剑\n攻击速度\n4.3 秒\n命中\n74\n闪避\n10%\n暴击\n5%\n金币\n14\n菜单\n背包\n角色\n2\n点可分配\n任务\n查看\n无持续法术效果\n云杉林\n北\n南\n东\n西\n\n黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。\n\n雪鞋兔 在这里。\n\n云杉林\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：1 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n落叶松原\n21, 5\n▶\n云杉林\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n生物\n1\n1\n等级\n1\n雪鞋兔\n100%"
+    },
+    "autoOn": {
+      "seen": true,
+      "auto": {
+        "pressed": "true",
+        "text": "自动刷怪 开",
+        "state": "开"
+      },
+      "logs": {
+        "text": "你拾取了生肉和野兔皮。\n\n你获得了 8 点经验。\n\n你击杀了雪鞋兔！\n\n你击中了雪鞋兔，造成 13 点伤害。\n\n你向雪鞋兔发起攻击！\n\n你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。\n\n自动刷怪已开启：你会与房间里的任何生物战斗。\n\n雪鞋兔 在这里。\n\n云杉林\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：1 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。",
+        "tail": [
+          "你拾取了生肉和野兔皮。",
+          "你获得了 8 点经验。",
+          "你击杀了雪鞋兔！",
+          "你击中了雪鞋兔，造成 13 点伤害。",
+          "你向雪鞋兔发起攻击！",
+          "你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。",
+          "自动刷怪已开启：你会与房间里的任何生物战斗。",
+          "雪鞋兔 在这里。",
+          "黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。",
+          "云杉林",
+          "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "当前在线冒险者：1 人。",
+          "欢迎来到维尔霍尔特，Wayfareradte。"
+        ]
+      },
+      "gains": {
+        "text": "本次登录收获 清除 经验 +8 生肉 ×1 野兔皮 ×1",
+        "hasClear": true
+      }
+    },
+    "autoOff": {
+      "auto": {
+        "pressed": "false",
+        "text": "自动刷怪 关",
+        "state": "关"
+      },
+      "logs": {
+        "text": "自动刷怪已关闭。你会打完当前这场战斗。\n\n你拾取了生肉和野兔皮。\n\n你获得了 8 点经验。\n\n你击杀了雪鞋兔！\n\n你击中了雪鞋兔，造成 13 点伤害。\n\n你向雪鞋兔发起攻击！\n\n你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。\n\n自动刷怪已开启：你会与房间里的任何生物战斗。\n\n雪鞋兔 在这里。\n\n云杉林\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：1 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。",
+        "tail": [
+          "自动刷怪已关闭。你会打完当前这场战斗。",
+          "你拾取了生肉和野兔皮。",
+          "你获得了 8 点经验。",
+          "你击杀了雪鞋兔！",
+          "你击中了雪鞋兔，造成 13 点伤害。",
+          "你向雪鞋兔发起攻击！",
+          "你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。",
+          "自动刷怪已开启：你会与房间里的任何生物战斗。",
+          "雪鞋兔 在这里。",
+          "黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。",
+          "云杉林",
+          "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "当前在线冒险者：1 人。",
+          "欢迎来到维尔霍尔特，Wayfareradte。"
+        ]
+      },
+      "gains": {
+        "text": "本次登录收获 清除 经验 +8 生肉 ×1 野兔皮 ×1",
+        "hasClear": true
+      }
+    },
+    "charOpen": true,
+    "skills": {
+      "heroic-strike": {
+        "name": "英勇打击",
+        "status": "3 级解锁",
+        "text": "英勇打击 技能 3 级 第 1 阶 / 共 8 阶 15 怒气 · 瞬发 将怒火倾注于一次挥击：造成 300% 武器伤害。 每阶：+10% 威力 3 级解锁 加成明细",
+        "buttons": [
+          {
+            "id": "breakdown-toggle-heroic-strike",
+            "text": "加成明细",
+            "title": null
+          }
+        ],
+        "clickedOk": true
+      },
+      "war-cry": {
+        "name": "战吼",
+        "status": "10 级解锁",
+        "text": "战吼 技能 10 级 第 1 阶 / 共 10 阶 无怒气 · 瞬发 · 60 秒冷却 对一名敌人怒吼 20 秒：每阶使你房间内的队伍成员造成的物理伤害提高 2%，并使该敌人的命中降低 1 点。怒吼会为你恢复 20 点怒气。 每阶：+2% 物理伤害，-1 命中 10 级解锁 加成明细",
+        "buttons": [
+          {
+            "id": "breakdown-toggle-war-cry",
+            "text": "加成明细",
+            "title": null
+          }
+        ],
+        "clickedOk": true
+      },
+      "adrenaline-rush": {
+        "name": "肾上腺素激增",
+        "status": "15 级解锁",
+        "text": "肾上腺素激增 技能 15 级 第 1 阶 / 共 6 阶 无怒气 · 瞬发 · 180 秒冷却 在 20 秒内，你的挥舞速度提高 20%，战斗狂热也会把你造成的伤害以双倍比例转化为护盾。它会立即为你提供 30 点怒气。每阶使冷却时间缩短 10 秒。 每阶：冷却时间 -10 秒 15 级解锁 加成明细",
+        "buttons": [
+          {
+            "id": "breakdown-toggle-adrenaline-rush",
+            "text": "加成明细",
+            "title": null
+          }
+        ],
+        "clickedOk": true
+      },
+      "cleave": {
+        "name": "顺劈斩",
+        "status": "18 级解锁",
+        "text": "顺劈斩 技能 18 级 第 1 阶 / 共 8 阶 20 怒气 · 瞬发 · 4 秒冷却 挥动利刃横扫房间内的所有敌人，对每名敌人造成 70% 武器伤害。 每阶：+10% 威力 18 级解锁 加成明细",
+        "buttons": [
+          {
+            "id": "breakdown-toggle-cleave",
+            "text": "加成明细",
+            "title": null
+          }
+        ],
+        "clickedOk": true
+      },
+      "enraged-regeneration": {
+        "name": "狂怒再生",
+        "status": "30 级解锁",
+        "text": "狂怒再生 技能 30 级 第 1 阶 / 共 10 阶 50 怒气 · 瞬发 将怒火转向体内，持续 10 秒。每阶使你在战斗中仍可保留休息时生命回复量的 25%，并使每 5 秒生命回复提高 10%：达到第 10 阶时，战斗中保留的回复量可达休息时的 2.5 倍，每 5 秒生命回复则翻倍。 每阶：战斗中生命回复 +25%，每 5 秒生命回复 +10% 30 级解锁 加成明细",
+        "buttons": [
+          {
+            "id": "breakdown-toggle-enraged-regeneration",
+            "text": "加成明细",
+            "title": null
+          }
+        ],
+        "clickedOk": true
+      }
+    },
+    "skillList": [
+      {
+        "id": "catalog-bash",
+        "text": "重击 2/8 已学会，可升阶",
+        "title": null
+      },
+      {
+        "id": "catalog-heroic-strike",
+        "text": "英勇打击 3 级解锁",
+        "title": null
+      },
+      {
+        "id": "catalog-war-cry",
+        "text": "战吼 10 级解锁",
+        "title": null
+      },
+      {
+        "id": "catalog-adrenaline-rush",
+        "text": "肾上腺素激增 15 级解锁",
+        "title": null
+      },
+      {
+        "id": "catalog-cleave",
+        "text": "顺劈斩 18 级解锁",
+        "title": null
+      },
+      {
+        "id": "catalog-enraged-regeneration",
+        "text": "狂怒再生 30 级解锁",
+        "title": null
+      }
+    ]
+  },
+  "errors": [],
+  "stateNames": [
+    "api",
+    "base",
+    "autoOn",
+    "autoOff",
+    "charOpen",
+    "skills",
+    "skillList"
+  ]
+}

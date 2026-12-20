@@ -1,0 +1,426 @@
+{
+  "task": "quests-a1",
+  "goal": "Simplified Chinese (zh-CN) localization for Weirholt, a browser MMORPG.",
+  "style": "Natural, literary yet concise game Chinese. Faithful to meaning; no omissions, no summaries. Consistent terminology per docs/glossary.md and existing locales/zh-CN.json.",
+  "output": "Write only valid UTF-8 JSON to the assigned output file. Do not edit any shared project files.",
+  "instructions": [
+    "Translate each quest name and description into natural Simplified Chinese.",
+    "Translate giver names and place strings into Chinese consistently; use standard transliterations for personal names and semantic names already listed in docs/glossary.md for places/factions. For place use format like \"幽溪镇：玛塔杂货铺\" (keep the colon).",
+    "Translate each asks item into Chinese, e.g. \"Bring Raw Meat ×6\" -> \"带来生肉 ×6\"; keep × and numbers. Use common verbs Bring=带来, Slay=击杀, Talk to=与…交谈, Collect=收集.",
+    "Translate each rewards item: numeric XP -> \"60 经验\" (or \"60 点经验\"), gold -> \"15 金币\"; item names -> Chinese item names. Keep numbers exact.",
+    "Keep every array length and entry order unchanged.",
+    "Output JSON shape: {\"quests\":{\"<slug>\":{\"name\":\"...\",\"description\":\"...\",\"giver\":\"...\",\"place\":\"...\",\"asks\":[\"...\"],\"rewards\":[\"...\"]}},\"names\":{\"<English proper name>\":\"<Chinese>\"}}",
+    "Put every personal/place name you translated into the top-level names map (only unique new names) so the integrator can enforce consistency.",
+    "Do not translate the slug. Return only the JSON file content written to your assigned path; reply with a short summary and any uncertain proper names."
+  ],
+  "quests": [
+    {
+      "slug": "empty-larder",
+      "name": "Empty Larder",
+      "giver": "Marta",
+      "place": "Hollowbrook: Marta's General Goods",
+      "level": "Level 1",
+      "description": "Marta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.",
+      "asks": [
+        "Bring Raw Meat ×6"
+      ],
+      "rewards": [
+        "60 XP",
+        "15 gold",
+        "2 Bread"
+      ]
+    },
+    {
+      "slug": "hands-for-the-harvest",
+      "name": "Hands for the Harvest",
+      "giver": "Marta",
+      "place": "Hollowbrook: Marta's General Goods",
+      "level": "Level 1",
+      "description": "Marta's cousin knows every root and bulb in the Reach and will not work on an empty stomach. Bring meat for the pot and feathers for a bed, and there will be roots and greens on Marta's shelves again.",
+      "asks": [
+        "Bring Raw Meat ×4",
+        "Bring Grouse Feather ×4"
+      ],
+      "rewards": [
+        "50 XP",
+        "15 gold"
+      ]
+    },
+    {
+      "slug": "quills-and-pelts",
+      "name": "Quills and Pelts",
+      "giver": "Brannoc",
+      "place": "Hollowbrook: Brannoc's Forge",
+      "level": "Level 2",
+      "description": "Brannoc wants porcupine quills for rivet punches and fox pelts to line a pair of gauntlets. Both live on the pine ridges of Tamarack Reach.",
+      "asks": [
+        "Bring Porcupine Quill ×5",
+        "Bring Fox Pelt ×3"
+      ],
+      "rewards": [
+        "120 XP",
+        "25 gold",
+        "Quilled Bracers"
+      ]
+    },
+    {
+      "slug": "the-dammed-creek",
+      "name": "The Dammed Creek",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 2",
+      "description": "Beavers have dammed the creek above the town and the pools below it have gone still and empty. An angler who fished them all their life has nothing to do. Break the beavers' hold.",
+      "asks": [
+        "Slay Beaver ×5"
+      ],
+      "rewards": [
+        "90 XP",
+        "20 gold",
+        "Reed Band"
+      ]
+    },
+    {
+      "slug": "the-girdled-pines",
+      "name": "The Girdled Pines",
+      "giver": "Old Ysolde",
+      "place": "Hollowbrook: The Curio Stall",
+      "level": "Level 2",
+      "description": "Porcupines are stripping the bark off the good pines and a woodcutter Ysolde knows has given up on the stand. Clear them out and the stand will be worth cutting again.",
+      "asks": [
+        "Slay Porcupine ×5"
+      ],
+      "rewards": [
+        "90 XP",
+        "20 gold"
+      ]
+    },
+    {
+      "slug": "the-trappers-count",
+      "name": "The Trapper's Count",
+      "giver": "Old Ysolde",
+      "place": "Hollowbrook: The Curio Stall",
+      "level": "Level 3",
+      "description": "A trapper kept a cabin out in the Reach and a tally stick by its door. Wolves have the run of the place now, and Ysolde says a wolverine has made off with the stick. Thin the wolves and bring her the stick.",
+      "asks": [
+        "Slay Timber Wolf ×6",
+        "Bring Notched Stick"
+      ],
+      "rewards": [
+        "200 XP",
+        "40 gold",
+        "Trapper's Knot"
+      ]
+    },
+    {
+      "slug": "a-pick-for-hire",
+      "name": "A Pick for Hire",
+      "giver": "Brannoc",
+      "place": "Hollowbrook: Brannoc's Forge",
+      "level": "Level 4",
+      "description": "Brannoc's ore came from a miner who worked the tunnels of Rimefall Hollow until the Hoarfrost crew and their hounds moved in. Thin the hounds and bring tokens off the crew, and the miner can get back to work.",
+      "asks": [
+        "Slay Sled Hound ×4",
+        "Bring Hoarfrost Token ×3"
+      ],
+      "rewards": [
+        "200 XP",
+        "45 gold",
+        "Miner's Mittens"
+      ]
+    },
+    {
+      "slug": "upstream",
+      "name": "Upstream",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 4",
+      "description": "The creek that feeds this town comes down from the ice. There are people living on it now. A well is only as clean as what is upstream of it. Go and see.",
+      "asks": [
+        "Slay Hoarfrost Cutpurse ×5",
+        "Slay Hoarfrost Lookout ×3"
+      ],
+      "rewards": [
+        "350 XP",
+        "80 gold",
+        "3 Healing Potion"
+      ]
+    },
+    {
+      "slug": "clean-to-the-source",
+      "name": "Clean to the Source",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 5",
+      "description": "There is a spring under that ice, behind a door the thieves keep shut, and someone sits beside it drinking. See that she drinks no more.",
+      "asks": [
+        "Slay Captain Ysane Coldhand"
+      ],
+      "rewards": [
+        "700 XP",
+        "150 gold",
+        "Keeper's Ring"
+      ]
+    },
+    {
+      "slug": "nobody-asked",
+      "name": "Nobody's Asked for It",
+      "giver": "Old Ysolde",
+      "place": "Hollowbrook: The Curio Stall",
+      "level": "Level 7",
+      "description": "That gang under the ice has a whole town's silver down on their lower floor: plate, spoons, candlesticks. It'll only tarnish in the damp, dear, and nobody's come asking after it. Bring me twenty-five pieces off them and I'll see it's kept somewhere dry.",
+      "asks": [
+        "Bring Stolen Silver ×25"
+      ],
+      "rewards": [
+        "800 XP",
+        "180 gold"
+      ]
+    },
+    {
+      "slug": "the-captains-cup",
+      "name": "The Captain's Cup",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 8",
+      "description": "You came by it, then. I can hear it on your belt. May I?",
+      "asks": [
+        "Bring Ysane's Cup"
+      ],
+      "rewards": [
+        "600 XP",
+        "200 gold"
+      ]
+    },
+    {
+      "slug": "round-the-wall",
+      "name": "Round the Wall",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 9",
+      "description": "The creek leaves this town by the east and becomes a river, and my brothers are down it. They are owed word. The gate stays as it is, but there is a path by the water, round the wall. Nobody has walked it since the leaves turned and it has gone back to the animals. Make it fit to walk.",
+      "asks": [
+        "Slay Coyote ×8",
+        "Slay Badger ×4"
+      ],
+      "rewards": [
+        "900 XP",
+        "180 gold",
+        "3 Healing Potion"
+      ]
+    },
+    {
+      "slug": "keep-the-road",
+      "name": "Keep the Road",
+      "giver": "Hob",
+      "place": "The Low Road: Sallow Ferry",
+      "level": "Level 10",
+      "description": "A road wants walking or it stops being one. Thin whatever's on it between here and the ninth stone and I'll call the crossing paid.",
+      "asks": [
+        "Slay Coyote ×6",
+        "Slay Cougar ×4"
+      ],
+      "rewards": [
+        "400 XP",
+        "100 gold"
+      ]
+    },
+    {
+      "slug": "word-downstream",
+      "name": "Word Downstream",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 10",
+      "description": "My brothers went down to Sallowford, where the river slows. It is too wide there to wade. There is a ferry, and a ferryman who works it; speak to him first and he will see you over. Then find Brother Wystan and tell him the spring is seen to. Tell him what has already gone down the river is his to see to. He will know how much that is. He always does.",
+      "asks": [
+        "Talk to Hob"
+      ],
+      "rewards": [
+        "800 XP",
+        "150 gold",
+        "Waystone Ring"
+      ]
+    },
+    {
+      "slug": "worse-deeper",
+      "name": "Worse Deeper",
+      "giver": "Brannoc",
+      "place": "Hollowbrook: Brannoc's Forge",
+      "level": "Level 10",
+      "description": "My miner's back down the Hollow and won't go below the tin level. Says the old shaft's broken through into something and there are things coming up out of it, white ones, no eyes. I don't pay for stories. Go and look, and thin whatever it is.",
+      "asks": [
+        "Slay Pale Cave Cricket ×8",
+        "Slay Blind Salamander ×5"
+      ],
+      "rewards": [
+        "900 XP",
+        "180 gold"
+      ]
+    },
+    {
+      "slug": "dressed-stone",
+      "name": "Dressed Stone",
+      "giver": "Brannoc",
+      "place": "Hollowbrook: Brannoc's Forge",
+      "level": "Level 11",
+      "description": "Fitted stone, under a tin mine. Nobody lines a drain that deep. There'll be something sitting in it; there always is. Bring me a piece of whatever the old masons used for cramps. I want to know what they had that I haven't.",
+      "asks": [
+        "Slay Culvert Warden",
+        "Bring Grey Iron Cramp ×3"
+      ],
+      "rewards": [
+        "1100 XP",
+        "220 gold",
+        "Grey Iron Hatchet"
+      ]
+    },
+    {
+      "slug": "toll-in-silver",
+      "name": "Toll in Silver",
+      "giver": "Hob",
+      "place": "The Low Road: Sallow Ferry",
+      "level": "Level 11",
+      "description": "There's a crew in the toll house, came down off the ice a fortnight back with sacks that clinked. They take from anyone on the low road, which is nobody, so now they take from me. Move them on. All of them. There's more than you'd think.",
+      "asks": [
+        "Slay Hoarfrost Deserter ×20"
+      ],
+      "rewards": [
+        "1100 XP",
+        "250 gold",
+        "Fenman's Boots"
+      ]
+    },
+    {
+      "slug": "small-beer",
+      "name": "Small Beer",
+      "giver": "Dunstan Pell",
+      "place": "Sallowford: The Withy Inn",
+      "level": "Level 12",
+      "description": "Marta's sent down a cask of small beer every market week for twenty years, and not one since the leaves turned. Go and ask her what I've done.",
+      "asks": [
+        "Talk to Marta"
+      ],
+      "rewards": [
+        "700 XP",
+        "100 gold",
+        "3 Pumpkin Pie"
+      ]
+    },
+    {
+      "slug": "the-count",
+      "name": "The Count",
+      "giver": "Brother Wystan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 12",
+      "description": "Every house in Sallowford draws from one of five wells, and I must know which house draws from which. People will tell a stranger what they won't tell a man holding a ledger. Ask at the mill, the inn, the eel stall and the registry. I have the other eighty-seven.",
+      "asks": [
+        "Talk to Hesper Nall",
+        "Talk to Dunstan Pell",
+        "Talk to Maud Brack",
+        "Talk to Registrar Odalys"
+      ],
+      "rewards": [
+        "1000 XP",
+        "200 gold",
+        "Clerk's Gloves"
+      ]
+    },
+    {
+      "slug": "the-rolls",
+      "name": "The Rolls",
+      "giver": "Registrar Odalys",
+      "place": "Sallowford: The Registry",
+      "level": "Level 12",
+      "description": "I came down the road with the rolls on one mule and my seal-press on another. The second mule went no further than the toll house. I cannot swear a company without the seal. The man who has it is called Harl, and he is owed three weeks' wages by somebody.",
+      "asks": [
+        "Bring Registry Seal"
+      ],
+      "rewards": [
+        "1000 XP",
+        "250 gold"
+      ]
+    },
+    {
+      "slug": "what-the-fen-drinks",
+      "name": "What the Fen Drinks",
+      "giver": "Brother Tolan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 13",
+      "description": "A limed well is clean till the fen comes back into it, and this fortnight the fen comes back by evening. Something's wrong in the withy beds. The otters have stopped minding people. Bring me their pelts and let me look.",
+      "asks": [
+        "Slay Quiet Otter ×6",
+        "Bring Rimed Pelt ×4"
+      ],
+      "rewards": [
+        "1300 XP",
+        "260 gold",
+        "3 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "how-far-down",
+      "name": "How Far Down",
+      "giver": "Brother Wystan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 14",
+      "description": "If it is in the otters it is in the fen, and the fen is long. I want its far edge. Go down toward the weir and tell me where the animals start behaving like animals again.",
+      "asks": [
+        "Slay Still Heron ×5",
+        "Slay Quiet Stag ×3"
+      ],
+      "rewards": [
+        "1400 XP",
+        "280 gold",
+        "Withy Cap",
+        "Sounding Rod"
+      ]
+    },
+    {
+      "slug": "the-morning-bushel",
+      "name": "The Morning Bushel",
+      "giver": "Brother Tolan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 14",
+      "description": "Five wells, a bushel each, every morning, and by evening the fen's back in them. Bring me what's wearing frost out there and I'll know where to put tomorrow's lime.",
+      "asks": [
+        "Bring Rimed Pelt ×6"
+      ],
+      "rewards": [
+        "500 XP",
+        "120 gold"
+      ]
+    },
+    {
+      "slug": "supper-kept",
+      "name": "Supper Kept",
+      "giver": "Maud Brack",
+      "place": "Sallowford: Market Cross",
+      "level": "Level 15",
+      "description": "Aldric came down from the traps three weeks back, slow, and wouldn't eat. He wasn't ill. He'd just gone quiet. Then one night he got up and walked back out to the race. Find him. Tell him his supper's kept.",
+      "asks": [
+        "Bring Brack's Eel Spear"
+      ],
+      "rewards": [
+        "1500 XP",
+        "300 gold",
+        "Brack's Eel Spear"
+      ]
+    },
+    {
+      "slug": "older-than-the-mill",
+      "name": "Older Than the Mill",
+      "giver": "Hesper Nall",
+      "place": "Sallowford: The Mill",
+      "level": "Level 16",
+      "description": "The race isn't mine. It was here before the mill. Something's slowing it up in the hills, and I sent two men to clear it the week before last. There are people standing in it up there now, and they aren't mine either. I want my water.",
+      "asks": [
+        "Slay Quiet Mill-Hand ×8",
+        "Slay Race Pike ×4"
+      ],
+      "rewards": [
+        "1600 XP",
+        "320 gold",
+        "Fen Leggings"
+      ]
+    }
+  ]
+}

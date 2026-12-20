@@ -1,0 +1,606 @@
+{
+  "capturedAt": "2026-12-18T17:18:25.195Z",
+  "initialLevel": 1,
+  "finalLevel": 1,
+  "timeline": [
+    {
+      "t": "2026-12-18T17:17:19.617Z",
+      "phase": "travel:Tamarack Reach|23, 7|Spruce Wood",
+      "n": 8834,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:19.617Z",
+      "phase": "travel:Tamarack Reach|23, 7|Spruce Wood",
+      "n": 8835,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:21.189Z",
+      "phase": "travel:Tamarack Reach|22, 8|Spruce Wood",
+      "n": 8836,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:21.189Z",
+      "phase": "travel:Tamarack Reach|22, 8|Spruce Wood",
+      "n": 8837,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:21.189Z",
+      "phase": "travel:Tamarack Reach|22, 8|Spruce Wood",
+      "n": 8838,
+      "text": "A Spruce Grouse is here."
+    },
+    {
+      "t": "2026-12-18T17:17:22.180Z",
+      "phase": "travel:Tamarack Reach|22, 8|Spruce Wood",
+      "n": 8839,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:22.180Z",
+      "phase": "travel:Tamarack Reach|22, 8|Spruce Wood",
+      "n": 8840,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:22.180Z",
+      "phase": "travel:Tamarack Reach|22, 8|Spruce Wood",
+      "n": 8841,
+      "text": "A Red Fox is here."
+    },
+    {
+      "t": "2026-12-18T17:17:23.038Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8842,
+      "text": "You are now targeting the Red Fox."
+    },
+    {
+      "t": "2026-12-18T17:17:23.408Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8843,
+      "text": "You attack the Red Fox!"
+    },
+    {
+      "t": "2026-12-18T17:17:24.042Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8844,
+      "text": "You hit the Red Fox for 12 damage."
+    },
+    {
+      "t": "2026-12-18T17:17:24.859Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8845,
+      "text": "The Red Fox misses you."
+    },
+    {
+      "t": "2026-12-18T17:17:26.551Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8846,
+      "text": "The Red Fox nips you for 3 damage."
+    },
+    {
+      "t": "2026-12-18T17:17:27.292Z",
+      "phase": "bash",
+      "n": 8847,
+      "text": "You use Bash."
+    },
+    {
+      "t": "2026-12-18T17:17:27.292Z",
+      "phase": "bash",
+      "n": 8848,
+      "text": "Your Bash misses the Red Fox."
+    },
+    {
+      "t": "2026-12-18T17:17:27.292Z",
+      "phase": "bash",
+      "n": 8849,
+      "text": "The Red Fox is stunned for 1s!"
+    },
+    {
+      "t": "2026-12-18T17:17:28.346Z",
+      "phase": "bash",
+      "n": 8850,
+      "text": "You miss the Red Fox."
+    },
+    {
+      "t": "2026-12-18T17:17:28.346Z",
+      "phase": "bash",
+      "n": 8851,
+      "text": "The Red Fox nips you for 3 damage."
+    },
+    {
+      "t": "2026-12-18T17:17:30.247Z",
+      "phase": "bash",
+      "n": 8853,
+      "text": "The Red Fox nips you for 2 damage."
+    },
+    {
+      "t": "2026-12-18T17:17:32.560Z",
+      "phase": "bash",
+      "n": 8855,
+      "text": "You hit the Red Fox for 13 damage."
+    },
+    {
+      "t": "2026-12-18T17:17:32.560Z",
+      "phase": "bash",
+      "n": 8856,
+      "text": "You have slain the Red Fox!"
+    },
+    {
+      "t": "2026-12-18T17:17:32.560Z",
+      "phase": "bash",
+      "n": 8857,
+      "text": "You gain 18 experience."
+    },
+    {
+      "t": "2026-12-18T17:17:32.560Z",
+      "phase": "bash",
+      "n": 8858,
+      "text": "You loot a Fox Pelt."
+    },
+    {
+      "t": "2026-12-18T17:17:34.312Z",
+      "phase": "travel:Tamarack Reach|23, 6|Spruce Wood",
+      "n": 8859,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:34.312Z",
+      "phase": "travel:Tamarack Reach|23, 6|Spruce Wood",
+      "n": 8860,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:34.312Z",
+      "phase": "travel:Tamarack Reach|23, 6|Spruce Wood",
+      "n": 8861,
+      "text": "A Snowshoe Hare is here."
+    },
+    {
+      "t": "2026-12-18T17:17:35.589Z",
+      "phase": "travel:Tamarack Reach|23, 6|Spruce Wood",
+      "n": 8862,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:35.589Z",
+      "phase": "travel:Tamarack Reach|23, 6|Spruce Wood",
+      "n": 8863,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:38.194Z",
+      "phase": "travel:Tamarack Reach|23, 6|Spruce Wood",
+      "n": 8864,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:38.194Z",
+      "phase": "travel:Tamarack Reach|23, 6|Spruce Wood",
+      "n": 8865,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:38.194Z",
+      "phase": "travel:Tamarack Reach|23, 6|Spruce Wood",
+      "n": 8866,
+      "text": "A Snowshoe Hare is here."
+    },
+    {
+      "t": "2026-12-18T17:17:38.194Z",
+      "phase": "travel:Tamarack Reach|23, 6|Spruce Wood",
+      "n": 8867,
+      "text": "The Snowshoe Hare wanders off to the north."
+    },
+    {
+      "t": "2026-12-18T17:17:39.751Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8868,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:39.751Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8869,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:40.876Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8870,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:40.876Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8871,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:40.876Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8872,
+      "text": "A Snowshoe Hare is here."
+    },
+    {
+      "t": "2026-12-18T17:17:42.476Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8873,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:42.476Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8874,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:42.476Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8875,
+      "text": "A Spruce Grouse is here."
+    },
+    {
+      "t": "2026-12-18T17:17:43.756Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8876,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:43.756Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8877,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:43.756Z",
+      "phase": "travel:Tamarack Reach|22, 9|Spruce Wood",
+      "n": 8878,
+      "text": "A Spruce Grouse is here."
+    },
+    {
+      "t": "2026-12-18T17:17:44.617Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 8880,
+      "text": "You are now targeting the Spruce Grouse."
+    },
+    {
+      "t": "2026-12-18T17:17:45.840Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 8881,
+      "text": "You attack the Spruce Grouse!"
+    },
+    {
+      "t": "2026-12-18T17:17:45.840Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 8882,
+      "text": "You hit the Spruce Grouse for 14 damage."
+    },
+    {
+      "t": "2026-12-18T17:17:45.840Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 8883,
+      "text": "You have slain the Spruce Grouse!"
+    },
+    {
+      "t": "2026-12-18T17:17:45.840Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 8884,
+      "text": "You gain 9 experience."
+    },
+    {
+      "t": "2026-12-18T17:17:45.840Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 8885,
+      "text": "You loot a Raw Meat."
+    },
+    {
+      "t": "2026-12-18T17:17:48.574Z",
+      "phase": "travel:Tamarack Reach|23, 9|Spruce Wood",
+      "n": 8886,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:17:48.574Z",
+      "phase": "travel:Tamarack Reach|23, 9|Spruce Wood",
+      "n": 8887,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:17:48.574Z",
+      "phase": "travel:Tamarack Reach|23, 9|Spruce Wood",
+      "n": 8888,
+      "text": "A Spruce Grouse is here."
+    },
+    {
+      "t": "2026-12-18T17:17:49.183Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 8889,
+      "text": "You are now targeting the Spruce Grouse."
+    },
+    {
+      "t": "2026-12-18T17:17:49.795Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 8891,
+      "text": "You attack the Spruce Grouse!"
+    },
+    {
+      "t": "2026-12-18T17:17:50.660Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 8892,
+      "text": "You hit the Spruce Grouse for 8 damage."
+    },
+    {
+      "t": "2026-12-18T17:17:51.726Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 8893,
+      "text": "The Spruce Grouse pecks you for 1 damage."
+    },
+    {
+      "t": "2026-12-18T17:17:53.729Z",
+      "phase": "bash",
+      "n": 8895,
+      "text": "You use Bash."
+    },
+    {
+      "t": "2026-12-18T17:17:53.729Z",
+      "phase": "bash",
+      "n": 8896,
+      "text": "Your Bash misses the Spruce Grouse."
+    },
+    {
+      "t": "2026-12-18T17:17:53.729Z",
+      "phase": "bash",
+      "n": 8897,
+      "text": "The Spruce Grouse is stunned for 1s!"
+    },
+    {
+      "t": "2026-12-18T17:17:54.795Z",
+      "phase": "bash",
+      "n": 8898,
+      "text": "You miss the Spruce Grouse."
+    },
+    {
+      "t": "2026-12-18T17:17:55.009Z",
+      "phase": "bash",
+      "n": 8899,
+      "text": "The Spruce Grouse misses you."
+    },
+    {
+      "t": "2026-12-18T17:17:57.098Z",
+      "phase": "bash",
+      "n": 8900,
+      "text": "The Spruce Grouse pecks you for 1 damage."
+    },
+    {
+      "t": "2026-12-18T17:17:59.825Z",
+      "phase": "bash",
+      "n": 8901,
+      "text": "You hit the Spruce Grouse for 10 damage."
+    },
+    {
+      "t": "2026-12-18T17:17:59.825Z",
+      "phase": "bash",
+      "n": 8902,
+      "text": "You have slain the Spruce Grouse!"
+    },
+    {
+      "t": "2026-12-18T17:17:59.825Z",
+      "phase": "bash",
+      "n": 8903,
+      "text": "You gain 9 experience."
+    },
+    {
+      "t": "2026-12-18T17:17:59.825Z",
+      "phase": "bash",
+      "n": 8904,
+      "text": "You loot a Raw Meat and 2 Grouse Feather."
+    },
+    {
+      "t": "2026-12-18T17:18:01.881Z",
+      "phase": "travel:Tamarack Reach|21, 9|Spruce Wood",
+      "n": 8906,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:01.881Z",
+      "phase": "travel:Tamarack Reach|21, 9|Spruce Wood",
+      "n": 8907,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:03.175Z",
+      "phase": "travel:Tamarack Reach|21, 9|Spruce Wood",
+      "n": 8908,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:03.175Z",
+      "phase": "travel:Tamarack Reach|21, 9|Spruce Wood",
+      "n": 8909,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:04.455Z",
+      "phase": "travel:Tamarack Reach|22, 10|Cart Trail",
+      "n": 8910,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:04.455Z",
+      "phase": "travel:Tamarack Reach|22, 10|Cart Trail",
+      "n": 8911,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:06.196Z",
+      "phase": "travel:Tamarack Reach|22, 10|Cart Trail",
+      "n": 8912,
+      "text": "Cart Trail"
+    },
+    {
+      "t": "2026-12-18T17:18:06.196Z",
+      "phase": "travel:Tamarack Reach|22, 10|Cart Trail",
+      "n": 8913,
+      "text": "Two deep ruts in frozen mud, heading west."
+    },
+    {
+      "t": "2026-12-18T17:18:07.647Z",
+      "phase": "travel:Tamarack Reach|21, 10|Cart Trail",
+      "n": 8914,
+      "text": "Cart Trail"
+    },
+    {
+      "t": "2026-12-18T17:18:07.647Z",
+      "phase": "travel:Tamarack Reach|21, 10|Cart Trail",
+      "n": 8915,
+      "text": "Two deep ruts in frozen mud, heading west."
+    },
+    {
+      "t": "2026-12-18T17:18:09.996Z",
+      "phase": "travel:Tamarack Reach|23, 10|Edge of the Reach",
+      "n": 8916,
+      "text": "Cart Trail"
+    },
+    {
+      "t": "2026-12-18T17:18:09.996Z",
+      "phase": "travel:Tamarack Reach|23, 10|Edge of the Reach",
+      "n": 8917,
+      "text": "Two deep ruts in frozen mud, heading west."
+    },
+    {
+      "t": "2026-12-18T17:18:11.312Z",
+      "phase": "travel:Tamarack Reach|23, 10|Edge of the Reach",
+      "n": 8918,
+      "text": "Edge of the Reach"
+    },
+    {
+      "t": "2026-12-18T17:18:11.312Z",
+      "phase": "travel:Tamarack Reach|23, 10|Edge of the Reach",
+      "n": 8919,
+      "text": "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west."
+    },
+    {
+      "t": "2026-12-18T17:18:13.166Z",
+      "phase": "travel:Tamarack Reach|22, 11|Spruce Wood",
+      "n": 8920,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:13.166Z",
+      "phase": "travel:Tamarack Reach|22, 11|Spruce Wood",
+      "n": 8921,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:14.913Z",
+      "phase": "travel:Tamarack Reach|22, 11|Spruce Wood",
+      "n": 8922,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:14.913Z",
+      "phase": "travel:Tamarack Reach|22, 11|Spruce Wood",
+      "n": 8923,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:16.057Z",
+      "phase": "travel:Tamarack Reach|23, 11|Spruce Wood",
+      "n": 8925,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:16.057Z",
+      "phase": "travel:Tamarack Reach|23, 11|Spruce Wood",
+      "n": 8926,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:17.671Z",
+      "phase": "travel:Tamarack Reach|21, 11|Spruce Wood",
+      "n": 8927,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:17.671Z",
+      "phase": "travel:Tamarack Reach|21, 11|Spruce Wood",
+      "n": 8928,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:18.962Z",
+      "phase": "travel:Tamarack Reach|21, 11|Spruce Wood",
+      "n": 8929,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:18.962Z",
+      "phase": "travel:Tamarack Reach|21, 11|Spruce Wood",
+      "n": 8930,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:20.257Z",
+      "phase": "travel:Tamarack Reach|23, 12|Spruce Wood",
+      "n": 8931,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:20.257Z",
+      "phase": "travel:Tamarack Reach|23, 12|Spruce Wood",
+      "n": 8932,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:21.977Z",
+      "phase": "travel:Tamarack Reach|23, 12|Spruce Wood",
+      "n": 8933,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:21.977Z",
+      "phase": "travel:Tamarack Reach|23, 12|Spruce Wood",
+      "n": 8934,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:23.419Z",
+      "phase": "travel:Tamarack Reach|23, 12|Spruce Wood",
+      "n": 8935,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:23.419Z",
+      "phase": "travel:Tamarack Reach|23, 12|Spruce Wood",
+      "n": 8936,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:18:25.188Z",
+      "phase": "travel:Tamarack Reach|22, 12|Spruce Wood",
+      "n": 8937,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:18:25.188Z",
+      "phase": "travel:Tamarack Reach|22, 12|Spruce Wood",
+      "n": 8938,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    }
+  ],
+  "final": {
+    "zone": "Tamarack Reach",
+    "coords": "22, 12",
+    "scene": "Spruce Wood",
+    "hp": 58,
+    "res": 0,
+    "exp": 72,
+    "level": 1,
+    "mobs": [],
+    "bodyTail": "\n\nSpruce Wood\n\nA Spruce Grouse is here.\n\nSpruce Wood\n\nA Snowshoe Hare is here.\n\nSpruce Wood\n\nSpruce Wood\n\nThe Snowshoe Hare wanders off to the north.\n\nA Snowshoe Hare is here.\n\nSpruce Wood\n\nSpruce Wood\n\nA Snowshoe Hare is here.\n\nSpruce Wood\n\nYou loot a Fox Pelt.\n\nYou gain 18 experience.\n\nYou have slain the Red Fox!\n\nYou hit the Red Fox for 13 damage.\n\nThe Red Fox nips you for 2 damage.×2\n\nThe Red Fox nips you for 3 damage.\n\nYou miss the Red Fox.\n\nThe Red Fox is stunned for 1s!\n\nYour Bash misses the Red Fox.\n\nYou use Bash.\n\nThe Red Fox nips you for 3 damage.\n\nThe Red Fox misses you.\n\nYou hit the Red Fox for 12 damage.\n\nYou attack the Red Fox!\n\nYou are now targeting the Red Fox.\n\nA Red Fox is here.\n\nSpruce Wood\n\nA Spruce Grouse is here.\n\nSpruce Wood\n\nSpruce Wood\n\nA Spruce Grouse is here.\n\nSpruce Wood\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\nClear\nExperience\n+36\nFox Pelt\n×1\nRaw Meat\n×2\nGrouse Feather\n×2\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n22, 12\n▶\n▼\nSpruce Wood\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\n\nNobody else is here."
+  }
+}

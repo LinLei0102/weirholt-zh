@@ -1,0 +1,422 @@
+{
+  "capturedAt": "2026-12-19T04:57:27.416Z",
+  "commands": [
+    "/exits",
+    "/look",
+    "/who",
+    "/inventory",
+    "/equipment",
+    "/skills",
+    "/group",
+    "/dungeon",
+    "/guilds"
+  ],
+  "timeline": [
+    {
+      "t": "2026-12-19T04:57:27.419Z",
+      "phase": "init",
+      "n": 16171,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-19T04:57:27.419Z",
+      "phase": "init",
+      "n": 16172,
+      "text": "Adventurers online: 2."
+    },
+    {
+      "t": "2026-12-19T04:57:27.419Z",
+      "phase": "init",
+      "n": 16173,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-19T04:57:27.419Z",
+      "phase": "init",
+      "n": 16174,
+      "text": "Marta's General Goods"
+    },
+    {
+      "t": "2026-12-19T04:57:27.419Z",
+      "phase": "init",
+      "n": 16175,
+      "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+    },
+    {
+      "t": "2026-12-19T04:57:27.419Z",
+      "phase": "init",
+      "n": 16176,
+      "text": "Marta, Marta's General Goods, is here."
+    },
+    {
+      "t": "2026-12-19T04:57:27.419Z",
+      "phase": "init",
+      "n": 16177,
+      "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+    },
+    {
+      "t": "2026-12-19T04:57:27.690Z",
+      "phase": "/exits",
+      "n": 16178,
+      "text": "Exits: south."
+    },
+    {
+      "t": "2026-12-19T04:57:28.984Z",
+      "phase": "/look",
+      "n": 16179,
+      "text": "Marta's General Goods"
+    },
+    {
+      "t": "2026-12-19T04:57:28.984Z",
+      "phase": "/look",
+      "n": 16180,
+      "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+    },
+    {
+      "t": "2026-12-19T04:57:28.984Z",
+      "phase": "/look",
+      "n": 16181,
+      "text": "Exits: south."
+    },
+    {
+      "t": "2026-12-19T04:57:28.984Z",
+      "phase": "/look",
+      "n": 16182,
+      "text": "Marta, Marta's General Goods, is here."
+    },
+    {
+      "t": "2026-12-19T04:57:28.984Z",
+      "phase": "/look",
+      "n": 16183,
+      "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+    },
+    {
+      "t": "2026-12-19T04:57:30.301Z",
+      "phase": "/who",
+      "n": 16185,
+      "text": "Adventurers online: 2"
+    },
+    {
+      "t": "2026-12-19T04:57:30.301Z",
+      "phase": "/who",
+      "n": 16186,
+      "text": "LinLei - Hollowbrook"
+    },
+    {
+      "t": "2026-12-19T04:57:30.301Z",
+      "phase": "/who",
+      "n": 16187,
+      "text": "Wayfareradte - Hollowbrook"
+    },
+    {
+      "t": "2026-12-19T04:57:31.609Z",
+      "phase": "/inventory",
+      "n": 16188,
+      "text": "You are carrying:"
+    },
+    {
+      "t": "2026-12-19T04:57:31.609Z",
+      "phase": "/inventory",
+      "n": 16189,
+      "text": "Baked Potato - restores 12 health"
+    },
+    {
+      "t": "2026-12-19T04:57:31.609Z",
+      "phase": "/inventory",
+      "n": 16190,
+      "text": "Leather Cap - 1 armor"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16191,
+      "text": "You are wearing:"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16192,
+      "text": "weapon Rusty Longsword"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16193,
+      "text": "offhand nothing"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16194,
+      "text": "head nothing"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16195,
+      "text": "chest Chainmail Shirt"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16196,
+      "text": "hands nothing"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16197,
+      "text": "legs nothing"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16198,
+      "text": "feet Worn Boots"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16199,
+      "text": "ring nothing"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16200,
+      "text": "axe Woodcutter's Axe"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16201,
+      "text": "pickaxe Miner's Pickaxe"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16202,
+      "text": "shovel Digger's Shovel"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16203,
+      "text": "hammer Smith's Hammer"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16204,
+      "text": "saw Woodworker's Saw"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16205,
+      "text": "chisel Mason's Chisel"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16206,
+      "text": "sickle Herbalist's Sickle"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16207,
+      "text": "knife Skinning Knife"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16208,
+      "text": "needle Tailor's Needle"
+    },
+    {
+      "t": "2026-12-19T04:57:34.741Z",
+      "phase": "/equipment",
+      "n": 16209,
+      "text": "pestle Herbalist's Pestle"
+    },
+    {
+      "t": "2026-12-19T04:57:36.060Z",
+      "phase": "/skills",
+      "n": 16211,
+      "text": "Your skills:"
+    },
+    {
+      "t": "2026-12-19T04:57:36.060Z",
+      "phase": "/skills",
+      "n": 16212,
+      "text": "Bash 10 rage, learned"
+    },
+    {
+      "t": "2026-12-19T04:57:36.060Z",
+      "phase": "/skills",
+      "n": 16213,
+      "text": "Heroic Strike 15 rage, unlocks at level 3"
+    },
+    {
+      "t": "2026-12-19T04:57:36.060Z",
+      "phase": "/skills",
+      "n": 16214,
+      "text": "War Cry no rage, unlocks at level 10"
+    },
+    {
+      "t": "2026-12-19T04:57:36.060Z",
+      "phase": "/skills",
+      "n": 16215,
+      "text": "Adrenaline Rush no rage, unlocks at level 15"
+    },
+    {
+      "t": "2026-12-19T04:57:36.060Z",
+      "phase": "/skills",
+      "n": 16216,
+      "text": "Cleave 20 rage, unlocks at level 18"
+    },
+    {
+      "t": "2026-12-19T04:57:36.060Z",
+      "phase": "/skills",
+      "n": 16217,
+      "text": "Enraged Regeneration 50 rage, unlocks at level 30"
+    },
+    {
+      "t": "2026-12-19T04:57:38.164Z",
+      "phase": "/group",
+      "n": 16218,
+      "text": "You are not in a group."
+    },
+    {
+      "t": "2026-12-19T04:57:39.456Z",
+      "phase": "/dungeon",
+      "n": 16219,
+      "text": "There is no dungeon here."
+    },
+    {
+      "t": "2026-12-19T04:57:42.049Z",
+      "phase": "/guilds",
+      "n": 16220,
+      "text": "The greatest guilds:"
+    },
+    {
+      "t": "2026-12-19T04:57:42.049Z",
+      "phase": "/guilds",
+      "n": 16221,
+      "text": "1. Ass Cheek Echolocation <ACE> - level 10, prestige 1, 8 members"
+    }
+  ],
+  "steps": [
+    {
+      "cmd": "/exits",
+      "sent": true,
+      "newLogs": [
+        "Exits: south."
+      ],
+      "tail": "\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nExits: south.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/look",
+      "sent": true,
+      "newLogs": [
+        "Marta's General Goods",
+        "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+        "Exits: south.",
+        "Marta, Marta's General Goods, is here.",
+        "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+      ],
+      "tail": "ars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nExits: south.\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nMarta's General Goods\n\nExits: south.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/who",
+      "sent": true,
+      "newLogs": [
+        "Adventurers online: 2",
+        "LinLei - Hollowbrook",
+        "Wayfareradte - Hollowbrook"
+      ],
+      "tail": "NEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nWayfareradte - Hollowbrook\n\nLinLei - Hollowbrook\n\nAdventurers online: 2\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nExits: south.\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nMarta's General Goods\n\nExits: south.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/inventory",
+      "sent": true,
+      "newLogs": [
+        "You are carrying:",
+        "Baked Potato - restores 12 health",
+        "Leather Cap - 1 armor"
+      ],
+      "tail": " - 1 armor\n\nBaked Potato - restores 12 health\n\nYou are carrying:\n\nWayfareradte - Hollowbrook\n\nLinLei - Hollowbrook\n\nAdventurers online: 2\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nExits: south.\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nMarta's General Goods\n\nExits: south.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/equipment",
+      "sent": true,
+      "newLogs": [
+        "You are wearing:",
+        "weapon Rusty Longsword",
+        "offhand nothing",
+        "head nothing",
+        "chest Chainmail Shirt",
+        "hands nothing",
+        "legs nothing",
+        "feet Worn Boots",
+        "ring nothing",
+        "axe Woodcutter's Axe",
+        "pickaxe Miner's Pickaxe",
+        "shovel Digger's Shovel",
+        "hammer Smith's Hammer",
+        "saw Woodworker's Saw",
+        "chisel Mason's Chisel",
+        "sickle Herbalist's Sickle",
+        "knife Skinning Knife",
+        "needle Tailor's Needle",
+        "pestle Herbalist's Pestle"
+      ],
+      "tail": " - 1 armor\n\nBaked Potato - restores 12 health\n\nYou are carrying:\n\nWayfareradte - Hollowbrook\n\nLinLei - Hollowbrook\n\nAdventurers online: 2\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nExits: south.\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nMarta's General Goods\n\nExits: south.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/skills",
+      "sent": true,
+      "newLogs": [
+        "Your skills:",
+        "Bash 10 rage, learned",
+        "Heroic Strike 15 rage, unlocks at level 3",
+        "War Cry no rage, unlocks at level 10",
+        "Adrenaline Rush no rage, unlocks at level 15",
+        "Cleave 20 rage, unlocks at level 18",
+        "Enraged Regeneration 50 rage, unlocks at level 30"
+      ],
+      "tail": " - 1 armor\n\nBaked Potato - restores 12 health\n\nYou are carrying:\n\nWayfareradte - Hollowbrook\n\nLinLei - Hollowbrook\n\nAdventurers online: 2\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nExits: south.\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nMarta's General Goods\n\nExits: south.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/group",
+      "sent": true,
+      "newLogs": [
+        "You are not in a group."
+      ],
+      "tail": " - 1 armor\n\nBaked Potato - restores 12 health\n\nYou are carrying:\n\nWayfareradte - Hollowbrook\n\nLinLei - Hollowbrook\n\nAdventurers online: 2\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nExits: south.\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nMarta's General Goods\n\nExits: south.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/dungeon",
+      "sent": true,
+      "newLogs": [
+        "There is no dungeon here."
+      ],
+      "tail": " - 1 armor\n\nBaked Potato - restores 12 health\n\nYou are carrying:\n\nWayfareradte - Hollowbrook\n\nLinLei - Hollowbrook\n\nAdventurers online: 2\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nExits: south.\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nMarta's General Goods\n\nExits: south.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/guilds",
+      "sent": true,
+      "newLogs": [
+        "The greatest guilds:",
+        "1. Ass Cheek Echolocation <ACE> - level 10, prestige 1, 8 members"
+      ],
+      "tail": " What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nExits: south.\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nMarta's General Goods\n\nExits: south.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest\nGuilds\n14\n\nYou are not in a guild. Guilds are founded with a guild registrar (1,000 gold, level 5), or join one by invitation.\n\nLeaderboard\n1\nAss Cheek Echolocation\n<ACE>\nPrestige 1\nLed by GyrthWarryor · 8 members\nLevel 10\n39,769 exp"
+    }
+  ],
+  "initial": {
+    "scene": "Marta's General Goods",
+    "coords": "3, 0",
+    "zone": "Hollowbrook"
+  }
+}

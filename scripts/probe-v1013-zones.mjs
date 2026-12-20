@@ -1,0 +1,18 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const BASE='https://weirholt.com';const edge='C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const cid=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:edge,headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1000}});const page=await ctx.newPage();
+const out={capturedAt:new Date().toISOString(),characterId:cid,errors:[],warnings:[]};page.on('pageerror',e=>out.errors.push(e.message));
+await page.goto(BASE+'/play/'+cid,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000}).catch(()=>{});await page.waitForTimeout(2600);
+out.zoneHeader=await page.evaluate(()=>document.querySelector('#zone-name')?.innerText||null);
+async function openCards(){for(let i=0;i<5;i++){await page.evaluate(()=>{const b=document.getElementById('cards-button');if(b)b.click();});try{await page.waitForSelector('#cards-zone-select',{state:'attached',timeout:3500});return true;}catch(e){out.warnings.push('cards open retry '+i);}}return false;}
+out.cardsOpened=await openCards();
+if(out.cardsOpened){await page.waitForTimeout(700);out.cards=await page.evaluate(()=>{const t=s=>(s||'').replace(/\s+/g,' ').trim();const sel=document.querySelector('#cards-zone-select');const root=sel?.closest('aside,section,dialog')||sel?.parentElement?.parentElement;const opts=[...sel.options].map(o=>({value:o.value,text:t(o.textContent)}));return {options:opts,selected:sel.value,rootId:root?.id||null,rootClass:root?.className||null,text:t(root?.innerText).slice(0,1000),asideHtml:root?.outerHTML?.slice(0,25000)};});
+  out.zoneCards=[];for(const o of out.cards.options){if(!o.value)continue;try{await page.selectOption('#cards-zone-select',o.value,{timeout:3000});await page.waitForTimeout(450);const s=await page.evaluate(()=>{const t=x=>(x||'').replace(/\s+/g,' ').trim();const sel=document.querySelector('#cards-zone-select');const root=sel?.closest('aside,section,dialog')||sel?.parentElement?.parentElement;return {selected:sel?.value,text:t(root?.innerText).slice(0,1800),headings:[...root.querySelectorAll('h2,h3,h4,.font-semibold')].map(e=>t(e.innerText)).filter((x,i,a)=>x&&a.indexOf(x)===i).slice(0,30)};});out.zoneCards.push({value:o.value,text:o.text,snap:s});}catch(e){out.warnings.push('select '+o.value+': '+e.message.slice(0,100));}}
+  await page.evaluate(()=>{document.getElementById('cards-close')?.click();});await page.waitForTimeout(400);
+}
+async function openHunt(){for(let i=0;i<4;i++){await page.evaluate(()=>document.getElementById('hunt-button')?.click());try{await page.waitForSelector('#hunt-start',{state:'attached',timeout:3000});return true;}catch(e){}}return false;}
+out.huntOpened=await openHunt();if(out.huntOpened){await page.waitForTimeout(900);out.hunt=await page.evaluate(()=>{const root=document.querySelector('#hunt-start')?.closest('aside,section,dialog')||document.body;const t=s=>(s||'').replace(/\s+/g,' ').trim();return {text:t(root?.innerText).slice(0,3500),selects:[...root.querySelectorAll('select')].map(s=>({id:s.id,options:[...s.options].map(o=>t(o.textContent))})),html:root?.outerHTML?.slice(0,28000)};});}
+fs.writeFileSync('work/dynamic-capture/v1013-zones.json',JSON.stringify(out,null,2));console.log(JSON.stringify({capturedAt:out.capturedAt,cardsOpened:out.cardsOpened,zones:out.cards?.options,huntOpened:out.huntOpened,huntSelects:out.hunt?.selects,warnings:out.warnings,errors:out.errors},null,1));await browser.close();

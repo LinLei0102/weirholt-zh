@@ -1,0 +1,1419 @@
+{
+  "startedAt": "2026-12-19T12:32:15.860Z",
+  "nodes": {
+    "Hollowbrook|0, 3": {
+      "scene": "West Gate",
+      "desc": "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+      "zone": "Hollowbrook",
+      "coords": "0, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|0, 2": {
+      "scene": "The Gatekeeper's House",
+      "desc": "A ring of keys hangs on its hook. The hook beside it is empty.",
+      "zone": "Hollowbrook",
+      "coords": "0, 2",
+      "exits": [
+        "south",
+        "east"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|1, 2": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "1, 2",
+      "exits": [
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|1, 3": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "1, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|1, 4": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "1, 4",
+      "exits": [
+        "north",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|2, 4": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "2, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|2, 3": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "2, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|2, 2": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "2, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|2, 1": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "2, 1",
+      "exits": [
+        "north",
+        "south",
+        "east"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 3
+    },
+    "Hollowbrook|2, 0": {
+      "scene": "The Cooper's House",
+      "desc": "A table laid for four. The bread has gone hard but not green.",
+      "zone": "Hollowbrook",
+      "coords": "2, 0",
+      "exits": [
+        "south"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|3, 1": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "3, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 3
+    },
+    "Hollowbrook|3, 0": {
+      "scene": "Marta's General Goods",
+      "desc": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+      "zone": "Hollowbrook",
+      "coords": "3, 0",
+      "exits": [
+        "south"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|3, 2": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "3, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|3, 3": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "3, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 3
+    },
+    "Hollowbrook|3, 4": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "3, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 5
+    },
+    "Hollowbrook|3, 5": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "3, 5",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 5
+    },
+    "Hollowbrook|3, 6": {
+      "scene": "The Curio Stall",
+      "desc": "Feathers, bones and polished stones dangle from the awning. Something on a shelf is ticking.",
+      "zone": "Hollowbrook",
+      "coords": "3, 6",
+      "exits": [
+        "north"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|4, 5": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "4, 5",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 5
+    },
+    "Hollowbrook|4, 4": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "4, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|5, 5": {
+      "scene": "The Capped Drain",
+      "desc": "There was a grate in the street here. The hole has been filled with pale new mortar, trowelled smooth.",
+      "zone": "Hollowbrook",
+      "coords": "5, 5",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|5, 4": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "5, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|5, 3": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "5, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|5, 2": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "5, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|5, 1": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "5, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 6
+    },
+    "Hollowbrook|5, 0": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "5, 0",
+      "exits": [
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 3
+    },
+    "Hollowbrook|6, 0": {
+      "scene": "The Midwife's House",
+      "desc": "A kettle hangs over a banked hearth. The ashes are cold. The kettle is full.",
+      "zone": "Hollowbrook",
+      "coords": "6, 0",
+      "exits": [
+        "south",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|6, 1": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "6, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|6, 2": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "6, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|6, 3": {
+      "scene": "The Clear Well",
+      "desc": "A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.",
+      "zone": "Hollowbrook",
+      "coords": "6, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|6, 4": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "6, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|6, 5": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "6, 5",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|6, 6": {
+      "scene": "The Alderman's House",
+      "desc": "A ledger lies open at a list of households. The last third of the page is blank.",
+      "zone": "Hollowbrook",
+      "coords": "6, 6",
+      "exits": [
+        "north",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|5, 6": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "5, 6",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|7, 5": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "7, 5",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 5
+    },
+    "Hollowbrook|7, 4": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "7, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|7, 3": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "7, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 3
+    },
+    "Hollowbrook|7, 2": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "7, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 5
+    },
+    "Hollowbrook|7, 1": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "7, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 5
+    },
+    "Hollowbrook|7, 0": {
+      "scene": "Chapel of the Clear Well",
+      "desc": "A whitewashed room with one bench. A stone basin of water stands where an altar would be. Beside it lies a ledger, every line ruled through in the same careful hand.",
+      "zone": "Hollowbrook",
+      "coords": "7, 0",
+      "exits": [
+        "south"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|8, 1": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "8, 1",
+      "exits": [
+        "north",
+        "south",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 3
+    },
+    "Hollowbrook|8, 0": {
+      "scene": "The Sexton's House",
+      "desc": "Boots stand by the door in a row, largest to smallest.",
+      "zone": "Hollowbrook",
+      "coords": "8, 0",
+      "exits": [
+        "south"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|8, 2": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "8, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 5
+    },
+    "Hollowbrook|8, 4": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "8, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 6
+    },
+    "Hollowbrook|8, 5": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "8, 5",
+      "exits": [
+        "north",
+        "south",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 3
+    },
+    "Hollowbrook|8, 6": {
+      "scene": "The Old Registry",
+      "desc": "Empty shelves to the rafters. Dust marks the outlines of ledgers that were carried away.",
+      "zone": "Hollowbrook",
+      "coords": "8, 6",
+      "exits": [
+        "north"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|7, 6": {
+      "scene": "The Merchant's House",
+      "desc": "The best chairs in town, drawn up round a cold hearth. Paler squares on the plaster where something large hung, and the nails still above them.",
+      "zone": "Hollowbrook",
+      "coords": "7, 6",
+      "exits": [
+        "north"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|9, 4": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "9, 4",
+      "exits": [
+        "north",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|9, 3": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "9, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|9, 2": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "9, 2",
+      "exits": [
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|10, 2": {
+      "scene": "Brannoc's Forge",
+      "desc": "Heat rolls off a glowing forge. Blades and helms hang from hooks along the wall.",
+      "zone": "Hollowbrook",
+      "coords": "10, 2",
+      "exits": [
+        "south",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|10, 3": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "10, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 5
+    },
+    "Hollowbrook|10, 4": {
+      "scene": "The Baker's House",
+      "desc": "Proving bowls sit under their cloths. The dough rose, fell and dried.",
+      "zone": "Hollowbrook",
+      "coords": "10, 4",
+      "exits": [
+        "north",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|11, 3": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "11, 3",
+      "exits": [
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 3
+    },
+    "Hollowbrook|12, 3": {
+      "scene": "East Gate",
+      "desc": "The gate is shut. A beam has been dropped across it and nailed in place. The beam is on this side.",
+      "zone": "Hollowbrook",
+      "coords": "12, 3",
+      "exits": [
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|8, 3": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "8, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|4, 2": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "4, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|4, 1": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "4, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 3
+    },
+    "Hollowbrook|4, 0": {
+      "scene": "The Schoolroom",
+      "desc": "A slate lies on every bench, a sum half worked on each.",
+      "zone": "Hollowbrook",
+      "coords": "4, 0",
+      "exits": [
+        "south",
+        "east"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 4
+    },
+    "Hollowbrook|2, 5": {
+      "scene": "Cobbled Street",
+      "desc": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "2, 5",
+      "exits": [
+        "north",
+        "south",
+        "east"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 3
+    },
+    "Hollowbrook|2, 6": {
+      "scene": "The Weaver's House",
+      "desc": "A blanket is two-thirds done on the loom. It is the size for a child.",
+      "zone": "Hollowbrook",
+      "coords": "2, 6",
+      "exits": [
+        "north"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    },
+    "Hollowbrook|4, 3": {
+      "scene": "Town Square",
+      "desc": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "4, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hollowbrook",
+      "seen": 2
+    }
+  },
+  "edges": {
+    "Hollowbrook|0, 3": {
+      "north": "Hollowbrook|0, 2"
+    },
+    "Hollowbrook|0, 2": {
+      "south": "Hollowbrook|0, 3",
+      "east": "Hollowbrook|1, 2"
+    },
+    "Hollowbrook|1, 2": {
+      "west": "Hollowbrook|0, 2",
+      "south": "Hollowbrook|1, 3",
+      "east": "Hollowbrook|2, 2"
+    },
+    "Hollowbrook|1, 3": {
+      "north": "Hollowbrook|1, 2",
+      "south": "Hollowbrook|1, 4"
+    },
+    "Hollowbrook|1, 4": {
+      "north": "Hollowbrook|1, 3",
+      "east": "Hollowbrook|2, 4"
+    },
+    "Hollowbrook|2, 4": {
+      "west": "Hollowbrook|1, 4",
+      "north": "Hollowbrook|2, 3",
+      "east": "Hollowbrook|3, 4",
+      "south": "Hollowbrook|2, 5"
+    },
+    "Hollowbrook|2, 3": {
+      "south": "Hollowbrook|2, 4",
+      "north": "Hollowbrook|2, 2"
+    },
+    "Hollowbrook|2, 2": {
+      "south": "Hollowbrook|2, 3",
+      "north": "Hollowbrook|2, 1",
+      "east": "Hollowbrook|3, 2",
+      "west": "Hollowbrook|1, 2"
+    },
+    "Hollowbrook|2, 1": {
+      "south": "Hollowbrook|2, 2",
+      "north": "Hollowbrook|2, 0",
+      "east": "Hollowbrook|3, 1"
+    },
+    "Hollowbrook|2, 0": {
+      "south": "Hollowbrook|2, 1"
+    },
+    "Hollowbrook|3, 1": {
+      "west": "Hollowbrook|2, 1",
+      "north": "Hollowbrook|3, 0",
+      "south": "Hollowbrook|3, 2"
+    },
+    "Hollowbrook|3, 0": {
+      "south": "Hollowbrook|3, 1"
+    },
+    "Hollowbrook|3, 2": {
+      "north": "Hollowbrook|3, 1",
+      "south": "Hollowbrook|3, 3",
+      "east": "Hollowbrook|4, 2",
+      "west": "Hollowbrook|2, 2"
+    },
+    "Hollowbrook|3, 3": {
+      "north": "Hollowbrook|3, 2",
+      "south": "Hollowbrook|3, 4",
+      "east": "Hollowbrook|4, 3"
+    },
+    "Hollowbrook|3, 4": {
+      "north": "Hollowbrook|3, 3",
+      "south": "Hollowbrook|3, 5",
+      "east": "Hollowbrook|4, 4",
+      "west": "Hollowbrook|2, 4"
+    },
+    "Hollowbrook|3, 5": {
+      "north": "Hollowbrook|3, 4",
+      "south": "Hollowbrook|3, 6",
+      "east": "Hollowbrook|4, 5",
+      "west": "Hollowbrook|2, 5"
+    },
+    "Hollowbrook|3, 6": {
+      "north": "Hollowbrook|3, 5"
+    },
+    "Hollowbrook|4, 5": {
+      "west": "Hollowbrook|3, 5",
+      "north": "Hollowbrook|4, 4",
+      "south": "Hollowbrook|4, 4",
+      "east": "Hollowbrook|5, 5"
+    },
+    "Hollowbrook|4, 4": {
+      "north": "Hollowbrook|4, 5",
+      "south": "Hollowbrook|4, 5",
+      "east": "Hollowbrook|5, 4",
+      "west": "Hollowbrook|3, 4"
+    },
+    "Hollowbrook|5, 5": {
+      "west": "Hollowbrook|4, 5",
+      "north": "Hollowbrook|5, 4",
+      "south": "Hollowbrook|5, 6",
+      "east": "Hollowbrook|6, 5"
+    },
+    "Hollowbrook|5, 4": {
+      "south": "Hollowbrook|5, 5",
+      "north": "Hollowbrook|5, 3",
+      "east": "Hollowbrook|6, 4",
+      "west": "Hollowbrook|4, 4"
+    },
+    "Hollowbrook|5, 3": {
+      "south": "Hollowbrook|5, 4",
+      "north": "Hollowbrook|5, 2"
+    },
+    "Hollowbrook|5, 2": {
+      "south": "Hollowbrook|5, 3",
+      "north": "Hollowbrook|5, 1",
+      "east": "Hollowbrook|6, 2",
+      "west": "Hollowbrook|4, 2"
+    },
+    "Hollowbrook|5, 1": {
+      "south": "Hollowbrook|5, 2",
+      "north": "Hollowbrook|5, 0",
+      "west": "Hollowbrook|4, 1",
+      "east": "Hollowbrook|6, 1"
+    },
+    "Hollowbrook|5, 0": {
+      "south": "Hollowbrook|5, 1",
+      "east": "Hollowbrook|6, 0",
+      "west": "Hollowbrook|4, 0"
+    },
+    "Hollowbrook|6, 0": {
+      "west": "Hollowbrook|5, 0",
+      "south": "Hollowbrook|6, 1"
+    },
+    "Hollowbrook|6, 1": {
+      "north": "Hollowbrook|6, 0",
+      "south": "Hollowbrook|6, 2",
+      "west": "Hollowbrook|5, 1",
+      "east": "Hollowbrook|7, 1"
+    },
+    "Hollowbrook|6, 2": {
+      "north": "Hollowbrook|6, 1",
+      "south": "Hollowbrook|6, 3",
+      "east": "Hollowbrook|7, 2",
+      "west": "Hollowbrook|5, 2"
+    },
+    "Hollowbrook|6, 3": {
+      "north": "Hollowbrook|6, 2",
+      "south": "Hollowbrook|6, 4"
+    },
+    "Hollowbrook|6, 4": {
+      "north": "Hollowbrook|6, 3",
+      "south": "Hollowbrook|6, 5",
+      "east": "Hollowbrook|7, 4",
+      "west": "Hollowbrook|5, 4"
+    },
+    "Hollowbrook|6, 5": {
+      "north": "Hollowbrook|6, 4",
+      "south": "Hollowbrook|6, 6",
+      "west": "Hollowbrook|5, 5",
+      "east": "Hollowbrook|7, 5"
+    },
+    "Hollowbrook|6, 6": {
+      "north": "Hollowbrook|6, 5",
+      "west": "Hollowbrook|5, 6"
+    },
+    "Hollowbrook|5, 6": {
+      "east": "Hollowbrook|6, 6",
+      "north": "Hollowbrook|5, 5"
+    },
+    "Hollowbrook|7, 5": {
+      "west": "Hollowbrook|6, 5",
+      "north": "Hollowbrook|7, 4",
+      "east": "Hollowbrook|8, 5",
+      "south": "Hollowbrook|7, 6"
+    },
+    "Hollowbrook|7, 4": {
+      "south": "Hollowbrook|7, 5",
+      "north": "Hollowbrook|7, 3",
+      "east": "Hollowbrook|8, 4",
+      "west": "Hollowbrook|6, 4"
+    },
+    "Hollowbrook|7, 3": {
+      "south": "Hollowbrook|7, 4",
+      "north": "Hollowbrook|7, 2",
+      "east": "Hollowbrook|8, 3"
+    },
+    "Hollowbrook|7, 2": {
+      "south": "Hollowbrook|7, 3",
+      "north": "Hollowbrook|7, 1",
+      "east": "Hollowbrook|8, 2",
+      "west": "Hollowbrook|6, 2"
+    },
+    "Hollowbrook|7, 1": {
+      "south": "Hollowbrook|7, 2",
+      "north": "Hollowbrook|7, 0",
+      "east": "Hollowbrook|8, 1",
+      "west": "Hollowbrook|6, 1"
+    },
+    "Hollowbrook|7, 0": {
+      "south": "Hollowbrook|7, 1"
+    },
+    "Hollowbrook|8, 1": {
+      "west": "Hollowbrook|7, 1",
+      "north": "Hollowbrook|8, 0",
+      "south": "Hollowbrook|8, 2"
+    },
+    "Hollowbrook|8, 0": {
+      "south": "Hollowbrook|8, 1"
+    },
+    "Hollowbrook|8, 2": {
+      "north": "Hollowbrook|8, 1",
+      "south": "Hollowbrook|8, 4",
+      "east": "Hollowbrook|9, 2",
+      "west": "Hollowbrook|7, 2"
+    },
+    "Hollowbrook|8, 4": {
+      "north": "Hollowbrook|8, 2",
+      "south": "Hollowbrook|8, 5",
+      "west": "Hollowbrook|7, 4",
+      "east": "Hollowbrook|9, 4"
+    },
+    "Hollowbrook|8, 5": {
+      "north": "Hollowbrook|8, 4",
+      "south": "Hollowbrook|8, 6",
+      "west": "Hollowbrook|7, 5"
+    },
+    "Hollowbrook|8, 6": {
+      "north": "Hollowbrook|8, 5"
+    },
+    "Hollowbrook|7, 6": {
+      "north": "Hollowbrook|7, 5"
+    },
+    "Hollowbrook|9, 4": {
+      "west": "Hollowbrook|8, 4",
+      "north": "Hollowbrook|9, 3",
+      "east": "Hollowbrook|10, 4"
+    },
+    "Hollowbrook|9, 3": {
+      "south": "Hollowbrook|9, 4",
+      "north": "Hollowbrook|9, 2",
+      "east": "Hollowbrook|10, 3",
+      "west": "Hollowbrook|8, 3"
+    },
+    "Hollowbrook|9, 2": {
+      "south": "Hollowbrook|9, 3",
+      "east": "Hollowbrook|10, 2",
+      "west": "Hollowbrook|8, 2"
+    },
+    "Hollowbrook|10, 2": {
+      "west": "Hollowbrook|9, 2",
+      "south": "Hollowbrook|10, 3"
+    },
+    "Hollowbrook|10, 3": {
+      "north": "Hollowbrook|10, 2",
+      "south": "Hollowbrook|10, 4",
+      "west": "Hollowbrook|9, 3",
+      "east": "Hollowbrook|11, 3"
+    },
+    "Hollowbrook|10, 4": {
+      "north": "Hollowbrook|10, 3",
+      "west": "Hollowbrook|9, 4"
+    },
+    "Hollowbrook|11, 3": {
+      "west": "Hollowbrook|10, 3",
+      "east": "Hollowbrook|12, 3"
+    },
+    "Hollowbrook|12, 3": {
+      "west": "Hollowbrook|11, 3"
+    },
+    "Hollowbrook|8, 3": {
+      "east": "Hollowbrook|9, 3",
+      "north": "Hollowbrook|8, 2",
+      "west": "Hollowbrook|7, 3",
+      "south": "Hollowbrook|8, 4"
+    },
+    "Hollowbrook|4, 2": {
+      "east": "Hollowbrook|5, 2",
+      "north": "Hollowbrook|4, 1",
+      "south": "Hollowbrook|4, 3",
+      "west": "Hollowbrook|3, 2"
+    },
+    "Hollowbrook|4, 1": {
+      "south": "Hollowbrook|4, 2",
+      "north": "Hollowbrook|4, 0",
+      "east": "Hollowbrook|5, 1"
+    },
+    "Hollowbrook|4, 0": {
+      "south": "Hollowbrook|4, 1",
+      "east": "Hollowbrook|6, 0"
+    },
+    "Hollowbrook|2, 5": {
+      "north": "Hollowbrook|2, 4",
+      "south": "Hollowbrook|2, 6",
+      "east": "Hollowbrook|3, 5"
+    },
+    "Hollowbrook|2, 6": {
+      "north": "Hollowbrook|2, 5"
+    },
+    "Hollowbrook|4, 3": {
+      "west": "Hollowbrook|3, 3",
+      "north": "Hollowbrook|4, 2"
+    }
+  },
+  "failed": {
+    "Hollowbrook|1, 2|south": 2,
+    "Hollowbrook|2, 4|north": 1,
+    "Hollowbrook|2, 1|north": 1,
+    "Hollowbrook|2, 0|south": 1,
+    "Hollowbrook|3, 5|south": 1,
+    "Hollowbrook|3, 6|north": 1,
+    "Hollowbrook|4, 5|north": 2,
+    "Hollowbrook|5, 5|north": 1,
+    "Hollowbrook|6, 0|south": 1,
+    "Hollowbrook|6, 3|south": 1,
+    "Hollowbrook|6, 4|south": 1,
+    "Hollowbrook|5, 5|east": 1,
+    "Hollowbrook|7, 4|north": 1,
+    "Hollowbrook|7, 3|north": 1,
+    "Hollowbrook|8, 2|south": 1,
+    "Hollowbrook|8, 5|south": 1,
+    "Hollowbrook|8, 4|east": 1,
+    "Hollowbrook|9, 4|north": 1,
+    "Hollowbrook|9, 2|east": 1,
+    "Hollowbrook|10, 3|south": 1,
+    "Hollowbrook|8, 2|east": 1,
+    "Hollowbrook|9, 2|west": 1,
+    "Hollowbrook|5, 2|west": 1,
+    "Hollowbrook|4, 2|north": 1,
+    "Hollowbrook|4, 0|east": 1,
+    "Hollowbrook|4, 0|south": 1,
+    "Hollowbrook|4, 1|east": 1,
+    "Hollowbrook|5, 4|west": 1,
+    "Hollowbrook|3, 4|west": 1,
+    "Hollowbrook|2, 5|south": 1
+  },
+  "scenes": {
+    "West Gate": {
+      "scene": "West Gate",
+      "descs": {
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Gatekeeper's House": {
+      "scene": "The Gatekeeper's House",
+      "descs": {
+        "A ring of keys hangs on its hook. The hook beside it is empty.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "Cobbled Street": {
+      "scene": "Cobbled Street",
+      "descs": {
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.": 79
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "Town Square": {
+      "scene": "Town Square",
+      "descs": {
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.": 83
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Cooper's House": {
+      "scene": "The Cooper's House",
+      "descs": {
+        "A table laid for four. The bread has gone hard but not green.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "Marta's General Goods": {
+      "scene": "Marta's General Goods",
+      "descs": {
+        "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Curio Stall": {
+      "scene": "The Curio Stall",
+      "descs": {
+        "Feathers, bones and polished stones dangle from the awning. Something on a shelf is ticking.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Capped Drain": {
+      "scene": "The Capped Drain",
+      "descs": {
+        "There was a grate in the street here. The hole has been filled with pale new mortar, trowelled smooth.": 4
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Midwife's House": {
+      "scene": "The Midwife's House",
+      "descs": {
+        "A kettle hangs over a banked hearth. The ashes are cold. The kettle is full.": 4
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Clear Well": {
+      "scene": "The Clear Well",
+      "descs": {
+        "A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Alderman's House": {
+      "scene": "The Alderman's House",
+      "descs": {
+        "A ledger lies open at a list of households. The last third of the page is blank.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "Chapel of the Clear Well": {
+      "scene": "Chapel of the Clear Well",
+      "descs": {
+        "A whitewashed room with one bench. A stone basin of water stands where an altar would be. Beside it lies a ledger, every line ruled through in the same careful hand.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Sexton's House": {
+      "scene": "The Sexton's House",
+      "descs": {
+        "Boots stand by the door in a row, largest to smallest.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Old Registry": {
+      "scene": "The Old Registry",
+      "descs": {
+        "Empty shelves to the rafters. Dust marks the outlines of ledgers that were carried away.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Merchant's House": {
+      "scene": "The Merchant's House",
+      "descs": {
+        "The best chairs in town, drawn up round a cold hearth. Paler squares on the plaster where something large hung, and the nails still above them.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "Brannoc's Forge": {
+      "scene": "Brannoc's Forge",
+      "descs": {
+        "Heat rolls off a glowing forge. Blades and helms hang from hooks along the wall.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Baker's House": {
+      "scene": "The Baker's House",
+      "descs": {
+        "Proving bowls sit under their cloths. The dough rose, fell and dried.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "East Gate": {
+      "scene": "East Gate",
+      "descs": {
+        "The gate is shut. A beam has been dropped across it and nailed in place. The beam is on this side.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Schoolroom": {
+      "scene": "The Schoolroom",
+      "descs": {
+        "A slate lies on every bench, a sum half worked on each.": 4
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    },
+    "The Weaver's House": {
+      "scene": "The Weaver's House",
+      "descs": {
+        "A blanket is two-thirds done on the loom. It is the size for a child.": 2
+      },
+      "zones": [
+        "Hollowbrook"
+      ]
+    }
+  },
+  "zones": {
+    "Hollowbrook": {
+      "coords": [
+        "0, 3",
+        "0, 2",
+        "1, 2",
+        "1, 3",
+        "1, 4",
+        "2, 4",
+        "2, 3",
+        "2, 2",
+        "2, 1",
+        "2, 0",
+        "3, 1",
+        "3, 0",
+        "3, 2",
+        "3, 3",
+        "3, 4",
+        "3, 5",
+        "3, 6",
+        "4, 5",
+        "4, 4",
+        "5, 5",
+        "5, 4",
+        "5, 3",
+        "5, 2",
+        "5, 1",
+        "5, 0",
+        "6, 0",
+        "6, 1",
+        "6, 2",
+        "6, 3",
+        "6, 4",
+        "6, 5",
+        "6, 6",
+        "5, 6",
+        "7, 5",
+        "7, 4",
+        "7, 3",
+        "7, 2",
+        "7, 1",
+        "7, 0",
+        "8, 1",
+        "8, 0",
+        "8, 2",
+        "8, 4",
+        "8, 5",
+        "8, 6",
+        "7, 6",
+        "9, 4",
+        "9, 3",
+        "9, 2",
+        "10, 2",
+        "10, 3",
+        "10, 4",
+        "11, 3",
+        "12, 3",
+        "8, 3",
+        "4, 2",
+        "4, 1",
+        "4, 0",
+        "2, 5",
+        "2, 6",
+        "4, 3"
+      ],
+      "scenes": [
+        "West Gate",
+        "The Gatekeeper's House",
+        "Cobbled Street",
+        "Town Square",
+        "The Cooper's House",
+        "Marta's General Goods",
+        "The Curio Stall",
+        "The Capped Drain",
+        "The Midwife's House",
+        "The Clear Well",
+        "The Alderman's House",
+        "Chapel of the Clear Well",
+        "The Sexton's House",
+        "The Old Registry",
+        "The Merchant's House",
+        "Brannoc's Forge",
+        "The Baker's House",
+        "East Gate",
+        "The Schoolroom",
+        "The Weaver's House"
+      ]
+    }
+  },
+  "errors": [
+    "movefail Hollowbrook|4, 5 north stuck",
+    "pathfail Hollowbrook|1, 2 south stuck"
+  ],
+  "steps": 111,
+  "current": "Hollowbrook|1, 2",
+  "resumed": [],
+  "updatedAt": "2026-12-19T12:39:46.558Z",
+  "elapsedMs": 335359
+}

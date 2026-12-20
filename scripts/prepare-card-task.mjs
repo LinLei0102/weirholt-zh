@@ -1,0 +1,9 @@
+#!/usr/bin/env node
+import fs from 'node:fs';
+const inv=JSON.parse(fs.readFileSync('extract/data/ui-strings-all.json','utf8'));
+const loc=JSON.parse(fs.readFileSync('locales/zh-CN.json','utf8'));
+const rules=loc.patterns.map(p=>({re:new RegExp(p.regex,'iu'),replace:p.replace}));
+function tc(t){if(Object.hasOwn(loc.translations,t))return loc.translations[t];for(const r of rules){if(r.re.test(t)){const o=t.replace(r.re,r.replace);if(o&&o!==t)return o;}}return null;}
+const strings=inv.strings.filter(s=>tc(s.en)===null&&s.sources.includes('play-cards')).map(s=>s.en);
+fs.writeFileSync('work/translation-tasks/cards.input.json',JSON.stringify({goal:'Translate Weirholt card collection names/descriptions into Simplified Chinese.',instructions:['All entries come from the in-game Cards / Card collection panel: creature cards, gathering-node cards, card-set names, set lore descriptions, card bonus text and UI lines.','Translate every string into natural Simplified Chinese. For creatures use evocative but recognizable names (e.g. Snowshoe Hare=雪鞋兔, Spruce Grouse=云杉松鸡, Porcupine=豪猪, Red Fox=赤狐, Beaver=河狸, Lynx=猞猁, Timber Wolf=森林狼, Black Bear=黑熊, Wolverine=貂熊, Bull Moose=驼鹿). Keep named bosses/NPCs natural and consistent.','Translate descriptive sentences faithfully and concisely. Preserve numbers, signs (+, %), and keywords.','Keep names that look like player handles or guild tags unchanged if they are not a real creature/card name; list them under "kept" instead of translating.','Output JSON shape: {"translations":{"<exact English input string>":"<Chinese>"},"kept":["..."]}. Every input string must appear in either translations or kept.','Return only valid UTF-8 JSON written to work/translations/cards.json; do not edit other files.'],strings},null,2)+'\n');
+console.log('cards',strings.length);

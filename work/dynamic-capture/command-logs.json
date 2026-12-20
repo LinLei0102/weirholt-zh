@@ -1,0 +1,946 @@
+{
+  "capturedAt": "2026-12-19T04:57:00.795Z",
+  "commands": [
+    "/help"
+  ],
+  "timeline": [
+    {
+      "t": "2026-12-19T04:57:00.798Z",
+      "phase": "init",
+      "n": 16036,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-19T04:57:00.798Z",
+      "phase": "init",
+      "n": 16037,
+      "text": "Adventurers online: 2."
+    },
+    {
+      "t": "2026-12-19T04:57:00.798Z",
+      "phase": "init",
+      "n": 16038,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-19T04:57:00.798Z",
+      "phase": "init",
+      "n": 16039,
+      "text": "Marta's General Goods"
+    },
+    {
+      "t": "2026-12-19T04:57:00.798Z",
+      "phase": "init",
+      "n": 16040,
+      "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+    },
+    {
+      "t": "2026-12-19T04:57:00.798Z",
+      "phase": "init",
+      "n": 16041,
+      "text": "Marta, Marta's General Goods, is here."
+    },
+    {
+      "t": "2026-12-19T04:57:00.798Z",
+      "phase": "init",
+      "n": 16042,
+      "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16044,
+      "text": "Movement: /n, /s, /e, /w, /u, /d (or /north ... /down), arrow keys, PageUp/PageDown"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16045,
+      "text": "/look (/l) - describe the room"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16046,
+      "text": "/look, /examine <name> - look at someone in the room"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16047,
+      "text": "/exits - list the exits"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16048,
+      "text": "/search - look for a way nobody shows you"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16049,
+      "text": "/target <name> - select a target (or Ctrl+1..5 for Room Targets)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16050,
+      "text": "/attack, /kill (/k) [name]"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16051,
+      "text": "- auto-attack a mob (your target if no name; Ctrl+A)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16052,
+      "text": "/stop - stop attacking"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16053,
+      "text": "/auto [on|off] - auto-grind: fight for you and cast your rotation, until"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16054,
+      "text": "you turn it off (also the Auto-grind button)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16055,
+      "text": "/auto aggressive - auto-grind fights whatever is in the room"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16056,
+      "text": "/auto defensive - auto-grind only fights what attacks you"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16057,
+      "text": "/rotation - set what auto-grind casts, and when"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16058,
+      "text": "/level - you level up on your own when the bar fills; this"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16059,
+      "text": "takes a level you were already holding"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16060,
+      "text": "/inventory (/i) - list what you carry"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16061,
+      "text": "/equipment (/eq) - list what you're wearing"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16062,
+      "text": "/wear, /wield <item> - put on an item from your backpack"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16063,
+      "text": "/offhand <item> - hold a second, light weapon in your off hand"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16064,
+      "text": "(dual-wielding classes only)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16065,
+      "text": "/remove <item> - take off a worn item"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16066,
+      "text": "/dismiss - send your summoned spirits away"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16067,
+      "text": "/eat, /drink <item> - eat food or drink a potion from your backpack"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16068,
+      "text": "/buy, /sell - open the shop of a trader in the room (also: /shop, /list,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16069,
+      "text": "/wares; B; or the Shop button next to their name)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16070,
+      "text": "/buy [n] <item> - buy from the trader, e.g. /buy 3 bread"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16071,
+      "text": "/sell [n] <thing> - sell an item or material, e.g. /sell 5 copper ore"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16072,
+      "text": "/sell all <thing> - sell the whole stack, or every unworn plain copy of a"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16073,
+      "text": "piece of gear, e.g. /sell all iron sword (also: /sellall;"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16074,
+      "text": "gear with affixes is only sold one piece at a time)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16075,
+      "text": "/quest (/q, /journal) - open your quests: what the people here ask of you, and"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16076,
+      "text": "your journal (J; or the Quest button next to a name)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16077,
+      "text": "/skills, /spells - list your class's abilities"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16078,
+      "text": "/cast, /use <ability> [target]"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16079,
+      "text": "- use a skill or spell (/c for short), e.g. /c blight rat."
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16080,
+      "text": "Without a target: your target, or yourself for heals"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16081,
+      "text": "/say <msg> (or '<msg>) - talk to the room"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16082,
+      "text": "/bc <msg> - broadcast to everyone online"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16083,
+      "text": "/who - list players online"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16084,
+      "text": "/invite <name> - invite someone online to your group"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16085,
+      "text": "/accept, /decline - answer an invitation"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16086,
+      "text": "/group - list your group (also: /group leave, /group kick <name>)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16087,
+      "text": "/g <msg> - talk to your group, wherever its members are"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16088,
+      "text": "/follow <name> - walk after a group member in your room"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16089,
+      "text": "/unfollow - stop following"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16090,
+      "text": "/enter - go into the dungeon whose entrance you stand at. Your"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16091,
+      "text": "group shares one run of it; nobody else can get in"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16092,
+      "text": "/leave - walk out of a dungeon, back to its entrance"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16093,
+      "text": "/dungeon - what the dungeon here is, or how far your run is"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16094,
+      "text": "/trade <name> - ask someone in the room to trade items, materials and"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16095,
+      "text": "gold (also the Trade button next to your target)."
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16096,
+      "text": "Nothing changes hands until you both confirm"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16097,
+      "text": "/trade accept, /trade decline"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16098,
+      "text": "- answer a request to trade (/trade cancel: call it off)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16099,
+      "text": "/meter (/dps) - open the damage meter: what you and your group deal,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16100,
+      "text": "heal and take (M; also /meter reset, /meter report)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16101,
+      "text": "/leaderboard (/ranks) - who stands where in the realm (R). Name a board to"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16102,
+      "text": "open it: /ranks wealth, /ranks gathering, /ranks cards,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16103,
+      "text": "/ranks guilds"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16104,
+      "text": "/cards (/collection) - your album of collectible cards (K). Every kill has"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16105,
+      "text": "a small chance to drop the card of what you slew,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16106,
+      "text": "and every gathering action that of the node;"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16107,
+      "text": "complete a set for its bonus"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16108,
+      "text": "/storage (/stash) - your account storage, shared by all your characters,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16109,
+      "text": "and your guild's. Put things in and take them out"
+    },
+    {
+      "t": "2026-12-19T04:57:01.589Z",
+      "phase": "/help",
+      "n": 16110,
+      "text": "in a town; Deposit All stores your whole backpack"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16111,
+      "text": "/compound (/land) - go out to your guild's land from a town, or open its"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16112,
+      "text": "map when you are there. Clear the land next to"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16113,
+      "text": "your guild's by gathering what stands on it"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16114,
+      "text": "/claim - claim the cleared land you stand on for your guild,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16115,
+      "text": "paid from guild storage (leader and officers)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16116,
+      "text": "/workshop <name>, /workshop upgrade"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16117,
+      "text": "- build a workshop (Smithy, Sawmill, Brickworks,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16118,
+      "text": "Tannery, Weaving Shed, Apothecary, Kitchen) on"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16119,
+      "text": "claimed land you stand on, or upgrade the one you"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16120,
+      "text": "are in (leader and officers). Its stations are"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16121,
+      "text": "better than the ones in town"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16122,
+      "text": "/hall build, /hall upgrade"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16123,
+      "text": "- build the Guild Hall on claimed land you stand on,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16124,
+      "text": "or upgrade it from inside (leader and officers)."
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16125,
+      "text": "Guild perks are spent in it, and each level lets"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16126,
+      "text": "a perk hold one more point"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16127,
+      "text": "/leave - walk out of a dungeon, or back to town from the gate"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16128,
+      "text": "of your guild's land"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16129,
+      "text": "/gather [name] - gather a tree, ore vein or dirt patch in the room (or"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16130,
+      "text": "click it under Nodes). Needs the right tool equipped"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16131,
+      "text": "/gather stop - stop gathering"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16132,
+      "text": "/craft [recipe] [n|all]"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16133,
+      "text": "- open the crafting window at a station here, or"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16134,
+      "text": "craft a recipe of it n times (default 1) or as"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16135,
+      "text": "many as your bag covers: /craft copper bar all"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16136,
+      "text": "/craft stop - stop crafting"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16137,
+      "text": "/hunt, /hunt stop - the Hunt window: pick creatures you have killed"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16138,
+      "text": "enough of (usually 10) and be walked to the nearest"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16139,
+      "text": "one alive / call it off"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16140,
+      "text": "/autogather, /autogather stop"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16141,
+      "text": "- the Auto-gather window (also /ag): pick nodes whose"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16142,
+      "text": "cards you own and gather them one after another /"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16143,
+      "text": "call it off"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16144,
+      "text": "/autorun, /autorun stop"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16145,
+      "text": "- auto-run the dungeon you are at the entrance of or"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16146,
+      "text": "inside (also /ar), once you have mastered it: land"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16147,
+      "text": "the killing blow on 100 of its creatures and 10 of"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16148,
+      "text": "its bosses / stop auto-running"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16149,
+      "text": "/teleport [town] (/tp) - go to a town's well, once you are far enough in its"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16150,
+      "text": "quests (T; without a town: the Teleport window)."
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16151,
+      "text": "Not from a fight or a dungeon; every 15 minutes"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16152,
+      "text": "/respawn town, /respawn zone"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16153,
+      "text": "- while dead: come back in town, or in the zone you"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16154,
+      "text": "fell in (also the buttons under the death timer)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16155,
+      "text": "/display (/options) - choose what the log shows (hide room descriptions,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16156,
+      "text": "combat lines...) and move chat to its own window"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16157,
+      "text": "/guild - open your guild's window (roster, bank, perks)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16158,
+      "text": "/guilds - the greatest guilds of the realm"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16159,
+      "text": "/guild create <TAG> <name>"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16160,
+      "text": "- found a guild at a guild registrar (1,000 gold, level 5)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16161,
+      "text": "/guild invite <name> - invite someone online (also: /guild accept, /guild decline,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16162,
+      "text": "/guild leave, /guild kick/promote/demote/transfer <name>)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16163,
+      "text": "/guild deposit <gold> - put gold in the guild bank (officers: /guild withdraw <gold>)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16164,
+      "text": "/guild motd <text> - set the guild's message of the day"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16165,
+      "text": "/guild perk <perk> - spend a perk point (also: /guild resetperks,"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16166,
+      "text": "/guild prestige, /guild disband)"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16167,
+      "text": "/gu <msg> - talk to your guild, wherever its members are"
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16168,
+      "text": "Commands start with /. Anything else you type goes to your default channel."
+    },
+    {
+      "t": "2026-12-19T04:57:01.590Z",
+      "phase": "/help",
+      "n": 16169,
+      "text": "Hotkeys shown are the defaults; change them with the Keys button."
+    }
+  ],
+  "steps": [
+    {
+      "cmd": "/help",
+      "sent": true,
+      "newLogs": [
+        "Movement: /n, /s, /e, /w, /u, /d (or /north ... /down), arrow keys, PageUp/PageDown",
+        "/look (/l) - describe the room",
+        "/look, /examine <name> - look at someone in the room",
+        "/exits - list the exits",
+        "/search - look for a way nobody shows you",
+        "/target <name> - select a target (or Ctrl+1..5 for Room Targets)",
+        "/attack, /kill (/k) [name]",
+        "- auto-attack a mob (your target if no name; Ctrl+A)",
+        "/stop - stop attacking",
+        "/auto [on|off] - auto-grind: fight for you and cast your rotation, until",
+        "you turn it off (also the Auto-grind button)",
+        "/auto aggressive - auto-grind fights whatever is in the room",
+        "/auto defensive - auto-grind only fights what attacks you",
+        "/rotation - set what auto-grind casts, and when",
+        "/level - you level up on your own when the bar fills; this",
+        "takes a level you were already holding",
+        "/inventory (/i) - list what you carry",
+        "/equipment (/eq) - list what you're wearing",
+        "/wear, /wield <item> - put on an item from your backpack",
+        "/offhand <item> - hold a second, light weapon in your off hand",
+        "(dual-wielding classes only)",
+        "/remove <item> - take off a worn item",
+        "/dismiss - send your summoned spirits away",
+        "/eat, /drink <item> - eat food or drink a potion from your backpack",
+        "/buy, /sell - open the shop of a trader in the room (also: /shop, /list,",
+        "/wares; B; or the Shop button next to their name)",
+        "/buy [n] <item> - buy from the trader, e.g. /buy 3 bread",
+        "/sell [n] <thing> - sell an item or material, e.g. /sell 5 copper ore",
+        "/sell all <thing> - sell the whole stack, or every unworn plain copy of a",
+        "piece of gear, e.g. /sell all iron sword (also: /sellall;",
+        "gear with affixes is only sold one piece at a time)",
+        "/quest (/q, /journal) - open your quests: what the people here ask of you, and",
+        "your journal (J; or the Quest button next to a name)",
+        "/skills, /spells - list your class's abilities",
+        "/cast, /use <ability> [target]",
+        "- use a skill or spell (/c for short), e.g. /c blight rat.",
+        "Without a target: your target, or yourself for heals",
+        "/say <msg> (or '<msg>) - talk to the room",
+        "/bc <msg> - broadcast to everyone online",
+        "/who - list players online",
+        "/invite <name> - invite someone online to your group",
+        "/accept, /decline - answer an invitation",
+        "/group - list your group (also: /group leave, /group kick <name>)",
+        "/g <msg> - talk to your group, wherever its members are",
+        "/follow <name> - walk after a group member in your room",
+        "/unfollow - stop following",
+        "/enter - go into the dungeon whose entrance you stand at. Your",
+        "group shares one run of it; nobody else can get in",
+        "/leave - walk out of a dungeon, back to its entrance",
+        "/dungeon - what the dungeon here is, or how far your run is",
+        "/trade <name> - ask someone in the room to trade items, materials and",
+        "gold (also the Trade button next to your target).",
+        "Nothing changes hands until you both confirm",
+        "/trade accept, /trade decline",
+        "- answer a request to trade (/trade cancel: call it off)",
+        "/meter (/dps) - open the damage meter: what you and your group deal,",
+        "heal and take (M; also /meter reset, /meter report)",
+        "/leaderboard (/ranks) - who stands where in the realm (R). Name a board to",
+        "open it: /ranks wealth, /ranks gathering, /ranks cards,",
+        "/ranks guilds",
+        "/cards (/collection) - your album of collectible cards (K). Every kill has",
+        "a small chance to drop the card of what you slew,",
+        "and every gathering action that of the node;",
+        "complete a set for its bonus",
+        "/storage (/stash) - your account storage, shared by all your characters,",
+        "and your guild's. Put things in and take them out",
+        "in a town; Deposit All stores your whole backpack",
+        "/compound (/land) - go out to your guild's land from a town, or open its",
+        "map when you are there. Clear the land next to",
+        "your guild's by gathering what stands on it",
+        "/claim - claim the cleared land you stand on for your guild,",
+        "paid from guild storage (leader and officers)",
+        "/workshop <name>, /workshop upgrade",
+        "- build a workshop (Smithy, Sawmill, Brickworks,",
+        "Tannery, Weaving Shed, Apothecary, Kitchen) on",
+        "claimed land you stand on, or upgrade the one you",
+        "are in (leader and officers). Its stations are",
+        "better than the ones in town",
+        "/hall build, /hall upgrade",
+        "- build the Guild Hall on claimed land you stand on,",
+        "or upgrade it from inside (leader and officers).",
+        "Guild perks are spent in it, and each level lets",
+        "a perk hold one more point",
+        "/leave - walk out of a dungeon, or back to town from the gate",
+        "of your guild's land",
+        "/gather [name] - gather a tree, ore vein or dirt patch in the room (or",
+        "click it under Nodes). Needs the right tool equipped",
+        "/gather stop - stop gathering",
+        "/craft [recipe] [n|all]",
+        "- open the crafting window at a station here, or",
+        "craft a recipe of it n times (default 1) or as",
+        "many as your bag covers: /craft copper bar all",
+        "/craft stop - stop crafting",
+        "/hunt, /hunt stop - the Hunt window: pick creatures you have killed",
+        "enough of (usually 10) and be walked to the nearest",
+        "one alive / call it off",
+        "/autogather, /autogather stop",
+        "- the Auto-gather window (also /ag): pick nodes whose",
+        "cards you own and gather them one after another /",
+        "call it off",
+        "/autorun, /autorun stop",
+        "- auto-run the dungeon you are at the entrance of or",
+        "inside (also /ar), once you have mastered it: land",
+        "the killing blow on 100 of its creatures and 10 of",
+        "its bosses / stop auto-running",
+        "/teleport [town] (/tp) - go to a town's well, once you are far enough in its",
+        "quests (T; without a town: the Teleport window).",
+        "Not from a fight or a dungeon; every 15 minutes",
+        "/respawn town, /respawn zone",
+        "- while dead: come back in town, or in the zone you",
+        "fell in (also the buttons under the death timer)",
+        "/display (/options) - choose what the log shows (hide room descriptions,",
+        "combat lines...) and move chat to its own window",
+        "/guild - open your guild's window (roster, bank, perks)",
+        "/guilds - the greatest guilds of the realm",
+        "/guild create <TAG> <name>",
+        "- found a guild at a guild registrar (1,000 gold, level 5)",
+        "/guild invite <name> - invite someone online (also: /guild accept, /guild decline,",
+        "/guild leave, /guild kick/promote/demote/transfer <name>)",
+        "/guild deposit <gold> - put gold in the guild bank (officers: /guild withdraw <gold>)",
+        "/guild motd <text> - set the guild's message of the day",
+        "/guild perk <perk> - spend a perk point (also: /guild resetperks,",
+        "/guild prestige, /guild disband)",
+        "/gu <msg> - talk to your guild, wherever its members are",
+        "Commands start with /. Anything else you type goes to your default channel.",
+        "Hotkeys shown are the defaults; change them with the Keys button."
+      ],
+      "tail": " auto-attack a mob (your target if no name; Ctrl+A)\n\n/attack, /kill (/k) [name]\n\n/target <name>          - select a target (or Ctrl+1..5 for Room Targets)\n\n/search                 - look for a way nobody shows you\n\n/exits                  - list the exits\n\n/look, /examine <name>  - look at someone in the room\n\n/look (/l)              - describe the room\n\nMovement: /n, /s, /e, /w, /u, /d (or /north ... /down), arrow keys, PageUp/PageDown\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    }
+  ],
+  "initial": {
+    "scene": "Marta's General Goods",
+    "coords": "3, 0",
+    "zone": "Hollowbrook"
+  }
+}

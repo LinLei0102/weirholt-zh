@@ -1,0 +1,1248 @@
+{
+  "task": "quests-a",
+  "goal": "Simplified Chinese (zh-CN) localization for Weirholt, a browser MMORPG.",
+  "style": "Natural, literary yet concise game Chinese. Faithful to meaning; no omissions, no summaries. Consistent terminology per docs/glossary.md and existing locales/zh-CN.json.",
+  "output": "Write only valid UTF-8 JSON to the assigned output file. Do not edit any shared project files.",
+  "instructions": [
+    "Translate each quest name and description into natural Simplified Chinese.",
+    "Translate giver names and place strings into Chinese consistently; use standard transliterations for personal names and semantic names already listed in docs/glossary.md for places/factions. For place use format like \"幽溪镇：玛塔杂货铺\" (keep the colon).",
+    "Translate each asks item into Chinese, e.g. \"Bring Raw Meat ×6\" -> \"带来生肉 ×6\"; keep × and numbers. Use common verbs Bring=带来, Slay=击杀, Talk to=与…交谈, Collect=收集.",
+    "Translate each rewards item: numeric XP -> \"60 经验\" (or \"60 点经验\"), gold -> \"15 金币\"; item names -> Chinese item names. Keep numbers exact.",
+    "Keep every array length and entry order unchanged.",
+    "Output JSON shape: {\"quests\":{\"<slug>\":{\"name\":\"...\",\"description\":\"...\",\"giver\":\"...\",\"place\":\"...\",\"asks\":[\"...\"],\"rewards\":[\"...\"]}},\"names\":{\"<English proper name>\":\"<Chinese>\"}}",
+    "Put every personal/place name you translated into the top-level names map (only unique new names) so the integrator can enforce consistency.",
+    "Do not translate the slug. Return only the JSON file content written to your assigned path; reply with a short summary and any uncertain proper names."
+  ],
+  "quests": [
+    {
+      "slug": "empty-larder",
+      "name": "Empty Larder",
+      "giver": "Marta",
+      "place": "Hollowbrook: Marta's General Goods",
+      "level": "Level 1",
+      "description": "Marta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.",
+      "asks": [
+        "Bring Raw Meat ×6"
+      ],
+      "rewards": [
+        "60 XP",
+        "15 gold",
+        "2 Bread"
+      ]
+    },
+    {
+      "slug": "hands-for-the-harvest",
+      "name": "Hands for the Harvest",
+      "giver": "Marta",
+      "place": "Hollowbrook: Marta's General Goods",
+      "level": "Level 1",
+      "description": "Marta's cousin knows every root and bulb in the Reach and will not work on an empty stomach. Bring meat for the pot and feathers for a bed, and there will be roots and greens on Marta's shelves again.",
+      "asks": [
+        "Bring Raw Meat ×4",
+        "Bring Grouse Feather ×4"
+      ],
+      "rewards": [
+        "50 XP",
+        "15 gold"
+      ]
+    },
+    {
+      "slug": "quills-and-pelts",
+      "name": "Quills and Pelts",
+      "giver": "Brannoc",
+      "place": "Hollowbrook: Brannoc's Forge",
+      "level": "Level 2",
+      "description": "Brannoc wants porcupine quills for rivet punches and fox pelts to line a pair of gauntlets. Both live on the pine ridges of Tamarack Reach.",
+      "asks": [
+        "Bring Porcupine Quill ×5",
+        "Bring Fox Pelt ×3"
+      ],
+      "rewards": [
+        "120 XP",
+        "25 gold",
+        "Quilled Bracers"
+      ]
+    },
+    {
+      "slug": "the-dammed-creek",
+      "name": "The Dammed Creek",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 2",
+      "description": "Beavers have dammed the creek above the town and the pools below it have gone still and empty. An angler who fished them all their life has nothing to do. Break the beavers' hold.",
+      "asks": [
+        "Slay Beaver ×5"
+      ],
+      "rewards": [
+        "90 XP",
+        "20 gold",
+        "Reed Band"
+      ]
+    },
+    {
+      "slug": "the-girdled-pines",
+      "name": "The Girdled Pines",
+      "giver": "Old Ysolde",
+      "place": "Hollowbrook: The Curio Stall",
+      "level": "Level 2",
+      "description": "Porcupines are stripping the bark off the good pines and a woodcutter Ysolde knows has given up on the stand. Clear them out and the stand will be worth cutting again.",
+      "asks": [
+        "Slay Porcupine ×5"
+      ],
+      "rewards": [
+        "90 XP",
+        "20 gold"
+      ]
+    },
+    {
+      "slug": "the-trappers-count",
+      "name": "The Trapper's Count",
+      "giver": "Old Ysolde",
+      "place": "Hollowbrook: The Curio Stall",
+      "level": "Level 3",
+      "description": "A trapper kept a cabin out in the Reach and a tally stick by its door. Wolves have the run of the place now, and Ysolde says a wolverine has made off with the stick. Thin the wolves and bring her the stick.",
+      "asks": [
+        "Slay Timber Wolf ×6",
+        "Bring Notched Stick"
+      ],
+      "rewards": [
+        "200 XP",
+        "40 gold",
+        "Trapper's Knot"
+      ]
+    },
+    {
+      "slug": "a-pick-for-hire",
+      "name": "A Pick for Hire",
+      "giver": "Brannoc",
+      "place": "Hollowbrook: Brannoc's Forge",
+      "level": "Level 4",
+      "description": "Brannoc's ore came from a miner who worked the tunnels of Rimefall Hollow until the Hoarfrost crew and their hounds moved in. Thin the hounds and bring tokens off the crew, and the miner can get back to work.",
+      "asks": [
+        "Slay Sled Hound ×4",
+        "Bring Hoarfrost Token ×3"
+      ],
+      "rewards": [
+        "200 XP",
+        "45 gold",
+        "Miner's Mittens"
+      ]
+    },
+    {
+      "slug": "upstream",
+      "name": "Upstream",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 4",
+      "description": "The creek that feeds this town comes down from the ice. There are people living on it now. A well is only as clean as what is upstream of it. Go and see.",
+      "asks": [
+        "Slay Hoarfrost Cutpurse ×5",
+        "Slay Hoarfrost Lookout ×3"
+      ],
+      "rewards": [
+        "350 XP",
+        "80 gold",
+        "3 Healing Potion"
+      ]
+    },
+    {
+      "slug": "clean-to-the-source",
+      "name": "Clean to the Source",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 5",
+      "description": "There is a spring under that ice, behind a door the thieves keep shut, and someone sits beside it drinking. See that she drinks no more.",
+      "asks": [
+        "Slay Captain Ysane Coldhand"
+      ],
+      "rewards": [
+        "700 XP",
+        "150 gold",
+        "Keeper's Ring"
+      ]
+    },
+    {
+      "slug": "nobody-asked",
+      "name": "Nobody's Asked for It",
+      "giver": "Old Ysolde",
+      "place": "Hollowbrook: The Curio Stall",
+      "level": "Level 7",
+      "description": "That gang under the ice has a whole town's silver down on their lower floor: plate, spoons, candlesticks. It'll only tarnish in the damp, dear, and nobody's come asking after it. Bring me twenty-five pieces off them and I'll see it's kept somewhere dry.",
+      "asks": [
+        "Bring Stolen Silver ×25"
+      ],
+      "rewards": [
+        "800 XP",
+        "180 gold"
+      ]
+    },
+    {
+      "slug": "the-captains-cup",
+      "name": "The Captain's Cup",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 8",
+      "description": "You came by it, then. I can hear it on your belt. May I?",
+      "asks": [
+        "Bring Ysane's Cup"
+      ],
+      "rewards": [
+        "600 XP",
+        "200 gold"
+      ]
+    },
+    {
+      "slug": "round-the-wall",
+      "name": "Round the Wall",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 9",
+      "description": "The creek leaves this town by the east and becomes a river, and my brothers are down it. They are owed word. The gate stays as it is, but there is a path by the water, round the wall. Nobody has walked it since the leaves turned and it has gone back to the animals. Make it fit to walk.",
+      "asks": [
+        "Slay Coyote ×8",
+        "Slay Badger ×4"
+      ],
+      "rewards": [
+        "900 XP",
+        "180 gold",
+        "3 Healing Potion"
+      ]
+    },
+    {
+      "slug": "keep-the-road",
+      "name": "Keep the Road",
+      "giver": "Hob",
+      "place": "The Low Road: Sallow Ferry",
+      "level": "Level 10",
+      "description": "A road wants walking or it stops being one. Thin whatever's on it between here and the ninth stone and I'll call the crossing paid.",
+      "asks": [
+        "Slay Coyote ×6",
+        "Slay Cougar ×4"
+      ],
+      "rewards": [
+        "400 XP",
+        "100 gold"
+      ]
+    },
+    {
+      "slug": "word-downstream",
+      "name": "Word Downstream",
+      "giver": "Brother Halvard",
+      "place": "Hollowbrook: Chapel of the Clear Well",
+      "level": "Level 10",
+      "description": "My brothers went down to Sallowford, where the river slows. It is too wide there to wade. There is a ferry, and a ferryman who works it; speak to him first and he will see you over. Then find Brother Wystan and tell him the spring is seen to. Tell him what has already gone down the river is his to see to. He will know how much that is. He always does.",
+      "asks": [
+        "Talk to Hob"
+      ],
+      "rewards": [
+        "800 XP",
+        "150 gold",
+        "Waystone Ring"
+      ]
+    },
+    {
+      "slug": "worse-deeper",
+      "name": "Worse Deeper",
+      "giver": "Brannoc",
+      "place": "Hollowbrook: Brannoc's Forge",
+      "level": "Level 10",
+      "description": "My miner's back down the Hollow and won't go below the tin level. Says the old shaft's broken through into something and there are things coming up out of it, white ones, no eyes. I don't pay for stories. Go and look, and thin whatever it is.",
+      "asks": [
+        "Slay Pale Cave Cricket ×8",
+        "Slay Blind Salamander ×5"
+      ],
+      "rewards": [
+        "900 XP",
+        "180 gold"
+      ]
+    },
+    {
+      "slug": "dressed-stone",
+      "name": "Dressed Stone",
+      "giver": "Brannoc",
+      "place": "Hollowbrook: Brannoc's Forge",
+      "level": "Level 11",
+      "description": "Fitted stone, under a tin mine. Nobody lines a drain that deep. There'll be something sitting in it; there always is. Bring me a piece of whatever the old masons used for cramps. I want to know what they had that I haven't.",
+      "asks": [
+        "Slay Culvert Warden",
+        "Bring Grey Iron Cramp ×3"
+      ],
+      "rewards": [
+        "1100 XP",
+        "220 gold",
+        "Grey Iron Hatchet"
+      ]
+    },
+    {
+      "slug": "toll-in-silver",
+      "name": "Toll in Silver",
+      "giver": "Hob",
+      "place": "The Low Road: Sallow Ferry",
+      "level": "Level 11",
+      "description": "There's a crew in the toll house, came down off the ice a fortnight back with sacks that clinked. They take from anyone on the low road, which is nobody, so now they take from me. Move them on. All of them. There's more than you'd think.",
+      "asks": [
+        "Slay Hoarfrost Deserter ×20"
+      ],
+      "rewards": [
+        "1100 XP",
+        "250 gold",
+        "Fenman's Boots"
+      ]
+    },
+    {
+      "slug": "small-beer",
+      "name": "Small Beer",
+      "giver": "Dunstan Pell",
+      "place": "Sallowford: The Withy Inn",
+      "level": "Level 12",
+      "description": "Marta's sent down a cask of small beer every market week for twenty years, and not one since the leaves turned. Go and ask her what I've done.",
+      "asks": [
+        "Talk to Marta"
+      ],
+      "rewards": [
+        "700 XP",
+        "100 gold",
+        "3 Pumpkin Pie"
+      ]
+    },
+    {
+      "slug": "the-count",
+      "name": "The Count",
+      "giver": "Brother Wystan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 12",
+      "description": "Every house in Sallowford draws from one of five wells, and I must know which house draws from which. People will tell a stranger what they won't tell a man holding a ledger. Ask at the mill, the inn, the eel stall and the registry. I have the other eighty-seven.",
+      "asks": [
+        "Talk to Hesper Nall",
+        "Talk to Dunstan Pell",
+        "Talk to Maud Brack",
+        "Talk to Registrar Odalys"
+      ],
+      "rewards": [
+        "1000 XP",
+        "200 gold",
+        "Clerk's Gloves"
+      ]
+    },
+    {
+      "slug": "the-rolls",
+      "name": "The Rolls",
+      "giver": "Registrar Odalys",
+      "place": "Sallowford: The Registry",
+      "level": "Level 12",
+      "description": "I came down the road with the rolls on one mule and my seal-press on another. The second mule went no further than the toll house. I cannot swear a company without the seal. The man who has it is called Harl, and he is owed three weeks' wages by somebody.",
+      "asks": [
+        "Bring Registry Seal"
+      ],
+      "rewards": [
+        "1000 XP",
+        "250 gold"
+      ]
+    },
+    {
+      "slug": "what-the-fen-drinks",
+      "name": "What the Fen Drinks",
+      "giver": "Brother Tolan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 13",
+      "description": "A limed well is clean till the fen comes back into it, and this fortnight the fen comes back by evening. Something's wrong in the withy beds. The otters have stopped minding people. Bring me their pelts and let me look.",
+      "asks": [
+        "Slay Quiet Otter ×6",
+        "Bring Rimed Pelt ×4"
+      ],
+      "rewards": [
+        "1300 XP",
+        "260 gold",
+        "3 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "how-far-down",
+      "name": "How Far Down",
+      "giver": "Brother Wystan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 14",
+      "description": "If it is in the otters it is in the fen, and the fen is long. I want its far edge. Go down toward the weir and tell me where the animals start behaving like animals again.",
+      "asks": [
+        "Slay Still Heron ×5",
+        "Slay Quiet Stag ×3"
+      ],
+      "rewards": [
+        "1400 XP",
+        "280 gold",
+        "Withy Cap",
+        "Sounding Rod"
+      ]
+    },
+    {
+      "slug": "the-morning-bushel",
+      "name": "The Morning Bushel",
+      "giver": "Brother Tolan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 14",
+      "description": "Five wells, a bushel each, every morning, and by evening the fen's back in them. Bring me what's wearing frost out there and I'll know where to put tomorrow's lime.",
+      "asks": [
+        "Bring Rimed Pelt ×6"
+      ],
+      "rewards": [
+        "500 XP",
+        "120 gold"
+      ]
+    },
+    {
+      "slug": "supper-kept",
+      "name": "Supper Kept",
+      "giver": "Maud Brack",
+      "place": "Sallowford: Market Cross",
+      "level": "Level 15",
+      "description": "Aldric came down from the traps three weeks back, slow, and wouldn't eat. He wasn't ill. He'd just gone quiet. Then one night he got up and walked back out to the race. Find him. Tell him his supper's kept.",
+      "asks": [
+        "Bring Brack's Eel Spear"
+      ],
+      "rewards": [
+        "1500 XP",
+        "300 gold",
+        "Brack's Eel Spear"
+      ]
+    },
+    {
+      "slug": "older-than-the-mill",
+      "name": "Older Than the Mill",
+      "giver": "Hesper Nall",
+      "place": "Sallowford: The Mill",
+      "level": "Level 16",
+      "description": "The race isn't mine. It was here before the mill. Something's slowing it up in the hills, and I sent two men to clear it the week before last. There are people standing in it up there now, and they aren't mine either. I want my water.",
+      "asks": [
+        "Slay Quiet Mill-Hand ×8",
+        "Slay Race Pike ×4"
+      ],
+      "rewards": [
+        "1600 XP",
+        "320 gold",
+        "Fen Leggings"
+      ]
+    },
+    {
+      "slug": "the-ring-on-the-arch",
+      "name": "The Ring on the Arch",
+      "giver": "Brother Wystan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 16",
+      "description": "There is a works at the head of that race. It is ours, and very old. Brother Osric went up to see to it the day we came and has not sent word. He is a careful man and slow to write. Go and see.",
+      "asks": [
+        "Slay Quiet Eel-Catcher ×6",
+        "Bring Osric's Lantern"
+      ],
+      "rewards": [
+        "1600 XP",
+        "320 gold",
+        "3 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "seen-to",
+      "name": "Seen To",
+      "giver": "Brother Wystan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 17",
+      "description": "Osric kept the Lower Works for thirty years and in thirty years never drank from it. If he is sitting by the sluice, he has drunk. See that he drinks no more. And bring me his ledger. He will have kept it. I should like to know the morning.",
+      "asks": [
+        "Slay Brother Osric",
+        "Bring Osric's Ledger"
+      ],
+      "rewards": [
+        "2400 XP",
+        "500 gold",
+        "Keeper's Seal"
+      ]
+    },
+    {
+      "slug": "left-behind",
+      "name": "Left Behind",
+      "giver": "Corwen Hale",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 18",
+      "description": "Corwen Hale had forty wyrms and four men, and the pens are open. The young ones the King never branded are loose in the Hartwood, eating his deer. Put them down before they find out the rides lead north.",
+      "asks": [
+        "Slay Feral Wyrmling ×8"
+      ],
+      "rewards": [
+        "1800 XP",
+        "120 gold",
+        "Wyrmkeeper's Gauntlets"
+      ]
+    },
+    {
+      "slug": "the-kings-larder",
+      "name": "The King's Larder",
+      "giver": "Tamsin Reed",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 18",
+      "description": "The lodge eats what the Chase gives, and the Chase gives hinds. Tamsin wants eight haunches of venison. If a boar gets in your way, that's the King's boar and the King's dinner as well.",
+      "asks": [
+        "Bring Venison ×8",
+        "Slay Chase Boar ×4"
+      ],
+      "rewards": [
+        "1800 XP",
+        "140 gold",
+        "Verderer's Boots"
+      ]
+    },
+    {
+      "slug": "three-dates",
+      "name": "Three Dates",
+      "giver": "Brother Wystan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 18",
+      "description": "Osric has the water at the Works clear, and writes so, until a morning I can put a number to. Halvard wrote to us that he barred his gate the day the first of his people went quiet. I should like a third number from someone who is not a Keeper. Ask the ferryman when the top road shut. Ask the innkeeper when his carter was turned back. Ask the registrar which night she left.",
+      "asks": [
+        "Talk to Hob",
+        "Talk to Dunstan Pell",
+        "Talk to Registrar Odalys"
+      ],
+      "rewards": [
+        "1500 XP",
+        "300 gold"
+      ]
+    },
+    {
+      "slug": "seen-from-below",
+      "name": "Seen From Below",
+      "giver": "Brother Tolan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 19",
+      "description": "I've limed that well. I've drunk from it. I looked down it and thought, that's the cleanest water I ever saw. Go and find out what I was looking at. Then go up and tell him you've seen it. I want him to know somebody has.",
+      "asks": [
+        "Slay The Guest in the Well"
+      ],
+      "rewards": [
+        "4000 XP",
+        "1000 gold",
+        "A New Tin Cup"
+      ]
+    },
+    {
+      "slug": "snares-on-the-rides",
+      "name": "Snares on the Rides",
+      "giver": "Tamsin Reed",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 19",
+      "description": "Somebody has been setting wire on every ride south of the water. Bring Tamsin the wire, and give the men who set it a reason to go home.",
+      "asks": [
+        "Slay Poacher ×6",
+        "Bring Poacher's Snare ×6"
+      ],
+      "rewards": [
+        "2200 XP",
+        "160 gold",
+        "3 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "three-works",
+      "name": "Three Works",
+      "giver": "Brother Wystan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 19",
+      "description": "There are three works on that water. You have seen to the top one and the bottom one. The third is under his feet, and it is the only one of the three we were never shown. Tolan has walked more culverts than I have. Ask him how a person gets under a well without going down it.",
+      "asks": [
+        "Talk to Brother Tolan"
+      ],
+      "rewards": [
+        "800 XP",
+        "5 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "keep-the-rides",
+      "name": "Keep the Rides",
+      "giver": "Tamsin Reed",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 20",
+      "description": "The rides want walking every day or the Chase forgets whose it is. Thin the wolves in the coppice and whoever is setting wire there, and Tamsin will call it a day's keeping.",
+      "asks": [
+        "Slay Coppice Wolf ×6",
+        "Slay Poacher ×4"
+      ],
+      "rewards": [
+        "1500 XP",
+        "150 gold"
+      ]
+    },
+    {
+      "slug": "old-ninetines",
+      "name": "Old Ninetines",
+      "giver": "Tamsin Reed",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 20",
+      "description": "Eleven autumns the King has ridden after the great hart on the Hart's Lawn, and eleven autumns come home without him. If His Majesty isn't coming this year, Tamsin will not have the poachers take him. Bring her his antlers.",
+      "asks": [
+        "Bring Ninetines' Antlers"
+      ],
+      "rewards": [
+        "2600 XP",
+        "200 gold",
+        "Hart's Horn Ring"
+      ]
+    },
+    {
+      "slug": "the-collars",
+      "name": "The Collars",
+      "giver": "Corwen Hale",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 20",
+      "description": "The branded wyrms went into the coppice after scents. A wyrm with the King's mark doesn't stop until it finds what it was set on, and there is nobody left at the lodge to call one off. Corwen wants their collars back.",
+      "asks": [
+        "Slay Strayed Wyrm ×6",
+        "Bring Wyrm Collar ×5"
+      ],
+      "rewards": [
+        "2600 XP",
+        "180 gold",
+        "Kennelman's Jerkin"
+      ]
+    },
+    {
+      "slug": "twelve-carts",
+      "name": "Twelve Carts",
+      "giver": "Brother Wystan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 20",
+      "description": "I have an order standing at the wheelwright's. Twelve, deep beds, paid in advance. I should like you to be the one to tell him. You have earned a pleasant errand.",
+      "asks": [
+        "Talk to Joss Arden"
+      ],
+      "rewards": [
+        "1500 XP",
+        "400 gold"
+      ]
+    },
+    {
+      "slug": "black-wat",
+      "name": "Black Wat",
+      "giver": "Tamsin Reed",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 22",
+      "description": "The man who runs the snares wears a verderer's coat and a verderer's badge, and the verderer they belong to went north with the train. Tamsin wants the badge back. The poachers' camp is in the coppice, west of the ride.",
+      "asks": [
+        "Bring Verderer's Badge"
+      ],
+      "rewards": [
+        "3200 XP",
+        "260 gold",
+        "Greenwood Jerkin"
+      ]
+    },
+    {
+      "slug": "swallow-holes",
+      "name": "Swallow Holes",
+      "giver": "Corwen Hale",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 22",
+      "description": "Grey wyrms are what the pale ones are before anybody breeds them, and they have come up out of the sinks since the train left. The young ones follow them down the holes. Corwen wants the holes emptied.",
+      "asks": [
+        "Slay Grey Wyrm ×6",
+        "Slay Swallow-Hole Wyrm ×6"
+      ],
+      "rewards": [
+        "3400 XP",
+        "260 gold",
+        "Sinkstone Maul"
+      ]
+    },
+    {
+      "slug": "the-brood",
+      "name": "The Brood",
+      "giver": "Corwen Hale",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 24",
+      "description": "She is laying again, and with nobody at the rim to take the eggs, they are hatching. Corwen wants the brood thinned before it fills the Scar: the hatchlings, the guardians on the clutches and the drakes.",
+      "asks": [
+        "Slay Brood Hatchling ×10",
+        "Slay Brood Guardian ×6",
+        "Slay Brood Drake ×6"
+      ],
+      "rewards": [
+        "4200 XP",
+        "320 gold",
+        "Brood-Shell Shield"
+      ]
+    },
+    {
+      "slug": "the-first-brand",
+      "name": "The First Brand",
+      "giver": "Corwen Hale",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 24",
+      "description": "Past the sinks is the stone where the Crown has branded every wyrm it ever owned. The first of them lies by it now and won't let anyone near the irons. Corwen wants the iron back. It has the King's sigil on it.",
+      "asks": [
+        "Bring The King's Iron"
+      ],
+      "rewards": [
+        "4000 XP",
+        "320 gold",
+        "Brandscale Greaves"
+      ]
+    },
+    {
+      "slug": "a-letter-up-the-hill",
+      "name": "A Letter Up the Hill",
+      "giver": "A Letter",
+      "place": "The Bracken Fells: The Drowned Shepherd's Hut",
+      "level": "Level 25",
+      "description": "A letter on the table of a hut in a hollow, weighted with a stone, for Morwen at Hagg End. The water has been up and down the hollow many times since it was written. Take it to her.",
+      "asks": [
+        "Talk to Morwen Hagg"
+      ],
+      "rewards": [
+        "4000 XP",
+        "200 gold",
+        "The Shepherd's Crook"
+      ]
+    },
+    {
+      "slug": "keep-the-drove",
+      "name": "Keep the Drove",
+      "giver": "Ivo Hagg",
+      "place": "Hagg End: The Hagg Inn",
+      "level": "Level 25",
+      "description": "The foxes and the crows are back on the Shieling. Same as yesterday. Same as tomorrow, I expect.",
+      "asks": [
+        "Slay Fell Fox ×6",
+        "Slay Hooded Crows ×6"
+      ],
+      "rewards": [
+        "2500 XP",
+        "200 gold"
+      ]
+    },
+    {
+      "slug": "the-drove",
+      "name": "The Drove",
+      "giver": "Ivo Hagg",
+      "place": "Hagg End: The Hagg Inn",
+      "level": "Level 25",
+      "description": "The drove should have come through at the back end. It didn't. The Shieling is full of sheep that won't be driven and foxes that have found that out. Clear them off either side of the road, sheep and foxes both, and I'll send word down the valley that the road's open.",
+      "asks": [
+        "Slay Quiet Ewe ×8",
+        "Slay Fell Fox ×6"
+      ],
+      "rewards": [
+        "4500 XP",
+        "350 gold",
+        "Drover's Jerkin"
+      ]
+    },
+    {
+      "slug": "the-pale-mother",
+      "name": "The Pale Mother",
+      "giver": "Corwen Hale",
+      "place": "The King's Chase: The Wardens' Lodge",
+      "level": "Level 25",
+      "description": "She has always been in the pit. The keepers fed her and took her young and put the King's mark on them, and she let them, because there were always forty of them at the rim with irons. There are four now. Corwen says it will take twenty, and it will want all twenty.",
+      "asks": [
+        "Slay The Pale Mother"
+      ],
+      "rewards": [
+        "6000 XP",
+        "600 gold",
+        "Wyrmmaster's Ring"
+      ]
+    },
+    {
+      "slug": "wet-fleece",
+      "name": "Wet Fleece",
+      "giver": "Dafydd Lew",
+      "place": "Hagg End: The Pen",
+      "level": "Level 25",
+      "description": "They stand in the Washfold and they'll not come out, not for the dog, not for me. They're not eating. They're stood in water and not drinking. I can't watch it. Do it quick, and bring the mutton down for Ivo; it shouldn't go to waste.",
+      "asks": [
+        "Slay Quiet Ewe ×10",
+        "Bring Raw Meat ×6"
+      ],
+      "rewards": [
+        "4000 XP",
+        "300 gold",
+        "Shearer's Gloves"
+      ]
+    },
+    {
+      "slug": "where-it-comes-from",
+      "name": "Where It Comes From",
+      "giver": "Brother Tolan",
+      "place": "Sallowford: The Keepers' House",
+      "level": "Level 25",
+      "description": "The race is running higher than I've ever seen it, and clearer, and I've limed nothing up there. Water doesn't come from nowhere. There's a leat feeds it from the east, along the hill from the head of the race. Follow it up and find out who keeps it. Somebody must. Ask at the first place with a roof on it.",
+      "asks": [
+        "Talk to Ivo Hagg"
+      ],
+      "rewards": [
+        "3500 XP",
+        "300 gold",
+        "3 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "nobody-lifts-the-sluice",
+      "name": "Nobody Lifts the Sluice",
+      "giver": "Ivo Hagg",
+      "place": "Hagg End: The Hagg Inn",
+      "level": "Level 26",
+      "description": "The leat-keepers kept a bothy up in the leats, east of here, and a sluice-house on every channel. When the water ran short in summer they'd turn some of it to the fields. They've not turned a drop since spring. Go and see who's minding the sluices, and look in at the bothy while you're there.",
+      "asks": [
+        "Slay Quiet Leat-Keeper ×6",
+        "Talk to The Duty Roster"
+      ],
+      "rewards": [
+        "5000 XP",
+        "400 gold",
+        "Leat-Keeper's Boots"
+      ]
+    },
+    {
+      "slug": "the-washfold-ram",
+      "name": "The Washfold Ram",
+      "giver": "Dafydd Lew",
+      "place": "Hagg End: The Pen",
+      "level": "Level 26",
+      "description": "The old ram stands at the head of the dip trough, and the ewes go back to him as fast as you clear them. He's had the run of these fells nine years. He'll not know me now. See to him.",
+      "asks": [
+        "Slay The Washfold Ram"
+      ],
+      "rewards": [
+        "5000 XP",
+        "350 gold",
+        "Ram's Horn Helm"
+      ]
+    },
+    {
+      "slug": "the-kestrel",
+      "name": "The Kestrel",
+      "giver": "Ivo Hagg",
+      "place": "Hagg End: The Hagg Inn",
+      "level": "Level 27",
+      "description": "There's a kestrel hunts off the top of the aqueduct, the big one over the gorge. Twice the size of any kestrel I ever saw. It takes the hens out of the yard and goes back up there to eat them. You'll have to climb for it.",
+      "asks": [
+        "Slay The Kestrel of the Leats"
+      ],
+      "rewards": [
+        "5500 XP",
+        "400 gold",
+        "Kestrel's Eye"
+      ]
+    },
+    {
+      "slug": "the-leat-banks",
+      "name": "The Leat Banks",
+      "giver": "Dafydd Lew",
+      "place": "Hagg End: The Pen",
+      "level": "Level 27",
+      "description": "Voles are into the leat banks and the stoats are after the voles. A bank gives way, the water goes down the hill instead of along it, and I've a bog where I had grazing. Not that anybody's grazing. Thin them anyway. It's what we do.",
+      "asks": [
+        "Slay Water Voles ×8",
+        "Slay Stoat ×6"
+      ],
+      "rewards": [
+        "5000 XP",
+        "350 gold",
+        "3 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "hospital-corners",
+      "name": "Hospital Corners",
+      "giver": "The Duty Roster",
+      "place": "The Bracken Fells: The Leat-Keepers' Bothy",
+      "level": "Level 28",
+      "description": "The bothy's duty roster: every leat-keeper of the fells, his leat and his days. Against every name, the same three words in the same ink. Ivo Hagg at the inn will know the names. Take it down to him.",
+      "asks": [
+        "Talk to Ivo Hagg"
+      ],
+      "rewards": [
+        "5500 XP",
+        "400 gold",
+        "Leat-Keeper's Roster"
+      ]
+    },
+    {
+      "slug": "keep-the-fold",
+      "name": "Keep the Fold",
+      "giver": "Goodwife Annis",
+      "place": "Clowder Fold: The Fold Well",
+      "level": "Level 29",
+      "description": "The hounds are back at the hens, and the crows with them. We're very well here.",
+      "asks": [
+        "Slay Barrow Hound ×6",
+        "Slay Moor Wight-Crow ×6"
+      ],
+      "rewards": [
+        "3000 XP",
+        "250 gold"
+      ]
+    },
+    {
+      "slug": "very-well-here",
+      "name": "Very Well Here",
+      "giver": "Goodwife Annis",
+      "place": "Clowder Fold: The Fold Well",
+      "level": "Level 29",
+      "description": "You'll want water after that climb. There's a cup on the well. While you're here: the hounds have been at the hens again, and the crows at whatever the hounds leave. We'd be grateful. We're very well here, otherwise.",
+      "asks": [
+        "Slay Barrow Hound ×6",
+        "Slay Moor Wight-Crow ×8"
+      ],
+      "rewards": [
+        "6000 XP",
+        "450 gold",
+        "Bracken Ring"
+      ]
+    },
+    {
+      "slug": "rows",
+      "name": "Rows",
+      "giver": "Goodwife Annis",
+      "place": "Clowder Fold: The Fold Well",
+      "level": "Level 30",
+      "description": "The brothers come up from the valley in the spring to see to the cairns on the moor. They count them. They're late this year. Would you count them for us? It's only rows.",
+      "asks": [
+        "Talk to The Cairns"
+      ],
+      "rewards": [
+        "6500 XP",
+        "450 gold",
+        "4 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "upside-down",
+      "name": "Upside Down",
+      "giver": "An Iron-Bound Chest",
+      "place": "The Bracken Fells: The Barrow Chamber",
+      "level": "Level 30",
+      "description": "A tally stick notched in fives, in an iron-bound chest under the last cairn of the last row. Most of the notches are old. The last ones are cut by a different hand. Brother Wystan in Sallowford counts things. He will want to read it.",
+      "asks": [
+        "Talk to Brother Wystan"
+      ],
+      "rewards": [
+        "6000 XP",
+        "400 gold",
+        "The Tanner's Tally"
+      ]
+    },
+    {
+      "slug": "bats-in-the-swallets",
+      "name": "Bats in the Swallets",
+      "giver": "Goodman Garth",
+      "place": "Clowder Fold: Garth's House",
+      "level": "Level 31",
+      "description": "Bats come up out of the swallow holes at dusk, more every night, and the eels come up the leats in the dark after them. You'll want water after that. We're very well here.",
+      "asks": [
+        "Slay Swallow-Hole Bats ×8",
+        "Slay Blind Eel ×6"
+      ],
+      "rewards": [
+        "6500 XP",
+        "450 gold",
+        "3 Greater Healing Potion",
+        "3 Mana Potion"
+      ]
+    },
+    {
+      "slug": "thrown-outward",
+      "name": "Thrown Outward",
+      "giver": "Goodwife Annis",
+      "place": "Clowder Fold: The Fold Well",
+      "level": "Level 31",
+      "description": "There are barrows on the moor older than anybody. Some of them are open now. We don't go out after dark. Something walks the heather at night, going east, and it doesn't stop for the wall. Would you see to it? We're very well here.",
+      "asks": [
+        "Slay Barrow-Walker ×8",
+        "Slay The First Out"
+      ],
+      "rewards": [
+        "7000 XP",
+        "500 gold",
+        "Howe Ring"
+      ]
+    },
+    {
+      "slug": "grey-iron",
+      "name": "Grey Iron",
+      "giver": "Morwen Hagg",
+      "place": "Hagg End: Morwen's Smithy",
+      "level": "Level 32",
+      "description": "The leat-keepers used to bring me grey iron cramps to straighten. I never made one. I can't, and nobody in the valley can either. It's harder than steel and it doesn't rust. They came from somewhere in the Scar, where the leat goes into the ground. Find the forge and bring me cramps from it.",
+      "asks": [
+        "Slay The Founder",
+        "Bring Grey Iron Cramp ×4"
+      ],
+      "rewards": [
+        "7500 XP",
+        "550 gold",
+        "Grey Iron Mace"
+      ]
+    },
+    {
+      "slug": "the-bed-of-the-ossuary-leat",
+      "name": "The Bed of the Ossuary Leat",
+      "giver": "Morwen Hagg",
+      "place": "Hagg End: Morwen's Smithy",
+      "level": "Level 32",
+      "description": "There's a side channel in the Scar caves. The keepers' lad found it once, behind the falls, and came down here white as a sheet. He said its bed was laid with something. Bring me some of what it's laid with. I want to see it for myself.",
+      "asks": [
+        "Slay The Bed-Raker",
+        "Bring Pouch of the Leat Bed"
+      ],
+      "rewards": [
+        "7500 XP",
+        "550 gold",
+        "Raker's Gloves"
+      ]
+    },
+    {
+      "slug": "scree-wolves",
+      "name": "Scree Wolves",
+      "giver": "Goodman Garth",
+      "place": "Clowder Fold: Garth's House",
+      "level": "Level 33",
+      "description": "Wolves come down off the scree at the corrie and take whatever is out. The pike in the tarn take the ducks. We're very well here. Would you see to them?",
+      "asks": [
+        "Slay Scree Wolf ×8",
+        "Slay Ice-Tarn Pike ×4"
+      ],
+      "rewards": [
+        "8000 XP",
+        "600 gold",
+        "Scree-Hide Hood"
+      ]
+    },
+    {
+      "slug": "the-carts-go-up",
+      "name": "The Carts Go Up",
+      "giver": "Twelve Carts",
+      "place": "The Bracken Fells: The Cart Stand",
+      "level": "Level 33",
+      "description": "Twelve carts at the foot of the pass, the Sallowford wheelwright's mark on every tailboard, the beds swept clean. Their carters stand by them, waiting to go up. Whoever bought them keeps a ledger. Find the cart-master, then go down to Sallowford and tell Joss Arden where his carts have got to.",
+      "asks": [
+        "Slay Quiet Carter ×6",
+        "Slay The Cart-Master"
+      ],
+      "rewards": [
+        "8500 XP",
+        "700 gold",
+        "Carter's Coat"
+      ]
+    },
+    {
+      "slug": "the-lower-turns",
+      "name": "The Lower Turns",
+      "giver": "Ida Garrow",
+      "place": "The High Coll: The Foot of the Coll",
+      "level": "Level 35",
+      "description": "Ida Garrow carries the hospice's stores up the Coll twice a week, with a mule called Bess. This week the rams are down on the road, and the keepers in the shelter huts, who used to come out with a lamp, come out with the poker instead. Bess won't go past the first bend. Clear the turns.",
+      "asks": [
+        "Slay Snow Ram ×8",
+        "Slay Shelter-Keeper ×4"
+      ],
+      "rewards": [
+        "9000 XP",
+        "500 gold",
+        "Carrier's Boots"
+      ]
+    },
+    {
+      "slug": "shelter-stores",
+      "name": "Shelter Stores",
+      "giver": "Brother Aidan",
+      "place": "The High Coll: The Warming Room",
+      "level": "Level 36",
+      "description": "Every hut on the Coll is kept stocked and swept, for carters caught by the weather, and the huts on the turns are running short. Bring Aidan meat and pelts from the snow rams below. He'll salt the one and send the other down for bedding.",
+      "asks": [
+        "Bring Raw Meat ×10",
+        "Bring Rimed Pelt ×5"
+      ],
+      "rewards": [
+        "4000 XP",
+        "300 gold",
+        "3 Greater Healing Potion"
+      ]
+    },
+    {
+      "slug": "the-gallery",
+      "name": "The Gallery",
+      "giver": "Ida Garrow",
+      "place": "The High Coll: The Foot of the Coll",
+      "level": "Level 36",
+      "description": "Above the turns the road goes in under a stone roof, for the snow, and something lies up on the roof beams in the dark. Ida won't take Bess through it. Clear the gallery, then go on up to the hospice and tell Brother Aidan that the stores are coming.",
+      "asks": [
+        "Slay Gallery Lurker ×8"
+      ],
+      "rewards": [
+        "10000 XP",
+        "560 gold",
+        "Gallery Lantern"
+      ]
+    },
+    {
+      "slug": "the-frozen-carters",
+      "name": "The Frozen Carters",
+      "giver": "Brother Aidan",
+      "place": "The High Coll: The Warming Room",
+      "level": "Level 37",
+      "description": "Below the hospice the road climbs beside the Ice Falls, and a line of carts was caught there by the weather. The drivers are still sitting up on the boxes. They don't like to be moved, Aidan says, and he would not ask anyone to go down there who hadn't come up through the gallery. Clear the road, and the man on the first cart first of all.",
+      "asks": [
+        "Slay Frozen Carter ×8",
+        "Slay The Lead Carter"
+      ],
+      "rewards": [
+        "11000 XP",
+        "620 gold",
+        "Icefall Greaves"
+      ]
+    },
+    {
+      "slug": "the-knife-ridge",
+      "name": "The Knife Ridge",
+      "giver": "Brother Aidan",
+      "place": "The High Coll: The Warming Room",
+      "level": "Level 38",
+      "description": "Above the hospice the road runs out along the Knife Ridge, with the order's ring-stones beside it every hundred paces. The men who keep the stones upright have stopped coming down for their bread, and they turn back anyone who goes up. The eagles have begun taking travellers off the ridge. Aidan wants the road kept open, whoever is on it.",
+      "asks": [
+        "Slay Ridge Eagle ×8",
+        "Slay Stone-Setter ×6"
+      ],
+      "rewards": [
+        "12500 XP",
+        "700 gold",
+        "Knife Ridge Band"
+      ]
+    },
+    {
+      "slug": "a-cup-of-clear-water",
+      "name": "A Cup of Clear Water",
+      "giver": "Prior Malachy",
+      "place": "Tarnholm: The Prior's Room",
+      "level": "Level 39",
+      "description": "You have something of mine, I think. A cup, from the bottom of a well a long way from here. Would you give it to me? You needn't. Nobody needs to do anything. I only ask.",
+      "asks": [
+        "Bring A Cup of Clear Water"
+      ],
+      "rewards": [
+        "6000 XP",
+        "1000 gold"
+      ]
+    },
+    {
+      "slug": "deep-beds",
+      "name": "Deep Beds",
+      "giver": "Gethin Marl",
+      "place": "Tarnholm: The Cart Sheds",
+      "level": "Level 39",
+      "description": "Twelve new carts came up from Sallowford in the spring, good deep beds, a wheelwright's mark on every shaft. Fine work. Go down and tell the man they got here, all twelve. A maker likes to know.",
+      "asks": [
+        "Talk to Joss Arden"
+      ],
+      "rewards": [
+        "6000 XP",
+        "400 gold"
+      ]
+    },
+    {
+      "slug": "over-the-top",
+      "name": "Over the Top",
+      "giver": "Brother Aidan",
+      "place": "The High Coll: The Warming Room",
+      "level": "Level 39",
+      "description": "At the top of the pass is the Tarn Gate, and below it Tarnholm on its lake. Aidan has written a line to Brother Piran, the porter, to expect you. The wardens on the gate road will let you by, he says. If they don't, go through them, and their captain in the tower, and give Piran the letter.",
+      "asks": [
+        "Slay Tarn Gate Warden ×6",
+        "Slay The Captain of the Gate"
+      ],
+      "rewards": [
+        "15000 XP",
+        "900 gold",
+        "Climber's Helm"
+      ]
+    },
+    {
+      "slug": "the-lantern-round",
+      "name": "The Lantern Round",
+      "giver": "Nell Rook",
+      "place": "Tarnholm: The Bell Tower",
+      "level": "Level 39",
+      "description": "Every lantern in Tarnholm is lit, day and night, and somebody has to ask after the oil. Go round the ferryman, the Coles and the reeve, and ask whether they're short.",
+      "asks": [
+        "Talk to Abner Teague",
+        "Talk to Mags Cole",
+        "Talk to Gethin Marl"
+      ],
+      "rewards": [
+        "3000 XP",
+        "150 gold"
+      ]
+    },
+    {
+      "slug": "the-morning-catch",
+      "name": "The Morning Catch",
+      "giver": "Mags Cole",
+      "place": "Tarnholm: The Coles' House",
+      "level": "Level 39",
+      "description": "The Lantern takes my first char every morning, smoked, and Jory pays on the day. Carry a basket up to him, would you, and mind you don't stop to paddle.",
+      "asks": [
+        "Talk to Jory Wheal"
+      ],
+      "rewards": [
+        "2000 XP",
+        "120 gold",
+        "2 Smoked Tarn Char"
+      ]
+    },
+    {
+      "slug": "the-registry-of-waters",
+      "name": "The Registry of Waters",
+      "giver": "Mother Elspeth",
+      "place": "Tarnholm: The Registry of Waters",
+      "level": "Level 39",
+      "description": "Hollowbrook's roll came up the water with most of its names struck through and nothing in the margin. The Registry does not strike a name without a reason in the margin. There is a registrar in Sallowford who keeps the town's own rolls, and keeps them current. Go down and ask her for every name, and I will finish ours.",
+      "asks": [
+        "Talk to Registrar Odalys"
+      ],
+      "rewards": [
+        "20000 XP",
+        "1500 gold",
+        "5 Superior Healing Potion"
+      ]
+    },
+    {
+      "slug": "the-same-answer",
+      "name": "The Same Answer",
+      "giver": "Agnes Thorne",
+      "place": "Tarnholm: The Schoolroom",
+      "level": "Level 39",
+      "description": "Every slate in my room has the same answer on it, and it's the right one. Twenty-six children. Take a slate down to the brother at the Hall who likes sums, and ask him if he's ever seen the like.",
+      "asks": [
+        "Talk to Brother Wystan"
+      ],
+      "rewards": [
+        "6000 XP",
+        "400 gold"
+      ]
+    },
+    {
+      "slug": "an-empty-cell",
+      "name": "An Empty Cell",
+      "giver": "Brother Wystan",
+      "place": "Tarnholm: The Keepers' Hall",
+      "level": "Level 40",
+      "description": "I went up to the Fount this morning to count the brothers who sat down. There is a brother sitting in every cell but one. The Sub-Prior's cell is swept and empty, and the Long Rest's book is gone from its shelf: the book with the names. He was not in the Fount when you went up. Where does a man go from here without being seen? Down. The Conduit leaves the lake at the Gauging House, below the boathouse, and the brother there writes down everything that goes down it. Ask Brother Gamel.",
+      "asks": [
+        "Talk to Brother Gamel"
+      ],
+      "rewards": [
+        "24000 XP",
+        "2000 gold",
+        "3 Superior Healing Potion"
+      ]
+    }
+  ]
+}

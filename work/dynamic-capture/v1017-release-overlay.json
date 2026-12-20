@@ -1,0 +1,238 @@
+{
+  "capturedAt": "2026-12-19T14:07:43.371Z",
+  "version": "1.0.17",
+  "cid": "634",
+  "mode": "Native browser evidence. Raw page and built-overlay page each opened the actual character sheet and clicked the actual #respec-button; every dialog was dismissed, none accepted. Lynx Pelt label and Trapper's Cabin area card were injected into the real overlay page for DOM verification; they were not naturally triggered loot or travel.",
+  "raw": {
+    "dialogs": [
+      {
+        "type": "confirm",
+        "message": "Refund every stat and ability point you've spent? Abilities you bought lock again and ranks reset until you spend the points anew.",
+        "during": "raw-refund-dialog"
+      }
+    ],
+    "initial": {
+      "scene": "Spruce Wood",
+      "zone": "Tamarack Reach",
+      "coords": "13, 9"
+    },
+    "attempts": 2,
+    "skillTab": true,
+    "respec": {
+      "id": "respec-button",
+      "text": "Respec",
+      "title": "Refund all spent stat and ability points",
+      "phxClick": "respec",
+      "confirm": "Refund every stat and ability point you've spent? Abilities you bought lock again and ranks reset until you spend the points anew."
+    },
+    "refundDialog": "Refund every stat and ability point you've spent? Abilities you bought lock again and ranks reset until you spend the points anew."
+  },
+  "overlay": {
+    "dialogs": [
+      {
+        "type": "confirm",
+        "message": "要返还已花费的所有属性点和技能点吗？你已购买的技能会重新锁定，阶位也会重置，直到你重新花费这些点数。",
+        "during": "overlay-refund-dialog"
+      },
+      {
+        "type": "confirm",
+        "message": "要把所有快捷键恢复为默认设置吗？",
+        "during": "overlay-direct-confirms"
+      },
+      {
+        "type": "confirm",
+        "message": "要把背包和材料袋中的所有物品都存入账号仓库吗？已穿戴的装备会留在身上。",
+        "during": "overlay-direct-confirms"
+      },
+      {
+        "type": "confirm",
+        "message": "要放弃任务“空食橱”吗？已取得的进度将会丢失。",
+        "during": "overlay-direct-confirms"
+      },
+      {
+        "type": "confirm",
+        "message": "要删除角色“Wayfareradte”吗？此操作无法撤销。",
+        "during": "overlay-direct-confirms"
+      },
+      {
+        "type": "confirm",
+        "message": "Unlisted browser confirmation",
+        "during": "overlay-direct-confirms"
+      },
+      {
+        "type": "confirm",
+        "message": "Refund every stat and ability point you've spent? Abilities you bought lock again and ranks reset until you spend the points anew.",
+        "during": "overlay-disabled"
+      },
+      {
+        "type": "confirm",
+        "message": "要删除角色“Wayfareradte”吗？此操作无法撤销。",
+        "during": "overlay-reenabled"
+      }
+    ],
+    "apiPresent": false,
+    "initial": {
+      "scene": "云杉林",
+      "zone": "落叶松原",
+      "coords": "13, 9"
+    },
+    "api": {
+      "present": true,
+      "version": "1.0.17"
+    },
+    "attempts": 1,
+    "skillTab": true,
+    "respec": {
+      "id": "respec-button",
+      "text": "洗点",
+      "title": "返还所有已分配的属性点和技能点",
+      "phxClick": "respec",
+      "confirm": "Refund every stat and ability point you've spent? Abilities you bought lock again and ranks reset until you spend the points anew."
+    },
+    "refundDialog": "要返还已花费的所有属性点和技能点吗？你已购买的技能会重新锁定，阶位也会重置，直到你重新花费这些点数。",
+    "direct": [
+      "要把所有快捷键恢复为默认设置吗？",
+      "要把背包和材料袋中的所有物品都存入账号仓库吗？已穿戴的装备会留在身上。",
+      "要放弃任务“空食橱”吗？已取得的进度将会丢失。",
+      "要删除角色“Wayfareradte”吗？此操作无法撤销。",
+      "Unlisted browser confirmation"
+    ],
+    "reloaded": {
+      "scene": "云杉林",
+      "zone": "落叶松原",
+      "coords": "13, 9"
+    },
+    "injected": {
+      "zhReady": true,
+      "zh": {
+        "pelt": {
+          "text": "猞猁皮",
+          "cls": "font-mono text-sky-300",
+          "color": "oklch(0.828 0.111 230.318)",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        "pelt2": {
+          "text": "猞猁皮",
+          "cls": "font-mono text-sky-300",
+          "color": "oklch(0.828 0.111 230.318)",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        "title": {
+          "text": "捕兽者小屋",
+          "cls": "font-bold text-white",
+          "color": "rgb(255, 255, 255)",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        "desc": {
+          "text": "屋里只有一间房，炉子已经冷了，墙上挂着撑皮木架。门边挂着一根刻痕木棍。",
+          "cls": "italic text-stone-400",
+          "color": "oklch(0.709 0.01 56.259)",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        }
+      },
+      "english": {
+        "pelt": {
+          "text": "Lynx Pelt",
+          "cls": "font-mono text-sky-300",
+          "color": "oklch(0.828 0.111 230.318)",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        "pelt2": {
+          "text": "Lynx Pelt",
+          "cls": "font-mono text-sky-300",
+          "color": "oklch(0.828 0.111 230.318)",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        "title": {
+          "text": "Trapper's Cabin",
+          "cls": "font-bold text-white",
+          "color": "rgb(255, 255, 255)",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        "desc": {
+          "text": "One room, a cold stove, stretching frames on the wall. A notched stick hangs by the door.",
+          "cls": "italic text-stone-400",
+          "color": "oklch(0.709 0.01 56.259)",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        }
+      },
+      "rezh": {
+        "pelt": {
+          "text": "猞猁皮",
+          "cls": "font-mono text-sky-300",
+          "color": "oklch(0.828 0.111 230.318)",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        "pelt2": {
+          "text": "猞猁皮",
+          "cls": "font-mono text-sky-300",
+          "color": "oklch(0.828 0.111 230.318)",
+          "fontFamily": "ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, \"Liberation Mono\", \"Courier New\", monospace",
+          "fontWeight": "400",
+          "fontStyle": "normal"
+        },
+        "title": {
+          "text": "捕兽者小屋",
+          "cls": "font-bold text-white",
+          "color": "rgb(255, 255, 255)",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "fontWeight": "700",
+          "fontStyle": "normal"
+        },
+        "desc": {
+          "text": "屋里只有一间房，炉子已经冷了，墙上挂着撑皮木架。门边挂着一根刻痕木棍。",
+          "cls": "italic text-stone-400",
+          "color": "oklch(0.709 0.01 56.259)",
+          "fontFamily": "-apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, \"Helvetica Neue\", \"Noto Sans\", Arial, sans-serif, \"Apple Color Emoji\", \"Segoe UI Emoji\", \"Segoe UI Symbol\", \"Noto Color Emoji\"",
+          "fontWeight": "400",
+          "fontStyle": "italic"
+        }
+      }
+    },
+    "disabledDialog": [
+      "Refund every stat and ability point you've spent? Abilities you bought lock again and ranks reset until you spend the points anew."
+    ],
+    "reenabledDialog": [
+      "要删除角色“Wayfareradte”吗？此操作无法撤销。"
+    ]
+  },
+  "screenshots": [
+    "work/dynamic-capture/v1017-release-raw-character.png",
+    "work/dynamic-capture/v1017-release-overlay-character.png",
+    "work/dynamic-capture/v1017-release-overlay-zh.png",
+    "work/dynamic-capture/v1017-release-overlay-en.png"
+  ],
+  "errors": [],
+  "checks": {
+    "rawRespecEnglish": true,
+    "actualOverlayRefundChinese": true,
+    "overlayRefundButtonLocalized": true,
+    "directConfirmFamily": true,
+    "injectedChinese": true,
+    "injectedStylingPreserved": true,
+    "disabledRestoresEnglish": true,
+    "disabledDialogEnglish": true,
+    "reenabledRelocalizes": true,
+    "noErrors": true
+  },
+  "phase": "overlay-reenabled",
+  "ok": true
+}

@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "step": "n",
+      "from": "22, 9",
+      "to": "22, 8",
+      "scene": "Spruce Wood",
+      "moved": true
+    },
+    {
+      "final": {
+        "scene": "Spruce Wood",
+        "zone": "Tamarack Reach",
+        "coords": "22, 8",
+        "logs": [
+          "Spruce Wood",
+          "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+          "Adventurers online: 3.",
+          "Welcome to Weirholt, Wayfareradte."
+        ]
+      }
+    }
+  ],
+  "finishedAt": "2026-12-19T06:11:55.560Z"
+}

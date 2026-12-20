@@ -1,0 +1,1209 @@
+{
+  "capturedAt": "2026-12-19T08:54:03.759Z",
+  "raw": {
+    "mode": "raw",
+    "states": [
+      {
+        "label": "idle",
+        "at": "2026-12-19T08:54:13.044Z",
+        "bodyLen": 1161,
+        "lineHits": [
+          {
+            "i": 108,
+            "line": "No Target",
+            "before": "U",
+            "after": "ROOM TARGETS"
+          }
+        ],
+        "minimal": [
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "No Target",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          No Target\n        \n    </div>",
+            "chain": [
+              {
+                "tag": "DIV",
+                "id": "current-target",
+                "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+                "text": "No Target"
+              },
+              {
+                "tag": "SECTION",
+                "id": "",
+                "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+                "text": "GAME MAP Tamarack Reach 21, 6 ▶ Spruce Wood N W E S U D No Target"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "cls": "flex min-h-0 flex-col gap-3 pt-2 max-lg:contents lg:overflow-hidden",
+                "text": "GAME MAP Tamarack Reach 21, 6 ▶ Spruce Wood N W E S U D No Target ROOM TARGETS Nobody else is here."
+              },
+              {
+                "tag": "DIV",
+                "id": "game-panels",
+                "cls": "flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto pt-2 max-lg:[&>div>*]:shrink-0 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)_16rem] lg:gap-2 lg:overflow-hidden lg:pt-0",
+                "text": "VITALS: WAYFARERADTE 66 / 66 0 / 100 51.43% CHARACTER Main Guild Effects Group Level 2 Warrior Exp 108 (51.43%) Next level 210 1 stat point to spend CHARACTER Strength 16 Constitution 14 Agility 11 Intelligence 6 Wisdom 7 Charisma 9 Damage 8 - 15 Armor 13 Weap"
+              },
+              {
+                "tag": "DIV",
+                "id": "client",
+                "cls": "flex h-full flex-col gap-2 p-2 text-sm",
+                "text": "Weirholt · Wayfareradte Ranks Meter Teleport More -- ms Updates New Wiki Discord Quit Weirholt Welcome, Wayfareradte. Tamarack Reach · 1 adventurer online VITALS: WAYFARERADTE 66 / 66 0 / 100 51.43% CHARACTER Main Guild Effects Group Level 2 Warrior Exp 108 (5"
+              }
+            ]
+          }
+        ],
+        "parentEls": [
+          {
+            "tag": "SECTION",
+            "id": "",
+            "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+            "text": "GAME MAP Tamarack Reach 21, 6 ▶ Spruce Wood N W E S U D No Target",
+            "html": "<section phx-r=\"\" class=\"relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden\" data-phx-id=\"m81-phx-GPKbvps742CnNQ1R\">\n  <h2 class=\"absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60\">\n    Game Map\n  </h2>\n  \n    <div phx-r=\"\" class=\"space-y-1.5\">\n      <div class=\"flex items-baseline justify-between gap-2 text-xs\">\n        <span class=\"flex min-w-0 items-baseline gap-1.5\">\n          <span id=\"zone-name\" class=\"truncate font-semibold\">Tamarack Reach</span>\n          \n        </span>\n\n        <span id=\"coordinates\" class=\"shrink-0 font-mono text-base-content/50\">\n          21, 6\n        </span>\n      </div>\n\n       \n      \n\n      <div data-phx-id=\"m82-phx-GPKbvps742CnNQ1R\" phx-r=\"\" id=\"minimap\" class=\"mx-auto grid w-fit gap-px rounded bg-black/80 p-1\" style=\"grid-template-columns: repeat(11, 1rem);\">\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield · Copper Vein (further this way)\">\n      \n      <span id=\"minimap-node--5--5\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"mining\" data-edge=\"true\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-orange-500 opacity-60\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield · Copper Vein (further this way)\">\n      \n      <span id=\"minimap-node--5--4\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"mining\" data-edge=\"true\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-orange-500 opacity-60\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood · Spruce Tree\">\n      \n      <span id=\"minimap-node--1--4\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"woodcutting\" data-edge=\"false\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-yellow-300\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Jack Pine Ridge · Yarrow\">\n      \n      <span id=\"minimap-node--5--3\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"herbalism\" data-edge=\"false\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-lime-400\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood · Pine Tree\">\n      \n      <span id=\"minimap-node-1--3\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"woodcutting\" data-edge=\"false\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-yellow-300\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood · Pine Tree (further this way)\">\n      \n      <span id=\"minimap-node--5--2\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"woodcutting\" data-edge=\"true\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-yellow-300 opacity-60\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Spruce Wood\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div "
+          }
+        ],
+        "targetIds": [
+          {
+            "tag": "DIV",
+            "id": "mobile-target",
+            "cls": "px-3 pt-2 text-xs",
+            "text": "Nothing to fight in this room.",
+            "html": "<div id=\"mobile-target\" class=\"px-3 pt-2 text-xs\">\n    \n      <p class=\"flex items-center gap-1.5 text-base-content/60\">\n        <span phx-r=\"\" class=\"hero-eye-micro size-3.5 shrink-0\" data-phx-id=\"m49-phx-GPKbvps742CnNQ1R\"></span>\n        Nothing to fight in this room.\n      </p>\n    \n  </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "No Target",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          No Target\n        \n    </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "room-targets",
+            "cls": "space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]",
+            "text": "Nobody else is here.",
+            "html": "<div phx-r=\"\" id=\"room-targets\" class=\"space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]\">\n      <p class=\"text-xs italic text-base-content/50\">\n        Nobody else is here.\n      </p>\n\n      \n\n      \n      \n      \n      \n      \n      \n\n\n    </div>"
+          }
+        ],
+        "attrs": [
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "current-target"
+              },
+              {
+                "name": "class",
+                "value": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          No Target\n        \n    </div>"
+          }
+        ]
+      },
+      {
+        "label": "targeted",
+        "at": "2026-12-19T08:56:14.748Z",
+        "bodyLen": 1221,
+        "lineHits": [
+          {
+            "i": 107,
+            "line": "Target: Snowshoe Hare",
+            "before": "U",
+            "after": "10/10"
+          }
+        ],
+        "minimal": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "cls": "truncate",
+            "text": "Target: Snowshoe Hare",
+            "html": "<span class=\"truncate\">\n              Target: <span class=\"text-base-content\">Snowshoe Hare</span>\n              \n            </span>",
+            "chain": [
+              {
+                "tag": "SPAN",
+                "id": "",
+                "cls": "truncate",
+                "text": "Target: Snowshoe Hare"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "cls": "flex items-center justify-between gap-2",
+                "text": "Target: Snowshoe Hare 10/10"
+              },
+              {
+                "tag": "DIV",
+                "id": "current-target",
+                "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+                "text": "Target: Snowshoe Hare 10/10"
+              },
+              {
+                "tag": "SECTION",
+                "id": "",
+                "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+                "text": "GAME MAP Tamarack Reach 21, 6 ▶ Spruce Wood N W E S U D Target: Snowshoe Hare 10/10"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "cls": "flex min-h-0 flex-col gap-3 pt-2 max-lg:contents lg:overflow-hidden",
+                "text": "GAME MAP Tamarack Reach 21, 6 ▶ Spruce Wood N W E S U D Target: Snowshoe Hare 10/10 ROOM TARGETS CREATURES 1 1 Level 1 Snowshoe Hare 100%"
+              }
+            ]
+          }
+        ],
+        "parentEls": [
+          {
+            "tag": "DIV",
+            "id": "",
+            "cls": "flex items-center justify-between gap-2",
+            "text": "Target: Snowshoe Hare 10/10",
+            "html": "<div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">\n              Target: <span class=\"text-base-content\">Snowshoe Hare</span>\n              \n            </span>\n            <span class=\"shrink-0 font-mono\">10/10</span>\n          </div>"
+          }
+        ],
+        "targetIds": [
+          {
+            "tag": "DIV",
+            "id": "mobile-target",
+            "cls": "px-3 pt-2 text-xs",
+            "text": "Snowshoe Hare Lv 1 10/10",
+            "html": "<div id=\"mobile-target\" class=\"px-3 pt-2 text-xs\">\n    \n      <div class=\"flex items-center justify-between gap-2\">\n        <span class=\"flex min-w-0 items-center gap-1.5\">\n          \n          <span class=\"truncate font-semibold\">Snowshoe Hare</span>\n          <span class=\"shrink-0 font-mono text-base-content/50\">Lv 1</span>\n        </span>\n        <span class=\"shrink-0 font-mono text-base-content/60\">\n          10/10\n        </span>\n      </div>\n      <div data-phx-id=\"m107-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-2\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"10\" aria-valuetext=\"10 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 100%\">\n  </div>\n</div>\n    \n  </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "Target: Snowshoe Hare 10/10",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          <div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">\n              Target: <span class=\"text-base-content\">Snowshoe Hare</span>\n              \n            </span>\n            <span class=\"shrink-0 font-mono\">10/10</span>\n          </div>\n          <div data-phx-id=\"m109-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-1.5\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"10\" aria-valuetext=\"10 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 100%\">\n  </div>\n</div>\n          \n\n        \n    </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "room-targets",
+            "cls": "space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]",
+            "text": "CREATURES 1 1 Level 1 Snowshoe Hare 100%",
+            "html": "<div phx-r=\"\" id=\"room-targets\" class=\"space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]\">\n      \n\n      \n\n      \n      <section aria-labelledby=\"room-mobs-heading\">\n        <h3 id=\"room-mobs-heading\" class=\"mb-1 flex items-center justify-between px-0.5 text-[10px] font-semibold uppercase tracking-wider text-base-content/50\">\n          Creatures <span class=\"font-mono\">1</span>\n        </h3>\n\n        <ul id=\"room-mobs\" class=\"space-y-1\">\n          <li>\n            \n                <button data-phx-id=\"m105-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" id=\"mob-158\" phx-click=\"select_target\" phx-value-kind=\"mob\" phx-value-id=\"158\" aria-pressed=\"true\" class=\"block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-primary active:scale-[0.99] border-primary bg-primary/10 shadow-[inset_3px_0_0] shadow-primary\">\n  <span class=\"flex items-center gap-1.5\">\n    <kbd phx-r=\"\" class=\"mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px-0.5 text-center font-mono text-[10px] leading-4 text-base-content/60\" title=\"Ctrl+1 or Ctrl+Num1\">\n  1\n</kbd>\n    <span class=\"inline-grid h-4 min-w-5 shrink-0 place-items-center rounded px-0.5 font-mono text-[10px] font-bold bg-yellow-400 text-black\" title=\"Level 1 (even match)\">\n      <span class=\"sr-only\">Level</span> 1\n    </span>\n\n    <span class=\"min-w-0 flex-1 truncate font-semibold \">\n      Snowshoe Hare\n    </span>\n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n  </span>\n\n  <span class=\"mt-1 flex items-center gap-2\">\n    <div data-phx-id=\"m106-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 h-1.5 flex-1\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"10\" aria-valuetext=\"10 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 100%\">\n  </div>\n</div>\n    <span class=\"w-8 shrink-0 text-right font-mono text-[10px] text-base-content/60\" aria-hidden=\"true\">\n      100%\n    </span>\n  </span>\n\n  \n\n  \n\n  \n\n</button>\n              \n          </li>\n        </ul>\n      </section>\n      \n      \n      \n      \n\n\n    </div>"
+          }
+        ],
+        "attrs": [
+          {
+            "tag": "DIV",
+            "id": "client",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "client"
+              },
+              {
+                "name": "phx-hook",
+                "value": "RpgWeb.GameLive.GameKeys"
+              },
+              {
+                "name": "data-bindings",
+                "value": "{\"Ctrl+Digit4\":[\"select_target_number\",{\"n\":4}],\"Numpad9\":[\"move\",{\"dir\":\"up\"}],\"KeyT\":[\"teleport_toggle\",{}],\"Digit4\":[\"hotbar\",{\"slot\":\"4\"}],\"KeyB\":[\"toggle_shop\",{}],\"KeyK\":[\"cards_toggle\",{}],\"Dig"
+              },
+              {
+                "name": "data-capturing",
+                "value": "false"
+              },
+              {
+                "name": "data-keys-open",
+                "value": "false"
+              },
+              {
+                "name": "class",
+                "value": "flex h-full flex-col gap-2 p-2 text-sm"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"client\" phx-hook=\"RpgWeb.GameLive.GameKeys\" data-bindings=\"{&quot;Ctrl+Digit4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;Numpad9&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyT&quot;:[&quot;teleport_toggle&quot;,{}],&quot;Digit4&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;4&quot;}],&quot;KeyB&quot;:[&quot;toggle_shop&quot;,{}],&quot;KeyK&quot;:[&quot;cards_toggle&quot;,{}],&quot;Digit1&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;1&quot;}],&quot;Numpad2&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;Ctrl+Numpad1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;ArrowLeft&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Numpad5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Ctrl+Numpad4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;KeyR&quot;:[&quot;ranks_toggle&quot;,{}],&quot;Enter&quot;:[&quot;client:focus_chat&quot;,{}],&quot;PageDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Digit6&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;6&quot;}],&quot;Ctrl+KeyA&quot;:[&quot;attack_target&quot;,{}],&quot;KeyI&quot;:[&quot;toggle_inventory&quot;,{}],&quot;Ctrl+Digit5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Digit8&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;8&quot;}],&quot;Numpad4&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Digit1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;Digit3&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;3&quot;}],&quot;Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:1}],&quot;Numpad3&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;Ctrl+Digit3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Numpad6&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;Shift+Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:-1}],&quot;ArrowUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;KeyL&quot;:[&quot;toggle_level_up&quot;,{}],&quot;ArrowDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;KeyJ&quot;:[&quot;toggle_quests&quot;,{}],&quot;Digit2&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;2&quot;}],&quot;Digit7&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;7&quot;}],&quot;Ctrl+Digit2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;ArrowRight&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;PageUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyM&quot;:[&quot;meter_toggle&quot;,{}],&quot;Numpad5&quot;:[&quot;command&quot;,{&quot;command&quot;:&quot;/look&quot;}],&quot;Numpad8&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;Digit5&quot;:["
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "current-target"
+              },
+              {
+                "name": "class",
+                "value": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          <div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">\n              Target: <span class=\"text-base-content\">Snowshoe Hare</span>\n              \n            </span>\n            <span class=\"shrink-0 font-mono\">10/10</span>\n          </div>\n          <div data-phx-id=\"m109-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-1.5\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"10\" aria-valuetext=\"10 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 100%\">\n  </div>\n</div>\n          \n\n        \n    </div>"
+          }
+        ]
+      },
+      {
+        "label": "fighting",
+        "at": "2026-12-19T08:56:17.100Z",
+        "bodyLen": 1272,
+        "lineHits": [
+          {
+            "i": 108,
+            "line": "Target: Snowshoe Hare (fighting)",
+            "before": "U",
+            "after": "10/10"
+          }
+        ],
+        "minimal": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "cls": "text-error",
+            "text": "(fighting)",
+            "html": "<span class=\"text-error\">(fighting)</span>",
+            "chain": [
+              {
+                "tag": "SPAN",
+                "id": "",
+                "cls": "text-error",
+                "text": "(fighting)"
+              },
+              {
+                "tag": "SPAN",
+                "id": "",
+                "cls": "truncate",
+                "text": "Target: Snowshoe Hare (fighting)"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "cls": "flex items-center justify-between gap-2",
+                "text": "Target: Snowshoe Hare (fighting) 10/10"
+              },
+              {
+                "tag": "DIV",
+                "id": "current-target",
+                "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+                "text": "Target: Snowshoe Hare (fighting) 10/10"
+              },
+              {
+                "tag": "SECTION",
+                "id": "",
+                "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+                "text": "GAME MAP Tamarack Reach 21, 6 ▶ Spruce Wood N W E S U D Target: Snowshoe Hare (fighting) 10/10"
+              }
+            ]
+          }
+        ],
+        "parentEls": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "cls": "truncate",
+            "text": "Target: Snowshoe Hare (fighting)",
+            "html": "<span class=\"truncate\">\n              Target: <span class=\"text-base-content\">Snowshoe Hare</span>\n              <span class=\"text-error\">(fighting)</span>\n            </span>"
+          }
+        ],
+        "targetIds": [
+          {
+            "tag": "DIV",
+            "id": "mobile-target",
+            "cls": "px-3 pt-2 text-xs",
+            "text": "Snowshoe Hare Lv 1 10/10",
+            "html": "<div id=\"mobile-target\" class=\"px-3 pt-2 text-xs\">\n    \n      <div class=\"flex items-center justify-between gap-2\">\n        <span class=\"flex min-w-0 items-center gap-1.5\">\n          <span data-phx-id=\"m110-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"hero-bolt-solid size-3.5 shrink-0 text-error motion-safe:animate-pulse\"></span>\n          <span class=\"truncate font-semibold\">Snowshoe Hare</span>\n          <span class=\"shrink-0 font-mono text-base-content/50\">Lv 1</span>\n        </span>\n        <span class=\"shrink-0 font-mono text-base-content/60\">\n          10/10\n        </span>\n      </div>\n      <div data-phx-id=\"m107-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-2\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"10\" aria-valuetext=\"10 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 100%\">\n  </div>\n</div>\n    \n  </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "Target: Snowshoe Hare (fighting) 10/10",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          <div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">\n              Target: <span class=\"text-base-content\">Snowshoe Hare</span>\n              <span class=\"text-error\">(fighting)</span>\n            </span>\n            <span class=\"shrink-0 font-mono\">10/10</span>\n          </div>\n          <div data-phx-id=\"m109-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-1.5\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"10\" aria-valuetext=\"10 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 100%\">\n  </div>\n</div>\n          \n\n        \n    </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "room-targets",
+            "cls": "space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]",
+            "text": "CREATURES 1 1 Level 1 Snowshoe Hare fighting 100%",
+            "html": "<div phx-r=\"\" id=\"room-targets\" class=\"space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]\">\n      \n\n      \n\n      \n      <section aria-labelledby=\"room-mobs-heading\">\n        <h3 id=\"room-mobs-heading\" class=\"mb-1 flex items-center justify-between px-0.5 text-[10px] font-semibold uppercase tracking-wider text-base-content/50\">\n          Creatures <span class=\"font-mono\">1</span>\n        </h3>\n\n        <ul id=\"room-mobs\" class=\"space-y-1\">\n          <li>\n            \n                <button data-phx-id=\"m105-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" id=\"mob-158\" phx-click=\"select_target\" phx-value-kind=\"mob\" phx-value-id=\"158\" aria-pressed=\"true\" class=\"block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-primary active:scale-[0.99] border-primary bg-primary/10 shadow-[inset_3px_0_0] shadow-primary\">\n  <span class=\"flex items-center gap-1.5\">\n    <kbd phx-r=\"\" class=\"mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px-0.5 text-center font-mono text-[10px] leading-4 text-base-content/60\" title=\"Ctrl+1 or Ctrl+Num1\">\n  1\n</kbd>\n    <span class=\"inline-grid h-4 min-w-5 shrink-0 place-items-center rounded px-0.5 font-mono text-[10px] font-bold bg-yellow-400 text-black\" title=\"Level 1 (even match)\">\n      <span class=\"sr-only\">Level</span> 1\n    </span>\n\n    <span class=\"min-w-0 flex-1 truncate font-semibold \">\n      Snowshoe Hare\n    </span>\n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n\n    <span title=\"You are fighting this\">\n      <span data-phx-id=\"m112-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"hero-bolt-solid size-3.5 shrink-0 text-error motion-safe:animate-pulse\"></span> <span class=\"sr-only\">fighting</span>\n    </span>\n  </span>\n\n  <span class=\"mt-1 flex items-center gap-2\">\n    <div data-phx-id=\"m106-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 h-1.5 flex-1\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"10\" aria-valuetext=\"10 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 100%\">\n  </div>\n</div>\n    <span class=\"w-8 shrink-0 text-right font-mono text-[10px] text-base-content/60\" aria-hidden=\"true\">\n      100%\n    </span>\n  </span>\n\n  \n\n  \n\n  \n\n</button>\n              \n          </li>\n        </ul>\n      </section>\n      \n      \n      \n      \n\n\n    </div>"
+          }
+        ],
+        "attrs": [
+          {
+            "tag": "DIV",
+            "id": "client",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "client"
+              },
+              {
+                "name": "phx-hook",
+                "value": "RpgWeb.GameLive.GameKeys"
+              },
+              {
+                "name": "data-bindings",
+                "value": "{\"Ctrl+Digit4\":[\"select_target_number\",{\"n\":4}],\"Numpad9\":[\"move\",{\"dir\":\"up\"}],\"KeyT\":[\"teleport_toggle\",{}],\"Digit4\":[\"hotbar\",{\"slot\":\"4\"}],\"KeyB\":[\"toggle_shop\",{}],\"KeyK\":[\"cards_toggle\",{}],\"Dig"
+              },
+              {
+                "name": "data-capturing",
+                "value": "false"
+              },
+              {
+                "name": "data-keys-open",
+                "value": "false"
+              },
+              {
+                "name": "class",
+                "value": "flex h-full flex-col gap-2 p-2 text-sm"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"client\" phx-hook=\"RpgWeb.GameLive.GameKeys\" data-bindings=\"{&quot;Ctrl+Digit4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;Numpad9&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyT&quot;:[&quot;teleport_toggle&quot;,{}],&quot;Digit4&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;4&quot;}],&quot;KeyB&quot;:[&quot;toggle_shop&quot;,{}],&quot;KeyK&quot;:[&quot;cards_toggle&quot;,{}],&quot;Digit1&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;1&quot;}],&quot;Numpad2&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;Ctrl+Numpad1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;ArrowLeft&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Numpad5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Ctrl+Numpad4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;KeyR&quot;:[&quot;ranks_toggle&quot;,{}],&quot;Enter&quot;:[&quot;client:focus_chat&quot;,{}],&quot;PageDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Digit6&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;6&quot;}],&quot;Ctrl+KeyA&quot;:[&quot;attack_target&quot;,{}],&quot;KeyI&quot;:[&quot;toggle_inventory&quot;,{}],&quot;Ctrl+Digit5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Digit8&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;8&quot;}],&quot;Numpad4&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Digit1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;Digit3&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;3&quot;}],&quot;Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:1}],&quot;Numpad3&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;Ctrl+Digit3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Numpad6&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;Shift+Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:-1}],&quot;ArrowUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;KeyL&quot;:[&quot;toggle_level_up&quot;,{}],&quot;ArrowDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;KeyJ&quot;:[&quot;toggle_quests&quot;,{}],&quot;Digit2&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;2&quot;}],&quot;Digit7&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;7&quot;}],&quot;Ctrl+Digit2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;ArrowRight&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;PageUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyM&quot;:[&quot;meter_toggle&quot;,{}],&quot;Numpad5&quot;:[&quot;command&quot;,{&quot;command&quot;:&quot;/look&quot;}],&quot;Numpad8&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;Digit5&quot;:["
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "current-target"
+              },
+              {
+                "name": "class",
+                "value": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          <div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">\n              Target: <span class=\"text-base-content\">Snowshoe Hare</span>\n              <span class=\"text-error\">(fighting)</span>\n            </span>\n            <span class=\"shrink-0 font-mono\">10/10</span>\n          </div>\n          <div data-phx-id=\"m109-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-1.5\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"10\" aria-valuetext=\"10 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 100%\">\n  </div>\n</div>\n          \n\n        \n    </div>"
+          }
+        ]
+      },
+      {
+        "label": "after-stop",
+        "at": "2026-12-19T08:56:17.616Z",
+        "bodyLen": 1311,
+        "lineHits": [
+          {
+            "i": 109,
+            "line": "Target: Snowshoe Hare (fighting)",
+            "before": "U",
+            "after": "1/10"
+          }
+        ],
+        "minimal": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "cls": "text-error",
+            "text": "(fighting)",
+            "html": "<span class=\"text-error\">(fighting)</span>",
+            "chain": [
+              {
+                "tag": "SPAN",
+                "id": "",
+                "cls": "text-error",
+                "text": "(fighting)"
+              },
+              {
+                "tag": "SPAN",
+                "id": "",
+                "cls": "truncate",
+                "text": "Target: Snowshoe Hare (fighting)"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "cls": "flex items-center justify-between gap-2",
+                "text": "Target: Snowshoe Hare (fighting) 1/10"
+              },
+              {
+                "tag": "DIV",
+                "id": "current-target",
+                "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+                "text": "Target: Snowshoe Hare (fighting) 1/10"
+              },
+              {
+                "tag": "SECTION",
+                "id": "",
+                "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+                "text": "GAME MAP Tamarack Reach 21, 6 ▶ Spruce Wood N W E S U D Target: Snowshoe Hare (fighting) 1/10"
+              }
+            ]
+          }
+        ],
+        "parentEls": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "cls": "truncate",
+            "text": "Target: Snowshoe Hare (fighting)",
+            "html": "<span class=\"truncate\">\n              Target: <span class=\"text-base-content\">Snowshoe Hare</span>\n              <span class=\"text-error\">(fighting)</span>\n            </span>"
+          }
+        ],
+        "targetIds": [
+          {
+            "tag": "DIV",
+            "id": "mobile-target",
+            "cls": "px-3 pt-2 text-xs",
+            "text": "Snowshoe Hare Lv 1 1/10",
+            "html": "<div id=\"mobile-target\" class=\"px-3 pt-2 text-xs\">\n    \n      <div class=\"flex items-center justify-between gap-2\">\n        <span class=\"flex min-w-0 items-center gap-1.5\">\n          <span data-phx-id=\"m110-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"hero-bolt-solid size-3.5 shrink-0 text-error motion-safe:animate-pulse\"></span>\n          <span class=\"truncate font-semibold\">Snowshoe Hare</span>\n          <span class=\"shrink-0 font-mono text-base-content/50\">Lv 1</span>\n        </span>\n        <span class=\"shrink-0 font-mono text-base-content/60\">\n          1/10\n        </span>\n      </div>\n      <div data-phx-id=\"m107-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-2\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"1\" aria-valuetext=\"1 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-red-500\" style=\"width: 10.0%\">\n  </div>\n</div>\n    \n  </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "Target: Snowshoe Hare (fighting) 1/10",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          <div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">\n              Target: <span class=\"text-base-content\">Snowshoe Hare</span>\n              <span class=\"text-error\">(fighting)</span>\n            </span>\n            <span class=\"shrink-0 font-mono\">1/10</span>\n          </div>\n          <div data-phx-id=\"m109-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-1.5\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"1\" aria-valuetext=\"1 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-red-500\" style=\"width: 10.0%\">\n  </div>\n</div>\n          \n\n        \n    </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "room-targets",
+            "cls": "space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]",
+            "text": "CREATURES 1 1 Level 1 Snowshoe Hare fighting 10%",
+            "html": "<div phx-r=\"\" id=\"room-targets\" class=\"space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]\">\n      \n\n      \n\n      \n      <section aria-labelledby=\"room-mobs-heading\">\n        <h3 id=\"room-mobs-heading\" class=\"mb-1 flex items-center justify-between px-0.5 text-[10px] font-semibold uppercase tracking-wider text-base-content/50\">\n          Creatures <span class=\"font-mono\">1</span>\n        </h3>\n\n        <ul id=\"room-mobs\" class=\"space-y-1\">\n          <li>\n            \n                <button data-phx-id=\"m105-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" id=\"mob-158\" phx-click=\"select_target\" phx-value-kind=\"mob\" phx-value-id=\"158\" aria-pressed=\"true\" class=\"block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-primary active:scale-[0.99] border-primary bg-primary/10 shadow-[inset_3px_0_0] shadow-primary\">\n  <span class=\"flex items-center gap-1.5\">\n    <kbd phx-r=\"\" class=\"mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px-0.5 text-center font-mono text-[10px] leading-4 text-base-content/60\" title=\"Ctrl+1 or Ctrl+Num1\">\n  1\n</kbd>\n    <span class=\"inline-grid h-4 min-w-5 shrink-0 place-items-center rounded px-0.5 font-mono text-[10px] font-bold bg-yellow-400 text-black\" title=\"Level 1 (even match)\">\n      <span class=\"sr-only\">Level</span> 1\n    </span>\n\n    <span class=\"min-w-0 flex-1 truncate font-semibold \">\n      Snowshoe Hare\n    </span>\n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n\n    <span title=\"You are fighting this\">\n      <span data-phx-id=\"m112-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"hero-bolt-solid size-3.5 shrink-0 text-error motion-safe:animate-pulse\"></span> <span class=\"sr-only\">fighting</span>\n    </span>\n  </span>\n\n  <span class=\"mt-1 flex items-center gap-2\">\n    <div data-phx-id=\"m106-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 h-1.5 flex-1\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"1\" aria-valuetext=\"1 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-red-500\" style=\"width: 10.0%\">\n  </div>\n</div>\n    <span class=\"w-8 shrink-0 text-right font-mono text-[10px] text-base-content/60\" aria-hidden=\"true\">\n      10%\n    </span>\n  </span>\n\n  \n\n  \n\n  \n\n</button>\n              \n          </li>\n        </ul>\n      </section>\n      \n      \n      \n      \n\n\n    </div>"
+          }
+        ],
+        "attrs": [
+          {
+            "tag": "DIV",
+            "id": "client",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "client"
+              },
+              {
+                "name": "phx-hook",
+                "value": "RpgWeb.GameLive.GameKeys"
+              },
+              {
+                "name": "data-bindings",
+                "value": "{\"Ctrl+Digit4\":[\"select_target_number\",{\"n\":4}],\"Numpad9\":[\"move\",{\"dir\":\"up\"}],\"KeyT\":[\"teleport_toggle\",{}],\"Digit4\":[\"hotbar\",{\"slot\":\"4\"}],\"KeyB\":[\"toggle_shop\",{}],\"KeyK\":[\"cards_toggle\",{}],\"Dig"
+              },
+              {
+                "name": "data-capturing",
+                "value": "false"
+              },
+              {
+                "name": "data-keys-open",
+                "value": "false"
+              },
+              {
+                "name": "class",
+                "value": "flex h-full flex-col gap-2 p-2 text-sm"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"client\" phx-hook=\"RpgWeb.GameLive.GameKeys\" data-bindings=\"{&quot;Ctrl+Digit4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;Numpad9&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyT&quot;:[&quot;teleport_toggle&quot;,{}],&quot;Digit4&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;4&quot;}],&quot;KeyB&quot;:[&quot;toggle_shop&quot;,{}],&quot;KeyK&quot;:[&quot;cards_toggle&quot;,{}],&quot;Digit1&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;1&quot;}],&quot;Numpad2&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;Ctrl+Numpad1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;ArrowLeft&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Numpad5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Ctrl+Numpad4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;KeyR&quot;:[&quot;ranks_toggle&quot;,{}],&quot;Enter&quot;:[&quot;client:focus_chat&quot;,{}],&quot;PageDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Digit6&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;6&quot;}],&quot;Ctrl+KeyA&quot;:[&quot;attack_target&quot;,{}],&quot;KeyI&quot;:[&quot;toggle_inventory&quot;,{}],&quot;Ctrl+Digit5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Digit8&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;8&quot;}],&quot;Numpad4&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Digit1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;Digit3&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;3&quot;}],&quot;Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:1}],&quot;Numpad3&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;Ctrl+Digit3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Numpad6&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;Shift+Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:-1}],&quot;ArrowUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;KeyL&quot;:[&quot;toggle_level_up&quot;,{}],&quot;ArrowDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;KeyJ&quot;:[&quot;toggle_quests&quot;,{}],&quot;Digit2&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;2&quot;}],&quot;Digit7&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;7&quot;}],&quot;Ctrl+Digit2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;ArrowRight&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;PageUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyM&quot;:[&quot;meter_toggle&quot;,{}],&quot;Numpad5&quot;:[&quot;command&quot;,{&quot;command&quot;:&quot;/look&quot;}],&quot;Numpad8&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;Digit5&quot;:["
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "current-target"
+              },
+              {
+                "name": "class",
+                "value": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          <div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">\n              Target: <span class=\"text-base-content\">Snowshoe Hare</span>\n              <span class=\"text-error\">(fighting)</span>\n            </span>\n            <span class=\"shrink-0 font-mono\">1/10</span>\n          </div>\n          <div data-phx-id=\"m109-phx-GPKb1yEc4nXCEQ8h\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-1.5\" role=\"progressbar\" aria-label=\"Health\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"1\" aria-valuetext=\"1 of 10 health\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-red-500\" style=\"width: 10.0%\">\n  </div>\n</div>\n          \n\n        \n    </div>"
+          }
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "t": "2026-12-19T08:55:55.415Z",
+        "phase": "travel",
+        "n": 22503,
+        "text": "Welcome to Weirholt, Wayfareradte."
+      },
+      {
+        "t": "2026-12-19T08:55:55.415Z",
+        "phase": "travel",
+        "n": 22504,
+        "text": "Adventurers online: 2."
+      },
+      {
+        "t": "2026-12-19T08:55:55.415Z",
+        "phase": "travel",
+        "n": 22505,
+        "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+      },
+      {
+        "t": "2026-12-19T08:55:55.415Z",
+        "phase": "travel",
+        "n": 22506,
+        "text": "Spruce Wood"
+      },
+      {
+        "t": "2026-12-19T08:55:55.415Z",
+        "phase": "travel",
+        "n": 22507,
+        "text": "Black spruce, close and dark, hung with old man's beard."
+      },
+      {
+        "t": "2026-12-19T08:56:11.751Z",
+        "phase": "travel",
+        "n": 22510,
+        "text": "A Snowshoe Hare wanders in from the north."
+      },
+      {
+        "t": "2026-12-19T08:56:14.745Z",
+        "phase": "target-click",
+        "n": 22512,
+        "text": "You are now targeting the Snowshoe Hare."
+      },
+      {
+        "t": "2026-12-19T08:56:16.253Z",
+        "phase": "attack-click",
+        "text": "{\"found\":true,\"disabled\":false,\"locked\":false,\"loading\":false}"
+      },
+      {
+        "t": "2026-12-19T08:56:17.098Z",
+        "phase": "attack",
+        "n": 22513,
+        "text": "You attack the Snowshoe Hare!"
+      },
+      {
+        "t": "2026-12-19T08:56:17.614Z",
+        "phase": "stop",
+        "n": 22514,
+        "text": "You hit the Snowshoe Hare for 9 damage."
+      }
+    ],
+    "final": {
+      "zone": "Tamarack Reach",
+      "coords": "21, 6",
+      "scene": "Spruce Wood",
+      "hp": 66,
+      "rage": 8,
+      "fighting": true,
+      "mobs": [
+        {
+          "id": "mob-158",
+          "text": "1 Level 1 Snowshoe Hare fighting 10%",
+          "disabled": false
+        }
+      ],
+      "capturedFight": true
+    }
+  },
+  "overlay": {
+    "mode": "overlay",
+    "states": [
+      {
+        "label": "idle",
+        "at": "2026-12-19T08:56:31.021Z",
+        "bodyLen": 638,
+        "lineHits": [
+          {
+            "i": 109,
+            "line": "无目标",
+            "before": "U",
+            "after": "房间目标"
+          }
+        ],
+        "minimal": [
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "无目标",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          无目标\n        \n    </div>",
+            "chain": [
+              {
+                "tag": "DIV",
+                "id": "current-target",
+                "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+                "text": "无目标"
+              },
+              {
+                "tag": "SECTION",
+                "id": "",
+                "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+                "text": "游戏地图 落叶松原 21, 6 ▶ 云杉林 N W E S U D 无目标"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "cls": "flex min-h-0 flex-col gap-3 pt-2 max-lg:contents lg:overflow-hidden",
+                "text": "游戏地图 落叶松原 21, 6 ▶ 云杉林 N W E S U D 无目标 房间目标 生物 1 1 等级 1 雪鞋兔 50%"
+              },
+              {
+                "tag": "DIV",
+                "id": "game-panels",
+                "cls": "flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto pt-2 max-lg:[&>div>*]:shrink-0 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)_16rem] lg:gap-2 lg:overflow-hidden lg:pt-0",
+                "text": "状态：WAYFARERADTE 66 / 66 0 / 100 51.43% 角色 概览 公会 效果 队伍 2 级 战士 经验 108 (51.43%) 下一级 210 1 点属性可分配 角色 力量 16 体质 14 敏捷 11 智力 6 智慧 7 魅力 9 伤害 8 - 15 护甲 13 武器 生锈长剑 攻击速度 4.3 秒 命中 74 闪避 10% 暴击 5% 金币 14 菜单 背包 角色 2 点可分配 任务 查看 无持续法术效果 云杉林 北 南 东 西 黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。 雪鞋兔 在这里"
+              },
+              {
+                "tag": "DIV",
+                "id": "client",
+                "cls": "flex h-full flex-col gap-2 p-2 text-sm",
+                "text": "维尔霍尔特 · Wayfareradte 排行榜 统计 传送 更多 延迟：1073 毫秒 更新 新 百科 Discord 退出 维尔霍尔特 欢迎， Wayfareradte. 落叶松原 · 2 名冒险者在线 状态：WAYFARERADTE 66 / 66 0 / 100 51.43% 角色 概览 公会 效果 队伍 2 级 战士 经验 108 (51.43%) 下一级 210 1 点属性可分配 角色 力量 16 体质 14 敏捷 11 智力 6 智慧 7 魅力 9 伤害 8 - 15 护甲 13 武器 生锈长剑 攻击"
+              }
+            ]
+          }
+        ],
+        "parentEls": [
+          {
+            "tag": "SECTION",
+            "id": "",
+            "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+            "text": "游戏地图 落叶松原 21, 6 ▶ 云杉林 N W E S U D 无目标",
+            "html": "<section phx-r=\"\" class=\"relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden\" data-phx-id=\"m81-phx-GPKb3cvMRhjCEf8S\">\n  <h2 class=\"absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60\">\n    游戏地图\n  </h2>\n  \n    <div phx-r=\"\" class=\"space-y-1.5\">\n      <div class=\"flex items-baseline justify-between gap-2 text-xs\">\n        <span class=\"flex min-w-0 items-baseline gap-1.5\">\n          <span id=\"zone-name\" class=\"truncate font-semibold\">落叶松原</span>\n          \n        </span>\n\n        <span id=\"coordinates\" class=\"shrink-0 font-mono text-base-content/50\">\n          21, 6\n        </span>\n      </div>\n\n       \n      \n\n      <div data-phx-id=\"m82-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" id=\"minimap\" class=\"mx-auto grid w-fit gap-px rounded bg-black/80 p-1\" style=\"grid-template-columns: repeat(11, 1rem);\">\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield · Copper Vein（沿此方向前往）\">\n      \n      <span id=\"minimap-node--5--5\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"mining\" data-edge=\"true\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-orange-500 opacity-60\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield · Copper Vein（沿此方向前往）\">\n      \n      <span id=\"minimap-node--5--4\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"mining\" data-edge=\"true\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-orange-500 opacity-60\"></span>\n      </span>\n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林 · 云杉\">\n      \n      <span id=\"minimap-node--1--4\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"woodcutting\" data-edge=\"false\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-yellow-300\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Jack Pine Ridge · Yarrow\">\n      \n      <span id=\"minimap-node--5--3\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"herbalism\" data-edge=\"false\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-lime-400\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林 · 松树\">\n      \n      <span id=\"minimap-node-1--3\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"woodcutting\" data-edge=\"false\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-yellow-300\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林 · 松树（沿此方向前往）\">\n      \n      <span id=\"minimap-node--5--2\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"woodcutting\" data-edge=\"true\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-yellow-300 opacity-60\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bo"
+          }
+        ],
+        "targetIds": [
+          {
+            "tag": "DIV",
+            "id": "mobile-target",
+            "cls": "px-3 pt-2 text-xs",
+            "text": "这里有 1 只生物，尚未选择目标。",
+            "html": "<div id=\"mobile-target\" class=\"px-3 pt-2 text-xs\">\n    \n      <p class=\"flex items-center gap-1.5 text-base-content/60\">\n        <span phx-r=\"\" class=\"hero-eye-micro size-3.5 shrink-0\" data-phx-id=\"m49-phx-GPKb3cvMRhjCEf8S\"></span>\n        这里有 1 只生物，尚未选择目标。\n      </p>\n    \n  </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "无目标",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          无目标\n        \n    </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "room-targets",
+            "cls": "space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]",
+            "text": "生物 1 1 等级 1 雪鞋兔 50%",
+            "html": "<div phx-r=\"\" id=\"room-targets\" class=\"space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]\">\n      \n\n      \n\n      \n      <section aria-labelledby=\"room-mobs-heading\">\n        <h3 id=\"room-mobs-heading\" class=\"mb-1 flex items-center justify-between px-0.5 text-[10px] font-semibold uppercase tracking-wider text-base-content/50\">\n          生物 <span class=\"font-mono\">1</span>\n        </h3>\n\n        <ul id=\"room-mobs\" class=\"space-y-1\">\n          <li>\n            \n                <button data-phx-id=\"m91-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" id=\"mob-158\" phx-click=\"select_target\" phx-value-kind=\"mob\" phx-value-id=\"158\" aria-pressed=\"false\" class=\"block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-primary active:scale-[0.99] border-base-content/10\">\n  <span class=\"flex items-center gap-1.5\">\n    <kbd phx-r=\"\" class=\"mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px-0.5 text-center font-mono text-[10px] leading-4 text-base-content/60\" title=\"Ctrl+1 或 Ctrl+Num1\">\n  1\n</kbd>\n    <span class=\"inline-grid h-4 min-w-5 shrink-0 place-items-center rounded px-0.5 font-mono text-[10px] font-bold bg-yellow-400 text-black\" title=\"等级 1（势均力敌）\">\n      <span class=\"sr-only\">等级</span> 1\n    </span>\n\n    <span class=\"min-w-0 flex-1 truncate font-semibold \">\n      雪鞋兔\n    </span>\n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n  </span>\n\n  <span class=\"mt-1 flex items-center gap-2\">\n    <div data-phx-id=\"m92-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 h-1.5 flex-1\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"5\" aria-valuetext=\"生命 5/10\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-amber-500\" style=\"width: 50.0%\">\n  </div>\n</div>\n    <span class=\"w-8 shrink-0 text-right font-mono text-[10px] text-base-content/60\" aria-hidden=\"true\">\n      50%\n    </span>\n  </span>\n\n  \n\n  \n\n  \n\n</button>\n              \n          </li>\n        </ul>\n      </section>\n      \n      \n      \n      \n\n\n    </div>"
+          }
+        ],
+        "attrs": [
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "current-target"
+              },
+              {
+                "name": "class",
+                "value": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          无目标\n        \n    </div>"
+          }
+        ]
+      },
+      {
+        "label": "targeted",
+        "at": "2026-12-19T08:56:32.303Z",
+        "bodyLen": 658,
+        "lineHits": [
+          {
+            "i": 110,
+            "line": "目标：雪鞋兔",
+            "before": "U",
+            "after": "5/10"
+          }
+        ],
+        "minimal": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "cls": "truncate",
+            "text": "目标：雪鞋兔",
+            "html": "<span class=\"truncate\">目标：<span class=\"text-base-content\">雪鞋兔</span></span>",
+            "chain": [
+              {
+                "tag": "SPAN",
+                "id": "",
+                "cls": "truncate",
+                "text": "目标：雪鞋兔"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "cls": "flex items-center justify-between gap-2",
+                "text": "目标：雪鞋兔 5/10"
+              },
+              {
+                "tag": "DIV",
+                "id": "current-target",
+                "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+                "text": "目标：雪鞋兔 5/10"
+              },
+              {
+                "tag": "SECTION",
+                "id": "",
+                "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+                "text": "游戏地图 落叶松原 21, 6 ▶ 云杉林 N W E S U D 目标：雪鞋兔 5/10"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "cls": "flex min-h-0 flex-col gap-3 pt-2 max-lg:contents lg:overflow-hidden",
+                "text": "游戏地图 落叶松原 21, 6 ▶ 云杉林 N W E S U D 目标：雪鞋兔 5/10 房间目标 生物 1 1 等级 1 雪鞋兔 50%"
+              }
+            ]
+          }
+        ],
+        "parentEls": [
+          {
+            "tag": "DIV",
+            "id": "",
+            "cls": "flex items-center justify-between gap-2",
+            "text": "目标：雪鞋兔 5/10",
+            "html": "<div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">目标：<span class=\"text-base-content\">雪鞋兔</span></span>\n            <span class=\"shrink-0 font-mono\">5/10</span>\n          </div>"
+          }
+        ],
+        "targetIds": [
+          {
+            "tag": "DIV",
+            "id": "mobile-target",
+            "cls": "px-3 pt-2 text-xs",
+            "text": "雪鞋兔 1 级 5/10",
+            "html": "<div id=\"mobile-target\" class=\"px-3 pt-2 text-xs\">\n    \n      <div class=\"flex items-center justify-between gap-2\">\n        <span class=\"flex min-w-0 items-center gap-1.5\">\n          \n          <span class=\"truncate font-semibold\">雪鞋兔</span>\n          <span class=\"shrink-0 font-mono text-base-content/50\">1 级</span>\n        </span>\n        <span class=\"shrink-0 font-mono text-base-content/60\">\n          5/10\n        </span>\n      </div>\n      <div data-phx-id=\"m107-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-2\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"5\" aria-valuetext=\"生命 5/10\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-amber-500\" style=\"width: 50.0%\">\n  </div>\n</div>\n    \n  </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "目标：雪鞋兔 5/10",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          <div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">目标：<span class=\"text-base-content\">雪鞋兔</span></span>\n            <span class=\"shrink-0 font-mono\">5/10</span>\n          </div>\n          <div data-phx-id=\"m109-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-1.5\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"5\" aria-valuetext=\"生命 5/10\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-amber-500\" style=\"width: 50.0%\">\n  </div>\n</div>\n          \n\n        \n    </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "room-targets",
+            "cls": "space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]",
+            "text": "生物 1 1 等级 1 雪鞋兔 50%",
+            "html": "<div phx-r=\"\" id=\"room-targets\" class=\"space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]\">\n      \n\n      \n\n      \n      <section aria-labelledby=\"room-mobs-heading\">\n        <h3 id=\"room-mobs-heading\" class=\"mb-1 flex items-center justify-between px-0.5 text-[10px] font-semibold uppercase tracking-wider text-base-content/50\">\n          生物 <span class=\"font-mono\">1</span>\n        </h3>\n\n        <ul id=\"room-mobs\" class=\"space-y-1\">\n          <li>\n            \n                <button data-phx-id=\"m91-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" id=\"mob-158\" phx-click=\"select_target\" phx-value-kind=\"mob\" phx-value-id=\"158\" aria-pressed=\"true\" class=\"block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-primary active:scale-[0.99] border-primary bg-primary/10 shadow-[inset_3px_0_0] shadow-primary\">\n  <span class=\"flex items-center gap-1.5\">\n    <kbd phx-r=\"\" class=\"mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px-0.5 text-center font-mono text-[10px] leading-4 text-base-content/60\" title=\"Ctrl+1 或 Ctrl+Num1\">\n  1\n</kbd>\n    <span class=\"inline-grid h-4 min-w-5 shrink-0 place-items-center rounded px-0.5 font-mono text-[10px] font-bold bg-yellow-400 text-black\" title=\"等级 1（势均力敌）\">\n      <span class=\"sr-only\">等级</span> 1\n    </span>\n\n    <span class=\"min-w-0 flex-1 truncate font-semibold \">\n      雪鞋兔\n    </span>\n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n  </span>\n\n  <span class=\"mt-1 flex items-center gap-2\">\n    <div data-phx-id=\"m92-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 h-1.5 flex-1\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"5\" aria-valuetext=\"生命 5/10\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-amber-500\" style=\"width: 50.0%\">\n  </div>\n</div>\n    <span class=\"w-8 shrink-0 text-right font-mono text-[10px] text-base-content/60\" aria-hidden=\"true\">\n      50%\n    </span>\n  </span>\n\n  \n\n  \n\n  \n\n</button>\n              \n          </li>\n        </ul>\n      </section>\n      \n      \n      \n      \n\n\n    </div>"
+          }
+        ],
+        "attrs": [
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "current-target"
+              },
+              {
+                "name": "class",
+                "value": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          <div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">目标：<span class=\"text-base-content\">雪鞋兔</span></span>\n            <span class=\"shrink-0 font-mono\">5/10</span>\n          </div>\n          <div data-phx-id=\"m109-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-1.5\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"5\" aria-valuetext=\"生命 5/10\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-amber-500\" style=\"width: 50.0%\">\n  </div>\n</div>\n          \n\n        \n    </div>"
+          }
+        ]
+      },
+      {
+        "label": "fighting",
+        "at": "2026-12-19T08:56:34.155Z",
+        "bodyLen": 666,
+        "lineHits": [
+          {
+            "i": 109,
+            "line": "目标：雪鞋兔（战斗中）",
+            "before": "U",
+            "after": "7/10"
+          }
+        ],
+        "minimal": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "cls": "text-error",
+            "text": "（战斗中）",
+            "html": "<span class=\"text-error\">（战斗中）</span>",
+            "chain": [
+              {
+                "tag": "SPAN",
+                "id": "",
+                "cls": "text-error",
+                "text": "（战斗中）"
+              },
+              {
+                "tag": "SPAN",
+                "id": "",
+                "cls": "truncate",
+                "text": "目标：雪鞋兔（战斗中）"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "cls": "flex items-center justify-between gap-2",
+                "text": "目标：雪鞋兔（战斗中） 7/10"
+              },
+              {
+                "tag": "DIV",
+                "id": "current-target",
+                "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+                "text": "目标：雪鞋兔（战斗中） 7/10"
+              },
+              {
+                "tag": "SECTION",
+                "id": "",
+                "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+                "text": "游戏地图 落叶松原 21, 6 ▶ 云杉林 N W E S U D 目标：雪鞋兔（战斗中） 7/10"
+              }
+            ]
+          }
+        ],
+        "parentEls": [
+          {
+            "tag": "SPAN",
+            "id": "",
+            "cls": "truncate",
+            "text": "目标：雪鞋兔（战斗中）",
+            "html": "<span class=\"truncate\">目标：<span class=\"text-base-content\">雪鞋兔</span><span class=\"text-error\">（战斗中）</span></span>"
+          }
+        ],
+        "targetIds": [
+          {
+            "tag": "DIV",
+            "id": "mobile-target",
+            "cls": "px-3 pt-2 text-xs",
+            "text": "雪鞋兔 1 级 7/10",
+            "html": "<div id=\"mobile-target\" class=\"px-3 pt-2 text-xs\">\n    \n      <div class=\"flex items-center justify-between gap-2\">\n        <span class=\"flex min-w-0 items-center gap-1.5\">\n          <span data-phx-id=\"m113-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"hero-bolt-solid size-3.5 shrink-0 text-error motion-safe:animate-pulse\"></span>\n          <span class=\"truncate font-semibold\">雪鞋兔</span>\n          <span class=\"shrink-0 font-mono text-base-content/50\">1 级</span>\n        </span>\n        <span class=\"shrink-0 font-mono text-base-content/60\">\n          7/10\n        </span>\n      </div>\n      <div data-phx-id=\"m107-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-2\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"7\" aria-valuetext=\"生命 7/10\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 70.0%\">\n  </div>\n</div>\n    \n  </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "目标：雪鞋兔（战斗中） 7/10",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          <div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">目标：<span class=\"text-base-content\">雪鞋兔</span><span class=\"text-error\">（战斗中）</span></span>\n            <span class=\"shrink-0 font-mono\">7/10</span>\n          </div>\n          <div data-phx-id=\"m109-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-1.5\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"7\" aria-valuetext=\"生命 7/10\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 70.0%\">\n  </div>\n</div>\n          \n\n        \n    </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "room-targets",
+            "cls": "space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]",
+            "text": "生物 2 1 等级 1 雪鞋兔 战斗中 70% 2 等级 1 云杉松鸡 100%",
+            "html": "<div phx-r=\"\" id=\"room-targets\" class=\"space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]\">\n      \n\n      \n\n      \n      <section aria-labelledby=\"room-mobs-heading\">\n        <h3 id=\"room-mobs-heading\" class=\"mb-1 flex items-center justify-between px-0.5 text-[10px] font-semibold uppercase tracking-wider text-base-content/50\">\n          生物 <span class=\"font-mono\">2</span>\n        </h3>\n\n        <ul id=\"room-mobs\" class=\"space-y-1\">\n          <li>\n            \n                <button data-phx-id=\"m91-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" id=\"mob-158\" phx-click=\"select_target\" phx-value-kind=\"mob\" phx-value-id=\"158\" aria-pressed=\"true\" class=\"block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-primary active:scale-[0.99] border-primary bg-primary/10 shadow-[inset_3px_0_0] shadow-primary\">\n  <span class=\"flex items-center gap-1.5\">\n    <kbd phx-r=\"\" class=\"mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px-0.5 text-center font-mono text-[10px] leading-4 text-base-content/60\" title=\"Ctrl+1 或 Ctrl+Num1\">\n  1\n</kbd>\n    <span class=\"inline-grid h-4 min-w-5 shrink-0 place-items-center rounded px-0.5 font-mono text-[10px] font-bold bg-yellow-400 text-black\" title=\"等级 1（势均力敌）\">\n      <span class=\"sr-only\">等级</span> 1\n    </span>\n\n    <span class=\"min-w-0 flex-1 truncate font-semibold \">\n      雪鞋兔\n    </span>\n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n\n    <span title=\"你正在与它战斗\">\n      <span data-phx-id=\"m115-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"hero-bolt-solid size-3.5 shrink-0 text-error motion-safe:animate-pulse\"></span> <span class=\"sr-only\">战斗中</span>\n    </span>\n  </span>\n\n  <span class=\"mt-1 flex items-center gap-2\">\n    <div data-phx-id=\"m92-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 h-1.5 flex-1\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"7\" aria-valuetext=\"生命 7/10\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 70.0%\">\n  </div>\n</div>\n    <span class=\"w-8 shrink-0 text-right font-mono text-[10px] text-base-content/60\" aria-hidden=\"true\">\n      70%\n    </span>\n  </span>\n\n  \n\n  \n\n  \n\n</button>\n              \n          </li><li>\n            \n                <button data-phx-id=\"m111-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" id=\"mob-171\" phx-click=\"select_target\" phx-value-kind=\"mob\" phx-value-id=\"171\" aria-pressed=\"false\" class=\"block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-primary active:scale-[0.99] border-base-content/10\">\n  <span class=\"flex items-center gap-1.5\">\n    <kbd phx-r=\"\" class=\"mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px-0.5 text-center font-mono text-[10px] leading-4 text-base-content/60\" title=\"Ctrl+2 或 Ctrl+Num2\">\n  2\n</kbd>\n    <span class=\"inline-grid h-4 min-w-5 shrink-0 place-items-center rounded px-0.5 font-mono text-[10px] font-bold bg-yellow-400 text-black\" title=\"等级 1（势均力敌）\">\n      <span class=\"sr-only\">等级</span> 1\n    </span>\n\n    <span class=\"min-w-0 flex-1 truncate font-semibold \">\n      云杉松鸡\n    </span>\n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n  </span>\n\n  <span class=\"mt-1 flex items-center gap-2\">\n    <div data-phx-id=\"m112-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 h-1.5 flex-1\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"9\" aria-valuenow=\"9\" aria-valuetext=\"生命 9/9\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 100%\">\n  </div>\n</div>\n    <span class=\"w-8 shrink-0 text-right font-mono text-[10px] text-base-content/60\" aria-hidden=\"true\">\n      100%\n    </span>\n  </span>\n\n  \n\n  \n\n  \n\n</button>\n              \n          </li>\n        </ul>\n      </section>\n      \n      \n      \n      \n\n\n    </div>"
+          }
+        ],
+        "attrs": [
+          {
+            "tag": "DIV",
+            "id": "client",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "client"
+              },
+              {
+                "name": "phx-hook",
+                "value": "RpgWeb.GameLive.GameKeys"
+              },
+              {
+                "name": "data-bindings",
+                "value": "{\"Ctrl+Digit4\":[\"select_target_number\",{\"n\":4}],\"Numpad9\":[\"move\",{\"dir\":\"up\"}],\"KeyT\":[\"teleport_toggle\",{}],\"Digit4\":[\"hotbar\",{\"slot\":\"4\"}],\"KeyB\":[\"toggle_shop\",{}],\"KeyK\":[\"cards_toggle\",{}],\"Dig"
+              },
+              {
+                "name": "data-capturing",
+                "value": "false"
+              },
+              {
+                "name": "data-keys-open",
+                "value": "false"
+              },
+              {
+                "name": "class",
+                "value": "flex h-full flex-col gap-2 p-2 text-sm"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"client\" phx-hook=\"RpgWeb.GameLive.GameKeys\" data-bindings=\"{&quot;Ctrl+Digit4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;Numpad9&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyT&quot;:[&quot;teleport_toggle&quot;,{}],&quot;Digit4&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;4&quot;}],&quot;KeyB&quot;:[&quot;toggle_shop&quot;,{}],&quot;KeyK&quot;:[&quot;cards_toggle&quot;,{}],&quot;Digit1&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;1&quot;}],&quot;Numpad2&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;Ctrl+Numpad1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;ArrowLeft&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Numpad5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Ctrl+Numpad4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;KeyR&quot;:[&quot;ranks_toggle&quot;,{}],&quot;Enter&quot;:[&quot;client:focus_chat&quot;,{}],&quot;PageDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Digit6&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;6&quot;}],&quot;Ctrl+KeyA&quot;:[&quot;attack_target&quot;,{}],&quot;KeyI&quot;:[&quot;toggle_inventory&quot;,{}],&quot;Ctrl+Digit5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Digit8&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;8&quot;}],&quot;Numpad4&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Digit1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;Digit3&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;3&quot;}],&quot;Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:1}],&quot;Numpad3&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;Ctrl+Digit3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Numpad6&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;Shift+Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:-1}],&quot;ArrowUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;KeyL&quot;:[&quot;toggle_level_up&quot;,{}],&quot;ArrowDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;KeyJ&quot;:[&quot;toggle_quests&quot;,{}],&quot;Digit2&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;2&quot;}],&quot;Digit7&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;7&quot;}],&quot;Ctrl+Digit2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;ArrowRight&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;PageUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyM&quot;:[&quot;meter_toggle&quot;,{}],&quot;Numpad5&quot;:[&quot;command&quot;,{&quot;command&quot;:&quot;/look&quot;}],&quot;Numpad8&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;Digit5&quot;:["
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "current-target"
+              },
+              {
+                "name": "class",
+                "value": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          <div class=\"flex items-center justify-between gap-2\">\n            <span class=\"truncate\">目标：<span class=\"text-base-content\">雪鞋兔</span><span class=\"text-error\">（战斗中）</span></span>\n            <span class=\"shrink-0 font-mono\">7/10</span>\n          </div>\n          <div data-phx-id=\"m109-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 mt-1 h-1.5\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"10\" aria-valuenow=\"7\" aria-valuetext=\"生命 7/10\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 70.0%\">\n  </div>\n</div>\n          \n\n        \n    </div>"
+          }
+        ]
+      },
+      {
+        "label": "after-stop",
+        "at": "2026-12-19T08:56:34.679Z",
+        "bodyLen": 699,
+        "lineHits": [
+          {
+            "i": 117,
+            "line": "无目标",
+            "before": "U",
+            "after": "房间目标"
+          }
+        ],
+        "minimal": [
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "无目标",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          无目标\n        \n    </div>",
+            "chain": [
+              {
+                "tag": "DIV",
+                "id": "current-target",
+                "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+                "text": "无目标"
+              },
+              {
+                "tag": "SECTION",
+                "id": "",
+                "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+                "text": "游戏地图 落叶松原 21, 6 ▶ 云杉林 N W E S U D 无目标"
+              },
+              {
+                "tag": "DIV",
+                "id": "",
+                "cls": "flex min-h-0 flex-col gap-3 pt-2 max-lg:contents lg:overflow-hidden",
+                "text": "游戏地图 落叶松原 21, 6 ▶ 云杉林 N W E S U D 无目标 房间目标 生物 1 1 等级 1 云杉松鸡 100%"
+              },
+              {
+                "tag": "DIV",
+                "id": "game-panels",
+                "cls": "flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto pt-2 max-lg:[&>div>*]:shrink-0 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)_16rem] lg:gap-2 lg:overflow-hidden lg:pt-0",
+                "text": "状态：WAYFARERADTE 66 / 66 8 / 100 55.24% 角色 概览 公会 效果 队伍 2 级 战士 经验 116 (55.24%) 下一级 210 1 点属性可分配 角色 力量 16 体质 14 敏捷 11 智力 6 智慧 7 魅力 9 伤害 8 - 15 护甲 13 武器 生锈长剑 攻击速度 4.3 秒 命中 74 闪避 10% 暴击 5% 金币 14 菜单 背包 角色 2 点可分配 任务 查看 无持续法术效果 云杉林 北 南 东 西 黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。 你拾取了Har"
+              },
+              {
+                "tag": "DIV",
+                "id": "client",
+                "cls": "flex h-full flex-col gap-2 p-2 text-sm",
+                "text": "维尔霍尔特 · Wayfareradte 排行榜 统计 传送 更多 延迟：827 毫秒 更新 新 百科 Discord 退出 状态：WAYFARERADTE 66 / 66 8 / 100 55.24% 角色 概览 公会 效果 队伍 2 级 战士 经验 116 (55.24%) 下一级 210 1 点属性可分配 角色 力量 16 体质 14 敏捷 11 智力 6 智慧 7 魅力 9 伤害 8 - 15 护甲 13 武器 生锈长剑 攻击速度 4.3 秒 命中 74 闪避 10% 暴击 5% 金币 14 菜单 背包 角"
+              }
+            ]
+          }
+        ],
+        "parentEls": [
+          {
+            "tag": "SECTION",
+            "id": "",
+            "cls": "relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden",
+            "text": "游戏地图 落叶松原 21, 6 ▶ 云杉林 N W E S U D 无目标",
+            "html": "<section phx-r=\"\" class=\"relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden\" data-phx-id=\"m81-phx-GPKb3cvMRhjCEf8S\">\n  <h2 class=\"absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60\">\n    游戏地图\n  </h2>\n  \n    <div phx-r=\"\" class=\"space-y-1.5\">\n      <div class=\"flex items-baseline justify-between gap-2 text-xs\">\n        <span class=\"flex min-w-0 items-baseline gap-1.5\">\n          <span id=\"zone-name\" class=\"truncate font-semibold\">落叶松原</span>\n          \n        </span>\n\n        <span id=\"coordinates\" class=\"shrink-0 font-mono text-base-content/50\">\n          21, 6\n        </span>\n      </div>\n\n       \n      \n\n      <div data-phx-id=\"m82-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" id=\"minimap\" class=\"mx-auto grid w-fit gap-px rounded bg-black/80 p-1\" style=\"grid-template-columns: repeat(11, 1rem);\">\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield · Copper Vein（沿此方向前往）\">\n      \n      <span id=\"minimap-node--5--5\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"mining\" data-edge=\"true\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-orange-500 opacity-60\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield · Copper Vein（沿此方向前往）\">\n      \n      <span id=\"minimap-node--5--4\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"mining\" data-edge=\"true\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-orange-500 opacity-60\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-slate-100\" title=\"Snowfield\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林 · 云杉\">\n      \n      <span id=\"minimap-node--1--4\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"woodcutting\" data-edge=\"false\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-yellow-300\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"Jack Pine Ridge · Yarrow\">\n      \n      <span id=\"minimap-node--5--3\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"herbalism\" data-edge=\"false\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-lime-400\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林 · 松树\">\n      \n      <span id=\"minimap-node-1--3\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"woodcutting\" data-edge=\"false\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-yellow-300\"></span>\n      </span>\n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    \n    <div class=\"relative size-4\" title=\"\">\n      \n      \n    </div>\n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林 · 松树（沿此方向前往）\">\n      \n      <span id=\"minimap-node--5--2\" class=\"pointer-events-none absolute left-px top-px z-20 flex gap-px\">\n        <span data-skill=\"woodcutting\" data-edge=\"true\" class=\"size-1.5 rotate-45 ring-1 ring-black/70 bg-yellow-300 opacity-60\"></span>\n      </span>\n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      \n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bottom-0 left-0 size-1.5 rounded-full bg-red-500 ring-1 ring-black/60\"></span>\n      \n      \n      \n    </div>\n    \n  \n    \n    \n    \n    \n    <div class=\"relative size-4 rounded-[2px] bg-green-800\" title=\"云杉林\">\n      \n      \n      \n      \n      <span class=\"absolute bo"
+          }
+        ],
+        "targetIds": [
+          {
+            "tag": "DIV",
+            "id": "mobile-target",
+            "cls": "px-3 pt-2 text-xs",
+            "text": "这里有 1 只生物，尚未选择目标。",
+            "html": "<div id=\"mobile-target\" class=\"px-3 pt-2 text-xs\">\n    \n      <p class=\"flex items-center gap-1.5 text-base-content/60\">\n        <span data-phx-id=\"m117-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"hero-eye-micro size-3.5 shrink-0\"></span>\n        这里有 1 只生物，尚未选择目标。\n      </p>\n    \n  </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "cls": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60",
+            "text": "无目标",
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          无目标\n        \n    </div>"
+          },
+          {
+            "tag": "DIV",
+            "id": "room-targets",
+            "cls": "space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]",
+            "text": "生物 1 1 等级 1 云杉松鸡 100%",
+            "html": "<div phx-r=\"\" id=\"room-targets\" class=\"space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]\">\n      \n\n      \n\n      \n      <section aria-labelledby=\"room-mobs-heading\">\n        <h3 id=\"room-mobs-heading\" class=\"mb-1 flex items-center justify-between px-0.5 text-[10px] font-semibold uppercase tracking-wider text-base-content/50\">\n          生物 <span class=\"font-mono\">1</span>\n        </h3>\n\n        <ul id=\"room-mobs\" class=\"space-y-1\">\n          <li>\n            \n                <button data-phx-id=\"m91-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" id=\"mob-171\" phx-click=\"select_target\" phx-value-kind=\"mob\" phx-value-id=\"171\" aria-pressed=\"false\" class=\"block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 focus-visible:outline-2 focus-visible:outline-offset-1 focus-visible:outline-primary active:scale-[0.99] border-base-content/10\">\n  <span class=\"flex items-center gap-1.5\">\n    <kbd phx-r=\"\" class=\"mr-0.5 inline-block min-w-4 rounded border border-base-content/20 bg-base-200 px-0.5 text-center font-mono text-[10px] leading-4 text-base-content/60\" title=\"Ctrl+1 或 Ctrl+Num1\">\n  1\n</kbd>\n    <span class=\"inline-grid h-4 min-w-5 shrink-0 place-items-center rounded px-0.5 font-mono text-[10px] font-bold bg-yellow-400 text-black\" title=\"等级 1（势均力敌）\">\n      <span class=\"sr-only\">等级</span> 1\n    </span>\n\n    <span class=\"min-w-0 flex-1 truncate font-semibold \">\n      云杉松鸡\n    </span>\n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n\n    \n  </span>\n\n  <span class=\"mt-1 flex items-center gap-2\">\n    <div data-phx-id=\"m92-phx-GPKb3cvMRhjCEf8S\" phx-r=\"\" class=\"w-full overflow-hidden rounded-full bg-base-300 h-1.5 flex-1\" role=\"progressbar\" aria-label=\"生命\" aria-valuemin=\"0\" aria-valuemax=\"9\" aria-valuenow=\"9\" aria-valuetext=\"生命 9/9\">\n  <div class=\"h-full rounded-full transition-[width] duration-300 bg-emerald-500\" style=\"width: 100%\">\n  </div>\n</div>\n    <span class=\"w-8 shrink-0 text-right font-mono text-[10px] text-base-content/60\" aria-hidden=\"true\">\n      100%\n    </span>\n  </span>\n\n  \n\n  \n\n  \n\n</button>\n              \n          </li>\n        </ul>\n      </section>\n      \n      \n      \n      \n\n\n    </div>"
+          }
+        ],
+        "attrs": [
+          {
+            "tag": "DIV",
+            "id": "client",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "client"
+              },
+              {
+                "name": "phx-hook",
+                "value": "RpgWeb.GameLive.GameKeys"
+              },
+              {
+                "name": "data-bindings",
+                "value": "{\"Ctrl+Digit4\":[\"select_target_number\",{\"n\":4}],\"Numpad9\":[\"move\",{\"dir\":\"up\"}],\"KeyT\":[\"teleport_toggle\",{}],\"Digit4\":[\"hotbar\",{\"slot\":\"4\"}],\"KeyB\":[\"toggle_shop\",{}],\"KeyK\":[\"cards_toggle\",{}],\"Dig"
+              },
+              {
+                "name": "data-capturing",
+                "value": "false"
+              },
+              {
+                "name": "data-keys-open",
+                "value": "false"
+              },
+              {
+                "name": "class",
+                "value": "flex h-full flex-col gap-2 p-2 text-sm"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"client\" phx-hook=\"RpgWeb.GameLive.GameKeys\" data-bindings=\"{&quot;Ctrl+Digit4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;Numpad9&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyT&quot;:[&quot;teleport_toggle&quot;,{}],&quot;Digit4&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;4&quot;}],&quot;KeyB&quot;:[&quot;toggle_shop&quot;,{}],&quot;KeyK&quot;:[&quot;cards_toggle&quot;,{}],&quot;Digit1&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;1&quot;}],&quot;Numpad2&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;Ctrl+Numpad1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;ArrowLeft&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Numpad5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Ctrl+Numpad4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;KeyR&quot;:[&quot;ranks_toggle&quot;,{}],&quot;Enter&quot;:[&quot;client:focus_chat&quot;,{}],&quot;PageDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Digit6&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;6&quot;}],&quot;Ctrl+KeyA&quot;:[&quot;attack_target&quot;,{}],&quot;KeyI&quot;:[&quot;toggle_inventory&quot;,{}],&quot;Ctrl+Digit5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Digit8&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;8&quot;}],&quot;Numpad4&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Digit1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;Digit3&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;3&quot;}],&quot;Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:1}],&quot;Numpad3&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;Ctrl+Digit3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Numpad6&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;Shift+Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:-1}],&quot;ArrowUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;KeyL&quot;:[&quot;toggle_level_up&quot;,{}],&quot;ArrowDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;KeyJ&quot;:[&quot;toggle_quests&quot;,{}],&quot;Digit2&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;2&quot;}],&quot;Digit7&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;7&quot;}],&quot;Ctrl+Digit2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;ArrowRight&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;PageUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyM&quot;:[&quot;meter_toggle&quot;,{}],&quot;Numpad5&quot;:[&quot;command&quot;,{&quot;command&quot;:&quot;/look&quot;}],&quot;Numpad8&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;Digit5&quot;:["
+          },
+          {
+            "tag": "DIV",
+            "id": "current-target",
+            "attrs": [
+              {
+                "name": "phx-r",
+                "value": ""
+              },
+              {
+                "name": "id",
+                "value": "current-target"
+              },
+              {
+                "name": "class",
+                "value": "mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60"
+              }
+            ],
+            "html": "<div phx-r=\"\" id=\"current-target\" class=\"mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60\">\n      \n          无目标\n        \n    </div>"
+          }
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "t": "2026-12-19T08:56:32.301Z",
+        "phase": "target-click",
+        "n": 22534,
+        "text": "你现在的目标是雪鞋兔。"
+      },
+      {
+        "t": "2026-12-19T08:56:33.807Z",
+        "phase": "attack-click",
+        "text": "{\"found\":true,\"disabled\":false,\"locked\":false,\"loading\":false}"
+      },
+      {
+        "t": "2026-12-19T08:56:33.982Z",
+        "phase": "attack",
+        "n": 22535,
+        "text": "云杉松鸡从南边游荡进来。"
+      },
+      {
+        "t": "2026-12-19T08:56:34.153Z",
+        "phase": "attack",
+        "n": 22536,
+        "text": "你向雪鞋兔发起攻击！"
+      },
+      {
+        "t": "2026-12-19T08:56:34.676Z",
+        "phase": "stop",
+        "n": 22537,
+        "text": "你击中了雪鞋兔，造成 11 点伤害。"
+      },
+      {
+        "t": "2026-12-19T08:56:34.676Z",
+        "phase": "stop",
+        "n": 22538,
+        "text": "你击杀了雪鞋兔！"
+      },
+      {
+        "t": "2026-12-19T08:56:34.676Z",
+        "phase": "stop",
+        "n": 22539,
+        "text": "你获得了 8 点经验。"
+      },
+      {
+        "t": "2026-12-19T08:56:34.676Z",
+        "phase": "stop",
+        "n": 22540,
+        "text": "你拾取了Hare Pelt。"
+      }
+    ],
+    "runtime": {
+      "api": true,
+      "version": "1.0.9",
+      "keys": [
+        "version",
+        "locale",
+        "translateCore",
+        "scanDocument",
+        "setEnabled",
+        "toggle",
+        "getEnabled",
+        "getStats"
+      ],
+      "samples": {
+        "Target: Snowshoe Hare (fighting)": "目标：雪鞋兔（战斗中）",
+        "Target: Snowshoe Hare": "目标：雪鞋兔",
+        "Target: Red Fox (fighting)": "目标：赤狐（战斗中）",
+        "No Target": "无目标",
+        "Snowshoe Hare": "雪鞋兔",
+        "(fighting)": "（战斗中）"
+      }
+    },
+    "final": {
+      "zone": "落叶松原",
+      "coords": "21, 6",
+      "scene": "云杉林",
+      "hp": null,
+      "rage": null,
+      "fighting": false,
+      "mobs": [
+        {
+          "id": "mob-171",
+          "text": "1 等级 1 云杉松鸡 100%",
+          "disabled": false
+        }
+      ],
+      "capturedFight": true
+    }
+  },
+  "errors": []
+}

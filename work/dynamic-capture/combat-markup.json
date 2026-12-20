@@ -1,0 +1,110 @@
+{
+  "capturedAt": "2026-12-19T06:14:52.314Z",
+  "initial": {
+    "scene": "Spruce Wood",
+    "coords": "22, 8",
+    "mobs": [
+      {
+        "id": "mob-87",
+        "text": "1\nLevel\n1\nSnowshoe Hare\n100%"
+      }
+    ],
+    "hp": "66"
+  },
+  "timeline": [
+    {
+      "phase": "select",
+      "t": "2026-12-19T06:14:52.624Z",
+      "n": 18566,
+      "text": "You are now targeting the Snowshoe Hare.",
+      "html": "<p id=\"log-18566\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m110-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:14:53.147Z",
+      "n": 18567,
+      "text": "You attack the Snowshoe Hare!",
+      "html": "<p id=\"log-18567\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m113-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">You attack the Snowshoe Hare!</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:14:53.147Z",
+      "n": 18568,
+      "text": "You miss the Snowshoe Hare.",
+      "html": "<p id=\"log-18568\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m115-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">You miss the Snowshoe Hare.</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:14:54.439Z",
+      "n": 18575,
+      "text": "The Snowshoe Hare misses you.",
+      "html": "<p id=\"log-18575\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m116-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">The Snowshoe Hare misses you.</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:14:57.538Z",
+      "n": 18588,
+      "text": "You hit the Snowshoe Hare for 9 damage.",
+      "html": "<p id=\"log-18588\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m118-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">9</span> damage.</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:14:57.538Z",
+      "n": 18590,
+      "text": "The Snowshoe Hare misses you.",
+      "html": "<p id=\"log-18590\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m119-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">The Snowshoe Hare misses you.</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:15:01.698Z",
+      "n": 18601,
+      "text": "You miss the Snowshoe Hare.",
+      "html": "<p id=\"log-18601\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m122-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">You miss the Snowshoe Hare.</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:15:03.262Z",
+      "n": 18606,
+      "text": "The Snowshoe Hare kicks you for 2 damage.",
+      "html": "<p id=\"log-18606\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m123-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">The Snowshoe Hare kicks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:15:04.843Z",
+      "n": 18611,
+      "text": "The Snowshoe Hare misses you.",
+      "html": "<p id=\"log-18611\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m124-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">The Snowshoe Hare misses you.</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:15:06.147Z",
+      "n": 18618,
+      "text": "You hit the Snowshoe Hare for 8 damage.",
+      "html": "<p id=\"log-18618\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m125-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">8</span> damage.</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:15:06.147Z",
+      "n": 18620,
+      "text": "You have slain the Snowshoe Hare!",
+      "html": "<p id=\"log-18620\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m127-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">You have slain the Snowshoe Hare!</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:15:06.147Z",
+      "n": 18621,
+      "text": "You gain 8 experience.",
+      "html": "<p id=\"log-18621\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m128-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">You gain 8 experience.</span></p>"
+    },
+    {
+      "phase": "fight",
+      "t": "2026-12-19T06:15:06.147Z",
+      "n": 18622,
+      "text": "You loot a Raw Meat.",
+      "html": "<p id=\"log-18622\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m129-phx-GPKTDG8nfN1ZeYxS\" phx-r=\"\">You loot a Raw Meat.</span></p>"
+    }
+  ],
+  "actions": [
+    "attack"
+  ]
+}

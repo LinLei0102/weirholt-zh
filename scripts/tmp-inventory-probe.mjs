@@ -1,0 +1,24 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const id=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1000}});
+const page=await ctx.newPage();
+await page.addInitScript({path:'userscript/weirholt-zh.user.js'});
+await page.goto('https://weirholt.com/play/'+id,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000});await page.waitForTimeout(2500);
+console.log('scene',await page.locator('#scene-name').innerText());
+await page.locator('#inventory-button').click({force:true});await page.waitForTimeout(1500);
+const info=await page.evaluate(()=>{
+ const inv=document.querySelector('#inventory')||document.querySelector('[id*=inventory]');
+ const txt=document.body.innerText;
+ const idx=txt.indexOf('Inventory');
+ const nodes=[...document.querySelectorAll('*')].filter(e=>e.children.length===0&&e.textContent.trim()==='装备栏为空').map(e=>({tag:e.tagName,cls:e.className,text:e.textContent,parent:e.parentElement?.outerHTML.slice(0,1000)}));
+ const btn=[...document.querySelectorAll('button')].filter(b=>!!(b.offsetWidth||b.offsetHeight)).map(b=>({id:b.id,txt:(b.innerText||'').replace(/\s+/g,' ').trim().slice(0,40),click:b.getAttribute('phx-click'),val:b.getAttribute('phx-value-id')||b.getAttribute('data-phx-value')}));
+ return {tail:txt.slice(-2600),nodes,btn};
+});
+console.log('TAIL:/n'+info.tail);
+console.log('NODES',JSON.stringify(info.nodes,null,1).slice(0,2500));
+console.log('BTNS',JSON.stringify(info.btn).slice(0,3000));
+await page.screenshot({path:'work/dynamic-capture/tmp-inventory-v1020.png'});
+fs.writeFileSync('work/dynamic-capture/tmp-inventory-v1020.json',JSON.stringify(info,null,2));
+await browser.close();

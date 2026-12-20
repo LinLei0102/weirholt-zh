@@ -1,0 +1,752 @@
+{
+  "capturedAt": "2026-12-19T02:58:51.627Z",
+  "scanned": {
+    "Tamarack Reach|23, 10|Edge of the Reach": {
+      "scene": "Edge of the Reach",
+      "coords": "23, 10",
+      "zone": "Tamarack Reach",
+      "nodes": [],
+      "stations": [],
+      "capturedAt": "2026-12-19T02:58:51.628Z"
+    },
+    "Tamarack Reach|23, 9|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "23, 9",
+      "zone": "Tamarack Reach",
+      "nodes": [],
+      "stations": [],
+      "capturedAt": "2026-12-19T02:58:51.628Z"
+    },
+    "Tamarack Reach|22, 10|Cart Trail": {
+      "scene": "Cart Trail",
+      "coords": "22, 10",
+      "zone": "Tamarack Reach",
+      "nodes": [],
+      "stations": [],
+      "capturedAt": "2026-12-19T02:58:51.628Z"
+    },
+    "Tamarack Reach|22, 9|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "22, 9",
+      "zone": "Tamarack Reach",
+      "nodes": [],
+      "stations": [],
+      "capturedAt": "2026-12-19T02:58:51.628Z"
+    },
+    "Tamarack Reach|21, 10|Cart Trail": {
+      "scene": "Cart Trail",
+      "coords": "21, 10",
+      "zone": "Tamarack Reach",
+      "nodes": [],
+      "stations": [],
+      "capturedAt": "2026-12-19T02:58:51.628Z"
+    },
+    "Tamarack Reach|21, 9|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "21, 9",
+      "zone": "Tamarack Reach",
+      "nodes": [],
+      "stations": [],
+      "capturedAt": "2026-12-19T02:58:51.628Z"
+    },
+    "Tamarack Reach|20, 10|Cart Trail": {
+      "scene": "Cart Trail",
+      "coords": "20, 10",
+      "zone": "Tamarack Reach",
+      "nodes": [],
+      "stations": [],
+      "capturedAt": "2026-12-19T02:58:51.628Z"
+    },
+    "Tamarack Reach|20, 9|Cold Creek": {
+      "scene": "Cold Creek",
+      "coords": "20, 9",
+      "zone": "Tamarack Reach",
+      "nodes": [],
+      "stations": [],
+      "capturedAt": "2026-12-19T02:58:51.628Z"
+    },
+    "Tamarack Reach|20, 8|Cold Creek": {
+      "scene": "Cold Creek",
+      "coords": "20, 8",
+      "zone": "Tamarack Reach",
+      "desc": "Still black water, skinned with ice at the edges.",
+      "nodes": [],
+      "stations": [
+        {
+          "id": "station-kiln",
+          "text": "Kiln\nMASONRY\nCRAFT",
+          "title": "Kiln: Masonry. Click to craft."
+        },
+        {
+          "id": "station-mason_bench",
+          "text": "Mason's Bench\nMASONRY\nCRAFT",
+          "title": "Mason's Bench: Masonry. Click to craft."
+        }
+      ],
+      "other": [],
+      "capturedAt": "2026-12-19T02:59:11.020Z"
+    },
+    "Tamarack Reach|21, 8|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "21, 8",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T02:59:32.761Z"
+    },
+    "Tamarack Reach|22, 8|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "22, 8",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T02:59:42.803Z"
+    },
+    "Tamarack Reach|23, 8|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "23, 8",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:00:03.298Z"
+    },
+    "Tamarack Reach|23, 7|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "23, 7",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:00:12.885Z"
+    },
+    "Tamarack Reach|23, 6|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "23, 6",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:00:27.325Z"
+    },
+    "Tamarack Reach|23, 5|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "23, 5",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:00:46.232Z"
+    },
+    "Tamarack Reach|22, 5|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "22, 5",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:00:47.478Z"
+    },
+    "Tamarack Reach|22, 6|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "22, 6",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:00:49.163Z"
+    },
+    "Tamarack Reach|22, 7|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "22, 7",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:00:51.779Z"
+    },
+    "Tamarack Reach|21, 7|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "21, 7",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:00:59.927Z"
+    },
+    "Tamarack Reach|21, 12|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "21, 12",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:01:56.305Z"
+    },
+    "Tamarack Reach|22, 12|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "22, 12",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:01:58.219Z"
+    },
+    "Tamarack Reach|23, 12|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "23, 12",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:02:00.132Z"
+    },
+    "Tamarack Reach|23, 11|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "23, 11",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:02:02.059Z"
+    },
+    "Tamarack Reach|22, 11|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "22, 11",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:02:05.151Z"
+    },
+    "Tamarack Reach|21, 11|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "21, 11",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:02:08.458Z"
+    },
+    "Tamarack Reach|20, 11|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "20, 11",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:02:17.516Z"
+    },
+    "Tamarack Reach|20, 12|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "20, 12",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:02:37.032Z"
+    },
+    "Tamarack Reach|21, 13|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "21, 13",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:02:43.644Z"
+    },
+    "Tamarack Reach|22, 13|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "22, 13",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:02:48.800Z"
+    },
+    "The Low Road|0, 0|Creekside Path": {
+      "scene": "Creekside Path",
+      "coords": "0, 0",
+      "zone": "The Low Road",
+      "desc": "A footpath between the creek and the town wall. The wall is in good repair. There is no way through it.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:04:09.057Z"
+    },
+    "Hollowbrook|0, 3|West Gate": {
+      "scene": "West Gate",
+      "coords": "0, 3",
+      "zone": "Hollowbrook",
+      "desc": "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:04:49.633Z"
+    },
+    "Tamarack Reach|19, 10|Cart Trail": {
+      "scene": "Cart Trail",
+      "coords": "19, 10",
+      "zone": "Tamarack Reach",
+      "desc": "Two deep ruts in frozen mud, heading west.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:05:09.108Z"
+    },
+    "Tamarack Reach|19, 9|Cold Creek": {
+      "scene": "Cold Creek",
+      "coords": "19, 9",
+      "zone": "Tamarack Reach",
+      "desc": "Still black water, skinned with ice at the edges.",
+      "nodes": [
+        {
+          "id": "node-9",
+          "text": "Coal Seam\nMINING\n100/100",
+          "title": "Mining: gives Coal. Click to gather.",
+          "value": "9",
+          "disabled": false
+        }
+      ],
+      "stations": [
+        {
+          "id": "station-kiln",
+          "text": "Kiln\nMASONRY\nCRAFT",
+          "title": "Kiln: Masonry. Click to craft."
+        },
+        {
+          "id": "station-mason_bench",
+          "text": "Mason's Bench\nMASONRY\nCRAFT",
+          "title": "Mason's Bench: Masonry. Click to craft."
+        }
+      ],
+      "other": [],
+      "capturedAt": "2026-12-19T03:05:24.572Z"
+    },
+    "Tamarack Reach|19, 11|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "coords": "19, 11",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "nodes": [],
+      "stations": [],
+      "other": [],
+      "capturedAt": "2026-12-19T03:07:55.481Z"
+    }
+  },
+  "moves": [
+    {
+      "from": "Tamarack Reach|20, 9|Cold Creek",
+      "dir": "north",
+      "to": "Tamarack Reach|20, 8|Cold Creek",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|20, 8|Cold Creek",
+      "dir": "east",
+      "to": "Tamarack Reach|21, 8|Spruce Wood",
+      "moved": false
+    },
+    {
+      "from": "Tamarack Reach|21, 8|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|22, 8|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 8|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|23, 8|Spruce Wood",
+      "moved": false
+    },
+    {
+      "from": "Tamarack Reach|23, 8|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 7|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|23, 7|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 6|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|23, 6|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 5|Spruce Wood",
+      "moved": false
+    },
+    {
+      "from": "Tamarack Reach|23, 5|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|22, 5|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 5|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 6|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 6|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 7|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 7|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|21, 7|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|21, 7|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|21, 8|Spruce Wood",
+      "moved": false
+    },
+    {
+      "from": "Tamarack Reach|21, 7|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|21, 9|Spruce Wood",
+      "moved": true,
+      "retry": true
+    },
+    {
+      "from": "Tamarack Reach|21, 9|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|21, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|21, 10|Cart Trail",
+      "dir": "south",
+      "to": "Tamarack Reach|21, 11|Spruce Wood",
+      "moved": false
+    },
+    {
+      "from": "Tamarack Reach|21, 11|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|21, 12|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|21, 12|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|22, 12|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 12|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|23, 12|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|23, 12|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 11|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|23, 11|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|22, 11|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 11|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|21, 11|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|21, 11|Spruce Wood",
+      "dir": "west",
+      "to": "Tamarack Reach|20, 11|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|20, 11|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|20, 12|Spruce Wood",
+      "moved": false
+    },
+    {
+      "from": "Tamarack Reach|20, 12|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|21, 12|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|21, 12|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|21, 13|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|21, 13|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|22, 13|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 13|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|22, 12|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 12|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|23, 12|Spruce Wood",
+      "moved": false
+    },
+    {
+      "from": "Tamarack Reach|22, 12|Spruce Wood",
+      "dir": "east",
+      "to": "Tamarack Reach|23, 12|Spruce Wood",
+      "moved": false,
+      "retry": true
+    },
+    {
+      "from": "Tamarack Reach|23, 12|Spruce Wood",
+      "dir": "south",
+      "to": "The Low Road|0, 0|Creekside Path",
+      "moved": true
+    },
+    {
+      "from": "The Low Road|0, 0|Creekside Path",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 12|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|23, 12|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 11|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|23, 11|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 10|Edge of the Reach",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|23, 10|Edge of the Reach",
+      "dir": "east",
+      "to": "Hollowbrook|0, 3|West Gate",
+      "moved": true
+    },
+    {
+      "from": "Hollowbrook|0, 3|West Gate",
+      "dir": "west",
+      "to": "Tamarack Reach|23, 10|Edge of the Reach",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|23, 10|Edge of the Reach",
+      "dir": "west",
+      "to": "Tamarack Reach|22, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 10|Cart Trail",
+      "dir": "west",
+      "to": "Tamarack Reach|21, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|21, 10|Cart Trail",
+      "dir": "west",
+      "to": "Tamarack Reach|20, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|20, 10|Cart Trail",
+      "dir": "west",
+      "to": "Tamarack Reach|19, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|19, 10|Cart Trail",
+      "dir": "north",
+      "to": "Tamarack Reach|19, 9|Cold Creek",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|19, 9|Cold Creek",
+      "dir": "south",
+      "to": "Tamarack Reach|19, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|19, 10|Cart Trail",
+      "dir": "south",
+      "to": "Tamarack Reach|19, 11|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|19, 11|Spruce Wood",
+      "dir": "north",
+      "to": "Tamarack Reach|19, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|19, 10|Cart Trail",
+      "dir": "west",
+      "to": "Tamarack Reach|19, 10|Cart Trail",
+      "moved": false
+    }
+  ],
+  "errors": [
+    {
+      "t": "2026-12-19T02:59:24.939Z",
+      "from": "20, 8",
+      "dir": "east",
+      "error": "stuck",
+      "logs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek",
+        "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+        "Adventurers online: 2.",
+        "Welcome to Weirholt, Wayfareradte."
+      ]
+    },
+    {
+      "t": "2026-12-19T02:59:56.739Z",
+      "from": "22, 8",
+      "dir": "east",
+      "error": "stuck",
+      "logs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood",
+        "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+        "Adventurers online: 2.",
+        "Welcome to Weirholt, Wayfareradte."
+      ]
+    },
+    {
+      "t": "2026-12-19T03:00:41.224Z",
+      "from": "23, 6",
+      "dir": "north",
+      "error": "stuck",
+      "logs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood",
+        "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+        "Adventurers online: 2.",
+        "Welcome to Weirholt, Wayfareradte."
+      ]
+    },
+    {
+      "t": "2026-12-19T03:01:13.832Z",
+      "from": "21, 7",
+      "dir": "south",
+      "error": "stuck",
+      "logs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood",
+        "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+        "Adventurers online: 2.",
+        "Welcome to Weirholt, Wayfareradte."
+      ]
+    },
+    {
+      "t": "2026-12-19T03:01:49.525Z",
+      "from": "21, 10",
+      "dir": "south",
+      "error": "stuck",
+      "logs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood",
+        "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+        "Adventurers online: 2.",
+        "Welcome to Weirholt, Wayfareradte."
+      ]
+    },
+    {
+      "t": "2026-12-19T03:02:31.403Z",
+      "from": "20, 11",
+      "dir": "south",
+      "error": "stuck",
+      "logs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood",
+        "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+        "Adventurers online: 2.",
+        "Welcome to Weirholt, Wayfareradte."
+      ]
+    },
+    {
+      "t": "2026-12-19T03:03:10.654Z",
+      "from": "22, 12",
+      "dir": "east",
+      "error": "stuck",
+      "logs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood",
+        "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+        "Adventurers online: 2.",
+        "Welcome to Weirholt, Wayfareradte."
+      ]
+    },
+    {
+      "t": "2026-12-19T03:03:29.384Z",
+      "from": "23, 12",
+      "dir": "east",
+      "error": "stuck",
+      "logs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood",
+        "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+        "Adventurers online: 2.",
+        "Welcome to Weirholt, Wayfareradte."
+      ]
+    },
+    {
+      "t": "2026-12-19T03:04:35.013Z",
+      "from": "23, 10",
+      "dir": "east",
+      "error": "still-stuck-button"
+    },
+    {
+      "t": "2026-12-19T03:08:28.891Z",
+      "from": "19, 10",
+      "dir": "west",
+      "error": "still-stuck-button"
+    },
+    {
+      "t": "2026-12-19T03:08:50.211Z",
+      "from": "19, 10",
+      "dir": "west",
+      "error": "still-stuck-button"
+    }
+  ],
+  "updatedAt": "2026-12-19T03:08:50.674Z"
+}

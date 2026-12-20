@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="BR4vBhV9HwtTCzUTLlFhAVcdNi8JOWFtTRDr_Dq2a3Wab35I3pte9mT_">
+    <link rel="icon" href="/favicon-b973150a2c1888e8765163127335d40c.ico?vsn=d" sizes="48x48">
+    <link rel="icon" href="/images/favicon-8a54dd45355c459e0bdf55f1a217444c.svg?vsn=d" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png?vsn=d">
+    <title phx-r data-default="Weirholt">Wiki</title>
+    <link phx-track-static rel="stylesheet" href="/assets/css/app-0da2253e99492c69af8f837748c153f7.css?vsn=d">
+    <script defer phx-track-static type="text/javascript" src="/assets/js/app-818495310f94009ad8ac8df0756abe88.js?vsn=d">
+    </script>
+    <script>
+      (() => {
+        const systemTheme = () => matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+
+        const setTheme = (theme) => {
+          if (theme === "system") {
+            localStorage.removeItem("phx:theme");
+            document.documentElement.setAttribute("data-theme", systemTheme());
+            document.documentElement.setAttribute("data-theme-source", "system");
+          } else {
+            localStorage.setItem("phx:theme", theme);
+            document.documentElement.setAttribute("data-theme", theme);
+            document.documentElement.setAttribute("data-theme-source", "user");
+          }
+        };
+        if (!document.documentElement.hasAttribute("data-theme")) {
+          setTheme(localStorage.getItem("phx:theme") || "system");
+        }
+        window.addEventListener("storage", (e) => e.key === "phx:theme" && setTheme(e.newValue || "system"));
+        window.addEventListener("phx:set-theme", (e) => setTheme(e.target.dataset.phxTheme));
+
+        matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+          if (document.documentElement.getAttribute("data-theme-source") === "system") {
+            document.documentElement.setAttribute("data-theme", systemTheme());
+          }
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="phx-GPJcDFzB_PfCoUch" data-phx-main data-phx-session="SFMyNTY.g2gDaAJhBnQAAAAIdwJpZG0AAAAUcGh4LUdQSmNERnpCX1BmQ29VY2h3B3Nlc3Npb250AAAAAHcEdmlld3ccRWxpeGlyLlJwZ1dlYi5XaWtpTGl2ZS5JbmRleHcKcGFyZW50X3BpZHcDbmlsdwZyb3V0ZXJ3FEVsaXhpci5ScGdXZWIuUm91dGVydwhyb290X3BpZHcDbmlsdwlyb290X3ZpZXd3HEVsaXhpci5ScGdXZWIuV2lraUxpdmUuSW5kZXh3EWxpdmVfc2Vzc2lvbl9uYW1ldwxjdXJyZW50X3VzZXJuBgBjd1WJogFiAAFRgA.L5lZJ1GWv-goOGZiHGxyXo3lrVcOsZdYaUq0Hg_nqT8" data-phx-static="SFMyNTY.g2gDaAJhBnQAAAADdwJpZG0AAAAUcGh4LUdQSmNERnpCX1BmQ29VY2h3BWZsYXNodAAAAAB3CmFzc2lnbl9uZXdsAAAAAXcNY3VycmVudF9zY29wZWpuBgBjd1WJogFiAAFRgA.rxa9Do5dyg1NGh9bJymC7ZK0KGqbBgMx1WAjFzsNN58"><header phx-r class="navbar flex-wrap gap-x-2 gap-y-0 px-4 sm:px-6 lg:px-8 border-b border-base-300">
+  <div class="flex-1">
+    <a phx-r href="/" data-phx-link="redirect" data-phx-link-state="push" class="flex w-fit items-center gap-2 font-semibold tracking-wide">
+      <svg phx-r id="nav-logo" class="size-7 shrink-0 text-primary" viewBox="0 0 32 32" fill="none" role="img" aria-label="Weirholt" xmlns="http://www.w3.org/2000/svg">
+  <path fill="currentColor" d="M3 20.5C6.5 14.5 10.5 12 16 12s9.5 2.5 13 8.5Z"></path>
+  <path fill="currentColor" d="M11.5 4.5 15 13H8Z"></path>
+  <path fill="currentColor" d="M19.5 2 23.6 12.5h-8.2Z"></path>
+  <path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 23.5H29"></path>
+  <path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4.5 28.5q2.75-2.4 5.5 0t5.5 0t5.5 0t5.5 0"></path>
+</svg>
+      <span phx-r id="nav-brand">Weirholt</span>
+    </a>
+  </div>
+
+  <input id="nav-menu-toggle" type="checkbox" class="peer sr-only sm:hidden" aria-label="Menu">
+  <label id="nav-menu-button" for="nav-menu-toggle" class="btn btn-ghost btn-sm btn-square transition-colors peer-checked:bg-base-200 peer-focus-visible:outline-2 peer-focus-visible:outline-primary sm:hidden" aria-hidden="true">
+    <span phx-r class="hero-bars-3 size-5"></span>
+  </label>
+
+  <nav id="nav-links" class="hidden w-full peer-checked:block sm:block sm:w-auto" aria-label="Main">
+    <ul class="flex flex-col gap-1 border-t border-base-300 py-2 text-sm sm:flex-row sm:flex-wrap sm:items-center sm:justify-end sm:border-0 sm:px-1 sm:py-0 [&_.btn]:w-full [&_.btn]:justify-start sm:[&_.btn]:w-auto sm:[&_.btn]:justify-center">
+      <li>
+        <a phx-r href="/wiki" data-phx-link="redirect" data-phx-link-state="push" id="nav-wiki" class="btn btn-ghost btn-sm">
+          Wiki
+        </a>
+      </li>
+
+      <li>
+        <a phx-r href="/changelog" data-phx-link="redirect" data-phx-link-state="push" id="nav-changelog" class="btn btn-ghost btn-sm">
+          Changelog
+        </a>
+      </li>
+
+      
+        <li>
+          <a phx-r href="/users/register" class="btn btn-ghost btn-sm">Register</a>
+        </li>
+
+        <li>
+          <a phx-r href="/users/log-in" class="btn btn-ghost btn-sm">Log in</a>
+        </li>
+      
+
+      <li class="px-3 pt-1 sm:px-0 sm:pt-0">
+        <div class="w-fit"><div phx-r class="card relative flex flex-row items-center border-2 border-base-300 bg-base-300 rounded-full">
+  <div class="absolute w-1/3 h-full rounded-full border-1 border-base-200 bg-base-100 brightness-200 left-0 [[data-theme=light]_&]:left-1/3 [[data-theme=dark]_&]:left-2/3 [[data-theme-source=system]_&]:!left-0 transition-[left]"></div>
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="system">
+    <span phx-r class="hero-computer-desktop-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="light">
+    <span phx-r class="hero-sun-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="dark">
+    <span phx-r class="hero-moon-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+</div></div>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main phx-r class="px-4 py-12 sm:px-6 lg:px-8">
+  <div class="mx-auto space-y-4 max-w-2xl">
+    
+  <header phx-r id="wiki-header" class="mb-2">
+  <p class="text-xs font-semibold uppercase tracking-[0.2em] text-primary">Wiki</p>
+  <h1 class="mt-1 text-3xl font-bold tracking-tight">Adventurer&#39;s wiki</h1>
+  <p class="mt-2 text-sm text-base-content/60">What the world holds, looked up in one place.</p>
+
+  <nav id="wiki-nav" class="mt-4 flex flex-wrap gap-1 border-b border-base-300" aria-label="Wiki sections">
+    <a phx-r href="/wiki" data-phx-link="redirect" data-phx-link-state="push" id="wiki-nav-index" class="-mb-px flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors duration-150 border-primary text-primary" aria-current="page">
+      <span phx-r class="hero-book-open size-4"></span>
+      Overview
+    </a><a phx-r href="/wiki/items" data-phx-link="redirect" data-phx-link-state="push" id="wiki-nav-items" class="-mb-px flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors duration-150 border-transparent text-base-content/60 hover:border-base-300 hover:text-base-content">
+      <span phx-r class="hero-archive-box size-4"></span>
+      Items
+    </a><a phx-r href="/wiki/recipes" data-phx-link="redirect" data-phx-link-state="push" id="wiki-nav-recipes" class="-mb-px flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors duration-150 border-transparent text-base-content/60 hover:border-base-300 hover:text-base-content">
+      <span phx-r class="hero-wrench-screwdriver size-4"></span>
+      Recipes
+    </a><a phx-r href="/wiki/quests" data-phx-link="redirect" data-phx-link-state="push" id="wiki-nav-quests" class="-mb-px flex items-center gap-1.5 border-b-2 px-3 py-2 text-sm font-medium transition-colors duration-150 border-transparent text-base-content/60 hover:border-base-300 hover:text-base-content">
+      <span phx-r class="hero-clipboard-document-list size-4"></span>
+      Quests
+    </a>
+  </nav>
+</header>
+
+  <ul phx-r id="wiki-sections" class="grid gap-3 sm:grid-cols-2">
+    <li>
+      <a phx-r href="/wiki/items" data-phx-link="redirect" data-phx-link-state="push" id="wiki-card-items" class="group flex h-full flex-col rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
+        <span phx-r class="grid size-10 place-items-center rounded-xl bg-primary/15 text-primary">
+          <span phx-r class="hero-archive-box size-5"></span>
+        </span>
+        <span phx-r class="mt-3 flex items-center gap-1 font-semibold">
+          Items
+          <span phx-r class="hero-arrow-right-micro size-4 opacity-0 transition group-hover:translate-x-0.5 group-hover:opacity-100"></span>
+        </span>
+        <span phx-r class="mt-1 text-sm text-base-content/60">
+          All 723 weapons, armour, rings, food and potions. Search them, compare
+          damage, and see what your characters can wear.
+        </span>
+      </a>
+    </li>
+    <li>
+      <a phx-r href="/wiki/recipes" data-phx-link="redirect" data-phx-link-state="push" id="wiki-card-recipes" class="group flex h-full flex-col rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
+        <span phx-r class="grid size-10 place-items-center rounded-xl bg-primary/15 text-primary">
+          <span phx-r class="hero-wrench-screwdriver size-5"></span>
+        </span>
+        <span phx-r class="mt-3 flex items-center gap-1 font-semibold">
+          Recipes
+          <span phx-r class="hero-arrow-right-micro size-4 opacity-0 transition group-hover:translate-x-0.5 group-hover:opacity-100"></span>
+        </span>
+        <span phx-r class="mt-1 text-sm text-base-content/60">
+          Everything the furnace, anvil and the other stations make, from what, and at
+          which level.
+        </span>
+      </a>
+    </li>
+    <li>
+      <a phx-r href="/wiki/quests" data-phx-link="redirect" data-phx-link-state="push" id="wiki-card-quests" class="group flex h-full flex-col rounded-2xl border border-base-300 bg-base-100 p-5 shadow-sm transition duration-200 hover:-translate-y-0.5 hover:border-primary/40 hover:shadow-md">
+        <span phx-r class="grid size-10 place-items-center rounded-xl bg-primary/15 text-primary">
+          <span phx-r class="hero-clipboard-document-list size-5"></span>
+        </span>
+        <span phx-r class="mt-3 flex items-center gap-1 font-semibold">
+          Quests
+          <span phx-r class="hero-arrow-right-micro size-4 opacity-0 transition group-hover:translate-x-0.5 group-hover:opacity-100"></span>
+        </span>
+        <span phx-r class="mt-1 text-sm text-base-content/60">
+          All 149 quests: who asks what of you, where to find them and what
+          they pay. See which ones your characters have done.
+        </span>
+      </a>
+    </li>
+    <li class="flex flex-col rounded-2xl border border-dashed border-base-300 p-5 text-base-content/50">
+      <span class="grid size-10 place-items-center rounded-xl bg-base-200">
+        <span phx-r class="hero-bug-ant size-5"></span>
+      </span>
+      <span class="mt-3 flex items-center gap-2 font-semibold text-base-content/70">
+        Creatures
+        <span class="rounded-full bg-base-200 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide">
+          Soon
+        </span>
+      </span>
+      <span class="mt-1 text-sm">Who lives where, and what they drop.</span>
+    </li><li class="flex flex-col rounded-2xl border border-dashed border-base-300 p-5 text-base-content/50">
+      <span class="grid size-10 place-items-center rounded-xl bg-base-200">
+        <span phx-r class="hero-user-group size-5"></span>
+      </span>
+      <span class="mt-3 flex items-center gap-2 font-semibold text-base-content/70">
+        Classes
+        <span class="rounded-full bg-base-200 px-2 py-0.5 text-[10px] font-semibold uppercase tracking-wide">
+          Soon
+        </span>
+      </span>
+      <span class="mt-1 text-sm">Every class, its abilities and how it plays.</span>
+    </li>
+  </ul>
+
+  </div>
+</main>
+<div phx-r id="flash-group" aria-live="polite">
+   
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div></div>
+  </body>
+</html>

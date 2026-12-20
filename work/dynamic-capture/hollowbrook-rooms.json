@@ -1,0 +1,2620 @@
+{
+  "capturedAt": "2026-12-18T17:05:11.409Z",
+  "characterId": 634,
+  "startKey": "Hollowbrook|3, 3|Town Square",
+  "rooms": [
+    {
+      "key": "Hollowbrook|3, 3|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "3, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "north": "Hollowbrook|3, 2|Town Square",
+        "south": "Hollowbrook|3, 4|Town Square",
+        "east": "Hollowbrook|4, 3|Town Square",
+        "west": "Hollowbrook|2, 3|Town Square"
+      }
+    },
+    {
+      "key": "Hollowbrook|3, 2|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "3, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "south": "Hollowbrook|3, 3|Town Square",
+        "north": "Hollowbrook|3, 1|Cobbled Street",
+        "east": "Hollowbrook|4, 2|Town Square",
+        "west": "Hollowbrook|2, 2|Town Square"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|3, 4|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "3, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "north": "Hollowbrook|3, 3|Town Square",
+        "south": "Hollowbrook|3, 5|Cobbled Street",
+        "east": "Hollowbrook|4, 4|Town Square",
+        "west": "Hollowbrook|2, 4|Town Square"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|4, 3|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "4, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|3, 3|Town Square",
+        "north": "Hollowbrook|4, 2|Town Square",
+        "south": "Hollowbrook|4, 4|Town Square",
+        "east": "Hollowbrook|5, 3|Town Square"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|2, 3|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "2, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Hollowbrook|3, 3|Town Square",
+        "north": "Hollowbrook|2, 2|Town Square",
+        "south": "Hollowbrook|2, 4|Town Square",
+        "west": "Hollowbrook|1, 3|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|3, 1|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "3, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "south": "Hollowbrook|3, 2|Town Square",
+        "north": "Hollowbrook|3, 0|Marta's General Goods",
+        "east": "Hollowbrook|4, 1|Cobbled Street",
+        "west": "Hollowbrook|2, 1|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "key": "Hollowbrook|4, 2|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "4, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|3, 2|Town Square",
+        "south": "Hollowbrook|4, 3|Town Square",
+        "north": "Hollowbrook|4, 1|Cobbled Street",
+        "east": "Hollowbrook|5, 2|Town Square"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|2, 2|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "2, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Hollowbrook|3, 2|Town Square",
+        "south": "Hollowbrook|2, 3|Town Square",
+        "north": "Hollowbrook|2, 1|Cobbled Street",
+        "west": "Hollowbrook|1, 2|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|3, 5|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "3, 5",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "north": "Hollowbrook|3, 4|Town Square",
+        "south": "Hollowbrook|3, 6|The Curio Stall",
+        "east": "Hollowbrook|4, 5|Cobbled Street",
+        "west": "Hollowbrook|2, 5|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "key": "Hollowbrook|4, 4|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "4, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|3, 4|Town Square",
+        "north": "Hollowbrook|4, 3|Town Square",
+        "south": "Hollowbrook|4, 5|Cobbled Street",
+        "east": "Hollowbrook|5, 4|Town Square"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|2, 4|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "2, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Hollowbrook|3, 4|Town Square",
+        "north": "Hollowbrook|2, 3|Town Square",
+        "south": "Hollowbrook|2, 5|Cobbled Street",
+        "west": "Hollowbrook|1, 4|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|5, 3|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "5, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|4, 3|Town Square",
+        "north": "Hollowbrook|5, 2|Town Square",
+        "south": "Hollowbrook|5, 4|Town Square",
+        "east": "Hollowbrook|6, 3|The Clear Well"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|1, 3|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "1, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Hollowbrook|2, 3|Town Square",
+        "north": "Hollowbrook|1, 2|Cobbled Street",
+        "south": "Hollowbrook|1, 4|Cobbled Street",
+        "west": "Hollowbrook|0, 3|West Gate"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "key": "Hollowbrook|3, 0|Marta's General Goods",
+      "sceneName": "Marta's General Goods",
+      "description": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+      "zone": "Hollowbrook",
+      "coords": "3, 0",
+      "exits": [
+        "south"
+      ],
+      "linked": {
+        "south": "Hollowbrook|3, 1|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"",
+        "Marta, Marta's General Goods, is here.",
+        "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+        "Marta's General Goods"
+      ]
+    },
+    {
+      "key": "Hollowbrook|4, 1|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "4, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|3, 1|Cobbled Street",
+        "south": "Hollowbrook|4, 2|Town Square",
+        "north": "Hollowbrook|4, 0|The Schoolroom",
+        "east": "Hollowbrook|5, 1|Town Square"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "key": "Hollowbrook|2, 1|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "2, 1",
+      "exits": [
+        "north",
+        "south",
+        "east"
+      ],
+      "linked": {
+        "east": "Hollowbrook|3, 1|Cobbled Street",
+        "south": "Hollowbrook|2, 2|Town Square",
+        "north": "Hollowbrook|2, 0|The Cooper's House"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "key": "Hollowbrook|5, 2|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "5, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|4, 2|Town Square",
+        "south": "Hollowbrook|5, 3|Town Square",
+        "north": "Hollowbrook|5, 1|Town Square",
+        "east": "Hollowbrook|6, 2|Town Square"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|1, 2|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "1, 2",
+      "exits": [
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Hollowbrook|2, 2|Town Square",
+        "south": "Hollowbrook|1, 3|Cobbled Street",
+        "west": "Hollowbrook|0, 2|The Gatekeeper's House"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "key": "Hollowbrook|3, 6|The Curio Stall",
+      "sceneName": "The Curio Stall",
+      "description": "Feathers, bones and polished stones dangle from the awning. Something on a shelf is ticking.",
+      "zone": "Hollowbrook",
+      "coords": "3, 6",
+      "exits": [
+        "north"
+      ],
+      "linked": {
+        "north": "Hollowbrook|3, 5|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "Old Ysolde says, \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's asked for it back.\"",
+        "Old Ysolde, The Curio Stall, is here.",
+        "Feathers, bones and polished stones dangle from the awning. Something on a shelf is ticking.",
+        "The Curio Stall"
+      ]
+    },
+    {
+      "key": "Hollowbrook|4, 5|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "4, 5",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|3, 5|Cobbled Street",
+        "north": "Hollowbrook|4, 4|Town Square",
+        "south": "Hollowbrook|4, 6|The Tanner's House",
+        "east": "Hollowbrook|5, 5|The Capped Drain"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "key": "Hollowbrook|2, 5|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "2, 5",
+      "exits": [
+        "north",
+        "south",
+        "east"
+      ],
+      "linked": {
+        "east": "Hollowbrook|3, 5|Cobbled Street",
+        "north": "Hollowbrook|2, 4|Town Square",
+        "south": "Hollowbrook|2, 6|The Weaver's House"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "key": "Hollowbrook|5, 4|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "5, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|4, 4|Town Square",
+        "north": "Hollowbrook|5, 3|Town Square"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|1, 4|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "1, 4",
+      "exits": [
+        "north",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Hollowbrook|2, 4|Town Square",
+        "north": "Hollowbrook|1, 3|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "key": "Hollowbrook|6, 3|The Clear Well",
+      "sceneName": "The Clear Well",
+      "description": "A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.",
+      "zone": "Hollowbrook",
+      "coords": "6, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|5, 3|Town Square"
+      },
+      "firstSeenLogs": [
+        "A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.",
+        "The Clear Well"
+      ]
+    },
+    {
+      "key": "Hollowbrook|0, 3|West Gate",
+      "sceneName": "West Gate",
+      "description": "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+      "zone": "Hollowbrook",
+      "coords": "0, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Hollowbrook|1, 3|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+        "West Gate"
+      ]
+    },
+    {
+      "key": "Hollowbrook|4, 0|The Schoolroom",
+      "sceneName": "The Schoolroom",
+      "description": "A slate lies on every bench, a sum half worked on each.",
+      "zone": "Hollowbrook",
+      "coords": "4, 0",
+      "exits": [
+        "south",
+        "east"
+      ],
+      "linked": {
+        "south": "Hollowbrook|4, 1|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "A slate lies on every bench, a sum half worked on each.",
+        "The Schoolroom"
+      ]
+    },
+    {
+      "key": "Hollowbrook|5, 1|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "5, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|4, 1|Cobbled Street",
+        "south": "Hollowbrook|5, 2|Town Square"
+      },
+      "firstSeenLogs": [
+        "LinLei is standing here.",
+        "Guildkeeperperson says, \"Wanna join a gang?\"",
+        "Guildkeeperperson is here.",
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|2, 0|The Cooper's House",
+      "sceneName": "The Cooper's House",
+      "description": "A table laid for four. The bread has gone hard but not green.",
+      "zone": "Hollowbrook",
+      "coords": "2, 0",
+      "exits": [
+        "south"
+      ],
+      "linked": {
+        "south": "Hollowbrook|2, 1|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "A table laid for four. The bread has gone hard but not green.",
+        "The Cooper's House"
+      ]
+    },
+    {
+      "key": "Hollowbrook|6, 2|Town Square",
+      "sceneName": "Town Square",
+      "description": "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+      "zone": "Hollowbrook",
+      "coords": "6, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|5, 2|Town Square",
+        "north": "Hollowbrook|6, 1|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "key": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "sceneName": "The Gatekeeper's House",
+      "description": "A ring of keys hangs on its hook. The hook beside it is empty.",
+      "zone": "Hollowbrook",
+      "coords": "0, 2",
+      "exits": [
+        "south",
+        "east"
+      ],
+      "linked": {
+        "east": "Hollowbrook|1, 2|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "A ring of keys hangs on its hook. The hook beside it is empty.",
+        "The Gatekeeper's House"
+      ]
+    },
+    {
+      "key": "Hollowbrook|4, 6|The Tanner's House",
+      "sceneName": "The Tanner's House",
+      "description": "Every cup, jug and basin in the house has been turned upside down.",
+      "zone": "Hollowbrook",
+      "coords": "4, 6",
+      "exits": [
+        "north",
+        "east"
+      ],
+      "linked": {
+        "north": "Hollowbrook|4, 5|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "Every cup, jug and basin in the house has been turned upside down.",
+        "The Tanner's House"
+      ]
+    },
+    {
+      "key": "Hollowbrook|5, 5|The Capped Drain",
+      "sceneName": "The Capped Drain",
+      "description": "There was a grate in the street here. The hole has been filled with pale new mortar, trowelled smooth.",
+      "zone": "Hollowbrook",
+      "coords": "5, 5",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|4, 5|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "There was a grate in the street here. The hole has been filled with pale new mortar, trowelled smooth.",
+        "The Capped Drain"
+      ]
+    },
+    {
+      "key": "Hollowbrook|2, 6|The Weaver's House",
+      "sceneName": "The Weaver's House",
+      "description": "A blanket is two-thirds done on the loom. It is the size for a child.",
+      "zone": "Hollowbrook",
+      "coords": "2, 6",
+      "exits": [
+        "north"
+      ],
+      "linked": {
+        "north": "Hollowbrook|2, 5|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "A blanket is two-thirds done on the loom. It is the size for a child.",
+        "The Weaver's House"
+      ]
+    },
+    {
+      "key": "Hollowbrook|6, 1|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "6, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "south": "Hollowbrook|6, 2|Town Square",
+        "north": "Hollowbrook|6, 0|The Midwife's House",
+        "east": "Hollowbrook|7, 1|Cobbled Street",
+        "west": "BLOCKED"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "key": "Hollowbrook|6, 0|The Midwife's House",
+      "sceneName": "The Midwife's House",
+      "description": "A kettle hangs over a banked hearth. The ashes are cold. The kettle is full.",
+      "zone": "Hollowbrook",
+      "coords": "6, 0",
+      "exits": [
+        "south",
+        "west"
+      ],
+      "linked": {
+        "south": "Hollowbrook|6, 1|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "A kettle hangs over a banked hearth. The ashes are cold. The kettle is full.",
+        "The Midwife's House"
+      ]
+    },
+    {
+      "key": "Hollowbrook|7, 1|Cobbled Street",
+      "sceneName": "Cobbled Street",
+      "description": "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+      "zone": "Hollowbrook",
+      "coords": "7, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Hollowbrook|6, 1|Cobbled Street"
+      },
+      "firstSeenLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|3, 3|Town Square",
+      "to": "Hollowbrook|3, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 3|Town Square",
+      "to": "Hollowbrook|3, 4|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 3|Town Square",
+      "to": "Hollowbrook|4, 3|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|3, 3|Town Square",
+      "to": "Hollowbrook|2, 3|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|3, 2|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|3, 2|Town Square",
+      "to": "Hollowbrook|3, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 2|Town Square",
+      "to": "Hollowbrook|4, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|3, 2|Town Square",
+      "to": "Hollowbrook|2, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 4|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 4|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 4|Town Square",
+      "to": "Hollowbrook|3, 5|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 4|Town Square",
+      "to": "Hollowbrook|4, 4|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|3, 4|Town Square",
+      "to": "Hollowbrook|2, 4|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|4, 3|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|4, 3|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|4, 3|Town Square",
+      "to": "Hollowbrook|4, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|4, 3|Town Square",
+      "to": "Hollowbrook|4, 4|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|4, 3|Town Square",
+      "to": "Hollowbrook|5, 3|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 3|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 3|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|2, 3|Town Square",
+      "to": "Hollowbrook|2, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|2, 3|Town Square",
+      "to": "Hollowbrook|2, 4|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 3|Town Square",
+      "to": "Hollowbrook|1, 3|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 1|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|3, 1|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|3, 1|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|3, 1|Cobbled Street",
+      "to": "Hollowbrook|3, 0|Marta's General Goods",
+      "newLogs": [
+        "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"",
+        "Marta, Marta's General Goods, is here.",
+        "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+        "Marta's General Goods"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 1|Cobbled Street",
+      "to": "Hollowbrook|4, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|3, 1|Cobbled Street",
+      "to": "Hollowbrook|2, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|4, 2|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|4, 2|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|4, 2|Town Square",
+      "to": "Hollowbrook|4, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|4, 2|Town Square",
+      "to": "Hollowbrook|5, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 2|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 2|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|2, 2|Town Square",
+      "to": "Hollowbrook|2, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 2|Town Square",
+      "to": "Hollowbrook|1, 2|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 5|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 5|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 5|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 5|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 5|Cobbled Street",
+      "to": "Hollowbrook|3, 6|The Curio Stall",
+      "newLogs": [
+        "Old Ysolde says, \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's asked for it back.\"",
+        "Old Ysolde, The Curio Stall, is here.",
+        "Feathers, bones and polished stones dangle from the awning. Something on a shelf is ticking.",
+        "The Curio Stall"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 5|Cobbled Street",
+      "to": "Hollowbrook|4, 5|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|3, 5|Cobbled Street",
+      "to": "Hollowbrook|2, 5|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|4, 4|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|4, 4|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|4, 4|Town Square",
+      "to": "Hollowbrook|4, 5|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|4, 4|Town Square",
+      "to": "Hollowbrook|5, 4|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 4|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 4|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|2, 4|Town Square",
+      "to": "Hollowbrook|2, 5|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 4|Town Square",
+      "to": "Hollowbrook|1, 4|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|5, 3|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|5, 3|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|5, 3|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|5, 3|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|5, 3|Town Square",
+      "to": "Hollowbrook|5, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|5, 3|Town Square",
+      "to": "Hollowbrook|5, 4|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|5, 3|Town Square",
+      "to": "Hollowbrook|6, 3|The Clear Well",
+      "newLogs": [
+        "A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.",
+        "The Clear Well"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|1, 3|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|1, 3|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|1, 3|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|1, 3|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|1, 3|Cobbled Street",
+      "to": "Hollowbrook|1, 2|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|1, 3|Cobbled Street",
+      "to": "Hollowbrook|1, 4|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|1, 3|Cobbled Street",
+      "to": "Hollowbrook|0, 3|West Gate",
+      "newLogs": [
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+        "West Gate"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 0|Marta's General Goods",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 0|Marta's General Goods",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|3, 0|Marta's General Goods",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|3, 0|Marta's General Goods",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|3, 0|Marta's General Goods",
+      "travel": true,
+      "newLogs": [
+        "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"",
+        "Marta, Marta's General Goods, is here.",
+        "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+        "Marta's General Goods"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|4, 1|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|4, 1|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|4, 1|Cobbled Street",
+      "to": "Hollowbrook|4, 0|The Schoolroom",
+      "newLogs": [
+        "A slate lies on every bench, a sum half worked on each.",
+        "The Schoolroom"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|4, 1|Cobbled Street",
+      "to": "Hollowbrook|5, 1|Town Square",
+      "newLogs": [
+        "LinLei is standing here.",
+        "Guildkeeperperson says, \"Wanna join a gang?\"",
+        "Guildkeeperperson is here.",
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 1|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|2, 1|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|2, 1|Cobbled Street",
+      "to": "Hollowbrook|2, 0|The Cooper's House",
+      "newLogs": [
+        "A table laid for four. The bread has gone hard but not green.",
+        "The Cooper's House"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|5, 2|Town Square",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|5, 2|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|5, 2|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|5, 2|Town Square",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|5, 2|Town Square",
+      "to": "Hollowbrook|5, 1|Town Square",
+      "newLogs": [
+        "LinLei is standing here.",
+        "Guildkeeperperson says, \"Wanna join a gang?\"",
+        "Guildkeeperperson is here.",
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|5, 2|Town Square",
+      "to": "Hollowbrook|6, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|1, 2|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|1, 2|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|1, 2|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|1, 2|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|1, 2|Cobbled Street",
+      "to": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "newLogs": [
+        "A ring of keys hangs on its hook. The hook beside it is empty.",
+        "The Gatekeeper's House"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 6|The Curio Stall",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|3, 6|The Curio Stall",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 6|The Curio Stall",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 6|The Curio Stall",
+      "travel": true,
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 6|The Curio Stall",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|3, 6|The Curio Stall",
+      "travel": true,
+      "newLogs": [
+        "Old Ysolde says, \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's asked for it back.\"",
+        "Old Ysolde, The Curio Stall, is here.",
+        "Feathers, bones and polished stones dangle from the awning. Something on a shelf is ticking.",
+        "The Curio Stall"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|4, 5|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|4, 5|Cobbled Street",
+      "travel": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|4, 5|Cobbled Street",
+      "to": "Hollowbrook|4, 6|The Tanner's House",
+      "newLogs": [
+        "Every cup, jug and basin in the house has been turned upside down.",
+        "The Tanner's House"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|4, 5|Cobbled Street",
+      "to": "Hollowbrook|5, 5|The Capped Drain",
+      "newLogs": [
+        "There was a grate in the street here. The hole has been filled with pale new mortar, trowelled smooth.",
+        "The Capped Drain"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Hollowbrook|2, 5|Cobbled Street",
+      "to": "Hollowbrook|2, 6|The Weaver's House",
+      "newLogs": [
+        "A blanket is two-thirds done on the loom. It is the size for a child.",
+        "The Weaver's House"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|5, 4|Town Square",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|5, 4|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travelBlocked": true,
+      "from": "Hollowbrook|3, 4|Town Square",
+      "newLogs": []
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|1, 4|Cobbled Street",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|1, 4|Cobbled Street",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|6, 3|The Clear Well",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|6, 3|The Clear Well",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|6, 3|The Clear Well",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|6, 3|The Clear Well",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|0, 3|West Gate",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|0, 3|West Gate",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|0, 3|West Gate",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|0, 3|West Gate",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|4, 0|The Schoolroom",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|4, 0|The Schoolroom",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|4, 0|The Schoolroom",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|4, 0|The Schoolroom",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|4, 0|The Schoolroom",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|5, 1|Town Square",
+      "newLogs": [
+        "You can't go that way.",
+        "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"",
+        "Marta, Marta's General Goods, is here.",
+        "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+        "Marta's General Goods"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travelBlocked": true,
+      "from": "Hollowbrook|3, 0|Marta's General Goods",
+      "newLogs": []
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "from": "Hollowbrook|6, 2|Town Square",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "from": "Hollowbrook|6, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|6, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|6, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|6, 2|Town Square",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|6, 2|Town Square",
+      "to": "Hollowbrook|6, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": []
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "from": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "newLogs": [
+        "A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.",
+        "The Clear Well"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|0, 2|The Gatekeeper's House",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|4, 6|The Tanner's House",
+      "newLogs": [
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+        "West Gate"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|4, 6|The Tanner's House",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "from": "Hollowbrook|4, 6|The Tanner's House",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "from": "Hollowbrook|4, 6|The Tanner's House",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|4, 6|The Tanner's House",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "from": "Hollowbrook|4, 6|The Tanner's House",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|5, 5|The Capped Drain",
+      "newLogs": [
+        "Old Ysolde says, \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's asked for it back.\"",
+        "Old Ysolde, The Curio Stall, is here.",
+        "Feathers, bones and polished stones dangle from the awning. Something on a shelf is ticking.",
+        "The Curio Stall"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travelBlocked": true,
+      "from": "Hollowbrook|3, 6|The Curio Stall",
+      "newLogs": [
+        "You can't go that way."
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|2, 6|The Weaver's House",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "from": "Hollowbrook|2, 6|The Weaver's House",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "from": "Hollowbrook|2, 6|The Weaver's House",
+      "newLogs": [
+        "A blanket is two-thirds done on the loom. It is the size for a child.",
+        "The Weaver's House"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "to": "Hollowbrook|6, 0|The Midwife's House",
+      "newLogs": [
+        "A kettle hangs over a banked hearth. The ashes are cold. The kettle is full.",
+        "The Midwife's House"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "to": "Hollowbrook|7, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Hollowbrook|6, 1|Cobbled Street",
+      "blocked": true,
+      "newLogs": []
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|6, 0|The Midwife's House",
+      "newLogs": [
+        "LinLei is standing here.",
+        "Guildkeeperperson says, \"Wanna join a gang?\"",
+        "Guildkeeperperson is here.",
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "from": "Hollowbrook|7, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|7, 1|Cobbled Street",
+      "newLogs": [
+        "LinLei is standing here.",
+        "Guildkeeperperson says, \"Wanna join a gang?\"",
+        "Guildkeeperperson is here.",
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "from": "Hollowbrook|7, 1|Cobbled Street",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "from": "Hollowbrook|7, 1|Cobbled Street",
+      "newLogs": [
+        "You can't go that way.",
+        "A kettle hangs over a banked hearth. The ashes are cold. The kettle is full.",
+        "The Midwife's House"
+      ]
+    }
+  ],
+  "stats": {
+    "rooms": 36,
+    "actions": 209,
+    "visited": 36
+  }
+}

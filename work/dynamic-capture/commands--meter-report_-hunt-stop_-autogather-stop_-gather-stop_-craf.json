@@ -1,0 +1,251 @@
+{
+  "capturedAt": "2026-12-19T04:58:19.448Z",
+  "commands": [
+    "/meter report",
+    "/hunt stop",
+    "/autogather stop",
+    "/gather stop",
+    "/craft stop",
+    "/autorun stop",
+    "/unfollow",
+    "/search",
+    "/trade cancel",
+    "/respawn town",
+    "/group leave",
+    "/spells",
+    "/level"
+  ],
+  "timeline": [
+    {
+      "t": "2026-12-19T04:58:19.450Z",
+      "phase": "init",
+      "n": 16225,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-19T04:58:19.450Z",
+      "phase": "init",
+      "n": 16226,
+      "text": "Adventurers online: 1."
+    },
+    {
+      "t": "2026-12-19T04:58:19.450Z",
+      "phase": "init",
+      "n": 16227,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-19T04:58:19.450Z",
+      "phase": "init",
+      "n": 16228,
+      "text": "Marta's General Goods"
+    },
+    {
+      "t": "2026-12-19T04:58:19.450Z",
+      "phase": "init",
+      "n": 16229,
+      "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+    },
+    {
+      "t": "2026-12-19T04:58:19.450Z",
+      "phase": "init",
+      "n": 16230,
+      "text": "Marta, Marta's General Goods, is here."
+    },
+    {
+      "t": "2026-12-19T04:58:19.450Z",
+      "phase": "init",
+      "n": 16231,
+      "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+    },
+    {
+      "t": "2026-12-19T04:58:19.725Z",
+      "phase": "/meter report",
+      "n": 16232,
+      "text": "The damage meter has nothing to report yet."
+    },
+    {
+      "t": "2026-12-19T04:58:21.022Z",
+      "phase": "/hunt stop",
+      "n": 16233,
+      "text": "You aren't hunting anything."
+    },
+    {
+      "t": "2026-12-19T04:58:22.333Z",
+      "phase": "/autogather stop",
+      "n": 16234,
+      "text": "You aren't auto-gathering."
+    },
+    {
+      "t": "2026-12-19T04:58:23.644Z",
+      "phase": "/gather stop",
+      "n": 16235,
+      "text": "You aren't gathering anything."
+    },
+    {
+      "t": "2026-12-19T04:58:24.943Z",
+      "phase": "/craft stop",
+      "n": 16236,
+      "text": "You aren't crafting anything."
+    },
+    {
+      "t": "2026-12-19T04:58:26.779Z",
+      "phase": "/autorun stop",
+      "n": 16237,
+      "text": "You aren't auto-running a dungeon."
+    },
+    {
+      "t": "2026-12-19T04:58:28.355Z",
+      "phase": "/unfollow",
+      "n": 16243,
+      "text": "You aren't following anyone."
+    },
+    {
+      "t": "2026-12-19T04:58:29.664Z",
+      "phase": "/search",
+      "n": 16244,
+      "text": "You search, and find nothing."
+    },
+    {
+      "t": "2026-12-19T04:58:30.982Z",
+      "phase": "/trade cancel",
+      "n": 16246,
+      "text": "You aren't trading with anyone."
+    },
+    {
+      "t": "2026-12-19T04:58:32.784Z",
+      "phase": "/respawn town",
+      "n": 16247,
+      "text": "There is only one way back for you."
+    },
+    {
+      "t": "2026-12-19T04:58:34.095Z",
+      "phase": "/group leave",
+      "n": 16248,
+      "text": "You are not in a group."
+    },
+    {
+      "t": "2026-12-19T04:58:38.011Z",
+      "phase": "/spells",
+      "n": 16249,
+      "text": "Warriors don't use spells."
+    },
+    {
+      "t": "2026-12-19T04:58:39.325Z",
+      "phase": "/level",
+      "n": 16250,
+      "text": "You need 210 experience to reach the next level."
+    }
+  ],
+  "steps": [
+    {
+      "cmd": "/meter report",
+      "sent": true,
+      "newLogs": [
+        "The damage meter has nothing to report yet."
+      ],
+      "tail": "\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/hunt stop",
+      "sent": true,
+      "newLogs": [
+        "You aren't hunting anything."
+      ],
+      "tail": "sma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/autogather stop",
+      "sent": true,
+      "newLogs": [
+        "You aren't auto-gathering."
+      ],
+      "tail": "\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/gather stop",
+      "sent": true,
+      "newLogs": [
+        "You aren't gathering anything."
+      ],
+      "tail": "d\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou aren't gathering anything.\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/craft stop",
+      "sent": true,
+      "newLogs": [
+        "You aren't crafting anything."
+      ],
+      "tail": "it\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou aren't crafting anything.\n\nYou aren't gathering anything.\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/autorun stop",
+      "sent": true,
+      "newLogs": [
+        "You aren't auto-running a dungeon."
+      ],
+      "tail": "er\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou aren't auto-running a dungeon.\n\nYou aren't crafting anything.\n\nYou aren't gathering anything.\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/unfollow",
+      "sent": true,
+      "newLogs": [
+        "You aren't following anyone."
+      ],
+      "tail": "amine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou aren't following anyone.\n\nYou aren't auto-running a dungeon.\n\nYou aren't crafting anything.\n\nYou aren't gathering anything.\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/search",
+      "sent": true,
+      "newLogs": [
+        "You search, and find nothing."
+      ],
+      "tail": "General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou search, and find nothing.\n\nYou aren't following anyone.\n\nYou aren't auto-running a dungeon.\n\nYou aren't crafting anything.\n\nYou aren't gathering anything.\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/trade cancel",
+      "sent": true,
+      "newLogs": [
+        "You aren't trading with anyone."
+      ],
+      "tail": "read, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou aren't trading with anyone.\n\nYou search, and find nothing.\n\nYou aren't following anyone.\n\nYou aren't auto-running a dungeon.\n\nYou aren't crafting anything.\n\nYou aren't gathering anything.\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/respawn town",
+      "sent": true,
+      "newLogs": [
+        "There is only one way back for you."
+      ],
+      "tail": " stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nThere is only one way back for you.\n\nYou aren't trading with anyone.\n\nYou search, and find nothing.\n\nYou aren't following anyone.\n\nYou aren't auto-running a dungeon.\n\nYou aren't crafting anything.\n\nYou aren't gathering anything.\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/group leave",
+      "sent": true,
+      "newLogs": [
+        "You are not in a group."
+      ],
+      "tail": " misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou are not in a group.\n\nThere is only one way back for you.\n\nYou aren't trading with anyone.\n\nYou search, and find nothing.\n\nYou aren't following anyone.\n\nYou aren't auto-running a dungeon.\n\nYou aren't crafting anything.\n\nYou aren't gathering anything.\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/spells",
+      "sent": true,
+      "newLogs": [
+        "Warriors don't use spells."
+      ],
+      "tail": "oc has work for you: look for the ! on the map.\nQuests\n\nWarriors don't use spells.\n\nYou are not in a group.\n\nThere is only one way back for you.\n\nYou aren't trading with anyone.\n\nYou search, and find nothing.\n\nYou aren't following anyone.\n\nYou aren't auto-running a dungeon.\n\nYou aren't crafting anything.\n\nYou aren't gathering anything.\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/level",
+      "sent": true,
+      "newLogs": [
+        "You need 210 experience to reach the next level."
+      ],
+      "tail": "ests\n\nYou need 210 experience to reach the next level.\n\nWarriors don't use spells.\n\nYou are not in a group.\n\nThere is only one way back for you.\n\nYou aren't trading with anyone.\n\nYou search, and find nothing.\n\nYou aren't following anyone.\n\nYou aren't auto-running a dungeon.\n\nYou aren't crafting anything.\n\nYou aren't gathering anything.\n\nYou aren't auto-gathering.\n\nYou aren't hunting anything.\n\nThe damage meter has nothing to report yet.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    }
+  ],
+  "initial": {
+    "scene": "Marta's General Goods",
+    "coords": "3, 0",
+    "zone": "Hollowbrook"
+  }
+}

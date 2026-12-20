@@ -1,0 +1,1092 @@
+{
+  "capturedAt": "2026-12-19T07:54:37.386Z",
+  "raw": {
+    "questStates": [
+      {
+        "label": "raw-default",
+        "url": "https://weirholt.com/wiki/quests",
+        "countId": true,
+        "countText": "149 quests.",
+        "mentions": [
+          "Quests",
+          "Quests",
+          "Search quests",
+          "All quests",
+          "Completed",
+          "Not completed",
+          "149 quests.",
+          "Marta's sent down a cask of small beer every market week for twenty years, and not one since the leaves turned. Go and ask her what I've done.",
+          "Clowder Fold was where I started counting: a headwoman who answered a little slowly, and nobody could say why. Go up the fells and ask her something. Anything at all. And count, if you would, how long she takes."
+        ],
+        "firstQuest": "<li id=\"quest-empty-larder\" class=\"rounded-2xl border border-base-300 bg-base-100 p-4 shadow-sm transition duration-200 hover:border-primary/30 hover:shadow-md\" data-phx-stream=\"0\">\n      <div class=\"flex flex-wrap items-start justify-between gap-2\">\n        <div class=\"min-w-0\">\n          <h2 class=\"font-semibold\">Empty Larder</h2>\n          <p class=\"mt-0.5 text-xs text-base-content/60\">\n            From <span class=\"font-medium text-base-content/80\">Marta</span>\n            <span>· Hollowbrook: Marta's General Goods</span>\n            \n          </p>\n        </div>\n        <div class=\"flex shrink-0 flex-wrap items-center gap-1.5 text-xs\">\n          <span class=\"rounded-full bg-base-200 px-2 py-0.5 font-semibold\">\n            Level 1\n          </span>\n          \n          \n        </div>\n      </div>\n\n      <p class=\"mt-2 line-clamp-3 text-sm text-base-content/70\">\n        Marta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.\n      </p>\n\n      <div class=\"mt-3 grid gap-3 text-sm sm:grid-cols-2\">\n        <div>\n          <p class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n            Asks\n          </p>\n          <ul class=\"mt-1 space-y-0.5\">\n            <li class=\"flex items-center gap-1.5\">\n              <span phx-r=\"\" class=\"hero-check-circle-micro size-3.5 text-base-content/40\" data-phx-id=\"m26-phx-GPKYgDd0aLXMr7zh\"></span>\n              Bring Raw Meat\n              <span class=\"text-base-content/50\">\n                ×6\n              </span>\n            </li>\n          </ul>\n        </div>\n        <div>\n          <p class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n            Pays\n          </p>\n          <p class=\"mt-1 flex flex-wrap gap-x-3 gap-y-0.5\">\n            <span>60 XP</span>\n            <span class=\"text-warning\">\n              15 gold\n            </span>\n            <a phx-r=\"\" href=\"/wiki/items/bread\" data-phx-link=\"redirect\" data-phx-link-state=\"push\" class=\"text-primary hover:underline\" data-phx-id=\"m27-phx-GPKYgDd0aLXMr7zh\">\n              2 Bread\n            </a>\n            \n          </p>\n        </div>\n      </div>\n\n      \n    </li>",
+        "items": [
+          {
+            "id": "quest-empty-larder",
+            "firstLine": "Empty Larder From Marta · Hollowbrook: Marta's General Goods Level 1 Marta has flour and n",
+            "badges": [
+              "Level 1"
+            ]
+          },
+          {
+            "id": "quest-hands-for-the-harvest",
+            "firstLine": "Hands for the Harvest From Marta · Hollowbrook: Marta's General Goods Level 1 Marta's cous",
+            "badges": [
+              "Level 1"
+            ]
+          },
+          {
+            "id": "quest-quills-and-pelts",
+            "firstLine": "Quills and Pelts From Brannoc · Hollowbrook: Brannoc's Forge Level 2 Brannoc wants porcupi",
+            "badges": [
+              "Level 2"
+            ]
+          },
+          {
+            "id": "quest-the-dammed-creek",
+            "firstLine": "The Dammed Creek From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 2 Beav",
+            "badges": [
+              "Level 2"
+            ]
+          },
+          {
+            "id": "quest-the-girdled-pines",
+            "firstLine": "The Girdled Pines From Old Ysolde · Hollowbrook: The Curio Stall Level 2 Porcupines are st",
+            "badges": [
+              "Level 2"
+            ]
+          },
+          {
+            "id": "quest-the-trappers-count",
+            "firstLine": "The Trapper's Count From Old Ysolde · Hollowbrook: The Curio Stall Level 3 A trapper kept ",
+            "badges": [
+              "Level 3"
+            ]
+          },
+          {
+            "id": "quest-a-pick-for-hire",
+            "firstLine": "A Pick for Hire From Brannoc · Hollowbrook: Brannoc's Forge Level 4 Brannoc's ore came fro",
+            "badges": [
+              "Level 4"
+            ]
+          },
+          {
+            "id": "quest-upstream",
+            "firstLine": "Upstream From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 4 The creek th",
+            "badges": [
+              "Level 4"
+            ]
+          },
+          {
+            "id": "quest-clean-to-the-source",
+            "firstLine": "Clean to the Source From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 5 T",
+            "badges": [
+              "Level 5"
+            ]
+          },
+          {
+            "id": "quest-nobody-asked",
+            "firstLine": "Nobody's Asked for It From Old Ysolde · Hollowbrook: The Curio Stall Level 7 That gang und",
+            "badges": [
+              "Level 7"
+            ]
+          },
+          {
+            "id": "quest-the-captains-cup",
+            "firstLine": "The Captain's Cup From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 8 You",
+            "badges": [
+              "Level 8"
+            ]
+          },
+          {
+            "id": "quest-round-the-wall",
+            "firstLine": "Round the Wall From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 9 The cr",
+            "badges": [
+              "Level 9"
+            ]
+          }
+        ],
+        "itemCount": 150,
+        "selects": [
+          {
+            "id": "quest-filter-character",
+            "name": "character",
+            "disabled": false,
+            "value": "",
+            "title": null,
+            "outer": "<select id=\"quest-filter-character\" name=\"character\" class=\"h-9 w-full cursor-pointer truncate rounded-lg border border-base-300 bg-base-100 px-2 text-sm transition hover:border-primary/50 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-50\">\n    <option value=\"\" selected=\"\">Anyone</option>\n    <option value=\"634\">Wayfareradte (lv 2 Warrior)</option>\n  </select>",
+            "options": [
+              {
+                "text": "Anyone",
+                "value": "",
+                "selected": true
+              },
+              {
+                "text": "Wayfareradte (lv 2 Warrior)",
+                "value": "634",
+                "selected": false
+              }
+            ]
+          },
+          {
+            "id": "quest-filter-status",
+            "name": "status",
+            "disabled": true,
+            "value": "",
+            "title": "Pick a character first",
+            "outer": "<select id=\"quest-filter-status\" name=\"status\" disabled=\"\" title=\"Pick a character first\" class=\"h-9 w-full cursor-pointer truncate rounded-lg border border-base-300 bg-base-100 px-2 text-sm transition hover:border-primary/50 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-50\">\n    <option value=\"\" selected=\"\">All quests</option>\n    <option value=\"done\">Completed</option><option value=\"todo\">Not completed</option>\n  </select>",
+            "options": [
+              {
+                "text": "All quests",
+                "value": "",
+                "selected": true
+              },
+              {
+                "text": "Completed",
+                "value": "done",
+                "selected": false
+              },
+              {
+                "text": "Not completed",
+                "value": "todo",
+                "selected": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "raw-character-selected",
+        "url": "https://weirholt.com/wiki/quests?character=634",
+        "countId": true,
+        "countText": "149 quests.",
+        "mentions": [
+          "Quests",
+          "Quests",
+          "Search quests",
+          "All quests",
+          "Completed",
+          "Not completed",
+          "149 quests.",
+          "Marta's sent down a cask of small beer every market week for twenty years, and not one since the leaves turned. Go and ask her what I've done.",
+          "Clowder Fold was where I started counting: a headwoman who answered a little slowly, and nobody could say why. Go up the fells and ask her something. Anything at all. And count, if you would, how long she takes."
+        ],
+        "firstQuest": "<li id=\"quest-empty-larder\" class=\"rounded-2xl border border-base-300 bg-base-100 p-4 shadow-sm transition duration-200 hover:border-primary/30 hover:shadow-md\" data-phx-stream=\"0\">\n      <div class=\"flex flex-wrap items-start justify-between gap-2\">\n        <div class=\"min-w-0\">\n          <h2 class=\"font-semibold\">Empty Larder</h2>\n          <p class=\"mt-0.5 text-xs text-base-content/60\">\n            From <span class=\"font-medium text-base-content/80\">Marta</span>\n            <span>· Hollowbrook: Marta's General Goods</span>\n            \n          </p>\n        </div>\n        <div class=\"flex shrink-0 flex-wrap items-center gap-1.5 text-xs\">\n          <span class=\"rounded-full bg-base-200 px-2 py-0.5 font-semibold\">\n            Level 1\n          </span>\n          \n          \n        </div>\n      </div>\n\n      <p class=\"mt-2 line-clamp-3 text-sm text-base-content/70\">\n        Marta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.\n      </p>\n\n      <div class=\"mt-3 grid gap-3 text-sm sm:grid-cols-2\">\n        <div>\n          <p class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n            Asks\n          </p>\n          <ul class=\"mt-1 space-y-0.5\">\n            <li class=\"flex items-center gap-1.5\">\n              <span phx-r=\"\" class=\"hero-check-circle-micro size-3.5 text-base-content/40\" data-phx-id=\"m26-phx-GPKYgDd0aLXMr7zh\"></span>\n              Bring Raw Meat\n              <span class=\"text-base-content/50\">\n                ×6\n              </span>\n            </li>\n          </ul>\n        </div>\n        <div>\n          <p class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n            Pays\n          </p>\n          <p class=\"mt-1 flex flex-wrap gap-x-3 gap-y-0.5\">\n            <span>60 XP</span>\n            <span class=\"text-warning\">\n              15 gold\n            </span>\n            <a phx-r=\"\" href=\"/wiki/items/bread\" data-phx-link=\"redirect\" data-phx-link-state=\"push\" class=\"text-primary hover:underline\" data-phx-id=\"m27-phx-GPKYgDd0aLXMr7zh\">\n              2 Bread\n            </a>\n            \n          </p>\n        </div>\n      </div>\n\n      \n    </li>",
+        "items": [
+          {
+            "id": "quest-empty-larder",
+            "firstLine": "Empty Larder From Marta · Hollowbrook: Marta's General Goods Level 1 Marta has flour and n",
+            "badges": [
+              "Level 1"
+            ]
+          },
+          {
+            "id": "quest-hands-for-the-harvest",
+            "firstLine": "Hands for the Harvest From Marta · Hollowbrook: Marta's General Goods Level 1 Marta's cous",
+            "badges": [
+              "Level 1"
+            ]
+          },
+          {
+            "id": "quest-quills-and-pelts",
+            "firstLine": "Quills and Pelts From Brannoc · Hollowbrook: Brannoc's Forge Level 2 Brannoc wants porcupi",
+            "badges": [
+              "Level 2"
+            ]
+          },
+          {
+            "id": "quest-the-dammed-creek",
+            "firstLine": "The Dammed Creek From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 2 Beav",
+            "badges": [
+              "Level 2"
+            ]
+          },
+          {
+            "id": "quest-the-girdled-pines",
+            "firstLine": "The Girdled Pines From Old Ysolde · Hollowbrook: The Curio Stall Level 2 Porcupines are st",
+            "badges": [
+              "Level 2"
+            ]
+          },
+          {
+            "id": "quest-the-trappers-count",
+            "firstLine": "The Trapper's Count From Old Ysolde · Hollowbrook: The Curio Stall Level 3 A trapper kept ",
+            "badges": [
+              "Level 3"
+            ]
+          },
+          {
+            "id": "quest-a-pick-for-hire",
+            "firstLine": "A Pick for Hire From Brannoc · Hollowbrook: Brannoc's Forge Level 4 Brannoc's ore came fro",
+            "badges": [
+              "Level 4"
+            ]
+          },
+          {
+            "id": "quest-upstream",
+            "firstLine": "Upstream From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 4 The creek th",
+            "badges": [
+              "Level 4"
+            ]
+          },
+          {
+            "id": "quest-clean-to-the-source",
+            "firstLine": "Clean to the Source From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 5 T",
+            "badges": [
+              "Level 5"
+            ]
+          },
+          {
+            "id": "quest-nobody-asked",
+            "firstLine": "Nobody's Asked for It From Old Ysolde · Hollowbrook: The Curio Stall Level 7 That gang und",
+            "badges": [
+              "Level 7"
+            ]
+          },
+          {
+            "id": "quest-the-captains-cup",
+            "firstLine": "The Captain's Cup From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 8 You",
+            "badges": [
+              "Level 8"
+            ]
+          },
+          {
+            "id": "quest-round-the-wall",
+            "firstLine": "Round the Wall From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 9 The cr",
+            "badges": [
+              "Level 9"
+            ]
+          }
+        ],
+        "itemCount": 150,
+        "selects": [
+          {
+            "id": "quest-filter-character",
+            "name": "character",
+            "disabled": false,
+            "value": "634",
+            "title": null,
+            "outer": "<select id=\"quest-filter-character\" name=\"character\" class=\"h-9 w-full cursor-pointer truncate rounded-lg border border-base-300 bg-base-100 px-2 text-sm transition hover:border-primary/50 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-50 phx-change-loading\" data-phx-ref-src=\"phx-GPKYgDd0aLXMr7zh\" data-phx-ref-loading=\"0\" data-phx-ref-lock=\"0\">\n    <option value=\"\" selected=\"\">Anyone</option>\n    <option value=\"634\">Wayfareradte (lv 2 Warrior)</option>\n  </select>",
+            "options": [
+              {
+                "text": "Anyone",
+                "value": "",
+                "selected": false
+              },
+              {
+                "text": "Wayfareradte (lv 2 Warrior)",
+                "value": "634",
+                "selected": true
+              }
+            ]
+          },
+          {
+            "id": "quest-filter-status",
+            "name": "status",
+            "disabled": true,
+            "value": "",
+            "title": "Pick a character first",
+            "outer": "<select id=\"quest-filter-status\" name=\"status\" disabled=\"\" title=\"Pick a character first\" class=\"h-9 w-full cursor-pointer truncate rounded-lg border border-base-300 bg-base-100 px-2 text-sm transition hover:border-primary/50 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-50\">\n    <option value=\"\" selected=\"\">All quests</option>\n    <option value=\"done\">Completed</option><option value=\"todo\">Not completed</option>\n  </select>",
+            "options": [
+              {
+                "text": "All quests",
+                "value": "",
+                "selected": true
+              },
+              {
+                "text": "Completed",
+                "value": "done",
+                "selected": false
+              },
+              {
+                "text": "Not completed",
+                "value": "todo",
+                "selected": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "raw-status-done-disabled"
+      }
+    ],
+    "playModal": {
+      "opened": true,
+      "pre": {
+        "btn": "<button id=\"edit-hotbar\" phx-click=\"open_hotbar\" class=\"flex w-6 shrink-0 items-center justify-center rounded border border-base-content/10 text-base-content/40 transition hover:border-primary/50 hover:text-primary\" title=\"Choose what's on the action bar\" aria-label=\"Edit the action bar\">\n      <span phx-r=\"\" class=\"hero-pencil-square-micro size-3.5\" data-phx-id=\"m62-phx-GPKYg8wmuEHqWsIS\"></span>\n    </button>",
+        "connected": true
+      },
+      "chains": [
+        {
+          "text": "Put a skill, spell or food on each slot, then press its key (or click it) to use it.  Changes save as you pick.",
+          "chain": [
+            {
+              "tag": "P",
+              "id": null,
+              "role": null,
+              "cls": "px-4 pt-3 text-xs text-base-content/60",
+              "textLen": 110
+            },
+            {
+              "tag": "DIV",
+              "id": null,
+              "role": null,
+              "cls": "min-h-0 flex-1 overflow-y-auto",
+              "textLen": 422
+            },
+            {
+              "tag": "DIV",
+              "id": null,
+              "role": "dialog",
+              "cls": "dialog-pop flex max-h-full w-full flex-col rounded-box border border-base-content/15 bg-base-100 shadow-2xl max-w-lg",
+              "textLen": 476
+            },
+            {
+              "tag": "DIV",
+              "id": "hotbar-editor",
+              "role": null,
+              "cls": "fixed inset-0 flex items-center justify-center bg-black/60 p-4 z-40",
+              "textLen": 476
+            },
+            {
+              "tag": "DIV",
+              "id": null,
+              "role": null,
+              "cls": "h-dvh overflow-hidden bg-base-300 text-base-content",
+              "textLen": 1554
+            },
+            {
+              "tag": "DIV",
+              "id": "phx-GPKYg8wmuEHqWsIS",
+              "role": null,
+              "cls": "phx-connected",
+              "textLen": 1554
+            },
+            {
+              "tag": "BODY",
+              "id": null,
+              "role": null,
+              "cls": "",
+              "textLen": 1554
+            },
+            {
+              "tag": "HTML",
+              "id": null,
+              "role": null,
+              "cls": "",
+              "textLen": 1554
+            }
+          ]
+        },
+        {
+          "text": "Change the keys with the Keys button.",
+          "chain": [
+            {
+              "tag": "SPAN",
+              "id": null,
+              "role": null,
+              "cls": "text-xs text-base-content/50",
+              "textLen": 37
+            },
+            {
+              "tag": "DIV",
+              "id": null,
+              "role": null,
+              "cls": "flex flex-wrap items-center justify-between gap-2 border-t border-base-content/10 px-4 py-2",
+              "textLen": 42
+            },
+            {
+              "tag": "DIV",
+              "id": null,
+              "role": "dialog",
+              "cls": "dialog-pop flex max-h-full w-full flex-col rounded-box border border-base-content/15 bg-base-100 shadow-2xl max-w-lg",
+              "textLen": 476
+            },
+            {
+              "tag": "DIV",
+              "id": "hotbar-editor",
+              "role": null,
+              "cls": "fixed inset-0 flex items-center justify-center bg-black/60 p-4 z-40",
+              "textLen": 476
+            },
+            {
+              "tag": "DIV",
+              "id": null,
+              "role": null,
+              "cls": "h-dvh overflow-hidden bg-base-300 text-base-content",
+              "textLen": 1554
+            },
+            {
+              "tag": "DIV",
+              "id": "phx-GPKYg8wmuEHqWsIS",
+              "role": null,
+              "cls": "phx-connected",
+              "textLen": 1554
+            },
+            {
+              "tag": "BODY",
+              "id": null,
+              "role": null,
+              "cls": "",
+              "textLen": 1554
+            },
+            {
+              "tag": "HTML",
+              "id": null,
+              "role": null,
+              "cls": "",
+              "textLen": 1554
+            }
+          ]
+        }
+      ],
+      "selects": [
+        {
+          "id": "hotbar-slot-1",
+          "name": "hotbar[1]",
+          "outer": "<select id=\"hotbar-slot-1\" name=\"hotbar[1]\" class=\"w-full select\">\n      <option value=\"\">Empty</option>\n      <optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup><optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>\n    </select>",
+          "options": [
+            {
+              "text": "Empty",
+              "value": "",
+              "label": null
+            },
+            {
+              "text": "Bash (skill)",
+              "value": "ability:bash",
+              "label": null
+            },
+            {
+              "text": "Baked Potato (×1)",
+              "value": "item:baked-potato",
+              "label": null
+            }
+          ],
+          "groups": [
+            {
+              "label": "Skills & spells",
+              "text": "Bash (skill)",
+              "html": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+            },
+            {
+              "label": "Food & potions",
+              "text": "Baked Potato (×1)",
+              "html": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+            }
+          ]
+        },
+        {
+          "id": "hotbar-slot-2",
+          "name": "hotbar[2]",
+          "outer": "<select id=\"hotbar-slot-2\" name=\"hotbar[2]\" class=\"w-full select\">\n      <option value=\"\">Empty</option>\n      <optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup><optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>\n    </select>",
+          "options": [
+            {
+              "text": "Empty",
+              "value": "",
+              "label": null
+            },
+            {
+              "text": "Bash (skill)",
+              "value": "ability:bash",
+              "label": null
+            },
+            {
+              "text": "Baked Potato (×1)",
+              "value": "item:baked-potato",
+              "label": null
+            }
+          ],
+          "groups": [
+            {
+              "label": "Skills & spells",
+              "text": "Bash (skill)",
+              "html": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+            },
+            {
+              "label": "Food & potions",
+              "text": "Baked Potato (×1)",
+              "html": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+            }
+          ]
+        },
+        {
+          "id": "hotbar-slot-3",
+          "name": "hotbar[3]",
+          "outer": "<select id=\"hotbar-slot-3\" name=\"hotbar[3]\" class=\"w-full select\">\n      <option value=\"\">Empty</option>\n      <optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup><optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>\n    </select>",
+          "options": [
+            {
+              "text": "Empty",
+              "value": "",
+              "label": null
+            },
+            {
+              "text": "Bash (skill)",
+              "value": "ability:bash",
+              "label": null
+            },
+            {
+              "text": "Baked Potato (×1)",
+              "value": "item:baked-potato",
+              "label": null
+            }
+          ],
+          "groups": [
+            {
+              "label": "Skills & spells",
+              "text": "Bash (skill)",
+              "html": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+            },
+            {
+              "label": "Food & potions",
+              "text": "Baked Potato (×1)",
+              "html": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+            }
+          ]
+        },
+        {
+          "id": "hotbar-slot-4",
+          "name": "hotbar[4]",
+          "outer": "<select id=\"hotbar-slot-4\" name=\"hotbar[4]\" class=\"w-full select\">\n      <option value=\"\">Empty</option>\n      <optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup><optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>\n    </select>",
+          "options": [
+            {
+              "text": "Empty",
+              "value": "",
+              "label": null
+            },
+            {
+              "text": "Bash (skill)",
+              "value": "ability:bash",
+              "label": null
+            },
+            {
+              "text": "Baked Potato (×1)",
+              "value": "item:baked-potato",
+              "label": null
+            }
+          ],
+          "groups": [
+            {
+              "label": "Skills & spells",
+              "text": "Bash (skill)",
+              "html": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+            },
+            {
+              "label": "Food & potions",
+              "text": "Baked Potato (×1)",
+              "html": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+            }
+          ]
+        },
+        {
+          "id": "hotbar-slot-5",
+          "name": "hotbar[5]",
+          "outer": "<select id=\"hotbar-slot-5\" name=\"hotbar[5]\" class=\"w-full select\">\n      <option value=\"\">Empty</option>\n      <optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup><optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>\n    </select>",
+          "options": [
+            {
+              "text": "Empty",
+              "value": "",
+              "label": null
+            },
+            {
+              "text": "Bash (skill)",
+              "value": "ability:bash",
+              "label": null
+            },
+            {
+              "text": "Baked Potato (×1)",
+              "value": "item:baked-potato",
+              "label": null
+            }
+          ],
+          "groups": [
+            {
+              "label": "Skills & spells",
+              "text": "Bash (skill)",
+              "html": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+            },
+            {
+              "label": "Food & potions",
+              "text": "Baked Potato (×1)",
+              "html": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+            }
+          ]
+        },
+        {
+          "id": "hotbar-slot-6",
+          "name": "hotbar[6]",
+          "outer": "<select id=\"hotbar-slot-6\" name=\"hotbar[6]\" class=\"w-full select\">\n      <option value=\"\">Empty</option>\n      <optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup><optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>\n    </select>",
+          "options": [
+            {
+              "text": "Empty",
+              "value": "",
+              "label": null
+            },
+            {
+              "text": "Bash (skill)",
+              "value": "ability:bash",
+              "label": null
+            },
+            {
+              "text": "Baked Potato (×1)",
+              "value": "item:baked-potato",
+              "label": null
+            }
+          ],
+          "groups": [
+            {
+              "label": "Skills & spells",
+              "text": "Bash (skill)",
+              "html": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+            },
+            {
+              "label": "Food & potions",
+              "text": "Baked Potato (×1)",
+              "html": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+            }
+          ]
+        },
+        {
+          "id": "hotbar-slot-7",
+          "name": "hotbar[7]",
+          "outer": "<select id=\"hotbar-slot-7\" name=\"hotbar[7]\" class=\"w-full select\">\n      <option value=\"\">Empty</option>\n      <optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup><optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>\n    </select>",
+          "options": [
+            {
+              "text": "Empty",
+              "value": "",
+              "label": null
+            },
+            {
+              "text": "Bash (skill)",
+              "value": "ability:bash",
+              "label": null
+            },
+            {
+              "text": "Baked Potato (×1)",
+              "value": "item:baked-potato",
+              "label": null
+            }
+          ],
+          "groups": [
+            {
+              "label": "Skills & spells",
+              "text": "Bash (skill)",
+              "html": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+            },
+            {
+              "label": "Food & potions",
+              "text": "Baked Potato (×1)",
+              "html": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+            }
+          ]
+        },
+        {
+          "id": "hotbar-slot-8",
+          "name": "hotbar[8]",
+          "outer": "<select id=\"hotbar-slot-8\" name=\"hotbar[8]\" class=\"w-full select\">\n      <option value=\"\">Empty</option>\n      <optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup><optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>\n    </select>",
+          "options": [
+            {
+              "text": "Empty",
+              "value": "",
+              "label": null
+            },
+            {
+              "text": "Bash (skill)",
+              "value": "ability:bash",
+              "label": null
+            },
+            {
+              "text": "Baked Potato (×1)",
+              "value": "item:baked-potato",
+              "label": null
+            }
+          ],
+          "groups": [
+            {
+              "label": "Skills & spells",
+              "text": "Bash (skill)",
+              "html": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+            },
+            {
+              "label": "Food & potions",
+              "text": "Baked Potato (×1)",
+              "html": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+            }
+          ]
+        }
+      ],
+      "optgroups": [
+        {
+          "label": "Skills & spells",
+          "text": "Bash (skill)",
+          "outer": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+        },
+        {
+          "label": "Food & potions",
+          "text": "Baked Potato (×1)",
+          "outer": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+        },
+        {
+          "label": "Skills & spells",
+          "text": "Bash (skill)",
+          "outer": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+        },
+        {
+          "label": "Food & potions",
+          "text": "Baked Potato (×1)",
+          "outer": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+        },
+        {
+          "label": "Skills & spells",
+          "text": "Bash (skill)",
+          "outer": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+        },
+        {
+          "label": "Food & potions",
+          "text": "Baked Potato (×1)",
+          "outer": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+        },
+        {
+          "label": "Skills & spells",
+          "text": "Bash (skill)",
+          "outer": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+        },
+        {
+          "label": "Food & potions",
+          "text": "Baked Potato (×1)",
+          "outer": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+        },
+        {
+          "label": "Skills & spells",
+          "text": "Bash (skill)",
+          "outer": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+        },
+        {
+          "label": "Food & potions",
+          "text": "Baked Potato (×1)",
+          "outer": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+        },
+        {
+          "label": "Skills & spells",
+          "text": "Bash (skill)",
+          "outer": "<optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup>"
+        },
+        {
+          "label": "Food & potions",
+          "text": "Baked Potato (×1)",
+          "outer": "<optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>"
+        }
+      ],
+      "optgroupCount": 16,
+      "buttons": [
+        {
+          "text": "Keys",
+          "id": "keybindings-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:"
+        },
+        {
+          "text": "Done",
+          "id": null,
+          "cls": "btn btn-sm btn-primary"
+        }
+      ]
+    }
+  },
+  "translated": {
+    "questStates": [
+      {
+        "label": "translated-default",
+        "url": "https://weirholt.com/wiki/quests",
+        "countId": true,
+        "countText": "共 149 个任务。",
+        "mentions": [
+          "已完成",
+          "Not completed"
+        ],
+        "firstQuest": "<li id=\"quest-empty-larder\" class=\"rounded-2xl border border-base-300 bg-base-100 p-4 shadow-sm transition duration-200 hover:border-primary/30 hover:shadow-md\" data-phx-stream=\"0\">\n      <div class=\"flex flex-wrap items-start justify-between gap-2\">\n        <div class=\"min-w-0\">\n          <h2 class=\"font-semibold\">空食橱</h2>\n          <p class=\"mt-0.5 text-xs text-base-content/60\">\n            来自 <span class=\"font-medium text-base-content/80\">玛塔</span>\n            <span>· 幽溪镇：玛塔杂货铺</span>\n            \n          </p>\n        </div>\n        <div class=\"flex shrink-0 flex-wrap items-center gap-1.5 text-xs\">\n          <span class=\"rounded-full bg-base-200 px-2 py-0.5 font-semibold\">\n            1 级\n          </span>\n          \n          \n        </div>\n      </div>\n\n      <p class=\"mt-2 line-clamp-3 text-sm text-base-content/70\">\n        玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。\n      </p>\n\n      <div class=\"mt-3 grid gap-3 text-sm sm:grid-cols-2\">\n        <div>\n          <p class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n            需求\n          </p>\n          <ul class=\"mt-1 space-y-0.5\">\n            <li class=\"flex items-center gap-1.5\">\n              <span phx-r=\"\" class=\"hero-check-circle-micro size-3.5 text-base-content/40\" data-phx-id=\"m26-phx-GPKYhcd3Yt7Mr70x\"></span>\n              带来生肉\n              <span class=\"text-base-content/50\">\n                ×6\n              </span>\n            </li>\n          </ul>\n        </div>\n        <div>\n          <p class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n            报酬\n          </p>\n          <p class=\"mt-1 flex flex-wrap gap-x-3 gap-y-0.5\">\n            <span>60 经验</span>\n            <span class=\"text-warning\">\n              15 金币\n            </span>\n            <a phx-r=\"\" href=\"/wiki/items/bread\" data-phx-link=\"redirect\" data-phx-link-state=\"push\" class=\"text-primary hover:underline\" data-phx-id=\"m27-phx-GPKYhcd3Yt7Mr70x\">\n              面包 ×2\n            </a>\n            \n          </p>\n        </div>\n      </div>\n\n      \n    </li>",
+        "items": [
+          {
+            "id": "quest-empty-larder",
+            "firstLine": "空食橱 来自 玛塔 · 幽溪镇：玛塔杂货铺 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 需求 带来生肉 ×6 报酬 60",
+            "badges": [
+              "1 级"
+            ]
+          },
+          {
+            "id": "quest-hands-for-the-harvest",
+            "firstLine": "收获帮手 来自 玛塔 · 幽溪镇：玛塔杂货铺 1 级 玛塔的表亲认得落叶松原里每一种根茎和鳞茎，可空着肚子是绝不肯干活的。带些肉来下锅，再带些羽毛来铺床，玛塔的货架上便又会摆上根茎",
+            "badges": [
+              "1 级"
+            ]
+          },
+          {
+            "id": "quest-quills-and-pelts",
+            "firstLine": "尖刺与毛皮 来自 布拉诺克 · 幽溪镇：布拉诺克铁匠铺 2 级 布拉诺克想用豪猪刺做铆钉冲子，还要用狐狸皮给一副护手做衬里。这两种生灵都栖在落叶松原的松岭上。 需求 带来豪猪刺 ×",
+            "badges": [
+              "2 级"
+            ]
+          },
+          {
+            "id": "quest-the-dammed-creek",
+            "firstLine": "拦溪成坝 来自 哈尔瓦德修士 · 幽溪镇：清泉井礼拜堂 2 级 河狸在镇子上游的小溪上筑了坝，下游的水潭便静滞下来，空空如也。有个钓客一辈子都在这些水潭里钓鱼，如今却无事可做。去打",
+            "badges": [
+              "2 级"
+            ]
+          },
+          {
+            "id": "quest-the-girdled-pines",
+            "firstLine": "环剥松林 来自 老伊索尔德 · 幽溪镇：古玩摊 2 级 豪猪正在剥掉上好松树的树皮，伊索尔德认识的一位樵夫已经对那片松林死了心。把它们清剿干净，那片松林才又值得采伐。 需求 击杀豪",
+            "badges": [
+              "2 级"
+            ]
+          },
+          {
+            "id": "quest-the-trappers-count",
+            "firstLine": "捕手的计数 来自 老伊索尔德 · 幽溪镇：古玩摊 3 级 从前有个捕手在落叶松原深处有间小屋，门边靠着一根记数用的刻痕木棍。如今那地方成了狼群的天下，伊索尔德说，那根木棍叫一只狼獾",
+            "badges": [
+              "3 级"
+            ]
+          },
+          {
+            "id": "quest-a-pick-for-hire",
+            "firstLine": "受雇的镐子 来自 布拉诺克 · 幽溪镇：布拉诺克铁匠铺 4 级 布拉诺克的矿石，来自一名在霜落谷矿道里干活的矿工——直到白霜帮带着他们的猎犬霸占了那里。把猎犬清减些，再从帮众身上带",
+            "badges": [
+              "4 级"
+            ]
+          },
+          {
+            "id": "quest-upstream",
+            "firstLine": "逆流而上 来自 哈尔瓦德修士 · 幽溪镇：清泉井礼拜堂 4 级 滋养这座小镇的溪流，是从冰原上流下来的。如今有人住在溪水上游。一口井有多干净，全看它的上游有什么。去看看吧。 需求 ",
+            "badges": [
+              "4 级"
+            ]
+          },
+          {
+            "id": "quest-clean-to-the-source",
+            "firstLine": "清理源头 来自 哈尔瓦德修士 · 幽溪镇：清泉井礼拜堂 5 级 那片冰层之下有一眼泉，藏在一扇盗贼们紧闭的门后，有人正坐在泉边喝个不停。去办妥，让她再也喝不成。 需求 击杀伊珊·寒",
+            "badges": [
+              "5 级"
+            ]
+          },
+          {
+            "id": "quest-nobody-asked",
+            "firstLine": "无人索求 来自 老伊索尔德 · 幽溪镇：古玩摊 7 级 冰底下那帮人，把整整一座镇子的银器都堆在下面那层：盘子、勺子、烛台。亲爱的，这些东西搁在潮气里只会发乌，反正也没人上门来寻过",
+            "badges": [
+              "7 级"
+            ]
+          },
+          {
+            "id": "quest-the-captains-cup",
+            "firstLine": "队长的酒杯 来自 哈尔瓦德修士 · 幽溪镇：清泉井礼拜堂 8 级 这么说，你终究还是得到它了。它挂在你腰间，我都听见响动了。可以让我看看吗？ 需求 带来伊珊之杯 报酬 600 经验",
+            "badges": [
+              "8 级"
+            ]
+          },
+          {
+            "id": "quest-round-the-wall",
+            "firstLine": "绕墙而行 来自 哈尔瓦德修士 · 幽溪镇：清泉井礼拜堂 9 级 溪水从镇东流出，在外头汇成大河，我的弟兄们就在下游。该给他们捎个信了。城门照旧关着，不过水边有条小路，能绕过城墙。树",
+            "badges": [
+              "9 级"
+            ]
+          }
+        ],
+        "itemCount": 150,
+        "selects": [
+          {
+            "id": "quest-filter-character",
+            "name": "character",
+            "disabled": false,
+            "value": "",
+            "title": null,
+            "outer": "<select id=\"quest-filter-character\" name=\"character\" class=\"h-9 w-full cursor-pointer truncate rounded-lg border border-base-300 bg-base-100 px-2 text-sm transition hover:border-primary/50 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-50\">\n    <option value=\"\" selected=\"\">Anyone</option>\n    <option value=\"634\">Wayfareradte (lv 2 Warrior)</option>\n  </select>",
+            "options": [
+              {
+                "text": "Anyone",
+                "value": "",
+                "selected": true
+              },
+              {
+                "text": "Wayfareradte (lv 2 Warrior)",
+                "value": "634",
+                "selected": false
+              }
+            ]
+          },
+          {
+            "id": "quest-filter-status",
+            "name": "status",
+            "disabled": true,
+            "value": "",
+            "title": "Pick a character first",
+            "outer": "<select id=\"quest-filter-status\" name=\"status\" disabled=\"\" title=\"Pick a character first\" class=\"h-9 w-full cursor-pointer truncate rounded-lg border border-base-300 bg-base-100 px-2 text-sm transition hover:border-primary/50 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-50\">\n    <option value=\"\" selected=\"\">全部任务</option>\n    <option value=\"done\">已完成</option><option value=\"todo\">Not completed</option>\n  </select>",
+            "options": [
+              {
+                "text": "全部任务",
+                "value": "",
+                "selected": true
+              },
+              {
+                "text": "已完成",
+                "value": "done",
+                "selected": false
+              },
+              {
+                "text": "Not completed",
+                "value": "todo",
+                "selected": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "translated-character-selected",
+        "url": "https://weirholt.com/wiki/quests?character=634",
+        "countId": true,
+        "countText": "共 149 个任务。",
+        "mentions": [
+          "已完成",
+          "Not completed"
+        ],
+        "firstQuest": "<li id=\"quest-empty-larder\" class=\"rounded-2xl border border-base-300 bg-base-100 p-4 shadow-sm transition duration-200 hover:border-primary/30 hover:shadow-md\" data-phx-stream=\"0\">\n      <div class=\"flex flex-wrap items-start justify-between gap-2\">\n        <div class=\"min-w-0\">\n          <h2 class=\"font-semibold\">空食橱</h2>\n          <p class=\"mt-0.5 text-xs text-base-content/60\">\n            来自 <span class=\"font-medium text-base-content/80\">玛塔</span>\n            <span>· 幽溪镇：玛塔杂货铺</span>\n            \n          </p>\n        </div>\n        <div class=\"flex shrink-0 flex-wrap items-center gap-1.5 text-xs\">\n          <span class=\"rounded-full bg-base-200 px-2 py-0.5 font-semibold\">\n            1 级\n          </span>\n          \n          \n        </div>\n      </div>\n\n      <p class=\"mt-2 line-clamp-3 text-sm text-base-content/70\">\n        玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。\n      </p>\n\n      <div class=\"mt-3 grid gap-3 text-sm sm:grid-cols-2\">\n        <div>\n          <p class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n            需求\n          </p>\n          <ul class=\"mt-1 space-y-0.5\">\n            <li class=\"flex items-center gap-1.5\">\n              <span phx-r=\"\" class=\"hero-check-circle-micro size-3.5 text-base-content/40\" data-phx-id=\"m26-phx-GPKYhcd3Yt7Mr70x\"></span>\n              带来生肉\n              <span class=\"text-base-content/50\">\n                ×6\n              </span>\n            </li>\n          </ul>\n        </div>\n        <div>\n          <p class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n            报酬\n          </p>\n          <p class=\"mt-1 flex flex-wrap gap-x-3 gap-y-0.5\">\n            <span>60 经验</span>\n            <span class=\"text-warning\">\n              15 金币\n            </span>\n            <a phx-r=\"\" href=\"/wiki/items/bread\" data-phx-link=\"redirect\" data-phx-link-state=\"push\" class=\"text-primary hover:underline\" data-phx-id=\"m27-phx-GPKYhcd3Yt7Mr70x\">\n              面包 ×2\n            </a>\n            \n          </p>\n        </div>\n      </div>\n\n      \n    </li>",
+        "items": [
+          {
+            "id": "quest-empty-larder",
+            "firstLine": "空食橱 来自 玛塔 · 幽溪镇：玛塔杂货铺 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 需求 带来生肉 ×6 报酬 60",
+            "badges": [
+              "1 级"
+            ]
+          },
+          {
+            "id": "quest-hands-for-the-harvest",
+            "firstLine": "收获帮手 来自 玛塔 · 幽溪镇：玛塔杂货铺 1 级 玛塔的表亲认得落叶松原里每一种根茎和鳞茎，可空着肚子是绝不肯干活的。带些肉来下锅，再带些羽毛来铺床，玛塔的货架上便又会摆上根茎",
+            "badges": [
+              "1 级"
+            ]
+          },
+          {
+            "id": "quest-quills-and-pelts",
+            "firstLine": "尖刺与毛皮 来自 布拉诺克 · 幽溪镇：布拉诺克铁匠铺 2 级 布拉诺克想用豪猪刺做铆钉冲子，还要用狐狸皮给一副护手做衬里。这两种生灵都栖在落叶松原的松岭上。 需求 带来豪猪刺 ×",
+            "badges": [
+              "2 级"
+            ]
+          },
+          {
+            "id": "quest-the-dammed-creek",
+            "firstLine": "拦溪成坝 来自 哈尔瓦德修士 · 幽溪镇：清泉井礼拜堂 2 级 河狸在镇子上游的小溪上筑了坝，下游的水潭便静滞下来，空空如也。有个钓客一辈子都在这些水潭里钓鱼，如今却无事可做。去打",
+            "badges": [
+              "2 级"
+            ]
+          },
+          {
+            "id": "quest-the-girdled-pines",
+            "firstLine": "环剥松林 来自 老伊索尔德 · 幽溪镇：古玩摊 2 级 豪猪正在剥掉上好松树的树皮，伊索尔德认识的一位樵夫已经对那片松林死了心。把它们清剿干净，那片松林才又值得采伐。 需求 击杀豪",
+            "badges": [
+              "2 级"
+            ]
+          },
+          {
+            "id": "quest-the-trappers-count",
+            "firstLine": "捕手的计数 来自 老伊索尔德 · 幽溪镇：古玩摊 3 级 从前有个捕手在落叶松原深处有间小屋，门边靠着一根记数用的刻痕木棍。如今那地方成了狼群的天下，伊索尔德说，那根木棍叫一只狼獾",
+            "badges": [
+              "3 级"
+            ]
+          },
+          {
+            "id": "quest-a-pick-for-hire",
+            "firstLine": "受雇的镐子 来自 布拉诺克 · 幽溪镇：布拉诺克铁匠铺 4 级 布拉诺克的矿石，来自一名在霜落谷矿道里干活的矿工——直到白霜帮带着他们的猎犬霸占了那里。把猎犬清减些，再从帮众身上带",
+            "badges": [
+              "4 级"
+            ]
+          },
+          {
+            "id": "quest-upstream",
+            "firstLine": "逆流而上 来自 哈尔瓦德修士 · 幽溪镇：清泉井礼拜堂 4 级 滋养这座小镇的溪流，是从冰原上流下来的。如今有人住在溪水上游。一口井有多干净，全看它的上游有什么。去看看吧。 需求 ",
+            "badges": [
+              "4 级"
+            ]
+          },
+          {
+            "id": "quest-clean-to-the-source",
+            "firstLine": "清理源头 来自 哈尔瓦德修士 · 幽溪镇：清泉井礼拜堂 5 级 那片冰层之下有一眼泉，藏在一扇盗贼们紧闭的门后，有人正坐在泉边喝个不停。去办妥，让她再也喝不成。 需求 击杀伊珊·寒",
+            "badges": [
+              "5 级"
+            ]
+          },
+          {
+            "id": "quest-nobody-asked",
+            "firstLine": "无人索求 来自 老伊索尔德 · 幽溪镇：古玩摊 7 级 冰底下那帮人，把整整一座镇子的银器都堆在下面那层：盘子、勺子、烛台。亲爱的，这些东西搁在潮气里只会发乌，反正也没人上门来寻过",
+            "badges": [
+              "7 级"
+            ]
+          },
+          {
+            "id": "quest-the-captains-cup",
+            "firstLine": "队长的酒杯 来自 哈尔瓦德修士 · 幽溪镇：清泉井礼拜堂 8 级 这么说，你终究还是得到它了。它挂在你腰间，我都听见响动了。可以让我看看吗？ 需求 带来伊珊之杯 报酬 600 经验",
+            "badges": [
+              "8 级"
+            ]
+          },
+          {
+            "id": "quest-round-the-wall",
+            "firstLine": "绕墙而行 来自 哈尔瓦德修士 · 幽溪镇：清泉井礼拜堂 9 级 溪水从镇东流出，在外头汇成大河，我的弟兄们就在下游。该给他们捎个信了。城门照旧关着，不过水边有条小路，能绕过城墙。树",
+            "badges": [
+              "9 级"
+            ]
+          }
+        ],
+        "itemCount": 150,
+        "selects": [
+          {
+            "id": "quest-filter-character",
+            "name": "character",
+            "disabled": false,
+            "value": "634",
+            "title": null,
+            "outer": "<select id=\"quest-filter-character\" name=\"character\" class=\"h-9 w-full cursor-pointer truncate rounded-lg border border-base-300 bg-base-100 px-2 text-sm transition hover:border-primary/50 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-50 phx-change-loading\" data-phx-ref-src=\"phx-GPKYhcd3Yt7Mr70x\" data-phx-ref-loading=\"0\" data-phx-ref-lock=\"0\">\n    <option value=\"\" selected=\"\">Anyone</option>\n    <option value=\"634\">Wayfareradte (lv 2 Warrior)</option>\n  </select>",
+            "options": [
+              {
+                "text": "Anyone",
+                "value": "",
+                "selected": false
+              },
+              {
+                "text": "Wayfareradte (lv 2 Warrior)",
+                "value": "634",
+                "selected": true
+              }
+            ]
+          },
+          {
+            "id": "quest-filter-status",
+            "name": "status",
+            "disabled": true,
+            "value": "",
+            "title": "Pick a character first",
+            "outer": "<select id=\"quest-filter-status\" name=\"status\" disabled=\"\" title=\"Pick a character first\" class=\"h-9 w-full cursor-pointer truncate rounded-lg border border-base-300 bg-base-100 px-2 text-sm transition hover:border-primary/50 focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 disabled:cursor-not-allowed disabled:opacity-50\">\n    <option value=\"\" selected=\"\">全部任务</option>\n    <option value=\"done\">已完成</option><option value=\"todo\">Not completed</option>\n  </select>",
+            "options": [
+              {
+                "text": "全部任务",
+                "value": "",
+                "selected": true
+              },
+              {
+                "text": "已完成",
+                "value": "done",
+                "selected": false
+              },
+              {
+                "text": "Not completed",
+                "value": "todo",
+                "selected": false
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "label": "translated-status-done-disabled"
+      }
+    ]
+  },
+  "errors": []
+}

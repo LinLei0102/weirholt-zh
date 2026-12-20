@@ -1,0 +1,128 @@
+{
+  "capturedAt": "2026-12-19T11:58:02.910Z",
+  "artifact": {
+    "path": "userscript/weirholt-zh.user.js",
+    "bytes": 525550,
+    "sha256": "1d681e8d5dc1bf187b520f5abfcdc8646988e07d253a580e69a997d937fcc417"
+  },
+  "errors": [],
+  "actual": {
+    "runtime": "1.0.14",
+    "enabled": true,
+    "nativeNextPresent": false,
+    "nativeNextText": null,
+    "coord": "14, 10",
+    "scene": "云杉林",
+    "zone": "落叶松原",
+    "catalog": [
+      {
+        "raw": "A quest is under way.",
+        "expected": "有任务正在进行中。",
+        "actual": "有任务正在进行中。"
+      },
+      {
+        "raw": "A quest is under way",
+        "expected": "有任务正在进行中",
+        "actual": "有任务正在进行中"
+      },
+      {
+        "raw": "A quest is underway.",
+        "expected": "有任务正在进行中。",
+        "actual": "有任务正在进行中。"
+      },
+      {
+        "raw": "A quest is underway",
+        "expected": "有任务正在进行中",
+        "actual": "有任务正在进行中"
+      },
+      {
+        "raw": "A quest is ready to hand in.",
+        "expected": "有任务可以交付。",
+        "actual": "有任务可以交付。"
+      },
+      {
+        "raw": "A quest is ready to hand in",
+        "expected": "有任务可以交付",
+        "actual": "有任务可以交付"
+      },
+      {
+        "raw": "Marta is here, waiting to hear how it went.",
+        "expected": "玛塔在这里，等着听事情的经过。",
+        "actual": "玛塔在这里，等着听事情的经过。"
+      },
+      {
+        "raw": "Marta is here and has work for you.",
+        "expected": "玛塔在这里，有活儿交给你。",
+        "actual": "玛塔在这里，有活儿交给你。"
+      },
+      {
+        "raw": "Brannoc has work for you: look for the ! on the map.",
+        "expected": "布拉诺克有活儿给你：在地图上寻找 ! 标记。",
+        "actual": "布拉诺克有活儿给你：在地图上寻找 ! 标记。"
+      },
+      {
+        "raw": "Go back to Marta (the 7 on the map) to hand in a quest.",
+        "expected": "回到玛塔那里（地图上的 7 号标记）交付任务。",
+        "actual": "回到玛塔那里（地图上的 7 号标记）交付任务。"
+      },
+      {
+        "raw": "Go back to Brannoc to hand in a quest.",
+        "expected": "回到布拉诺克那里交付任务。",
+        "actual": "回到布拉诺克那里交付任务。"
+      },
+      {
+        "raw": "Marta has nothing for you right now.",
+        "expected": "玛塔现在没有活儿交给你。",
+        "actual": "玛塔现在没有活儿交给你。"
+      },
+      {
+        "raw": "Old Ysolde is here, waiting to hear how it went.",
+        "expected": "老伊索尔德在这里，等着听事情的经过。",
+        "actual": "老伊索尔德在这里，等着听事情的经过。"
+      },
+      {
+        "raw": "Old Ysolde is here and has work for you.",
+        "expected": "老伊索尔德在这里，有活儿交给你。",
+        "actual": "老伊索尔德在这里，有活儿交给你。"
+      },
+      {
+        "raw": "Old Ysolde has work for you: look for the ! on the map.",
+        "expected": "老伊索尔德有活儿给你：在地图上寻找 ! 标记。",
+        "actual": "老伊索尔德有活儿给你：在地图上寻找 ! 标记。"
+      },
+      {
+        "raw": "Old Ysolde has nothing for you right now.",
+        "expected": "老伊索尔德现在没有活儿交给你。",
+        "actual": "老伊索尔德现在没有活儿交给你。"
+      }
+    ]
+  },
+  "injected": {
+    "label": "下一步",
+    "text": "有任务正在进行中。",
+    "button": "任务",
+    "title": "灰烬荒原",
+    "desc": "灰色的灰烬从余烬色的天空飘落。这里寸草不生，除了你，再无任何东西移动。",
+    "revive": "光明重新涌现。你重返生者的世界。",
+    "spanCount": 1
+  },
+  "restored": {
+    "label": "Next",
+    "text": "A quest is under way.",
+    "button": "Quests",
+    "title": "Ashen Waste",
+    "desc": "Grey ash drifts down from a sky the colour of embers. Nothing grows. Nothing moves but you.",
+    "revive": "Light floods back. You return to the land of the living.",
+    "spanCount": 1
+  },
+  "relocalized": {
+    "label": "下一步",
+    "text": "有任务正在进行中。",
+    "button": "任务",
+    "title": "灰烬荒原",
+    "desc": "灰色的灰烬从余烬色的天空飘落。这里寸草不生，除了你，再无任何东西移动。",
+    "revive": "光明重新涌现。你重返生者的世界。",
+    "spanCount": 1
+  },
+  "ok": true
+}

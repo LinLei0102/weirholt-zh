@@ -1,0 +1,31 @@
+{
+  "name": "weirholt-zh-localization",
+  "version": "1.0.22",
+  "private": true,
+  "type": "module",
+  "description": "Weirholt site archive and reviewed Tampermonkey Simplified Chinese localization toolkit (100% semantic coverage)",
+  "scripts": {
+    "extract": "node scripts/extract-public-fast.mjs",
+    "extract:game": "node scripts/extract-game.mjs",
+    "auth:refresh": "node scripts/login.mjs",
+    "prepare:tasks": "node scripts/prepare-translation-tasks.mjs",
+    "prepare:cards": "node scripts/prepare-card-task.mjs",
+    "integrate": "node scripts/integrate-translations.mjs",
+    "normalize": "node scripts/normalize-terminology.mjs",
+    "inventory": "node scripts/build-inventory.mjs",
+    "coverage": "node scripts/semantic-coverage.mjs",
+    "review:strings": "node scripts/review-game-strings.mjs",
+    "build": "node scripts/build-userscript.mjs",
+    "build:userscript": "node scripts/build-userscript.mjs",
+    "verify": "node scripts/verify.mjs",
+    "test:userscript": "node scripts/test-userscript.mjs",
+    "test:panels": "node scripts/test-game-panels.mjs",
+    "test:content": "node scripts/test-content.mjs",
+    "test:validation": "node scripts/test-validation.mjs",
+    "test": "node scripts/verify.mjs && node scripts/test-userscript.mjs && node scripts/test-game-panels.mjs && node scripts/test-content.mjs && node scripts/test-validation.mjs && node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "cheerio": "^1.1.2",
+    "playwright-core": "^1.57.0"
+  }
+}

@@ -1,0 +1,17 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const id=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1000}});const page=await ctx.newPage();
+await page.goto('https://weirholt.com/play/'+id,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000});await page.waitForTimeout(1800);
+async function st(){return await page.evaluate(()=>{const t=s=>(s||'').replace(/\u00a0/g,' ').replace(/\s+/g,' ').trim();const logs=[...document.querySelectorAll('#console p')].map(p=>({n:Number((p.id.match(/\d+$/)||[0])[0]),text:t(p.innerText)})).filter(x=>x.text);return {scene:t(document.querySelector('#scene-name')?.innerText),desc:t(document.querySelector('#scene-description')?.innerText),exits:[...document.querySelectorAll('#scene-exits button')].map(b=>t(b.innerText)),zone:t(document.querySelector('#zone-name')?.innerText),coords:t(document.querySelector('#coordinates')?.innerText),max:Math.max(0,...logs.map(x=>x.n)),targetButtons:[...document.querySelectorAll('button[id^="target-"]')].map(b=>({id:b.id,text:t(b.innerText),title:b.getAttribute('title')})),buttons:[...document.querySelectorAll('button')].map(b=>({id:b.id,text:t(b.innerText).slice(0,80),click:b.getAttribute('phx-click')})).filter(b=>b.id.startsWith('target-')||/attack|stop/i.test(b.id)),tail:document.body.innerText.slice(-1100)};});}
+async function send(c){const b=await st();await page.fill('#command-input',c);await page.locator('#command-input').press('Enter');let n=b;for(let i=0;i<20;i++){await page.waitForTimeout(150);n=await st();if(n.max>b.max)break;}await page.waitForTimeout(350);return {before:b,after:await st()};}
+const start=await st();console.log('START',JSON.stringify({scene:start.scene,zone:start.zone,coords:start.coords,exits:start.exits}));
+// Ensure we are at West Gate; if not, navigate back using known simple path via /w from town? Here current should be West Gate after prior probe.
+if(start.scene!=='West Gate'){
+  // from Hollowbrook town, use /teleport? not available; leave as is
+}
+let r=await send('/w');console.log('ENTER',JSON.stringify({zone:r.after.zone,coords:r.after.coords,scene:r.after.scene,desc:r.after.desc,exits:r.after.exits,targets:r.after.targetButtons,tail:r.after.tail,newLogs:r.after.logs.filter(l=>l.n>r.before.max).map(l=>l.text)},null,2));
+// probe one step each exit to scout adjacent rooms and creatures, returning after each
+const info=[];for(const dir of ['east','west','north','south']){if(!r.after.exits.includes(dir))continue;const cmd={east:'/e',west:'/w',north:'/n',south:'/s'}[dir];const a=await send(cmd);const back=await send({east:'/w',west:'/e',north:'/s',south:'/n'}[dir]);info.push({dir,moved:a.after.coords!==r.after.coords||a.after.scene!==r.after.scene,zone:a.after.zone,coords:a.after.coords,scene:a.after.scene,desc:a.after.desc,exits:a.after.exits,targets:a.after.targetButtons,newLogs:a.after.logs.filter(l=>l.n>a.before.max).map(l=>l.text),returned:back.after.coords===r.after.coords});}
+console.log('NEIGHBORS',JSON.stringify(info,null,2));await browser.close();

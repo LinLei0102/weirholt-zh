@@ -1,0 +1,1095 @@
+{
+  "capturedAt": "2026-12-19T07:02:49.787Z",
+  "durationSec": 91,
+  "initial": {
+    "zone": "Tamarack Reach",
+    "coords": "22, 8",
+    "scene": "Spruce Wood",
+    "hp": 66,
+    "hpMax": 66,
+    "rage": 0,
+    "mobs": [],
+    "initialLogs": [
+      "Welcome to Weirholt, Wayfareradte.",
+      "Adventurers online: 2.",
+      "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+      "Spruce Wood",
+      "Black spruce, close and dark, hung with old man's beard."
+    ]
+  },
+  "timeline": [
+    {
+      "t": "2026-12-19T07:01:19.796Z",
+      "phase": "travel:north",
+      "n": 20377,
+      "id": "log-20377",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20377\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m104-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:01:19.796Z",
+      "phase": "travel:north",
+      "n": 20378,
+      "id": "log-20378",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20378\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m105-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:01:19.796Z",
+      "phase": "travel:north",
+      "n": 20379,
+      "id": "log-20379",
+      "text": "A Snowshoe Hare is here.",
+      "html": "<p id=\"log-20379\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m106-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p>",
+      "cls": "text-orange-300"
+    },
+    {
+      "t": "2026-12-19T07:01:21.408Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20380,
+      "id": "log-20380",
+      "text": "You are now targeting the Snowshoe Hare.",
+      "html": "<p id=\"log-20380\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m110-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span></p>",
+      "cls": "text-stone-200"
+    },
+    {
+      "t": "2026-12-19T07:01:23.671Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20383,
+      "id": "log-20383",
+      "text": "You attack the Snowshoe Hare!",
+      "html": "<p id=\"log-20383\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m114-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:23.902Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20384,
+      "id": "log-20384",
+      "text": "You hit the Snowshoe Hare for 10 damage.",
+      "html": "<p id=\"log-20384\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m116-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">10</span> damage.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:23.902Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20385,
+      "id": "log-20385",
+      "text": "You have slain the Snowshoe Hare!",
+      "html": "<p id=\"log-20385\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m118-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Snowshoe Hare!</span></p>",
+      "cls": "font-semibold text-amber-400"
+    },
+    {
+      "t": "2026-12-19T07:01:23.902Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20386,
+      "id": "log-20386",
+      "text": "You gain 8 experience.",
+      "html": "<p id=\"log-20386\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m119-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:01:23.902Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20387,
+      "id": "log-20387",
+      "text": "You loot a Raw Meat.",
+      "html": "<p id=\"log-20387\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m120-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Raw Meat.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:01:25.591Z",
+      "phase": "travel:north",
+      "n": 20388,
+      "id": "log-20388",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20388\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m121-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:01:25.591Z",
+      "phase": "travel:north",
+      "n": 20389,
+      "id": "log-20389",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20389\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m122-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:01:28.237Z",
+      "phase": "travel:north",
+      "n": 20390,
+      "id": "log-20390",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20390\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m123-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:01:28.237Z",
+      "phase": "travel:north",
+      "n": 20391,
+      "id": "log-20391",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20391\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m124-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:01:28.237Z",
+      "phase": "travel:north",
+      "n": 20392,
+      "id": "log-20392",
+      "text": "A Spruce Grouse is here.",
+      "html": "<p id=\"log-20392\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m125-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Spruce Grouse is here.</span></p>",
+      "cls": "text-orange-300"
+    },
+    {
+      "t": "2026-12-19T07:01:29.668Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20394,
+      "id": "log-20394",
+      "text": "You are now targeting the Spruce Grouse.",
+      "html": "<p id=\"log-20394\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m129-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Spruce Grouse.</span></p>",
+      "cls": "text-stone-200"
+    },
+    {
+      "t": "2026-12-19T07:01:30.233Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20395,
+      "id": "log-20395",
+      "text": "A Snowshoe Hare wanders in from the west.",
+      "html": "<p id=\"log-20395\" class=\"text-stone-400\" data-phx-stream=\"1\"><span data-phx-id=\"m131-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare wanders in from the west.</span></p>",
+      "cls": "text-stone-400"
+    },
+    {
+      "t": "2026-12-19T07:01:31.939Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20396,
+      "id": "log-20396",
+      "text": "You are now targeting the Snowshoe Hare.",
+      "html": "<p id=\"log-20396\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m134-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span></p>",
+      "cls": "text-stone-200"
+    },
+    {
+      "t": "2026-12-19T07:01:31.939Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20397,
+      "id": "log-20397",
+      "text": "You attack the Snowshoe Hare!",
+      "html": "<p id=\"log-20397\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m136-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:31.939Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20398,
+      "id": "log-20398",
+      "text": "You hit the Snowshoe Hare for 12 damage.",
+      "html": "<p id=\"log-20398\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m138-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">12</span> damage.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:31.939Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20399,
+      "id": "log-20399",
+      "text": "You have slain the Snowshoe Hare!",
+      "html": "<p id=\"log-20399\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m140-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Snowshoe Hare!</span></p>",
+      "cls": "font-semibold text-amber-400"
+    },
+    {
+      "t": "2026-12-19T07:01:31.939Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20400,
+      "id": "log-20400",
+      "text": "You gain 8 experience.",
+      "html": "<p id=\"log-20400\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m141-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:01:31.939Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20401,
+      "id": "log-20401",
+      "text": "You loot a Raw Meat and a Hare Pelt.",
+      "html": "<p id=\"log-20401\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m142-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Raw Meat and a Hare Pelt.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:01:33.284Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20402,
+      "id": "log-20402",
+      "text": "You are now targeting the Spruce Grouse.",
+      "html": "<p id=\"log-20402\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m144-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Spruce Grouse.</span></p>",
+      "cls": "text-stone-200"
+    },
+    {
+      "t": "2026-12-19T07:01:33.849Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20403,
+      "id": "log-20403",
+      "text": "You attack the Spruce Grouse!",
+      "html": "<p id=\"log-20403\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m147-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Spruce Grouse!</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:34.085Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20404,
+      "id": "log-20404",
+      "text": "You miss the Spruce Grouse.",
+      "html": "<p id=\"log-20404\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m149-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Spruce Grouse.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:35.480Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20405,
+      "id": "log-20405",
+      "text": "The Spruce Grouse misses you.",
+      "html": "<p id=\"log-20405\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m150-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse misses you.</span></p>",
+      "cls": "text-red-300"
+    },
+    {
+      "t": "2026-12-19T07:01:36.639Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20406,
+      "id": "log-20406",
+      "text": "The Spruce Grouse pecks you for 1 damage.",
+      "html": "<p id=\"log-20406\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m151-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">1</span> damage.</span></p>",
+      "cls": "text-red-300"
+    },
+    {
+      "t": "2026-12-19T07:01:38.026Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20407,
+      "id": "log-20407",
+      "text": "You miss the Spruce Grouse.",
+      "html": "<p id=\"log-20407\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m152-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Spruce Grouse.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:38.488Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20409,
+      "id": "log-20409",
+      "text": "The Spruce Grouse pecks you for 1 damage.",
+      "html": "<p id=\"log-20409\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m153-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">1</span> damage.</span></p>",
+      "cls": "text-red-300"
+    },
+    {
+      "t": "2026-12-19T07:01:41.042Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20410,
+      "id": "log-20410",
+      "text": "The Spruce Grouse pecks you for 2 damage.",
+      "html": "<p id=\"log-20410\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m154-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p>",
+      "cls": "text-red-300"
+    },
+    {
+      "t": "2026-12-19T07:01:43.832Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20411,
+      "id": "log-20411",
+      "text": "You hit the Spruce Grouse for 14 damage.",
+      "html": "<p id=\"log-20411\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m155-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Spruce Grouse for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">14</span> damage.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:43.832Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20412,
+      "id": "log-20412",
+      "text": "You have slain the Spruce Grouse!",
+      "html": "<p id=\"log-20412\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m157-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Spruce Grouse!</span></p>",
+      "cls": "font-semibold text-amber-400"
+    },
+    {
+      "t": "2026-12-19T07:01:43.832Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20413,
+      "id": "log-20413",
+      "text": "You gain 8 experience.",
+      "html": "<p id=\"log-20413\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m158-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:01:43.832Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20414,
+      "id": "log-20414",
+      "text": "You loot a Grouse Feather.",
+      "html": "<p id=\"log-20414\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m159-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Grouse Feather.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:01:45.071Z",
+      "phase": "travel:north",
+      "n": 20415,
+      "id": "log-20415",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20415\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m160-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:01:45.071Z",
+      "phase": "travel:north",
+      "n": 20416,
+      "id": "log-20416",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20416\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m161-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:01:47.560Z",
+      "phase": "travel:north",
+      "n": 20417,
+      "id": "log-20417",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20417\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m162-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:01:47.560Z",
+      "phase": "travel:north",
+      "n": 20418,
+      "id": "log-20418",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20418\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m163-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:01:47.560Z",
+      "phase": "travel:north",
+      "n": 20419,
+      "id": "log-20419",
+      "text": "A Spruce Grouse is here.",
+      "html": "<p id=\"log-20419\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m164-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Spruce Grouse is here.</span></p>",
+      "cls": "text-orange-300"
+    },
+    {
+      "t": "2026-12-19T07:01:48.815Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20420,
+      "id": "log-20420",
+      "text": "You are now targeting the Spruce Grouse.",
+      "html": "<p id=\"log-20420\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m170-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Spruce Grouse.</span></p>",
+      "cls": "text-stone-200"
+    },
+    {
+      "t": "2026-12-19T07:01:51.083Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20422,
+      "id": "log-20422",
+      "text": "You attack the Spruce Grouse!",
+      "html": "<p id=\"log-20422\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m174-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Spruce Grouse!</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:51.537Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20423,
+      "id": "log-20423",
+      "text": "You hit the Spruce Grouse for 8 damage.",
+      "html": "<p id=\"log-20423\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m176-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Spruce Grouse for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">8</span> damage.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:52.922Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20424,
+      "id": "log-20424",
+      "text": "The Spruce Grouse pecks you for 2 damage.",
+      "html": "<p id=\"log-20424\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m177-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p>",
+      "cls": "text-red-300"
+    },
+    {
+      "t": "2026-12-19T07:01:54.310Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20426,
+      "id": "log-20426",
+      "text": "The Spruce Grouse misses you.",
+      "html": "<p id=\"log-20426\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m178-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse misses you.</span></p>",
+      "cls": "text-red-300"
+    },
+    {
+      "t": "2026-12-19T07:01:55.680Z",
+      "phase": "bash",
+      "n": 20427,
+      "id": "log-20427",
+      "text": "You hit the Spruce Grouse for 10 damage.",
+      "html": "<p id=\"log-20427\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m179-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Spruce Grouse for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">10</span> damage.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:01:55.680Z",
+      "phase": "bash",
+      "n": 20428,
+      "id": "log-20428",
+      "text": "You have slain the Spruce Grouse!",
+      "html": "<p id=\"log-20428\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m181-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Spruce Grouse!</span></p>",
+      "cls": "font-semibold text-amber-400"
+    },
+    {
+      "t": "2026-12-19T07:01:55.680Z",
+      "phase": "bash",
+      "n": 20429,
+      "id": "log-20429",
+      "text": "You gain 8 experience.",
+      "html": "<p id=\"log-20429\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m182-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:01:55.680Z",
+      "phase": "bash",
+      "n": 20430,
+      "id": "log-20430",
+      "text": "You loot a Grouse Feather.",
+      "html": "<p id=\"log-20430\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m183-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Grouse Feather.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:01:56.594Z",
+      "phase": "bash",
+      "n": 20431,
+      "id": "log-20431",
+      "text": "Use Bash on what? Pick a target or type /cast bash <target>.",
+      "html": "<p id=\"log-20431\" class=\"text-red-400\" data-phx-stream=\"1\"><span data-phx-id=\"m184-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Use Bash on what? Pick a target or type /cast bash &lt;target&gt;.</span></p>",
+      "cls": "text-red-400"
+    },
+    {
+      "t": "2026-12-19T07:01:57.998Z",
+      "phase": "travel:north",
+      "n": 20432,
+      "id": "log-20432",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20432\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m185-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:01:57.998Z",
+      "phase": "travel:north",
+      "n": 20433,
+      "id": "log-20433",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20433\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m186-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:01:57.998Z",
+      "phase": "travel:north",
+      "n": 20434,
+      "id": "log-20434",
+      "text": "A Snowshoe Hare is here.",
+      "html": "<p id=\"log-20434\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m187-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p>",
+      "cls": "text-orange-300"
+    },
+    {
+      "t": "2026-12-19T07:01:57.998Z",
+      "phase": "travel:north",
+      "n": 20435,
+      "id": "log-20435",
+      "text": "The Snowshoe Hare wanders off to the south.",
+      "html": "<p id=\"log-20435\" class=\"text-stone-400\" data-phx-stream=\"1\"><span data-phx-id=\"m190-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare wanders off to the south.</span></p>",
+      "cls": "text-stone-400"
+    },
+    {
+      "t": "2026-12-19T07:02:00.366Z",
+      "phase": "travel:north",
+      "n": 20436,
+      "id": "log-20436",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20436\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m191-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:00.366Z",
+      "phase": "travel:north",
+      "n": 20437,
+      "id": "log-20437",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20437\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m192-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:02:02.731Z",
+      "phase": "travel:west",
+      "n": 20438,
+      "id": "log-20438",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20438\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m193-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:02.731Z",
+      "phase": "travel:west",
+      "n": 20439,
+      "id": "log-20439",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20439\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m194-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:02:02.731Z",
+      "phase": "travel:west",
+      "n": 20440,
+      "id": "log-20440",
+      "text": "A Snowshoe Hare is here.",
+      "html": "<p id=\"log-20440\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m195-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p>",
+      "cls": "text-orange-300"
+    },
+    {
+      "t": "2026-12-19T07:02:04.170Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20441,
+      "id": "log-20441",
+      "text": "You are now targeting the Snowshoe Hare.",
+      "html": "<p id=\"log-20441\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m199-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span></p>",
+      "cls": "text-stone-200"
+    },
+    {
+      "t": "2026-12-19T07:02:06.616Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20443,
+      "id": "log-20443",
+      "text": "You attack the Snowshoe Hare!",
+      "html": "<p id=\"log-20443\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m203-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:07.083Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20444,
+      "id": "log-20444",
+      "text": "You hit the Snowshoe Hare for 9 damage.",
+      "html": "<p id=\"log-20444\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m205-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">9</span> damage.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:07.782Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20445,
+      "id": "log-20445",
+      "text": "The Snowshoe Hare misses you.",
+      "html": "<p id=\"log-20445\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m206-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare misses you.</span></p>",
+      "cls": "text-red-300"
+    },
+    {
+      "t": "2026-12-19T07:02:10.807Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20448,
+      "id": "log-20448",
+      "text": "You miss the Snowshoe Hare.",
+      "html": "<p id=\"log-20448\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m208-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Snowshoe Hare.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:11.271Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20449,
+      "id": "log-20449",
+      "text": "The Snowshoe Hare kicks you for 2 damage.",
+      "html": "<p id=\"log-20449\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m209-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare kicks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p>",
+      "cls": "text-red-300"
+    },
+    {
+      "t": "2026-12-19T07:02:13.600Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20450,
+      "id": "log-20450",
+      "text": "The Snowshoe Hare misses you.",
+      "html": "<p id=\"log-20450\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m210-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare misses you.</span></p>",
+      "cls": "text-red-300"
+    },
+    {
+      "t": "2026-12-19T07:02:15.462Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20452,
+      "id": "log-20452",
+      "text": "You miss the Snowshoe Hare.",
+      "html": "<p id=\"log-20452\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m212-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Snowshoe Hare.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:16.158Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20453,
+      "id": "log-20453",
+      "text": "The Snowshoe Hare kicks you for 2 damage.",
+      "html": "<p id=\"log-20453\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m213-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare kicks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p>",
+      "cls": "text-red-300"
+    },
+    {
+      "t": "2026-12-19T07:02:17.069Z",
+      "phase": "bash",
+      "n": 20454,
+      "id": "log-20454",
+      "text": "You use Bash.",
+      "html": "<p id=\"log-20454\" class=\"text-violet-300\" data-phx-stream=\"1\"><span data-phx-id=\"m214-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You use Bash.</span></p>",
+      "cls": "text-violet-300"
+    },
+    {
+      "t": "2026-12-19T07:02:17.069Z",
+      "phase": "bash",
+      "n": 20455,
+      "id": "log-20455",
+      "text": "Your Bash hits the Snowshoe Hare for 16 damage.",
+      "html": "<p id=\"log-20455\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m215-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Your Bash hits the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">16</span> damage.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:17.069Z",
+      "phase": "bash",
+      "n": 20456,
+      "id": "log-20456",
+      "text": "You have slain the Snowshoe Hare!",
+      "html": "<p id=\"log-20456\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m217-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Snowshoe Hare!</span></p>",
+      "cls": "font-semibold text-amber-400"
+    },
+    {
+      "t": "2026-12-19T07:02:17.069Z",
+      "phase": "bash",
+      "n": 20457,
+      "id": "log-20457",
+      "text": "You gain 8 experience.",
+      "html": "<p id=\"log-20457\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m218-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:02:17.069Z",
+      "phase": "bash",
+      "n": 20458,
+      "id": "log-20458",
+      "text": "You loot a Raw Meat and a Hare Pelt.",
+      "html": "<p id=\"log-20458\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m219-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Raw Meat and a Hare Pelt.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:02:18.762Z",
+      "phase": "travel:south",
+      "n": 20459,
+      "id": "log-20459",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20459\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m220-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:18.762Z",
+      "phase": "travel:south",
+      "n": 20460,
+      "id": "log-20460",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20460\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m221-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:02:18.762Z",
+      "phase": "travel:south",
+      "n": 20461,
+      "id": "log-20461",
+      "text": "A Spruce Grouse is here.",
+      "html": "<p id=\"log-20461\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m222-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Spruce Grouse is here.</span></p>",
+      "cls": "text-orange-300"
+    },
+    {
+      "t": "2026-12-19T07:02:21.142Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20462,
+      "id": "log-20462",
+      "text": "You are now targeting the Spruce Grouse.",
+      "html": "<p id=\"log-20462\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m226-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Spruce Grouse.</span></p>",
+      "cls": "text-stone-200"
+    },
+    {
+      "t": "2026-12-19T07:02:22.658Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20464,
+      "id": "log-20464",
+      "text": "You attack the Spruce Grouse!",
+      "html": "<p id=\"log-20464\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m230-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Spruce Grouse!</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:22.658Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20465,
+      "id": "log-20465",
+      "text": "You hit the Spruce Grouse for 11 damage.",
+      "html": "<p id=\"log-20465\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m232-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Spruce Grouse for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">11</span> damage.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:22.658Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20466,
+      "id": "log-20466",
+      "text": "You have slain the Spruce Grouse!",
+      "html": "<p id=\"log-20466\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m234-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Spruce Grouse!</span></p>",
+      "cls": "font-semibold text-amber-400"
+    },
+    {
+      "t": "2026-12-19T07:02:22.658Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20467,
+      "id": "log-20467",
+      "text": "You gain 8 experience.",
+      "html": "<p id=\"log-20467\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m235-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:02:22.658Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20468,
+      "id": "log-20468",
+      "text": "You loot a Grouse Feather.",
+      "html": "<p id=\"log-20468\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m236-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Grouse Feather.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:02:23.564Z",
+      "phase": "engage:1 Level 1 Spruce Grouse 100%",
+      "n": 20469,
+      "id": "log-20469",
+      "text": "You have killed enough of the Spruce Grouse (10 of 10): you can hunt it now. Type /hunt to set off.",
+      "html": "<p id=\"log-20469\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m237-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have killed enough of the Spruce Grouse (10 of 10): you can hunt it now. Type /hunt to set off.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:02:24.165Z",
+      "phase": "travel:south",
+      "n": 20471,
+      "id": "log-20471",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20471\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m238-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:24.165Z",
+      "phase": "travel:south",
+      "n": 20472,
+      "id": "log-20472",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20472\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m239-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:02:24.165Z",
+      "phase": "travel:south",
+      "n": 20473,
+      "id": "log-20473",
+      "text": "A Snowshoe Hare is here.",
+      "html": "<p id=\"log-20473\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m240-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p>",
+      "cls": "text-orange-300"
+    },
+    {
+      "t": "2026-12-19T07:02:25.601Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20474,
+      "id": "log-20474",
+      "text": "You are now targeting the Snowshoe Hare.",
+      "html": "<p id=\"log-20474\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m244-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span></p>",
+      "cls": "text-stone-200"
+    },
+    {
+      "t": "2026-12-19T07:02:27.323Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20476,
+      "id": "log-20476",
+      "text": "You attack the Snowshoe Hare!",
+      "html": "<p id=\"log-20476\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m248-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:28.497Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20477,
+      "id": "log-20477",
+      "text": "You hit the Snowshoe Hare for 10 damage.",
+      "html": "<p id=\"log-20477\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m250-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">10</span> damage.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:28.497Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20478,
+      "id": "log-20478",
+      "text": "You have slain the Snowshoe Hare!",
+      "html": "<p id=\"log-20478\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m252-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Snowshoe Hare!</span></p>",
+      "cls": "font-semibold text-amber-400"
+    },
+    {
+      "t": "2026-12-19T07:02:28.497Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20479,
+      "id": "log-20479",
+      "text": "You gain 8 experience.",
+      "html": "<p id=\"log-20479\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m253-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:02:28.497Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20480,
+      "id": "log-20480",
+      "text": "You loot a Raw Meat and a Hare Pelt.",
+      "html": "<p id=\"log-20480\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m254-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Raw Meat and a Hare Pelt.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:02:30.183Z",
+      "phase": "travel:south",
+      "n": 20481,
+      "id": "log-20481",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20481\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m255-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:30.183Z",
+      "phase": "travel:south",
+      "n": 20482,
+      "id": "log-20482",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20482\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m256-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:02:32.717Z",
+      "phase": "travel:south",
+      "n": 20483,
+      "id": "log-20483",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20483\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m257-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:32.717Z",
+      "phase": "travel:south",
+      "n": 20484,
+      "id": "log-20484",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20484\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m258-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:02:35.242Z",
+      "phase": "travel:south",
+      "n": 20485,
+      "id": "log-20485",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20485\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m259-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:35.242Z",
+      "phase": "travel:south",
+      "n": 20486,
+      "id": "log-20486",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20486\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m260-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:02:37.438Z",
+      "phase": "travel:south",
+      "n": 20487,
+      "id": "log-20487",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20487\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m261-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:37.438Z",
+      "phase": "travel:south",
+      "n": 20488,
+      "id": "log-20488",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20488\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m262-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:02:39.644Z",
+      "phase": "travel:south",
+      "n": 20490,
+      "id": "log-20490",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20490\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m263-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:39.644Z",
+      "phase": "travel:south",
+      "n": 20491,
+      "id": "log-20491",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20491\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m264-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:02:41.867Z",
+      "phase": "travel:south",
+      "n": 20492,
+      "id": "log-20492",
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20492\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m265-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:41.867Z",
+      "phase": "travel:south",
+      "n": 20493,
+      "id": "log-20493",
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20493\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m266-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    },
+    {
+      "t": "2026-12-19T07:02:41.867Z",
+      "phase": "travel:south",
+      "n": 20494,
+      "id": "log-20494",
+      "text": "A Snowshoe Hare is here.",
+      "html": "<p id=\"log-20494\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m267-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p>",
+      "cls": "text-orange-300"
+    },
+    {
+      "t": "2026-12-19T07:02:43.325Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20495,
+      "id": "log-20495",
+      "text": "You are now targeting the Snowshoe Hare.",
+      "html": "<p id=\"log-20495\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m271-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span></p>",
+      "cls": "text-stone-200"
+    },
+    {
+      "t": "2026-12-19T07:02:45.027Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20497,
+      "id": "log-20497",
+      "text": "You attack the Snowshoe Hare!",
+      "html": "<p id=\"log-20497\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m275-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:45.491Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20498,
+      "id": "log-20498",
+      "text": "Your Sword proficiency rises to 1 (+0.1%).",
+      "html": "<p id=\"log-20498\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m277-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Your Sword proficiency rises to 1 (+0.1%).</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:02:45.491Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20499,
+      "id": "log-20499",
+      "text": "You hit the Snowshoe Hare for 13 damage.",
+      "html": "<p id=\"log-20499\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m278-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">13</span> damage.</span></p>",
+      "cls": "text-amber-200"
+    },
+    {
+      "t": "2026-12-19T07:02:45.491Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20500,
+      "id": "log-20500",
+      "text": "You have slain the Snowshoe Hare!",
+      "html": "<p id=\"log-20500\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m280-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Snowshoe Hare!</span></p>",
+      "cls": "font-semibold text-amber-400"
+    },
+    {
+      "t": "2026-12-19T07:02:45.491Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20501,
+      "id": "log-20501",
+      "text": "You gain 8 experience.",
+      "html": "<p id=\"log-20501\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m281-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:02:45.491Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 20502,
+      "id": "log-20502",
+      "text": "You loot a Raw Meat and a Hare Pelt.",
+      "html": "<p id=\"log-20502\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m282-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Raw Meat and a Hare Pelt.</span></p>",
+      "cls": "text-lime-300"
+    },
+    {
+      "t": "2026-12-19T07:02:47.599Z",
+      "phase": "travel:south",
+      "n": 20503,
+      "id": "log-20503",
+      "text": "Cart Trail",
+      "html": "<p id=\"log-20503\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m283-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Cart Trail</span></p>",
+      "cls": "mt-2 font-bold text-white"
+    },
+    {
+      "t": "2026-12-19T07:02:47.599Z",
+      "phase": "travel:south",
+      "n": 20504,
+      "id": "log-20504",
+      "text": "Two deep ruts in frozen mud, heading west.",
+      "html": "<p id=\"log-20504\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m284-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Two deep ruts in frozen mud, heading west.</span></p>",
+      "cls": "text-stone-300 lg:hidden"
+    }
+  ],
+  "proficiencyCaptures": [
+    {
+      "label": "profession-rise",
+      "capturedAt": "2026-12-19T07:02:45.748Z",
+      "matched": [
+        {
+          "id": "log-20498",
+          "text": "Your Sword proficiency rises to 1 (+0.1%).",
+          "html": "<p id=\"log-20498\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m277-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Your Sword proficiency rises to 1 (+0.1%).</span></p>",
+          "className": "text-lime-300"
+        }
+      ],
+      "bodyProficiencyMatches": [
+        {
+          "tag": "SPAN",
+          "id": "",
+          "cls": "",
+          "text": "Your Sword proficiency rises to 1 (+0.1%).",
+          "html": "<span data-phx-id=\"m277-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Your Sword proficiency rises to 1 (+0.1%).</span>"
+        }
+      ],
+      "consoleTailHtml": "h.</span></p><p id=\"log-20453\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m213-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare kicks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p><p id=\"log-20452\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m212-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Snowshoe Hare.</span></p><p id=\"log-20450\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m211-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare misses you.</span><span class=\"log-count ml-1.5 inline-block rounded bg-white/10 px-1 align-[1px] font-sans text-[10px] font-semibold text-stone-300\" title=\"Repeated 2 times\">×2</span></p><p id=\"log-20449\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m209-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare kicks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p><p id=\"log-20448\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m208-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Snowshoe Hare.</span></p><p id=\"log-20445\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m207-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare misses you.</span><span class=\"log-count ml-1.5 inline-block rounded bg-white/10 px-1 align-[1px] font-sans text-[10px] font-semibold text-stone-300\" title=\"Repeated 2 times\">×2</span></p><p id=\"log-20444\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m205-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">9</span> damage.</span></p><p id=\"log-20443\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m203-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p><p id=\"log-20441\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m201-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span><span class=\"log-count ml-1.5 inline-block rounded bg-white/10 px-1 align-[1px] font-sans text-[10px] font-semibold text-stone-300\" title=\"Repeated 2 times\">×2</span></p><p id=\"log-20440\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m195-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p><p id=\"log-20439\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m194-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20438\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m193-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20437\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m192-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20436\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m191-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20435\" class=\"text-stone-400\" data-phx-stream=\"1\"><span data-phx-id=\"m190-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare wanders off to the south.</span></p><p id=\"log-20434\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m187-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p><p id=\"log-20433\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m186-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20432\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m185-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20431\" class=\"text-red-400\" data-phx-stream=\"1\"><span data-phx-id=\"m184-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Use Bash on what? Pick a target or type /cast bash &lt;target&gt;.</span></p><p id=\"log-20430\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m183-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Grouse Feather.</span></p><p id=\"log-20429\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m182-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p><p id=\"log-20428\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m181-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Spruce Grouse!</span></p><p id=\"log-20427\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m179-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Spruce Grouse for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">10</span> damage.</span></p><p id=\"log-20426\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m178-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse misses you.</span></p><p id=\"log-20424\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m177-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p><p id=\"log-20423\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m176-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Spruce Grouse for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">8</span> damage.</span></p><p id=\"log-20422\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m174-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Spruce Grouse!</span></p><p id=\"log-20420\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m172-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Spruce Grouse.</span><span class=\"log-count ml-1.5 inline-block rounded bg-white/10 px-1 align-[1px] font-sans text-[10px] font-semibold text-stone-300\" title=\"Repeated 2 times\">×2</span></p><p id=\"log-20419\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m164-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Spruce Grouse is here.</span></p><p id=\"log-20418\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m163-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20417\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m162-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20416\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m161-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20415\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m160-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20414\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m159-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Grouse Feather.</span></p><p id=\"log-20413\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m158-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p><p id=\"log-20412\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m157-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Spruce Grouse!</span></p><p id=\"log-20411\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m155-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Spruce Grouse for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">14</span> damage.</span></p><p id=\"log-20410\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m154-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p><p id=\"log-20409\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m153-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">1</span> damage.</span></p><p id=\"log-20407\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m152-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Spruce Grouse.</span></p><p id=\"log-20406\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m151-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">1</span> damage.</span></p><p id=\"log-20405\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m150-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse misses you.</span></p><p id=\"log-20404\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m149-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Spruce Grouse.</span></p><p id=\"log-20403\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m147-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Spruce Grouse!</span></p><p id=\"log-20402\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m144-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Spruce Grouse.</span></p><p id=\"log-20401\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m142-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Raw Meat and a Hare Pelt.</span></p><p id=\"log-20400\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m141-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p><p id=\"log-20399\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m140-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Snowshoe Hare!</span></p><p id=\"log-20398\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m138-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">12</span> damage.</span></p><p id=\"log-20397\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m136-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p><p id=\"log-20396\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m134-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span></p><p id=\"log-20395\" class=\"text-stone-400\" data-phx-stream=\"1\"><span data-phx-id=\"m131-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare wanders in from the west.</span></p><p id=\"log-20394\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m129-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Spruce Grouse.</span></p><p id=\"log-20392\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m125-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Spruce Grouse is here.</span></p><p id=\"log-20391\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m124-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20390\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m123-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20389\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m122-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20388\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m121-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20387\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m120-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Raw Meat.</span></p><p id=\"log-20386\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m119-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p><p id=\"log-20385\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m118-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Snowshoe Hare!</span></p><p id=\"log-20384\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m116-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">10</span> damage.</span></p><p id=\"log-20383\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m114-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p><p id=\"log-20380\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m112-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span><span class=\"log-count ml-1.5 inline-block rounded bg-white/10 px-1 align-[1px] font-sans text-[10px] font-semibold text-stone-300\" title=\"Repeated 2 times\">×2</span></p><p id=\"log-20379\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m106-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p><p id=\"log-20378\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m105-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20377\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m104-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20376\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m103-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20375\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m102-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20374\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m59-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).</span></p><p id=\"log-20373\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m58-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Adventurers online: 2.</span></p><p id=\"log-20372\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m57-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Welcome to Weirholt, Wayfareradte.</span></p>"
+    },
+    {
+      "label": "profession-rise-settled",
+      "capturedAt": "2026-12-19T07:02:49.783Z",
+      "matched": [
+        {
+          "id": "log-20498",
+          "text": "Your Sword proficiency rises to 1 (+0.1%).",
+          "html": "<p id=\"log-20498\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m277-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Your Sword proficiency rises to 1 (+0.1%).</span></p>",
+          "className": "text-lime-300"
+        }
+      ],
+      "bodyProficiencyMatches": [
+        {
+          "tag": "SPAN",
+          "id": "",
+          "cls": "",
+          "text": "Your Sword proficiency rises to 1 (+0.1%).",
+          "html": "<span data-phx-id=\"m277-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Your Sword proficiency rises to 1 (+0.1%).</span>"
+        }
+      ],
+      "consoleTailHtml": "h.</span></p><p id=\"log-20453\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m213-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare kicks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p><p id=\"log-20452\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m212-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Snowshoe Hare.</span></p><p id=\"log-20450\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m211-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare misses you.</span><span class=\"log-count ml-1.5 inline-block rounded bg-white/10 px-1 align-[1px] font-sans text-[10px] font-semibold text-stone-300\" title=\"Repeated 2 times\">×2</span></p><p id=\"log-20449\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m209-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare kicks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p><p id=\"log-20448\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m208-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Snowshoe Hare.</span></p><p id=\"log-20445\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m207-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare misses you.</span><span class=\"log-count ml-1.5 inline-block rounded bg-white/10 px-1 align-[1px] font-sans text-[10px] font-semibold text-stone-300\" title=\"Repeated 2 times\">×2</span></p><p id=\"log-20444\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m205-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">9</span> damage.</span></p><p id=\"log-20443\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m203-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p><p id=\"log-20441\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m201-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span><span class=\"log-count ml-1.5 inline-block rounded bg-white/10 px-1 align-[1px] font-sans text-[10px] font-semibold text-stone-300\" title=\"Repeated 2 times\">×2</span></p><p id=\"log-20440\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m195-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p><p id=\"log-20439\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m194-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20438\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m193-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20437\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m192-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20436\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m191-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20435\" class=\"text-stone-400\" data-phx-stream=\"1\"><span data-phx-id=\"m190-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Snowshoe Hare wanders off to the south.</span></p><p id=\"log-20434\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m187-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p><p id=\"log-20433\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m186-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20432\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m185-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20431\" class=\"text-red-400\" data-phx-stream=\"1\"><span data-phx-id=\"m184-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Use Bash on what? Pick a target or type /cast bash &lt;target&gt;.</span></p><p id=\"log-20430\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m183-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Grouse Feather.</span></p><p id=\"log-20429\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m182-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p><p id=\"log-20428\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m181-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Spruce Grouse!</span></p><p id=\"log-20427\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m179-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Spruce Grouse for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">10</span> damage.</span></p><p id=\"log-20426\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m178-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse misses you.</span></p><p id=\"log-20424\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m177-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p><p id=\"log-20423\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m176-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Spruce Grouse for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">8</span> damage.</span></p><p id=\"log-20422\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m174-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Spruce Grouse!</span></p><p id=\"log-20420\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m172-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Spruce Grouse.</span><span class=\"log-count ml-1.5 inline-block rounded bg-white/10 px-1 align-[1px] font-sans text-[10px] font-semibold text-stone-300\" title=\"Repeated 2 times\">×2</span></p><p id=\"log-20419\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m164-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Spruce Grouse is here.</span></p><p id=\"log-20418\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m163-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20417\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m162-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20416\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m161-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20415\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m160-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20414\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m159-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Grouse Feather.</span></p><p id=\"log-20413\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m158-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p><p id=\"log-20412\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m157-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Spruce Grouse!</span></p><p id=\"log-20411\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m155-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Spruce Grouse for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">14</span> damage.</span></p><p id=\"log-20410\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m154-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">2</span> damage.</span></p><p id=\"log-20409\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m153-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">1</span> damage.</span></p><p id=\"log-20407\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m152-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Spruce Grouse.</span></p><p id=\"log-20406\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m151-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse pecks you for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">1</span> damage.</span></p><p id=\"log-20405\" class=\"text-red-300\" data-phx-stream=\"1\"><span data-phx-id=\"m150-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">The Spruce Grouse misses you.</span></p><p id=\"log-20404\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m149-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You miss the Spruce Grouse.</span></p><p id=\"log-20403\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m147-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Spruce Grouse!</span></p><p id=\"log-20402\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m144-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Spruce Grouse.</span></p><p id=\"log-20401\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m142-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Raw Meat and a Hare Pelt.</span></p><p id=\"log-20400\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m141-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p><p id=\"log-20399\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m140-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Snowshoe Hare!</span></p><p id=\"log-20398\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m138-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">12</span> damage.</span></p><p id=\"log-20397\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m136-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p><p id=\"log-20396\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m134-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span></p><p id=\"log-20395\" class=\"text-stone-400\" data-phx-stream=\"1\"><span data-phx-id=\"m131-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare wanders in from the west.</span></p><p id=\"log-20394\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m129-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Spruce Grouse.</span></p><p id=\"log-20392\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m125-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Spruce Grouse is here.</span></p><p id=\"log-20391\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m124-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20390\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m123-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20389\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m122-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20388\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m121-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20387\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m120-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You loot a Raw Meat.</span></p><p id=\"log-20386\" class=\"text-lime-300\" data-phx-stream=\"1\"><span data-phx-id=\"m119-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You gain 8 experience.</span></p><p id=\"log-20385\" class=\"font-semibold text-amber-400\" data-phx-stream=\"1\"><span data-phx-id=\"m118-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You have slain the Snowshoe Hare!</span></p><p id=\"log-20384\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m116-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You hit the Snowshoe Hare for <span class=\"damage-number font-bold text-stone-100\" data-school=\"physical\" title=\"Physical damage\">10</span> damage.</span></p><p id=\"log-20383\" class=\"text-amber-200\" data-phx-stream=\"1\"><span data-phx-id=\"m114-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You attack the Snowshoe Hare!</span></p><p id=\"log-20380\" class=\"text-stone-200\" data-phx-stream=\"1\"><span data-phx-id=\"m112-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">You are now targeting the Snowshoe Hare.</span><span class=\"log-count ml-1.5 inline-block rounded bg-white/10 px-1 align-[1px] font-sans text-[10px] font-semibold text-stone-300\" title=\"Repeated 2 times\">×2</span></p><p id=\"log-20379\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m106-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">A Snowshoe Hare is here.</span></p><p id=\"log-20378\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m105-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20377\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m104-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20376\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m103-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p><p id=\"log-20375\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m102-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Spruce Wood</span></p><p id=\"log-20374\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m59-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).</span></p><p id=\"log-20373\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m58-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Adventurers online: 2.</span></p><p id=\"log-20372\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m57-phx-GPKVk7IQEbx_aJwy\" phx-r=\"\">Welcome to Weirholt, Wayfareradte.</span></p>"
+    }
+  ],
+  "final": {
+    "zone": "Tamarack Reach",
+    "coords": "21, 10",
+    "scene": "Cart Trail",
+    "hp": 66,
+    "rage": 2,
+    "fighting": false,
+    "mobs": []
+  },
+  "status": "captured"
+}

@@ -1,0 +1,10999 @@
+Weirholt
+Wiki
+Changelog
+Register
+Log in
+Wiki
+Items
+Every weapon, piece of armour, ring, food and potion in the world.
+Overview
+Items
+Recipes
+Quests
+Search items
+Filters
+Slot
+Any slot
+Weapon
+Off hand
+Head
+Chest
+Hands
+Legs
+Feet
+Ring
+Food & potions
+Weapon type
+Any type
+Sword
+Axe
+Mace
+Hammer
+Dagger
+Staff
+Spear
+Bow
+Usable by
+Any class
+Warrior
+Mage
+Priest
+Dikles
+Assassin
+Spiritmancer
+Paladin
+Has stat
+Any stat
+Strength
+Constitution
+Agility
+Intelligence
+Wisdom
+Charisma
+Accuracy
+Dodge
+Crit chance
+Attack speed
+Damage
+Armor
+Block
+Parry
+Riposte
+Double attack
+Absorb
+Max health
+Max health per 10 weapon proficiency
+Parry per 100 weapon proficiency
+Damage over time crit chance (tenths of a percent)
+Damage over time crit damage
+Mana regen in combat
+Health every 5 seconds
+Mana every 5 seconds
+Spirits
+Spirit time
+Spirit power
+Spell damage when a spirit falls
+Threat
+Less threat from healing
+Can equip
+Log in to use
+Sort by
+Name
+Level
+Average damage
+Damage per second
+Armor
+Order
+Low to high
+723 items in the world.
+Item
+Lvl
+Damage
+Avg
+Speed
+DPS
+Armor
+Bonuses & effects
+No items yet.
+A Book of Tide Tables
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 45
++5 intelligence
++4 wisdom
+45
+—
+—
+—
+—
+—
++5 intelligence
++4 wisdom
+A Book of Waybills
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 41
++5 intelligence
++4 wisdom
+41
+—
+—
+—
+—
+—
++5 intelligence
++4 wisdom
+A Cask of Seized Brandy
+Food & potions
+· All classes
+Lvl 1
++150 health
++80 mana
+1
+—
+—
+—
+—
+—
++150 health
++80 mana
+A Chapter Daybook
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 37
++5 intelligence
++3 wisdom
+37
+—
+—
+—
+—
+—
++5 intelligence
++3 wisdom
+A Face in the Glass
+Ring
+· All classes
+Lvl 50
++3 agility
++3 intelligence
++30 max health
++3 strength
++3 wisdom
+50
+—
+—
+—
+—
+—
++3 agility
++3 intelligence
++30 max health
++3 strength
++3 wisdom
+A Guild Ledger
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 48
++7 intelligence
++4 wisdom
+48
+—
+—
+—
+—
+—
++7 intelligence
++4 wisdom
+A Keeper's Second Seal
+Ring
+· All classes
+Lvl 40
++3 constitution
++2 intelligence
++25 max health
++3 wisdom
+40
+—
+—
+—
+—
+—
++3 constitution
++2 intelligence
++25 max health
++3 wisdom
+A Letter of Answer
+Off hand
+· All classes
+Lvl 80
+6 armor
++10 agility
++9 constitution
++116 max health
++9 strength
+80
+—
+—
+—
+—
+6
++10 agility
++9 constitution
++116 max health
++9 strength
+A Marshal's Baton
+Off hand
+· All classes
+Lvl 55
+4 armor
++4 constitution
++45 max health
++4 strength
++2 wisdom
+55
+—
+—
+—
+—
+4
++4 constitution
++45 max health
++4 strength
++2 wisdom
+A Mender's Satchel
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 53
++4 intelligence
++20 max health
++6 wisdom
+53
+—
+—
+—
+—
+—
++4 intelligence
++20 max health
++6 wisdom
+A New Tin Cup
+Off hand
+· All classes
+Lvl 20
+2 armor
++3 constitution
++15 max health
++2 wisdom
+20
+—
+—
+—
+—
+2
++3 constitution
++15 max health
++2 wisdom
+A Post-Horn
+Off hand
+· All classes
+Lvl 42
+3 armor
++2 agility
++4 constitution
++30 max health
++2 strength
+42
+—
+—
+—
+—
+3
++2 agility
++4 constitution
++30 max health
++2 strength
+A Stolen Signet
+Ring
+· All classes
+Lvl 43
++3 agility
++3 intelligence
++20 max health
++3 strength
+43
+—
+—
+—
+—
+—
++3 agility
++3 intelligence
++20 max health
++3 strength
+Acolyte's Mail
+Chest
+· Priest
+Lvl 1
+5 armor
++1 strength
++1 wisdom
+1
+—
+—
+—
+—
+5
++1 strength
++1 wisdom
+Aegis of Dawn
+Off hand
+· Paladin
+Lvl 15
+10 armor
++24 block
++10 max health
+15
+—
+—
+—
+—
+10
++24 block
++10 max health
+An Ashmark Signet
+Ring
+· All classes
+Lvl 51
++3 agility
++3 intelligence
++30 max health
++3 strength
+51
+—
+—
+—
+—
+—
++3 agility
++3 intelligence
++30 max health
++3 strength
+Ancestor Staff
+Staff · weapon
+· All classes
+Lvl 10
+3–8 dmg
+avg 5.5
+3.9s
+1.4 DPS
++3 intelligence
++1 wisdom
+10
+3–8
+5.5
+3.9s
+1.4
+—
++3 intelligence
++1 wisdom
+Apprentice Staff
+Staff · weapon
+· All classes
+Lvl 1
+1–4 dmg
+avg 2.5
+4.0s
+0.6 DPS
++2 intelligence
+1
+1–4
+2.5
+4.0s
+0.6
+—
++2 intelligence
+Arch-Walker's Boots
+Feet
+· All classes
+Lvl 45
+8 armor
++3 agility
++2 constitution
++2 dodge
+45
+—
+—
+—
+—
+8
++3 agility
++2 constitution
++2 dodge
+Arch-Walker's Greaves
+Legs
+· Warrior, Priest, Paladin
+Lvl 46
+18 armor
++4 constitution
++1 dodge
++3 strength
+46
+—
+—
+—
+—
+18
++4 constitution
++1 dodge
++3 strength
+Ashmark Oatcake
+Food & potions
+· All classes
+Lvl 1
++620 health
+1
+—
+—
+—
+—
+—
++620 health
+Ashwood Staff
+Staff · weapon
+· All classes
+Lvl 70
+31–51 dmg
+avg 41.0
+3.9s
+10.5 DPS
++14 intelligence
++9 wisdom
+70
+31–51
+41.0
+3.9s
+10.5
+—
++14 intelligence
++9 wisdom
+Baked Potato
+Food & potions
+· All classes
+Lvl 1
++12 health
+1
+—
+—
+—
+—
+—
++12 health
+Bandit Cutlass
+Sword · weapon
+· All classes
+Lvl 4
+3–7 dmg
+avg 5.0
+2.9s
+1.7 DPS
++1 agility
+4
+3–7
+5.0
+2.9s
+1.7
+—
++1 agility
+Bargeman's Quant
+Staff · weapon
+· All classes
+Lvl 46
+21–34 dmg
+avg 27.5
+3.9s
+7.1 DPS
++8 intelligence
++5 wisdom
+46
+21–34
+27.5
+3.9s
+7.1
+—
++8 intelligence
++5 wisdom
+Barricade Helm
+Head
+· Warrior, Priest, Paladin
+Lvl 59
+19 armor
++6 constitution
++20 max health
++5 strength
+59
+—
+—
+—
+—
+19
++6 constitution
++20 max health
++5 strength
+Barrow-Iron Blade
+Sword · weapon
+· two-handed
+· All classes
+Lvl 31
+34–51 dmg
+avg 42.5
+4.3s
+9.9 DPS
++2 crit chance
++4 strength
+31
+34–51
+42.5
+4.3s
+9.9
+—
++2 crit chance
++4 strength
+Bastion Shield
+Off hand
+· Paladin
+Lvl 49
+26 armor
++40 block
++4 constitution
+49
+—
+—
+—
+—
+26
++40 block
++4 constitution
+Battery Kindler's Staff
+Staff · weapon
+· All classes
+Lvl 59
+27–44 dmg
+avg 35.5
+3.9s
+9.1 DPS
++12 intelligence
++6 wisdom
+59
+27–44
+35.5
+3.9s
+9.1
+—
++12 intelligence
++6 wisdom
+Bear Tooth Ring
+Ring
+· All classes
+Lvl 12
++2 damage
+12
+—
+—
+—
+—
+—
++2 damage
+Bearded Axe of the Hythe
+Axe · weapon
+· All classes
+Lvl 48
+31–46 dmg
+avg 38.5
+3.4s
+11.3 DPS
++2 crit chance
++5 strength
+48
+31–46
+38.5
+3.4s
+11.3
+—
++2 crit chance
++5 strength
+Bearhide Vest
+Chest
+· All classes
+Lvl 5
+4 armor
++1 constitution
+5
+—
+—
+—
+—
+4
++1 constitution
+Bellfounder's Hammer
+Hammer · weapon
+· All classes
+Lvl 38
+24–36 dmg
+avg 30.0
+3.6s
+8.3 DPS
++3 constitution
++4 strength
+38
+24–36
+30.0
+3.6s
+8.3
+—
++3 constitution
++4 strength
+Birch Focus
+Off hand
+· Mage, Priest, Dikles
+Lvl 6
++2 intelligence
++1 wisdom
+6
+—
+—
+—
+—
+—
++2 intelligence
++1 wisdom
+Black Wat's Coat
+Chest
+· All classes
+Lvl 22
+10 armor
++3 agility
++2 crit chance
+22
+—
+—
+—
+—
+10
++3 agility
++2 crit chance
+Boarding Pike
+Spear · weapon
+· All classes
+Lvl 49
+26–40 dmg
+avg 33.0
+3.4s
+9.7 DPS
++4 accuracy
++5 agility
+49
+26–40
+33.0
+3.4s
+9.7
+—
++4 accuracy
++5 agility
+Boatman's Gloves
+Hands
+· All classes
+Lvl 58
+10 armor
++5 agility
++2 crit chance
+58
+—
+—
+—
+—
+10
++5 agility
++2 crit chance
+Boatman's Hood
+Head
+· All classes
+Lvl 58
+11 armor
++5 agility
++2 dodge
+58
+—
+—
+—
+—
+11
++5 agility
++2 dodge
+Bone-Breaker's Ring
+Ring
+· All classes
+Lvl 38
++3 agility
++2 crit chance
++2 strength
+38
+—
+—
+—
+—
+—
++3 agility
++2 crit chance
++2 strength
+Brack's Eel Spear
+Spear · weapon
+· All classes
+Lvl 15
+10–16 dmg
+avg 13.0
+3.4s
+3.8 DPS
++2 accuracy
++2 agility
+15
+10–16
+13.0
+3.4s
+3.8
+—
++2 accuracy
++2 agility
+Bracken Ring
+Ring
+· All classes
+Lvl 29
++1 agility
++2 constitution
++1 intelligence
++1 strength
+29
+—
+—
+—
+—
+—
++1 agility
++2 constitution
++1 intelligence
++1 strength
+Brandscale Greaves
+Legs
+· All classes
+Lvl 25
+10 armor
++2 constitution
++2 strength
+25
+—
+—
+—
+—
+10
++2 constitution
++2 strength
+Bread
+Food & potions
+· All classes
+Lvl 1
++30 health
+1
+—
+—
+—
+—
+—
++30 health
+Brede Longbow
+Bow · weapon
+· two-handed
+· All classes
+Lvl 59
+49–75 dmg
+avg 62.0
+3.8s
+16.3 DPS
++7 agility
++3 crit chance
+59
+49–75
+62.0
+3.8s
+16.3
+—
++7 agility
++3 crit chance
+Bridge Axe
+Axe · weapon
+· All classes
+Lvl 58
+39–58 dmg
+avg 48.5
+3.4s
+14.3 DPS
++2 crit chance
++6 strength
+58
+39–58
+48.5
+3.4s
+14.3
+—
++2 crit chance
++6 strength
+Bridge Toll Ring
+Ring
+· All classes
+Lvl 59
++5 agility
++45 max health
++4 strength
+59
+—
+—
+—
+—
+—
++5 agility
++45 max health
++4 strength
+Bronze Axe
+Tool · axe
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Bronze Chisel
+Tool · chisel
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Bronze Dagger
+Dagger · weapon
+· All classes
+Lvl 1
+2–4 dmg
+avg 3.0
+2.6s
+1.2 DPS
+1
+2–4
+3.0
+2.6s
+1.2
+—
+—
+Bronze Gauntlets
+Hands
+· Warrior, Priest
+Lvl 4
+2 armor
++1 strength
+4
+—
+—
+—
+—
+2
++1 strength
+Bronze Hammer
+Tool · hammer
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Bronze Helm
+Head
+· All classes
+Lvl 2
+2 armor
+2
+—
+—
+—
+—
+2
+—
+Bronze Knife
+Tool · knife
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Bronze Needle
+Tool · needle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Bronze Pestle
+Tool · pestle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Bronze Pickaxe
+Tool · pickaxe
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Bronze Saw
+Tool · saw
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Bronze Shovel
+Tool · shovel
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Bronze Sickle
+Tool · sickle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Bronze Sword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 3
+7–14 dmg
+avg 10.5
+4.3s
+2.4 DPS
+3
+7–14
+10.5
+4.3s
+2.4
+—
+—
+Bronze Warhammer
+Hammer · weapon
+· All classes
+Lvl 4
+4–8 dmg
+avg 6.0
+3.7s
+1.6 DPS
++1 strength
+4
+4–8
+6.0
+3.7s
+1.6
+—
++1 strength
+Brood-Shell Shield
+Off hand
+· Paladin
+Lvl 24
+13 armor
++28 block
++2 constitution
+24
+—
+—
+—
+—
+13
++28 block
++2 constitution
+Broodfang
+Sword · weapon
+· two-handed
+· All classes
+Lvl 25
+25–38 dmg
+avg 31.5
+4.3s
+7.3 DPS
++2 crit chance
++3 strength
+25
+25–38
+31.5
+4.3s
+7.3
+—
++2 crit chance
++3 strength
+Buff Coat
+Chest
+· All classes
+Lvl 53
+18 armor
++5 agility
++2 constitution
++3 dodge
+53
+—
+—
+—
+—
+18
++5 agility
++2 constitution
++3 dodge
+Buff Leather Boots
+Feet
+· All classes
+Lvl 51
+9 armor
++3 agility
++3 dodge
+51
+—
+—
+—
+—
+9
++3 agility
++3 dodge
+Buff Leather Breeches
+Legs
+· All classes
+Lvl 52
+13 armor
++4 agility
++2 constitution
++2 dodge
+52
+—
+—
+—
+—
+13
++4 agility
++2 constitution
++2 dodge
+Buff Leather Cap
+Head
+· All classes
+Lvl 51
+10 armor
++4 agility
++2 dodge
+51
+—
+—
+—
+—
+10
++4 agility
++2 dodge
+Buff Leather Gloves
+Hands
+· All classes
+Lvl 51
+9 armor
++4 agility
++2 crit chance
+51
+—
+—
+—
+—
+9
++4 agility
++2 crit chance
+Bull Moose Femur
+Hammer · weapon
+· All classes
+Lvl 5
+5–9 dmg
+avg 7.0
+3.7s
+1.9 DPS
++1 constitution
+5
+5–9
+7.0
+3.7s
+1.9
+—
++1 constitution
+Cabbage Stew
+Food & potions
+· All classes
+Lvl 1
++45 health
++30 mana
+1
+—
+—
+—
+—
+—
++45 health
++30 mana
+Cairn Ring
+Ring
+· All classes
+Lvl 70
++7 agility
++7 constitution
++76 max health
++7 strength
+70
+—
+—
+—
+—
+—
++7 agility
++7 constitution
++76 max health
++7 strength
+Captain's Rime Coat
+Chest
+· All classes
+Lvl 8
+7 armor
++1 constitution
+8
+—
+—
+—
+—
+7
++1 constitution
+Captain's Spyglass
+Off hand
+· All classes
+Lvl 58
+4 armor
++4 agility
++3 constitution
++40 max health
++3 strength
+58
+—
+—
+—
+—
+4
++4 agility
++3 constitution
++40 max health
++3 strength
+Carrier's Boots
+Feet
+· All classes
+Lvl 35
+8 armor
++3 agility
++2 constitution
+35
+—
+—
+—
+—
+8
++3 agility
++2 constitution
+Cart Road Greaves
+Legs
+· All classes
+Lvl 35
+14 armor
++3 constitution
++3 strength
+35
+—
+—
+—
+—
+14
++3 constitution
++3 strength
+Carter's Coat
+Chest
+· All classes
+Lvl 34
+15 armor
++2 agility
++3 constitution
+34
+—
+—
+—
+—
+15
++2 agility
++3 constitution
+Carter's Goad
+Spear · weapon
+· All classes
+Lvl 35
+26–40 dmg
+avg 33.0
+3.4s
+9.7 DPS
++3 agility
++3 strength
+35
+26–40
+33.0
+3.4s
+9.7
+—
++3 agility
++3 strength
+Carter's Reins
+Hands
+· All classes
+Lvl 19
+4 armor
++2 agility
++2 strength
+19
+—
+—
+—
+—
+4
++2 agility
++2 strength
+Chainmail Shirt
+Chest
+· Warrior, Priest
+Lvl 1
+5 armor
+1
+—
+—
+—
+—
+5
+—
+Chandler's Cap
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 63
+8 armor
++6 intelligence
++6 wisdom
+63
+—
+—
+—
+—
+8
++6 intelligence
++6 wisdom
+Chandler's Gown
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 65
+13 armor
++10 intelligence
++8 wisdom
+65
+—
+—
+—
+—
+13
++10 intelligence
++8 wisdom
+Chandler's Leggings
+Legs
+· Mage, Dikles, Spiritmancer
+Lvl 64
+9 armor
++7 intelligence
++6 wisdom
+64
+—
+—
+—
+—
+9
++7 intelligence
++6 wisdom
+Chandler's Mitts
+Hands
+· Mage, Dikles, Spiritmancer
+Lvl 63
+7 armor
++6 intelligence
++5 wisdom
+63
+—
+—
+—
+—
+7
++6 intelligence
++5 wisdom
+Chandler's Shoes
+Feet
+· Mage, Dikles, Spiritmancer
+Lvl 63
+7 armor
++5 intelligence
++6 wisdom
+63
+—
+—
+—
+—
+7
++5 intelligence
++6 wisdom
+Chaplain's Cassock
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 53
+10 armor
++8 intelligence
++6 wisdom
+53
+—
+—
+—
+—
+10
++8 intelligence
++6 wisdom
+Chaplain's Hood
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 51
+6 armor
++4 intelligence
++4 wisdom
+51
+—
+—
+—
+—
+6
++4 intelligence
++4 wisdom
+Chaplain's Leggings
+Legs
+· Mage, Dikles, Spiritmancer
+Lvl 52
+7 armor
++5 intelligence
++4 wisdom
+52
+—
+—
+—
+—
+7
++5 intelligence
++4 wisdom
+Chaplain's Mitts
+Hands
+· Mage, Dikles, Spiritmancer
+Lvl 51
+5 armor
++4 intelligence
++3 wisdom
+51
+—
+—
+—
+—
+5
++4 intelligence
++3 wisdom
+Chaplain's Ring
+Ring
+· All classes
+Lvl 52
++2 crit chance
++4 intelligence
++4 wisdom
+52
+—
+—
+—
+—
+—
++2 crit chance
++4 intelligence
++4 wisdom
+Chaplain's Shoes
+Feet
+· Mage, Dikles, Spiritmancer
+Lvl 51
+5 armor
++3 intelligence
++4 wisdom
+51
+—
+—
+—
+—
+5
++3 intelligence
++4 wisdom
+Chaplain's Staff
+Staff · weapon
+· All classes
+Lvl 52
+22–36 dmg
+avg 29.0
+3.9s
+7.4 DPS
++10 intelligence
++5 wisdom
+52
+22–36
+29.0
+3.9s
+7.4
+—
++10 intelligence
++5 wisdom
+Choir Ring
+Ring
+· All classes
+Lvl 40
++2 crit chance
++3 intelligence
++3 wisdom
+40
+—
+—
+—
+—
+—
++2 crit chance
++3 intelligence
++3 wisdom
+Cistern Plate
+Chest
+· Warrior, Priest, Paladin
+Lvl 50
+29 armor
++7 constitution
++5 strength
+50
+—
+—
+—
+—
+29
++7 constitution
++5 strength
+Clerk's Gloves
+Hands
+· All classes
+Lvl 12
+2 armor
++1 intelligence
++3 mp5
+12
+—
+—
+—
+—
+2
++1 intelligence
++3 mp5
+Climber's Helm
+Head
+· All classes
+Lvl 38
+11 armor
++2 agility
++3 constitution
++2 strength
+38
+—
+—
+—
+—
+11
++2 agility
++3 constitution
++2 strength
+Cloudy Chest Agility Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Armor Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Charisma Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Constitution Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Crit Chance Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Dodge Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Health Every 5 Seconds Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Intelligence Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Mana Every 5 Seconds Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Max Health Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Strength Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Chest Wisdom Tincture
+Tincture · chest
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Feet Agility Tincture
+Tincture · feet
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Feet Armor Tincture
+Tincture · feet
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Feet Attack Speed Tincture
+Tincture · feet
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Feet Charisma Tincture
+Tincture · feet
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Feet Constitution Tincture
+Tincture · feet
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Feet Dodge Tincture
+Tincture · feet
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Feet Intelligence Tincture
+Tincture · feet
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Feet Strength Tincture
+Tincture · feet
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Feet Wisdom Tincture
+Tincture · feet
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Accuracy Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Agility Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Armor Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Attack Speed Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Charisma Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Constitution Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Crit Chance Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Dodge Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Health Every 5 Seconds Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Intelligence Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Mana Every 5 Seconds Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Strength Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Hands Wisdom Tincture
+Tincture · hands
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Accuracy Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Agility Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Armor Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Charisma Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Constitution Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Crit Chance Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Dodge Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Intelligence Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Max Health Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Strength Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Head Wisdom Tincture
+Tincture · head
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Legs Agility Tincture
+Tincture · legs
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Legs Armor Tincture
+Tincture · legs
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Legs Charisma Tincture
+Tincture · legs
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Legs Constitution Tincture
+Tincture · legs
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Legs Dodge Tincture
+Tincture · legs
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Legs Intelligence Tincture
+Tincture · legs
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Legs Strength Tincture
+Tincture · legs
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Legs Wisdom Tincture
+Tincture · legs
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Main-hand Weapon Damage Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Main-hand Weapon Speed Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Agility Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Armor Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Block Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Charisma Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Constitution Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Crit Chance Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Intelligence Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Max Health Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Spirit Time Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Strength Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Weapon Damage Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Weapon Speed Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Off-hand Wisdom Tincture
+Tincture · offhand
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Accuracy Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Agility Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Charisma Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Constitution Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Crit Chance Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Damage Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Dodge Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Health Every 5 Seconds Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Intelligence Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Mana Every 5 Seconds Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Max Health Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Strength Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Ring Wisdom Tincture
+Tincture · ring
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Accuracy Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Agility Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Attack Speed Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Charisma Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Constitution Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Crit Chance Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Damage Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Intelligence Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Max Health Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Strength Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Cloudy Weapon Wisdom Tincture
+Tincture · weapon
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Coach-Guard's Mace
+Mace · weapon
+· All classes
+Lvl 42
+26–39 dmg
+avg 32.5
+3.7s
+8.8 DPS
++4 strength
++3 wisdom
+42
+26–39
+32.5
+3.7s
+8.8
+—
++4 strength
++3 wisdom
+Coilhide Gloves
+Hands
+· All classes
+Lvl 25
+6 armor
++3 agility
++2 dodge
+25
+—
+—
+—
+—
+6
++3 agility
++2 dodge
+Coldhand's Ice Axe
+Axe · weapon
+· All classes
+Lvl 8
+7–12 dmg
+avg 9.5
+3.6s
+2.6 DPS
++1 strength
+8
+7–12
+9.5
+3.6s
+2.6
+—
++1 strength
+Coll Leggings
+Legs
+· All classes
+Lvl 36
+12 armor
++3 constitution
++2 strength
+36
+—
+—
+—
+—
+12
++3 constitution
++2 strength
+Coll Walking Staff
+Staff · weapon
+· All classes
+Lvl 35
+11–20 dmg
+avg 15.5
+3.9s
+4.0 DPS
++6 intelligence
++4 wisdom
+35
+11–20
+15.5
+3.9s
+4.0
+—
++6 intelligence
++4 wisdom
+Coping Maul
+Hammer · weapon
+· All classes
+Lvl 46
+33–50 dmg
+avg 41.5
+3.6s
+11.5 DPS
++4 constitution
++5 strength
+46
+33–50
+41.5
+3.6s
+11.5
+—
++4 constitution
++5 strength
+Corrie Staff
+Staff · weapon
+· All classes
+Lvl 35
+14–23 dmg
+avg 18.5
+3.9s
+4.7 DPS
++7 intelligence
++5 wisdom
+35
+14–23
+18.5
+3.9s
+4.7
+—
++7 intelligence
++5 wisdom
+Court Poniard
+Dagger · weapon
+· All classes
+Lvl 48
+23–34 dmg
+avg 28.5
+2.1s
+13.6 DPS
++6 agility
++4 crit chance
+48
+23–34
+28.5
+2.1s
+13.6
+—
++6 agility
++4 crit chance
+Crab Cakes
+Food & potions
+· All classes
+Lvl 1
++70 health
+1
+—
+—
+—
+—
+—
++70 health
+Crenel Mace
+Mace · weapon
+· All classes
+Lvl 64
+41–62 dmg
+avg 51.5
+3.7s
+13.9 DPS
++6 strength
++6 wisdom
+64
+41–62
+51.5
+3.7s
+13.9
+—
++6 strength
++6 wisdom
+Crown Arming Sword
+Sword · weapon
+· All classes
+Lvl 48
+27–40 dmg
+avg 33.5
+3.0s
+11.2 DPS
++2 agility
++2 crit chance
++4 strength
+48
+27–40
+33.5
+3.0s
+11.2
+—
++2 agility
++2 crit chance
++4 strength
+Crownhythe Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 49
+49–73 dmg
+avg 61.0
+4.3s
+14.2 DPS
++3 crit chance
++6 strength
+49
+49–73
+61.0
+4.3s
+14.2
+—
++3 crit chance
++6 strength
+Crownsteel Cuirass
+Chest
+· Warrior, Priest, Paladin
+Lvl 50
+27 armor
++6 constitution
++4 strength
+50
+—
+—
+—
+—
+27
++6 constitution
++4 strength
+Crownsteel Gauntlets
+Hands
+· Warrior, Priest, Paladin
+Lvl 48
+11 armor
++3 constitution
++4 strength
+48
+—
+—
+—
+—
+11
++3 constitution
++4 strength
+Crownsteel Greaves
+Legs
+· Warrior, Priest, Paladin
+Lvl 49
+19 armor
++4 constitution
++4 strength
+49
+—
+—
+—
+—
+19
++4 constitution
++4 strength
+Crownsteel Helm
+Head
+· Warrior, Priest, Paladin
+Lvl 48
+14 armor
++4 constitution
++4 strength
+48
+—
+—
+—
+—
+14
++4 constitution
++4 strength
+Crownsteel Sabatons
+Feet
+· Warrior, Priest, Paladin
+Lvl 48
+11 armor
++4 constitution
++3 strength
+48
+—
+—
+—
+—
+11
++4 constitution
++3 strength
+Dawnbreaker
+Hammer · weapon
+· All classes
+Lvl 16
+10–16 dmg
+avg 13.0
+3.6s
+3.6 DPS
++2 constitution
++2 strength
+16
+10–16
+13.0
+3.6s
+3.6
+—
++2 constitution
++2 strength
+Digger's Shovel
+Tool · shovel
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Downs Cordial
+Food & potions
+· All classes
+Lvl 1
++300 mana
+1
+—
+—
+—
+—
+—
++300 mana
+Downs Ring
+Ring
+· All classes
+Lvl 76
++4 crit chance
++9 intelligence
++9 wisdom
+76
+—
+—
+—
+—
+—
++4 crit chance
++9 intelligence
++9 wisdom
+Downs Worsted Gown
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 43
+8 armor
++6 intelligence
++5 wisdom
+43
+—
+—
+—
+—
+8
++6 intelligence
++5 wisdom
+Downs Worsted Hood
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 41
+5 armor
++3 intelligence
++3 wisdom
+41
+—
+—
+—
+—
+5
++3 intelligence
++3 wisdom
+Downs Worsted Leggings
+Legs
+· Mage, Dikles, Spiritmancer
+Lvl 42
+6 armor
++4 intelligence
++3 wisdom
+42
+—
+—
+—
+—
+6
++4 intelligence
++3 wisdom
+Downs Worsted Mitts
+Hands
+· Mage, Dikles, Spiritmancer
+Lvl 41
+4 armor
++3 intelligence
++2 wisdom
+41
+—
+—
+—
+—
+4
++3 intelligence
++2 wisdom
+Downs Worsted Slippers
+Feet
+· Mage, Dikles, Spiritmancer
+Lvl 41
+4 armor
++2 intelligence
++3 wisdom
+41
+—
+—
+—
+—
+4
++2 intelligence
++3 wisdom
+Drakehorn Helm
+Head
+· All classes
+Lvl 25
+7 armor
++2 constitution
++2 strength
+25
+—
+—
+—
+—
+7
++2 constitution
++2 strength
+Drove Boots
+Feet
+· All classes
+Lvl 26
+6 armor
++2 agility
++1 dodge
+26
+—
+—
+—
+—
+6
++2 agility
++1 dodge
+Drove Dirk
+Dagger · weapon
+· All classes
+Lvl 31
+15–23 dmg
+avg 19.0
+2.1s
+9.0 DPS
++5 agility
++3 crit chance
+31
+15–23
+19.0
+2.1s
+9.0
+—
++5 agility
++3 crit chance
+Drove Shield
+Off hand
+· Paladin
+Lvl 28
+14 armor
++30 block
++2 constitution
+28
+—
+—
+—
+—
+14
++30 block
++2 constitution
+Drover's Cudgel
+Mace · weapon
+· All classes
+Lvl 27
+18–28 dmg
+avg 23.0
+3.7s
+6.2 DPS
++3 strength
+27
+18–28
+23.0
+3.7s
+6.2
+—
++3 strength
+Drover's Jerkin
+Chest
+· All classes
+Lvl 27
+11 armor
++2 agility
++2 constitution
+27
+—
+—
+—
+—
+11
++2 agility
++2 constitution
+Drover's Leggings
+Legs
+· All classes
+Lvl 28
+10 armor
++2 agility
++2 constitution
+28
+—
+—
+—
+—
+10
++2 agility
++2 constitution
+Drover's Pie
+Food & potions
+· All classes
+Lvl 1
++150 health
+1
+—
+—
+—
+—
+—
++150 health
+Ebbing Eel Pie
+Food & potions
+· All classes
+Lvl 1
++220 health
+1
+—
+—
+—
+—
+—
++220 health
+Eel Glaive
+Spear · weapon
+· All classes
+Lvl 46
+25–39 dmg
+avg 32.0
+3.4s
+9.4 DPS
++3 accuracy
++4 agility
+46
+25–39
+32.0
+3.4s
+9.4
+—
++3 accuracy
++4 agility
+Eel Knife
+Dagger · weapon
+· All classes
+Lvl 20
+9–14 dmg
+avg 11.5
+2.1s
+5.5 DPS
++3 agility
++3 crit chance
+20
+9–14
+11.5
+2.1s
+5.5
+—
++3 agility
++3 crit chance
+Eel Spear
+Spear · weapon
+· All classes
+Lvl 58
+33–50 dmg
+avg 41.5
+3.4s
+12.2 DPS
++4 accuracy
++6 agility
+58
+33–50
+41.5
+3.4s
+12.2
+—
++4 accuracy
++6 agility
+Eel-Gutting Knife
+Dagger · weapon
+· All classes
+Lvl 45
+22–33 dmg
+avg 27.5
+2.0s
+13.8 DPS
++5 agility
++4 crit chance
+45
+22–33
+27.5
+2.0s
+13.8
+—
++5 agility
++4 crit chance
+Eelskin Boots
+Feet
+· All classes
+Lvl 44
+7 armor
++3 agility
++2 dodge
+44
+—
+—
+—
+—
+7
++3 agility
++2 dodge
+Eelskin Breeches
+Legs
+· All classes
+Lvl 45
+12 armor
++4 agility
++2 dodge
+45
+—
+—
+—
+—
+12
++4 agility
++2 dodge
+Eelskin Gloves
+Hands
+· All classes
+Lvl 14
+3 armor
++1 agility
+14
+—
+—
+—
+—
+3
++1 agility
+Eelskin Gloves
+Hands
+· All classes
+Lvl 44
+7 armor
++3 agility
++2 crit chance
+44
+—
+—
+—
+—
+7
++3 agility
++2 crit chance
+Eelskin Hood
+Head
+· All classes
+Lvl 45
+8 armor
++3 agility
++3 dodge
+45
+—
+—
+—
+—
+8
++3 agility
++3 dodge
+Eelskin Jerkin
+Chest
+· All classes
+Lvl 46
+15 armor
++5 agility
++1 constitution
++2 dodge
+46
+—
+—
+—
+—
+15
++5 agility
++1 constitution
++2 dodge
+Emerald Ring
+Ring
+· All classes
+Lvl 8
++2 agility
++2 dodge
+8
+—
+—
+—
+—
+—
++2 agility
++2 dodge
+Eyrie Talon
+Dagger · weapon
+· All classes
+Lvl 35
+19–28 dmg
+avg 23.5
+2.1s
+11.2 DPS
++6 agility
++4 crit chance
+35
+19–28
+23.5
+2.1s
+11.2
+—
++6 agility
++4 crit chance
+Fang of the Pale Mother
+Dagger · weapon
+· All classes
+Lvl 25
+12–18 dmg
+avg 15.0
+2.1s
+7.1 DPS
++4 agility
++3 crit chance
+25
+12–18
+15.0
+2.1s
+7.1
+—
++4 agility
++3 crit chance
+Farrier's Hammer
+Hammer · weapon
+· All classes
+Lvl 20
+12–18 dmg
+avg 15.0
+3.6s
+4.2 DPS
++2 constitution
++3 strength
+20
+12–18
+15.0
+3.6s
+4.2
+—
++2 constitution
++3 strength
+Fell Ash Staff
+Staff · weapon
+· All classes
+Lvl 27
+9–16 dmg
+avg 12.5
+3.9s
+3.2 DPS
++5 intelligence
++3 wisdom
+27
+9–16
+12.5
+3.9s
+3.2
+—
++5 intelligence
++3 wisdom
+Fell Mutton Stew
+Food & potions
+· All classes
+Lvl 1
++120 health
++60 mana
+1
+—
+—
+—
+—
+—
++120 health
++60 mana
+Fell Wool Robe
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 29
+6 armor
++4 intelligence
++4 wisdom
+29
+—
+—
+—
+—
+6
++4 intelligence
++4 wisdom
+Fell-Iron Axe
+Axe · weapon
+· All classes
+Lvl 28
+18–28 dmg
+avg 23.0
+3.4s
+6.8 DPS
++3 strength
+28
+18–28
+23.0
+3.4s
+6.8
+—
++3 strength
+Fell-Iron Warhammer
+Hammer · weapon
+· All classes
+Lvl 31
+20–30 dmg
+avg 25.0
+3.6s
+6.9 DPS
++3 constitution
++4 strength
+31
+20–30
+25.0
+3.6s
+6.9
+—
++3 constitution
++4 strength
+Fell-Steel Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 27
+28–42 dmg
+avg 35.0
+4.3s
+8.1 DPS
++1 crit chance
++3 strength
+27
+28–42
+35.0
+4.3s
+8.1
+—
++1 crit chance
++3 strength
+Felted Habit
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 36
+8 armor
++4 intelligence
++5 wisdom
+36
+—
+—
+—
+—
+8
++4 intelligence
++5 wisdom
+Fen Leggings
+Legs
+· All classes
+Lvl 16
+5 armor
+16
+—
+—
+—
+—
+5
+—
+Fenman's Boots
+Feet
+· All classes
+Lvl 12
+3 armor
+12
+—
+—
+—
+—
+3
+—
+Ferry Captain's Coat
+Chest
+· All classes
+Lvl 62
+22 armor
++7 agility
++4 constitution
++4 dodge
+62
+—
+—
+—
+—
+22
++7 agility
++4 constitution
++4 dodge
+Ferryman's Staff
+Staff · weapon
+· All classes
+Lvl 58
+25–41 dmg
+avg 33.0
+3.9s
+8.5 DPS
++11 intelligence
++6 wisdom
+58
+25–41
+33.0
+3.9s
+8.5
+—
++11 intelligence
++6 wisdom
+Field Clerk's Cap
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 75
+9 armor
++9 intelligence
++9 wisdom
+75
+—
+—
+—
+—
+9
++9 intelligence
++9 wisdom
+Field Clerk's Leggings
+Legs
+· Mage, Dikles, Spiritmancer
+Lvl 76
+11 armor
++10 intelligence
++9 wisdom
+76
+—
+—
+—
+—
+11
++10 intelligence
++9 wisdom
+Field Clerk's Mitts
+Hands
+· Mage, Dikles, Spiritmancer
+Lvl 75
+8 armor
++9 intelligence
++8 wisdom
+75
+—
+—
+—
+—
+8
++9 intelligence
++8 wisdom
+Field Clerk's Robe
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 77
+15 armor
++13 intelligence
++11 wisdom
+77
+—
+—
+—
+—
+15
++13 intelligence
++11 wisdom
+Field Clerk's Shoes
+Feet
+· Mage, Dikles, Spiritmancer
+Lvl 75
+8 armor
++8 intelligence
++9 wisdom
+75
+—
+—
+—
+—
+8
++8 intelligence
++9 wisdom
+Field Dressing
+Food & potions
+· All classes
+Lvl 1
++420 health
+1
+—
+—
+—
+—
+—
++420 health
+Fleece-Lined Cap
+Head
+· All classes
+Lvl 26
+7 armor
++1 agility
++2 constitution
+26
+—
+—
+—
+—
+7
++1 agility
++2 constitution
+Font-Keeper's Gloves
+Hands
+· Mage, Dikles, Spiritmancer
+Lvl 40
+4 armor
++4 intelligence
++3 wisdom
+40
+—
+—
+—
+—
+4
++4 intelligence
++3 wisdom
+Forager's Reaping Hook
+Axe · weapon
+· All classes
+Lvl 54
+36–53 dmg
+avg 44.5
+3.4s
+13.1 DPS
++3 agility
++2 crit chance
++5 strength
+54
+36–53
+44.5
+3.4s
+13.1
+—
++3 agility
++2 crit chance
++5 strength
+Fowler's Bow
+Bow · weapon
+· two-handed
+· All classes
+Lvl 46
+42–63 dmg
+avg 52.5
+3.8s
+13.8 DPS
++5 agility
++3 crit chance
+46
+42–63
+52.5
+3.8s
+13.8
+—
++5 agility
++3 crit chance
+Free Trader's Dirk
+Dagger · weapon
+· All classes
+Lvl 47
+23–35 dmg
+avg 29.0
+2.1s
+13.8 DPS
++5 agility
++4 crit chance
+47
+23–35
+29.0
+2.1s
+13.8
+—
++5 agility
++4 crit chance
+Free Trader's Ring
+Ring
+· All classes
+Lvl 46
++3 agility
++2 crit chance
++2 dodge
+46
+—
+—
+—
+—
+—
++3 agility
++2 crit chance
++2 dodge
+Fried Perch
+Food & potions
+· All classes
+Lvl 1
++25 health
+1
+—
+—
+—
+—
+—
++25 health
+Gallery Lantern
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 36
++5 intelligence
++3 wisdom
+36
+—
+—
+—
+—
+—
++5 intelligence
++3 wisdom
+Gate Captain's Hauberk
+Chest
+· Warrior, Paladin, Priest
+Lvl 38
+21 armor
++4 constitution
++30 max health
++3 strength
+38
+—
+—
+—
+—
+21
++4 constitution
++30 max health
++3 strength
+Gatehouse Shield
+Off hand
+· Paladin
+Lvl 38
+20 armor
++32 block
++3 constitution
+38
+—
+—
+—
+—
+20
++32 block
++3 constitution
+Gauntry Mutton Pie
+Food & potions
+· All classes
+Lvl 1
++190 health
+1
+—
+—
+—
+—
+—
++190 health
+Goat Knife
+Dagger · weapon
+· All classes
+Lvl 69
+35–52 dmg
+avg 43.5
+2.1s
+20.7 DPS
++9 agility
++5 crit chance
+69
+35–52
+43.5
+2.1s
+20.7
+—
++9 agility
++5 crit chance
+Goatskin Boots
+Feet
+· All classes
+Lvl 69
+12 armor
++6 agility
++4 dodge
+69
+—
+—
+—
+—
+12
++6 agility
++4 dodge
+Goatskin Cap
+Head
+· All classes
+Lvl 69
+13 armor
++7 agility
++3 dodge
+69
+—
+—
+—
+—
+13
++7 agility
++3 dodge
+Goatskin Coat
+Chest
+· All classes
+Lvl 71
+25 armor
++9 agility
++6 constitution
++4 dodge
+71
+—
+—
+—
+—
+25
++9 agility
++6 constitution
++4 dodge
+Goatskin Gloves
+Hands
+· All classes
+Lvl 69
+12 armor
++7 agility
++3 crit chance
+69
+—
+—
+—
+—
+12
++7 agility
++3 crit chance
+Goatskin Leggings
+Legs
+· All classes
+Lvl 70
+19 armor
++8 agility
++6 constitution
++3 dodge
+70
+—
+—
+—
+—
+19
++8 agility
++6 constitution
++3 dodge
+Granary Key Ring
+Ring
+· All classes
+Lvl 54
++4 constitution
++45 max health
++3 strength
+54
+—
+—
+—
+—
+—
++4 constitution
++45 max health
++3 strength
+Greater Healing Potion
+Food & potions
+· All classes
+Lvl 1
++160 health
+1
+—
+—
+—
+—
+—
++160 health
+Greater Mana Potion
+Food & potions
+· All classes
+Lvl 1
++120 mana
+1
+—
+—
+—
+—
+—
++120 mana
+Greenwood Jerkin
+Chest
+· All classes
+Lvl 21
+8 armor
++2 agility
++1 constitution
+21
+—
+—
+—
+—
+8
++2 agility
++1 constitution
+Grey Iron Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 33
+37–56 dmg
+avg 46.5
+4.3s
+10.8 DPS
++2 crit chance
++5 strength
+33
+37–56
+46.5
+4.3s
+10.8
+—
++2 crit chance
++5 strength
+Grey Iron Hatchet
+Axe · weapon
+· All classes
+Lvl 12
+8–14 dmg
+avg 11.0
+3.4s
+3.2 DPS
++2 strength
+12
+8–14
+11.0
+3.4s
+3.2
+—
++2 strength
+Grey Iron Mace
+Mace · weapon
+· All classes
+Lvl 33
+24–36 dmg
+avg 30.0
+3.7s
+8.1 DPS
++3 strength
++4 wisdom
+33
+24–36
+30.0
+3.7s
+8.1
+—
++3 strength
++4 wisdom
+Greymantle Gloves
+Hands
+· All classes
+Lvl 37
+8 armor
++4 agility
++1 crit chance
++2 dodge
+37
+—
+—
+—
+—
+8
++4 agility
++1 crit chance
++2 dodge
+Grilled Shrimp
+Food & potions
+· All classes
+Lvl 1
++15 health
+1
+—
+—
+—
+—
+—
++15 health
+Grilled Trout
+Food & potions
+· All classes
+Lvl 1
++40 health
+1
+—
+—
+—
+—
+—
++40 health
+Guildhall War Mace
+Mace · weapon
+· All classes
+Lvl 49
+29–44 dmg
+avg 36.5
+3.7s
+9.9 DPS
++4 strength
++4 wisdom
+49
+29–44
+36.5
+3.7s
+9.9
+—
++4 strength
++4 wisdom
+Hagg Hammer
+Hammer · weapon
+· All classes
+Lvl 27
+17–26 dmg
+avg 21.5
+3.6s
+6.0 DPS
++2 constitution
++3 strength
+27
+17–26
+21.5
+3.6s
+6.0
+—
++2 constitution
++3 strength
+Hagg Iron Helm
+Head
+· Warrior, Paladin, Priest
+Lvl 30
+9 armor
++2 constitution
++2 strength
+30
+—
+—
+—
+—
+9
++2 constitution
++2 strength
+Hagg Iron Mace
+Mace · weapon
+· All classes
+Lvl 31
+21–32 dmg
+avg 26.5
+3.7s
+7.2 DPS
++3 strength
++3 wisdom
+31
+21–32
+26.5
+3.7s
+7.2
+—
++3 strength
++3 wisdom
+Hagg Iron Sabatons
+Feet
+· All classes
+Lvl 32
+9 armor
++2 constitution
++2 strength
+32
+—
+—
+—
+—
+9
++2 constitution
++2 strength
+Hagg Mail Hauberk
+Chest
+· Warrior, Paladin, Priest
+Lvl 30
+16 armor
++3 constitution
++2 strength
+30
+—
+—
+—
+—
+16
++3 constitution
++2 strength
+Hagg-Forged Claymore
+Sword · weapon
+· two-handed
+· All classes
+Lvl 31
+33–49 dmg
+avg 41.0
+4.3s
+9.5 DPS
++2 crit chance
++4 strength
+31
+33–49
+41.0
+4.3s
+9.5
+—
++2 crit chance
++4 strength
+Hairpin Greaves
+Legs
+· Warrior, Priest, Paladin
+Lvl 70
+31 armor
++10 constitution
++9 strength
+70
+—
+—
+—
+—
+31
++10 constitution
++9 strength
+Hanger Axe
+Axe · weapon
+· All classes
+Lvl 42
+24–36 dmg
+avg 30.0
+3.4s
+8.8 DPS
++2 agility
++4 strength
+42
+24–36
+30.0
+3.4s
+8.8
+—
++2 agility
++4 strength
+Harbourmaster's Staff
+Staff · weapon
+· All classes
+Lvl 49
+20–33 dmg
+avg 26.5
+3.9s
+6.8 DPS
++9 intelligence
++5 wisdom
+49
+20–33
+26.5
+3.9s
+6.8
+—
++9 intelligence
++5 wisdom
+Harl's Mail
+Chest
+· All classes
+Lvl 12
+9 armor
++1 constitution
+12
+—
+—
+—
+—
+9
++1 constitution
+Hart's Horn Ring
+Ring
+· All classes
+Lvl 20
++2 agility
++1 crit chance
++1 strength
+20
+—
+—
+—
+—
+—
++2 agility
++1 crit chance
++1 strength
+Hask's Shieldwall Shield
+Off hand
+· Paladin
+Lvl 56
+30 armor
++46 block
++5 constitution
+56
+—
+—
+—
+—
+30
++46 block
++5 constitution
+Healing Potion
+Food & potions
+· All classes
+Lvl 1
++80 health
+1
+—
+—
+—
+—
+—
++80 health
+Helm of the Palisade
+Head
+· Warrior, Priest, Paladin
+Lvl 79
+25 armor
++11 constitution
++11 strength
+79
+—
+—
+—
+—
+25
++11 constitution
++11 strength
+Herbalist's Pestle
+Tool · pestle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Herbalist's Sickle
+Tool · sickle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Hill Ash Staff
+Staff · weapon
+· All classes
+Lvl 42
+17–28 dmg
+avg 22.5
+3.9s
+5.8 DPS
++8 intelligence
++4 wisdom
+42
+17–28
+22.5
+3.9s
+5.8
+—
++8 intelligence
++4 wisdom
+Hill Spirit
+Food & potions
+· All classes
+Lvl 1
++240 mana
+1
+—
+—
+—
+—
+—
++240 mana
+Hill-Iron Cuirass
+Chest
+· Warrior, Priest, Paladin
+Lvl 43
+23 armor
++4 constitution
++4 strength
+43
+—
+—
+—
+—
+23
++4 constitution
++4 strength
+Hill-Iron Gauntlets
+Hands
+· Warrior, Priest, Paladin
+Lvl 41
+10 armor
++2 constitution
++3 strength
+41
+—
+—
+—
+—
+10
++2 constitution
++3 strength
+Hill-Iron Greaves
+Legs
+· Warrior, Priest, Paladin
+Lvl 42
+16 armor
++3 constitution
++3 strength
+42
+—
+—
+—
+—
+16
++3 constitution
++3 strength
+Hill-Iron Helm
+Head
+· Warrior, Priest, Paladin
+Lvl 41
+12 armor
++3 constitution
++3 strength
+41
+—
+—
+—
+—
+12
++3 constitution
++3 strength
+Hill-Iron Sabatons
+Feet
+· Warrior, Priest, Paladin
+Lvl 41
+10 armor
++3 constitution
++2 strength
+41
+—
+—
+—
+—
+10
++3 constitution
++2 strength
+Hill-Wool Hood
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 69
+9 armor
++7 intelligence
++7 wisdom
+69
+—
+—
+—
+—
+9
++7 intelligence
++7 wisdom
+Hill-Wool Leggings
+Legs
+· Mage, Dikles, Spiritmancer
+Lvl 70
+10 armor
++9 intelligence
++8 wisdom
+70
+—
+—
+—
+—
+10
++9 intelligence
++8 wisdom
+Hill-Wool Mitts
+Hands
+· Mage, Dikles, Spiritmancer
+Lvl 69
+7 armor
++7 intelligence
++6 wisdom
+69
+—
+—
+—
+—
+7
++7 intelligence
++6 wisdom
+Hill-Wool Robe
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 71
+14 armor
++12 intelligence
++10 wisdom
+71
+—
+—
+—
+—
+14
++12 intelligence
++10 wisdom
+Hill-Wool Shoes
+Feet
+· Mage, Dikles, Spiritmancer
+Lvl 69
+7 armor
++6 intelligence
++7 wisdom
+69
+—
+—
+—
+—
+7
++6 intelligence
++7 wisdom
+Hobnailed Boots
+Feet
+· All classes
+Lvl 35
+7 armor
++2 agility
++2 constitution
+35
+—
+—
+—
+—
+7
++2 agility
++2 constitution
+Holy Symbol
+Off hand
+· Priest
+Lvl 1
++1 wisdom
+1
+—
+—
+—
+—
+—
++1 wisdom
+Horseshoe-Nail Ring
+Ring
+· All classes
+Lvl 42
++2 agility
++2 constitution
++20 max health
++2 strength
+42
+—
+—
+—
+—
+—
++2 agility
++2 constitution
++20 max health
++2 strength
+Hospice Hammer
+Hammer · weapon
+· All classes
+Lvl 36
+22–32 dmg
+avg 27.0
+3.6s
+7.5 DPS
++3 constitution
++4 strength
+36
+22–32
+27.0
+3.6s
+7.5
+—
++3 constitution
++4 strength
+Hospice Shield
+Off hand
+· Paladin
+Lvl 37
+15 armor
++34 block
+37
+—
+—
+—
+—
+15
++34 block
+Howe Ring
+Ring
+· All classes
+Lvl 30
++2 constitution
++15 max health
++2 wisdom
+30
+—
+—
+—
+—
+—
++2 constitution
++15 max health
++2 wisdom
+Hythe Oysters
+Food & potions
+· All classes
+Lvl 1
++220 health
+1
+—
+—
+—
+—
+—
++220 health
+Hythe Pearl Ring
+Ring
+· All classes
+Lvl 49
++2 crit chance
++4 intelligence
++4 wisdom
+49
+—
+—
+—
+—
+—
++2 crit chance
++4 intelligence
++4 wisdom
+Hythe Ring
+Ring
+· All classes
+Lvl 58
++2 crit chance
++5 intelligence
++5 wisdom
+58
+—
+—
+—
+—
+—
++2 crit chance
++5 intelligence
++5 wisdom
+Ice Pick Bruiser
+Hammer · weapon
+· two-handed
+· All classes
+Lvl 7
+9–17 dmg
+avg 13.0
+4.3s
+3.0 DPS
+10% on hit: -5% attack speed for 6s
+7
+9–17
+13.0
+4.3s
+3.0
+—
+10% on hit: -5% attack speed for 6s
+Ice-Fisher's Knife
+Dagger · weapon
+· All classes
+Lvl 38
+18–27 dmg
+avg 22.5
+2.0s
+11.3 DPS
++5 agility
++4 crit chance
+38
+18–27
+22.5
+2.0s
+11.3
+—
++5 agility
++4 crit chance
+Icefall Greaves
+Legs
+· All classes
+Lvl 37
+14 armor
++3 constitution
++3 strength
+37
+—
+—
+—
+—
+14
++3 constitution
++3 strength
+Initiate's Hammer
+Hammer · weapon
+· All classes
+Lvl 1
+3–6 dmg
+avg 4.5
+3.7s
+1.2 DPS
+1
+3–6
+4.5
+3.7s
+1.2
+—
+—
+Initiate's Shield
+Off hand
+· Paladin
+Lvl 1
+3 armor
++10 block
+1
+—
+—
+—
+—
+3
++10 block
+Iron Axe
+Tool · axe
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Iron Chisel
+Tool · chisel
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Iron Hammer
+Tool · hammer
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Iron Hauberk
+Chest
+· Warrior, Priest
+Lvl 9
+8 armor
+9
+—
+—
+—
+—
+8
+—
+Iron Helm
+Head
+· Warrior, Priest
+Lvl 5
+3 armor
+5
+—
+—
+—
+—
+3
+—
+Iron Knife
+Tool · knife
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Iron Maul
+Hammer · weapon
+· All classes
+Lvl 8
+6–11 dmg
+avg 8.5
+3.7s
+2.3 DPS
+8
+6–11
+8.5
+3.7s
+2.3
+—
+—
+Iron Needle
+Tool · needle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Iron Pestle
+Tool · pestle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Iron Pickaxe
+Tool · pickaxe
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Iron Saw
+Tool · saw
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Iron Shovel
+Tool · shovel
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Iron Sickle
+Tool · sickle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Iron Stiletto
+Dagger · weapon
+· All classes
+Lvl 4
+3–5 dmg
+avg 4.0
+2.4s
+1.7 DPS
++1 agility
+4
+3–5
+4.0
+2.4s
+1.7
+—
++1 agility
+Iron Sword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 8
+10–19 dmg
+avg 14.5
+4.3s
+3.4 DPS
+8
+10–19
+14.5
+4.3s
+3.4
+—
+—
+Keeper's Ring
+Ring
+· All classes
+Lvl 6
++1 constitution
++1 wisdom
+6
+—
+—
+—
+—
+—
++1 constitution
++1 wisdom
+Keeper's Seal
+Ring
+· All classes
+Lvl 18
++2 constitution
++10 max health
++2 wisdom
+18
+—
+—
+—
+—
+—
++2 constitution
++10 max health
++2 wisdom
+Kennelman's Jerkin
+Chest
+· All classes
+Lvl 20
+7 armor
++2 constitution
++4 hp5
++2 mp5
+20
+—
+—
+—
+—
+7
++2 constitution
++4 hp5
++2 mp5
+Kestrel's Eye
+Ring
+· All classes
+Lvl 29
++2 accuracy
++3 agility
++2 crit chance
+29
+—
+—
+—
+—
+—
++2 accuracy
++3 agility
++2 crit chance
+Kindler's Staff
+Staff · weapon
+· All classes
+Lvl 55
+24–39 dmg
+avg 31.5
+3.9s
+8.1 DPS
++10 intelligence
++6 wisdom
+55
+24–39
+31.5
+3.9s
+8.1
+—
++10 intelligence
++6 wisdom
+Kite Shield
+Off hand
+· Paladin
+Lvl 5
+5 armor
++14 block
+5
+—
+—
+—
+—
+5
++14 block
+Knife Ridge Band
+Ring
+· All classes
+Lvl 38
++2 agility
++3 constitution
++20 max health
+38
+—
+—
+—
+—
+—
++2 agility
++3 constitution
++20 max health
+Lace-Runner's Ring
+Ring
+· All classes
+Lvl 46
++3 agility
++2 dodge
++3 intelligence
+46
+—
+—
+—
+—
+—
++3 agility
++2 dodge
++3 intelligence
+Lake Wool Cowl
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 37
+4 armor
++3 intelligence
++3 wisdom
+37
+—
+—
+—
+—
+4
++3 intelligence
++3 wisdom
+Lake Wool Leggings
+Legs
+· Mage, Dikles, Spiritmancer
+Lvl 37
+5 armor
++3 intelligence
++3 wisdom
+37
+—
+—
+—
+—
+5
++3 intelligence
++3 wisdom
+Lake Wool Mitts
+Hands
+· Mage, Dikles, Spiritmancer
+Lvl 36
+3 armor
++3 intelligence
++2 wisdom
+36
+—
+—
+—
+—
+3
++3 intelligence
++2 wisdom
+Lake Wool Robe
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 39
+7 armor
++6 intelligence
++5 wisdom
+39
+—
+—
+—
+—
+7
++6 intelligence
++5 wisdom
+Lake Wool Slippers
+Feet
+· Mage, Dikles, Spiritmancer
+Lvl 36
+3 armor
++2 intelligence
++3 wisdom
+36
+—
+—
+—
+—
+3
++2 intelligence
++3 wisdom
+Lamplighter's Mace
+Mace · weapon
+· All classes
+Lvl 37
+22–34 dmg
+avg 28.0
+3.7s
+7.6 DPS
++3 strength
++3 wisdom
+37
+22–34
+28.0
+3.7s
+7.6
+—
++3 strength
++3 wisdom
+Leat Spear
+Spear · weapon
+· All classes
+Lvl 28
+18–28 dmg
+avg 23.0
+3.4s
+6.8 DPS
++2 accuracy
++2 agility
+28
+18–28
+23.0
+3.4s
+6.8
+—
++2 accuracy
++2 agility
+Leat-Keeper's Boots
+Feet
+· All classes
+Lvl 28
+7 armor
++2 constitution
++2 wisdom
+28
+—
+—
+—
+—
+7
++2 constitution
++2 wisdom
+Leat-Keeper's Roster
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 28
++4 intelligence
++3 wisdom
+28
+—
+—
+—
+—
+—
++4 intelligence
++3 wisdom
+Leather Cap
+Head
+· All classes
+Lvl 1
+1 armor
+1
+—
+—
+—
+—
+1
+—
+Leather Gloves
+Hands
+· All classes
+Lvl 1
+1 armor
+1
+—
+—
+—
+—
+1
+—
+Leather Leggings
+Legs
+· All classes
+Lvl 1
+2 armor
+1
+—
+—
+—
+—
+2
+—
+Likeness Mask
+Head
+· All classes
+Lvl 20
+5 armor
++2 dodge
++15 max health
+20
+—
+—
+—
+—
+5
++2 dodge
++15 max health
+Line Sword
+Sword · weapon
+· All classes
+Lvl 58
+35–51 dmg
+avg 43.0
+3.0s
+14.3 DPS
++2 agility
++2 crit chance
++5 strength
+58
+35–51
+43.0
+3.0s
+14.3
+—
++2 agility
++2 crit chance
++5 strength
+Lock-Gate Shield
+Off hand
+· Paladin
+Lvl 46
+23 armor
++36 block
++3 constitution
+46
+—
+—
+—
+—
+23
++36 block
++3 constitution
+Lock-Iron Cuirass
+Chest
+· Warrior, Priest, Paladin
+Lvl 47
+24 armor
++5 constitution
++4 strength
+47
+—
+—
+—
+—
+24
++5 constitution
++4 strength
+Lock-Iron Gauntlets
+Hands
+· Warrior, Priest, Paladin
+Lvl 45
+11 armor
++3 constitution
++3 strength
+45
+—
+—
+—
+—
+11
++3 constitution
++3 strength
+Lock-Iron Greaves
+Legs
+· Warrior, Priest, Paladin
+Lvl 46
+17 armor
++3 constitution
++4 strength
+46
+—
+—
+—
+—
+17
++3 constitution
++4 strength
+Lock-Iron Helm
+Head
+· Warrior, Priest, Paladin
+Lvl 45
+13 armor
++4 constitution
++3 strength
+45
+—
+—
+—
+—
+13
++4 constitution
++3 strength
+Lock-Iron Sabatons
+Feet
+· Warrior, Priest, Paladin
+Lvl 44
+11 armor
++3 constitution
++3 strength
+44
+—
+—
+—
+—
+11
++3 constitution
++3 strength
+Lock-Keeper's Ring
+Ring
+· All classes
+Lvl 44
++3 constitution
++20 max health
++2 strength
++2 wisdom
+44
+—
+—
+—
+—
+—
++3 constitution
++20 max health
++2 strength
++2 wisdom
+Long Rest Hauberk
+Chest
+· Warrior, Paladin, Priest
+Lvl 40
+23 armor
++5 constitution
++3 strength
+40
+—
+—
+—
+—
+23
++5 constitution
++3 strength
+Malachy's Crozier
+Staff · weapon
+· All classes
+Lvl 40
+17–28 dmg
+avg 22.5
+3.9s
+5.8 DPS
++8 intelligence
++5 wisdom
+40
+17–28
+22.5
+3.9s
+5.8
+—
++8 intelligence
++5 wisdom
+Mana Potion
+Food & potions
+· All classes
+Lvl 1
++60 mana
+1
+—
+—
+—
+—
+—
++60 mana
+Maple Staff
+Staff · weapon
+· All classes
+Lvl 12
+4–9 dmg
+avg 6.5
+3.9s
+1.7 DPS
++3 intelligence
++1 wisdom
+12
+4–9
+6.5
+3.9s
+1.7
+—
++3 intelligence
++1 wisdom
+Mason's Chisel
+Tool · chisel
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Merchant's Signet
+Ring
+· All classes
+Lvl 48
++3 agility
++3 intelligence
++25 max health
++3 strength
+48
+—
+—
+—
+—
+—
++3 agility
++3 intelligence
++25 max health
++3 strength
+Miner's Mittens
+Hands
+· All classes
+Lvl 4
+2 armor
++1 constitution
++2 hp5
+4
+—
+—
+—
+—
+2
++1 constitution
++2 hp5
+Miner's Pickaxe
+Tool · pickaxe
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Minor Healing Potion
+Food & potions
+· All classes
+Lvl 1
++35 health
+1
+—
+—
+—
+—
+—
++35 health
+Minor Mana Potion
+Food & potions
+· All classes
+Lvl 1
++25 mana
+1
+—
+—
+—
+—
+—
++25 mana
+Mossweave Robe
+Chest
+· Dikles
+Lvl 1
+2 armor
++1 constitution
++1 wisdom
+1
+—
+—
+—
+—
+2
++1 constitution
++1 wisdom
+Motherscale Hauberk
+Chest
+· All classes
+Lvl 25
+14 armor
++3 constitution
++20 max health
++2 strength
+25
+—
+—
+—
+—
+14
++3 constitution
++20 max health
++2 strength
+Mountain Bow
+Bow · weapon
+· two-handed
+· All classes
+Lvl 71
+62–95 dmg
+avg 78.5
+3.8s
+20.7 DPS
++10 agility
++4 crit chance
+71
+62–95
+78.5
+3.8s
+20.7
+—
++10 agility
++4 crit chance
+Muster Arming Sword
+Sword · weapon
+· All classes
+Lvl 51
+30–44 dmg
+avg 37.0
+3.0s
+12.3 DPS
++2 agility
++2 crit chance
++4 strength
+51
+30–44
+37.0
+3.0s
+12.3
+—
++2 agility
++2 crit chance
++4 strength
+Muster Bill
+Spear · weapon
+· All classes
+Lvl 52
+29–43 dmg
+avg 36.0
+3.4s
+10.6 DPS
++4 accuracy
++5 agility
+52
+29–43
+36.0
+3.4s
+10.6
+—
++4 accuracy
++5 agility
+Muster Cuirass
+Chest
+· Warrior, Priest, Paladin
+Lvl 53
+29 armor
++6 constitution
++5 strength
+53
+—
+—
+—
+—
+29
++6 constitution
++5 strength
+Muster Dirk
+Dagger · weapon
+· All classes
+Lvl 51
+25–37 dmg
+avg 31.0
+2.1s
+14.8 DPS
++6 agility
++4 crit chance
+51
+25–37
+31.0
+2.1s
+14.8
+—
++6 agility
++4 crit chance
+Muster Felling Axe
+Axe · weapon
+· All classes
+Lvl 52
+34–50 dmg
+avg 42.0
+3.4s
+12.4 DPS
++2 crit chance
++5 strength
+52
+34–50
+42.0
+3.4s
+12.4
+—
++2 crit chance
++5 strength
+Muster Gauntlets
+Hands
+· Warrior, Priest, Paladin
+Lvl 51
+12 armor
++3 constitution
++4 strength
+51
+—
+—
+—
+—
+12
++3 constitution
++4 strength
+Muster Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 52
+53–79 dmg
+avg 66.0
+4.3s
+15.3 DPS
++3 crit chance
++6 strength
+52
+53–79
+66.0
+4.3s
+15.3
+—
++3 crit chance
++6 strength
+Muster Greaves
+Legs
+· Warrior, Priest, Paladin
+Lvl 52
+21 armor
++5 constitution
++4 strength
+52
+—
+—
+—
+—
+21
++5 constitution
++4 strength
+Muster Longbow
+Bow · weapon
+· two-handed
+· All classes
+Lvl 52
+43–65 dmg
+avg 54.0
+3.8s
+14.2 DPS
++6 agility
++3 crit chance
+52
+43–65
+54.0
+3.8s
+14.2
+—
++6 agility
++3 crit chance
+Muster Pavise
+Off hand
+· Paladin
+Lvl 52
+28 armor
++43 block
++4 constitution
+52
+—
+—
+—
+—
+28
++43 block
++4 constitution
+Muster Sabatons
+Feet
+· Warrior, Priest, Paladin
+Lvl 51
+12 armor
++4 constitution
++3 strength
+51
+—
+—
+—
+—
+12
++4 constitution
++3 strength
+Muster Sallet
+Head
+· Warrior, Priest, Paladin
+Lvl 51
+15 armor
++4 constitution
++4 strength
+51
+—
+—
+—
+—
+15
++4 constitution
++4 strength
+Muster Stew
+Food & potions
+· All classes
+Lvl 1
++260 health
+1
+—
+—
+—
+—
+—
++260 health
+Muster War Mace
+Mace · weapon
+· All classes
+Lvl 52
+32–48 dmg
+avg 40.0
+3.7s
+10.8 DPS
++5 strength
++4 wisdom
+52
+32–48
+40.0
+3.7s
+10.8
+—
++5 strength
++4 wisdom
+Myrtle-Smoked Venison
+Food & potions
+· All classes
+Lvl 1
++90 health
+1
+—
+—
+—
+—
+—
++90 health
+Navvy's Pick
+Axe · weapon
+· All classes
+Lvl 42
+26–38 dmg
+avg 32.0
+3.4s
+9.4 DPS
++2 crit chance
++5 strength
+42
+26–38
+32.0
+3.4s
+9.4
+—
++2 crit chance
++5 strength
+Nettle Soup
+Food & potions
+· All classes
+Lvl 1
++25 health
++20 mana
+1
+—
+—
+—
+—
+—
++25 health
++20 mana
+Nightshade Kris
+Dagger · weapon
+· All classes
+Lvl 12
+6–9 dmg
+avg 7.5
+2.3s
+3.3 DPS
++2 accuracy
++2 agility
+12
+6–9
+7.5
+2.3s
+3.3
+—
++2 accuracy
++2 agility
+Novice Robe
+Chest
+· Mage
+Lvl 1
+1 armor
++1 intelligence
++1 wisdom
+1
+—
+—
+—
+—
+1
++1 intelligence
++1 wisdom
+Oak Mace
+Mace · weapon
+· All classes
+Lvl 1
+2–5 dmg
+avg 3.5
+3.7s
+0.9 DPS
+1
+2–5
+3.5
+3.7s
+0.9
+—
+—
+Oak Shield
+Off hand
+· Paladin
+Lvl 10
+6 armor
++16 block
+10
+—
+—
+—
+—
+6
++16 block
+Oilskin Boots
+Feet
+· All classes
+Lvl 36
+6 armor
++2 agility
++2 dodge
+36
+—
+—
+—
+—
+6
++2 agility
++2 dodge
+Oilskin Breeches
+Legs
+· All classes
+Lvl 37
+10 armor
++3 agility
++1 constitution
++1 dodge
+37
+—
+—
+—
+—
+10
++3 agility
++1 constitution
++1 dodge
+Oilskin Gloves
+Hands
+· All classes
+Lvl 36
+6 armor
++3 agility
++1 crit chance
+36
+—
+—
+—
+—
+6
++3 agility
++1 crit chance
+Oilskin Hood
+Head
+· All classes
+Lvl 37
+7 armor
++3 agility
++2 dodge
+37
+—
+—
+—
+—
+7
++3 agility
++2 dodge
+Oilskin Jack
+Chest
+· All classes
+Lvl 59
+20 armor
++6 agility
++3 constitution
++3 dodge
+59
+—
+—
+—
+—
+20
++6 agility
++3 constitution
++3 dodge
+Oilskin Jerkin
+Chest
+· All classes
+Lvl 38
+13 armor
++4 agility
++2 dodge
+38
+—
+—
+—
+—
+13
++4 agility
++2 dodge
+Onion Soup
+Food & potions
+· All classes
+Lvl 1
++20 health
++15 mana
+1
+—
+—
+—
+—
+—
++20 health
++15 mana
+Osier Shield
+Off hand
+· Paladin
+Lvl 18
+11 armor
++26 block
+18
+—
+—
+—
+—
+11
++26 block
+Osric's Habit
+Chest
+· All classes
+Lvl 18
+9 armor
++2 constitution
++3 wisdom
+18
+—
+—
+—
+—
+9
++2 constitution
++3 wisdom
+Ostler's Knife
+Dagger · weapon
+· All classes
+Lvl 41
+19–29 dmg
+avg 24.0
+2.0s
+12.0 DPS
++5 agility
++4 crit chance
+41
+19–29
+24.0
+2.0s
+12.0
+—
++5 agility
++4 crit chance
+Outrider's Lance
+Spear · weapon
+· All classes
+Lvl 42
+24–36 dmg
+avg 30.0
+3.4s
+8.8 DPS
++3 agility
++3 strength
+42
+24–36
+30.0
+3.4s
+8.8
+—
++3 agility
++3 strength
+Outrider's Plumed Helm
+Head
+· All classes
+Lvl 51
+12 armor
++4 agility
++2 constitution
++3 dodge
+51
+—
+—
+—
+—
+12
++4 agility
++2 constitution
++3 dodge
+Padded Jerkin
+Chest
+· Assassin
+Lvl 1
+2 armor
++1 agility
+1
+—
+—
+—
+—
+2
++1 agility
+Pass Axe
+Axe · weapon
+· All classes
+Lvl 70
+48–72 dmg
+avg 60.0
+3.4s
+17.6 DPS
++3 crit chance
++9 strength
+70
+48–72
+60.0
+3.4s
+17.6
+—
++3 crit chance
++9 strength
+Pass Cuirass
+Chest
+· Warrior, Priest, Paladin
+Lvl 71
+42 armor
++10 constitution
++9 strength
+71
+—
+—
+—
+—
+42
++10 constitution
++9 strength
+Pass Gauntlets
+Hands
+· Warrior, Priest, Paladin
+Lvl 69
+17 armor
++6 constitution
++7 strength
+69
+—
+—
+—
+—
+17
++6 constitution
++7 strength
+Pass Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 71
+77–115 dmg
+avg 96.0
+4.3s
+22.3 DPS
++4 crit chance
++10 strength
+71
+77–115
+96.0
+4.3s
+22.3
+—
++4 crit chance
++10 strength
+Pass Greaves
+Legs
+· Warrior, Priest, Paladin
+Lvl 70
+30 armor
++9 constitution
++8 strength
+70
+—
+—
+—
+—
+30
++9 constitution
++8 strength
+Pass Hauberk
+Chest
+· Warrior, Paladin, Priest
+Lvl 37
+19 armor
++4 constitution
++2 strength
+37
+—
+—
+—
+—
+19
++4 constitution
++2 strength
+Pass Helm
+Head
+· Warrior, Priest, Paladin
+Lvl 69
+21 armor
++7 constitution
++7 strength
+69
+—
+—
+—
+—
+21
++7 constitution
++7 strength
+Pass Knife
+Dagger · weapon
+· All classes
+Lvl 35
+16–24 dmg
+avg 20.0
+2.1s
+9.5 DPS
++5 agility
++3 crit chance
+35
+16–24
+20.0
+2.1s
+9.5
+—
++5 agility
++3 crit chance
+Pass Mace
+Mace · weapon
+· All classes
+Lvl 70
+46–68 dmg
+avg 57.0
+3.7s
+15.4 DPS
++8 strength
++8 wisdom
+70
+46–68
+57.0
+3.7s
+15.4
+—
++8 strength
++8 wisdom
+Pass Maul
+Hammer · weapon
+· All classes
+Lvl 70
+48–72 dmg
+avg 60.0
+3.6s
+16.7 DPS
++7 constitution
++9 strength
+70
+48–72
+60.0
+3.6s
+16.7
+—
++7 constitution
++9 strength
+Pass Sabatons
+Feet
+· Warrior, Priest, Paladin
+Lvl 69
+17 armor
++7 constitution
++6 strength
+69
+—
+—
+—
+—
+17
++7 constitution
++6 strength
+Pass Shield
+Off hand
+· Paladin
+Lvl 70
+40 armor
++60 block
++8 constitution
+70
+—
+—
+—
+—
+40
++60 block
++8 constitution
+Pass Spear
+Spear · weapon
+· All classes
+Lvl 70
+41–62 dmg
+avg 51.5
+3.4s
+15.1 DPS
++5 accuracy
++9 agility
+70
+41–62
+51.5
+3.4s
+15.1
+—
++5 accuracy
++9 agility
+Pass Sword
+Sword · weapon
+· All classes
+Lvl 69
+43–62 dmg
+avg 52.5
+3.0s
+17.5 DPS
++4 agility
++3 crit chance
++7 strength
+69
+43–62
+52.5
+3.0s
+17.5
+—
++4 agility
++3 crit chance
++7 strength
+Pile-Driver's Hammer
+Hammer · weapon
+· All classes
+Lvl 46
+31–47 dmg
+avg 39.0
+3.6s
+10.8 DPS
++3 constitution
++5 strength
+46
+31–47
+39.0
+3.6s
+10.8
+—
++3 constitution
++5 strength
+Pine Shield
+Off hand
+· Paladin
+Lvl 1
+2 armor
++8 block
+1
+—
+—
+—
+—
+2
++8 block
+Pine Staff
+Staff · weapon
+· All classes
+Lvl 2
+2–5 dmg
+avg 3.5
+4.0s
+0.9 DPS
++1 intelligence
+2
+2–5
+3.5
+4.0s
+0.9
+—
++1 intelligence
+Pioneer's Maul
+Hammer · weapon
+· All classes
+Lvl 53
+34–50 dmg
+avg 42.0
+3.6s
+11.7 DPS
++4 constitution
++5 strength
+53
+34–50
+42.0
+3.6s
+11.7
+—
++4 constitution
++5 strength
+Poacher's Hood
+Head
+· All classes
+Lvl 20
+4 armor
++1 accuracy
++2 agility
+20
+—
+—
+—
+—
+4
++1 accuracy
++2 agility
+Pond-Glass Ring
+Ring
+· All classes
+Lvl 44
++3 constitution
++3 intelligence
++30 max health
++3 wisdom
+44
+—
+—
+—
+—
+—
++3 constitution
++3 intelligence
++30 max health
++3 wisdom
+Pontoon Maul
+Hammer · weapon
+· All classes
+Lvl 59
+39–58 dmg
+avg 48.5
+3.6s
+13.5 DPS
++4 constitution
++6 strength
+59
+39–58
+48.5
+3.6s
+13.5
+—
++4 constitution
++6 strength
+Post-Road Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 42
+44–66 dmg
+avg 55.0
+4.3s
+12.8 DPS
++2 crit chance
++5 strength
+42
+44–66
+55.0
+4.3s
+12.8
+—
++2 crit chance
++5 strength
+Postern Knife
+Dagger · weapon
+· All classes
+Lvl 63
+32–47 dmg
+avg 39.5
+2.1s
+18.8 DPS
++8 agility
++4 crit chance
+63
+32–47
+39.5
+2.1s
+18.8
+—
++8 agility
++4 crit chance
+Posting Shield
+Off hand
+· Paladin
+Lvl 42
+21 armor
++34 block
++3 constitution
+42
+—
+—
+—
+—
+21
++34 block
++3 constitution
+Postrider's Cap
+Head
+· All classes
+Lvl 41
+8 armor
++3 agility
++2 dodge
+41
+—
+—
+—
+—
+8
++3 agility
++2 dodge
+Postrider's Coat
+Chest
+· All classes
+Lvl 43
+14 armor
++5 agility
++2 dodge
+43
+—
+—
+—
+—
+14
++5 agility
++2 dodge
+Postrider's Gloves
+Hands
+· All classes
+Lvl 41
+7 armor
++3 agility
++1 crit chance
+41
+—
+—
+—
+—
+7
++3 agility
++1 crit chance
+Pouch of the Leat Bed
+Off hand
+· All classes
+Lvl 32
++2 constitution
++2 wisdom
+32
+—
+—
+—
+—
+—
++2 constitution
++2 wisdom
+Pumpkin Pie
+Food & potions
+· All classes
+Lvl 1
++60 health
++40 mana
+1
+—
+—
+—
+—
+—
++60 health
++40 mana
+Quartermaster's Knife
+Dagger · weapon
+· All classes
+Lvl 7
+4–8 dmg
+avg 6.0
+2.4s
+2.5 DPS
++1 agility
+7
+4–8
+6.0
+2.4s
+2.5
+—
++1 agility
+Quilled Bracers
+Hands
+· All classes
+Lvl 3
+2 armor
++1 agility
+3
+—
+—
+—
+—
+2
++1 agility
+Raker's Gloves
+Hands
+· All classes
+Lvl 33
+8 armor
++2 agility
++2 strength
+33
+—
+—
+—
+—
+8
++2 agility
++2 strength
+Ram's Horn Helm
+Head
+· All classes
+Lvl 27
+8 armor
++2 constitution
++2 strength
+27
+—
+—
+—
+—
+8
++2 constitution
++2 strength
+Reed Band
+Ring
+· All classes
+Lvl 2
++1 hp5
+2
+—
+—
+—
+—
+—
++1 hp5
+Reed Knife
+Dagger · weapon
+· All classes
+Lvl 58
+29–43 dmg
+avg 36.0
+2.1s
+17.1 DPS
++7 agility
++4 crit chance
+58
+29–43
+36.0
+2.1s
+17.1
+—
++7 agility
++4 crit chance
+Reed-Weave Hood
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 58
+7 armor
++5 intelligence
++5 wisdom
+58
+—
+—
+—
+—
+7
++5 intelligence
++5 wisdom
+Reed-Weave Leggings
+Legs
+· Mage, Dikles, Spiritmancer
+Lvl 58
+8 armor
++6 intelligence
++5 wisdom
+58
+—
+—
+—
+—
+8
++6 intelligence
++5 wisdom
+Reed-Weave Mitts
+Hands
+· Mage, Dikles, Spiritmancer
+Lvl 58
+6 armor
++5 intelligence
++4 wisdom
+58
+—
+—
+—
+—
+6
++5 intelligence
++4 wisdom
+Reed-Weave Robe
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 59
+11 armor
++9 intelligence
++7 wisdom
+59
+—
+—
+—
+—
+11
++9 intelligence
++7 wisdom
+Reed-Weave Shoes
+Feet
+· Mage, Dikles, Spiritmancer
+Lvl 58
+6 armor
++4 intelligence
++5 wisdom
+58
+—
+—
+—
+—
+6
++4 intelligence
++5 wisdom
+Riding Boots
+Feet
+· All classes
+Lvl 41
+7 armor
++3 agility
++2 dodge
+41
+—
+—
+—
+—
+7
++3 agility
++2 dodge
+Riding Breeches
+Legs
+· All classes
+Lvl 42
+11 armor
++3 agility
++2 constitution
++1 dodge
+42
+—
+—
+—
+—
+11
++3 agility
++2 constitution
++1 dodge
+Ring of Daylight
+Ring
+· All classes
+Lvl 20
++2 agility
++2 intelligence
++2 strength
+20
+—
+—
+—
+—
+—
++2 agility
++2 intelligence
++2 strength
+Ring of the Choir Below
+Ring
+· All classes
+Lvl 49
++2 crit chance
++4 intelligence
++20 max health
++3 wisdom
+49
+—
+—
+—
+—
+—
++2 crit chance
++4 intelligence
++20 max health
++3 wisdom
+Ring of the Three Stars
+Ring
+· All classes
+Lvl 64
++2 crit chance
++6 intelligence
++6 wisdom
+64
+—
+—
+—
+—
+—
++2 crit chance
++6 intelligence
++6 wisdom
+Ring-Keeper's Maul
+Mace · weapon
+· All classes
+Lvl 38
+26–38 dmg
+avg 32.0
+3.7s
+8.6 DPS
++2 crit chance
++4 strength
+38
+26–38
+32.0
+3.7s
+8.6
+—
++2 crit chance
++4 strength
+River Linen Cowl
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 45
+5 armor
++4 intelligence
++3 wisdom
+45
+—
+—
+—
+—
+5
++4 intelligence
++3 wisdom
+River Linen Leggings
+Legs
+· Mage, Dikles, Spiritmancer
+Lvl 45
+6 armor
++4 intelligence
++3 wisdom
+45
+—
+—
+—
+—
+6
++4 intelligence
++3 wisdom
+River Linen Mitts
+Hands
+· Mage, Dikles, Spiritmancer
+Lvl 44
+4 armor
++3 intelligence
++3 wisdom
+44
+—
+—
+—
+—
+4
++3 intelligence
++3 wisdom
+River Linen Robe
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 47
+9 armor
++7 intelligence
++5 wisdom
+47
+—
+—
+—
+—
+9
++7 intelligence
++5 wisdom
+River Linen Slippers
+Feet
+· Mage, Dikles, Spiritmancer
+Lvl 44
+4 armor
++3 intelligence
++3 wisdom
+44
+—
+—
+—
+—
+4
++3 intelligence
++3 wisdom
+Riverline Commendation
+Ring
+· All classes
+Lvl 61
++4 agility
++4 constitution
++4 intelligence
++50 max health
++4 strength
+61
+—
+—
+—
+—
+—
++4 agility
++4 constitution
++4 intelligence
++50 max health
++4 strength
+Riverline Cuirass
+Chest
+· Warrior, Priest, Paladin
+Lvl 59
+33 armor
++7 constitution
++6 strength
+59
+—
+—
+—
+—
+33
++7 constitution
++6 strength
+Riverline Gauntlets
+Hands
+· Warrior, Priest, Paladin
+Lvl 58
+14 armor
++4 constitution
++5 strength
+58
+—
+—
+—
+—
+14
++4 constitution
++5 strength
+Riverline Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 59
+61–91 dmg
+avg 76.0
+4.3s
+17.7 DPS
++3 crit chance
++7 strength
+59
+61–91
+76.0
+4.3s
+17.7
+—
++3 crit chance
++7 strength
+Riverline Greaves
+Legs
+· Warrior, Priest, Paladin
+Lvl 58
+24 armor
++6 constitution
++5 strength
+58
+—
+—
+—
+—
+24
++6 constitution
++5 strength
+Riverline Mace
+Mace · weapon
+· All classes
+Lvl 58
+37–55 dmg
+avg 46.0
+3.7s
+12.4 DPS
++5 strength
++5 wisdom
+58
+37–55
+46.0
+3.7s
+12.4
+—
++5 strength
++5 wisdom
+Riverline Pavise
+Off hand
+· Paladin
+Lvl 59
+32 armor
++48 block
++5 constitution
+59
+—
+—
+—
+—
+32
++48 block
++5 constitution
+Riverline Ring
+Ring
+· All classes
+Lvl 58
++4 agility
++4 constitution
++40 max health
++4 strength
+58
+—
+—
+—
+—
+—
++4 agility
++4 constitution
++40 max health
++4 strength
+Riverline Sabatons
+Feet
+· Warrior, Priest, Paladin
+Lvl 58
+14 armor
++5 constitution
++4 strength
+58
+—
+—
+—
+—
+14
++5 constitution
++4 strength
+Riverline Sallet
+Head
+· Warrior, Priest, Paladin
+Lvl 58
+17 armor
++5 constitution
++5 strength
+58
+—
+—
+—
+—
+17
++5 constitution
++5 strength
+Roast Meat
+Food & potions
+· All classes
+Lvl 1
++22 health
+1
+—
+—
+—
+—
+—
++22 health
+Rowan Staff
+Staff · weapon
+· All classes
+Lvl 31
+11–19 dmg
+avg 15.0
+3.9s
+3.8 DPS
++6 intelligence
++4 wisdom
+31
+11–19
+15.0
+3.9s
+3.8
+—
++6 intelligence
++4 wisdom
+Royal Healing Draught
+Food & potions
+· All classes
+Lvl 1
++380 health
+1
+—
+—
+—
+—
+—
++380 health
+Royal Mana Draught
+Food & potions
+· All classes
+Lvl 1
++160 mana
+1
+—
+—
+—
+—
+—
++160 mana
+Ruby Ring
+Ring
+· All classes
+Lvl 10
++1 damage
++2 strength
+10
+—
+—
+—
+—
+—
++1 damage
++2 strength
+Rusty Longsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 1
+5–12 dmg
+avg 8.5
+4.3s
+2.0 DPS
+1
+5–12
+8.5
+4.3s
+2.0
+—
+—
+Sallow Eel
+Food & potions
+· All classes
+Lvl 1
++180 health
+1
+—
+—
+—
+—
+—
++180 health
+Sallow Steel Blade
+Sword · weapon
+· two-handed
+· All classes
+Lvl 18
+19–29 dmg
+avg 24.0
+4.3s
+5.6 DPS
++2 strength
+18
+19–29
+24.0
+4.3s
+5.6
+—
++2 strength
+Sallow Wool Robe
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 15
+4 armor
++3 intelligence
++3 wisdom
+15
+—
+—
+—
+—
+4
++3 intelligence
++3 wisdom
+Salmon Fillet
+Food & potions
+· All classes
+Lvl 1
++55 health
+1
+—
+—
+—
+—
+—
++55 health
+Salt Fish
+Food & potions
+· All classes
+Lvl 1
++560 health
+1
+—
+—
+—
+—
+—
++560 health
+Salt-Pan Ring
+Ring
+· All classes
+Lvl 64
++5 agility
++5 constitution
++58 max health
++5 strength
+64
+—
+—
+—
+—
+—
++5 agility
++5 constitution
++58 max health
++5 strength
+Saltreve Axe
+Axe · weapon
+· All classes
+Lvl 64
+44–65 dmg
+avg 54.5
+3.4s
+16.0 DPS
++2 crit chance
++7 strength
+64
+44–65
+54.5
+3.4s
+16.0
+—
++2 crit chance
++7 strength
+Saltreve Longbow
+Bow · weapon
+· two-handed
+· All classes
+Lvl 65
+56–86 dmg
+avg 71.0
+3.8s
+18.7 DPS
++8 agility
++3 crit chance
+65
+56–86
+71.0
+3.8s
+18.7
+—
++8 agility
++3 crit chance
+Saltworker's Boots
+Feet
+· All classes
+Lvl 63
+11 armor
++5 agility
++3 dodge
+63
+—
+—
+—
+—
+11
++5 agility
++3 dodge
+Saltworker's Breeches
+Legs
+· All classes
+Lvl 64
+17 armor
++6 agility
++4 constitution
++2 dodge
+64
+—
+—
+—
+—
+17
++6 agility
++4 constitution
++2 dodge
+Saltworker's Gloves
+Hands
+· All classes
+Lvl 63
+11 armor
++6 agility
++2 crit chance
+63
+—
+—
+—
+—
+11
++6 agility
++2 crit chance
+Saltworker's Hood
+Head
+· All classes
+Lvl 63
+12 armor
++6 agility
++2 dodge
+63
+—
+—
+—
+—
+12
++6 agility
++2 dodge
+Saltworker's Jerkin
+Chest
+· All classes
+Lvl 65
+23 armor
++7 agility
++4 constitution
++3 dodge
+65
+—
+—
+—
+—
+23
++7 agility
++4 constitution
++3 dodge
+Saltworker's Maul
+Hammer · weapon
+· All classes
+Lvl 64
+44–65 dmg
+avg 54.5
+3.6s
+15.1 DPS
++5 constitution
++7 strength
+64
+44–65
+54.5
+3.6s
+15.1
+—
++5 constitution
++7 strength
+Sapphire Ring
+Ring
+· All classes
+Lvl 6
++2 intelligence
++1 wisdom
+6
+—
+—
+—
+—
+—
++2 intelligence
++1 wisdom
+Scout's Boots
+Feet
+· All classes
+Lvl 75
+13 armor
++8 agility
++5 dodge
+75
+—
+—
+—
+—
+13
++8 agility
++5 dodge
+Scout's Breeches
+Legs
+· All classes
+Lvl 76
+20 armor
++9 agility
++7 constitution
++4 dodge
+76
+—
+—
+—
+—
+20
++9 agility
++7 constitution
++4 dodge
+Scout's Gloves
+Hands
+· All classes
+Lvl 75
+13 armor
++9 agility
++4 crit chance
+75
+—
+—
+—
+—
+13
++9 agility
++4 crit chance
+Scout's Hood
+Head
+· All classes
+Lvl 75
+15 armor
++9 agility
++4 dodge
+75
+—
+—
+—
+—
+15
++9 agility
++4 dodge
+Scout's Jerkin
+Chest
+· All classes
+Lvl 77
+28 armor
++10 agility
++7 constitution
++5 dodge
+77
+—
+—
+—
+—
+28
++10 agility
++7 constitution
++5 dodge
+Scree-Hide Hood
+Head
+· All classes
+Lvl 34
+10 armor
++2 agility
++2 constitution
+34
+—
+—
+—
+—
+10
++2 agility
++2 constitution
+Sea-Yew Longbow
+Bow · weapon
+· two-handed
+· All classes
+Lvl 49
+40–60 dmg
+avg 50.0
+3.8s
+13.2 DPS
++6 agility
++3 crit chance
+49
+40–60
+50.0
+3.8s
+13.2
+—
++6 agility
++3 crit chance
+Sealskin Boots
+Feet
+· All classes
+Lvl 48
+8 armor
++3 agility
++3 dodge
+48
+—
+—
+—
+—
+8
++3 agility
++3 dodge
+Sealskin Breeches
+Legs
+· All classes
+Lvl 49
+12 armor
++4 agility
++2 constitution
++2 dodge
+49
+—
+—
+—
+—
+12
++4 agility
++2 constitution
++2 dodge
+Sealskin Gloves
+Hands
+· All classes
+Lvl 48
+8 armor
++4 agility
++2 crit chance
+48
+—
+—
+—
+—
+8
++4 agility
++2 crit chance
+Sealskin Hood
+Head
+· All classes
+Lvl 48
+9 armor
++4 agility
++2 dodge
+48
+—
+—
+—
+—
+9
++4 agility
++2 dodge
+Sealskin Jerkin
+Chest
+· All classes
+Lvl 50
+16 armor
++5 agility
++3 dodge
+50
+—
+—
+—
+—
+16
++5 agility
++3 dodge
+Serpent Fang
+Dagger · weapon
+· All classes
+Lvl 8
+4–7 dmg
+avg 5.5
+2.3s
+2.4 DPS
++2 crit chance
+8
+4–7
+5.5
+2.3s
+2.4
+—
++2 crit chance
+Settled Mail
+Chest
+· Warrior, Priest, Paladin
+Lvl 44
+25 armor
++5 constitution
++4 strength
+44
+—
+—
+—
+—
+25
++5 constitution
++4 strength
+Shark Steak
+Food & potions
+· All classes
+Lvl 1
++140 health
+1
+—
+—
+—
+—
+—
++140 health
+Shearer's Gloves
+Hands
+· All classes
+Lvl 27
+6 armor
++2 agility
++1 strength
+27
+—
+—
+—
+—
+6
++2 agility
++1 strength
+Shearing Knife
+Dagger · weapon
+· All classes
+Lvl 27
+13–20 dmg
+avg 16.5
+2.1s
+7.9 DPS
++4 agility
++3 crit chance
+27
+13–20
+16.5
+2.1s
+7.9
+—
++4 agility
++3 crit chance
+Sheepskin Mittens
+Hands
+· All classes
+Lvl 35
+7 armor
++2 agility
++2 strength
+35
+—
+—
+—
+—
+7
++2 agility
++2 strength
+Shipwright's Maul
+Hammer · weapon
+· All classes
+Lvl 49
+31–46 dmg
+avg 38.5
+3.6s
+10.7 DPS
++4 constitution
++5 strength
+49
+31–46
+38.5
+3.6s
+10.7
+—
++4 constitution
++5 strength
+Shoeing Hammer
+Hammer · weapon
+· All classes
+Lvl 41
+27–40 dmg
+avg 33.5
+3.6s
+9.3 DPS
++3 constitution
++4 strength
+41
+27–40
+33.5
+3.6s
+9.3
+—
++3 constitution
++4 strength
+Siege Bread
+Food & potions
+· All classes
+Lvl 1
++480 health
+1
+—
+—
+—
+—
+—
++480 health
+Sinkstone Maul
+Hammer · weapon
+· All classes
+Lvl 22
+15–23 dmg
+avg 19.0
+4.0s
+4.8 DPS
++3 strength
+22
+15–23
+19.0
+4.0s
+4.8
+—
++3 strength
+Skinning Knife
+Tool · knife
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Slateback's Eye
+Ring
+· All classes
+Lvl 46
++2 accuracy
++3 agility
++3 crit chance
+46
+—
+—
+—
+—
+—
++2 accuracy
++3 agility
++3 crit chance
+Sluice Bar
+Mace · weapon
+· All classes
+Lvl 18
+12–18 dmg
+avg 15.0
+3.7s
+4.1 DPS
++2 strength
+18
+12–18
+15.0
+3.7s
+4.1
+—
++2 strength
+Smith's Hammer
+Tool · hammer
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Smoked Tarn Char
+Food & potions
+· All classes
+Lvl 1
++170 health
+1
+—
+—
+—
+—
+—
++170 health
+Snowline Hood
+Head
+· All classes
+Lvl 35
+9 armor
++3 agility
++2 dodge
+35
+—
+—
+—
+—
+9
++3 agility
++2 dodge
+Snowline Ring
+Ring
+· All classes
+Lvl 70
++3 crit chance
++8 intelligence
++8 wisdom
+70
+—
+—
+—
+—
+—
++3 crit chance
++8 intelligence
++8 wisdom
+Soldier's Ring
+Ring
+· All classes
+Lvl 52
++3 agility
++3 constitution
++35 max health
++3 strength
+52
+—
+—
+—
+—
+—
++3 agility
++3 constitution
++35 max health
++3 strength
+Sounding Rod
+Mace · weapon
+· All classes
+Lvl 14
+8–13 dmg
+avg 10.5
+3.7s
+2.8 DPS
++2 wisdom
+14
+8–13
+10.5
+3.7s
+2.8
+—
++2 wisdom
+Spirit Lantern
+Off hand
+· Spiritmancer
+Lvl 6
++2 intelligence
++10 spirit time
+6
+—
+—
+—
+—
+—
++2 intelligence
++10 spirit time
+Spiritcloth Robe
+Chest
+· Spiritmancer
+Lvl 1
+1 armor
++1 intelligence
++1 wisdom
+1
+—
+—
+—
+—
+1
++1 intelligence
++1 wisdom
+Squire's Hauberk
+Chest
+· Paladin
+Lvl 1
+5 armor
+1
+—
+—
+—
+—
+5
+—
+Starfruit Tart
+Food & potions
+· All classes
+Lvl 1
++60 health
++80 mana
+1
+—
+—
+—
+—
+—
++60 health
++80 mana
+Steel Axe
+Tool · axe
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Steel Chisel
+Tool · chisel
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Steel Greaves
+Legs
+· Warrior, Priest
+Lvl 12
+6 armor
+12
+—
+—
+—
+—
+6
+—
+Steel Hammer
+Tool · hammer
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Steel Hauberk
+Chest
+· Warrior, Paladin, Priest
+Lvl 15
+11 armor
+15
+—
+—
+—
+—
+11
+—
+Steel Knife
+Tool · knife
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Steel Needle
+Tool · needle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Steel Pestle
+Tool · pestle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Steel Pickaxe
+Tool · pickaxe
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Steel Saw
+Tool · saw
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Steel Shovel
+Tool · shovel
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Steel Sickle
+Tool · sickle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Steel Sword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 14
+15–24 dmg
+avg 19.5
+4.3s
+4.5 DPS
+14
+15–24
+19.5
+4.3s
+4.5
+—
+—
+Still-Water Jerkin
+Chest
+· All classes
+Lvl 50
+18 armor
++7 agility
++2 crit chance
++3 dodge
+50
+—
+—
+—
+—
+18
++7 agility
++2 crit chance
++3 dodge
+Stillwater Staff
+Staff · weapon
+· All classes
+Lvl 44
+18–30 dmg
+avg 24.0
+3.9s
+6.2 DPS
++9 intelligence
++5 wisdom
+44
+18–30
+24.0
+3.9s
+6.2
+—
++9 intelligence
++5 wisdom
+Sunforged Hammer
+Hammer · weapon
+· All classes
+Lvl 12
+8–13 dmg
+avg 10.5
+3.6s
+2.9 DPS
++2 strength
++1 wisdom
+12
+8–13
+10.5
+3.6s
+2.9
+—
++2 strength
++1 wisdom
+Superior Healing Potion
+Food & potions
+· All classes
+Lvl 1
++280 health
+1
+—
+—
+—
+—
+—
++280 health
+Surgeon's Cordial
+Food & potions
+· All classes
+Lvl 1
++180 mana
+1
+—
+—
+—
+—
+—
++180 mana
+Switchback Blade
+Sword · weapon
+· two-handed
+· All classes
+Lvl 36
+33–50 dmg
+avg 41.5
+4.3s
+9.7 DPS
++2 crit chance
++4 strength
+36
+33–50
+41.5
+4.3s
+9.7
+—
++2 crit chance
++4 strength
+Swordfish Steak
+Food & potions
+· All classes
+Lvl 1
++110 health
+1
+—
+—
+—
+—
+—
++110 health
+Tailboard Shield
+Off hand
+· Paladin
+Lvl 35
+17 armor
++34 block
++3 constitution
+35
+—
+—
+—
+—
+17
++34 block
++3 constitution
+Tailor's Needle
+Tool · needle
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Tarn Pine Staff
+Staff · weapon
+· All classes
+Lvl 38
+15–25 dmg
+avg 20.0
+3.9s
+5.1 DPS
++7 intelligence
++4 wisdom
+38
+15–25
+20.0
+3.9s
+5.1
+—
++7 intelligence
++4 wisdom
+Tarnsteel Cuirass
+Chest
+· Warrior, Paladin, Priest
+Lvl 39
+21 armor
++4 constitution
++3 strength
+39
+—
+—
+—
+—
+21
++4 constitution
++3 strength
+Tarnsteel Dirk
+Dagger · weapon
+· All classes
+Lvl 36
+17–25 dmg
+avg 21.0
+2.1s
+10.0 DPS
++4 agility
++3 crit chance
+36
+17–25
+21.0
+2.1s
+10.0
+—
++4 agility
++3 crit chance
+Tarnsteel Gauntlets
+Hands
+· Warrior, Paladin, Priest
+Lvl 37
+9 armor
++2 constitution
++3 strength
+37
+—
+—
+—
+—
+9
++2 constitution
++3 strength
+Tarnsteel Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 38
+39–58 dmg
+avg 48.5
+4.3s
+11.3 DPS
++2 crit chance
++4 strength
+38
+39–58
+48.5
+4.3s
+11.3
+—
++2 crit chance
++4 strength
+Tarnsteel Greaves
+Legs
+· Warrior, Paladin, Priest
+Lvl 38
+15 armor
++3 constitution
++3 strength
+38
+—
+—
+—
+—
+15
++3 constitution
++3 strength
+Tarnsteel Helm
+Head
+· Warrior, Paladin, Priest
+Lvl 37
+11 armor
++3 constitution
++3 strength
+37
+—
+—
+—
+—
+11
++3 constitution
++3 strength
+Tarnsteel Sabatons
+Feet
+· Warrior, Paladin, Priest
+Lvl 36
+9 armor
++3 constitution
++2 strength
+36
+—
+—
+—
+—
+9
++3 constitution
++2 strength
+The Abbess's Hood
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 80
+10 armor
++11 intelligence
++11 wisdom
+80
+—
+—
+—
+—
+10
++11 intelligence
++11 wisdom
+The Abbess's Robe
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 80
+16 armor
++15 intelligence
++13 wisdom
+80
+—
+—
+—
+—
+16
++15 intelligence
++13 wisdom
+The Abbess's Staff
+Staff · weapon
+· All classes
+Lvl 80
+37–61 dmg
+avg 49.0
+3.9s
+12.6 DPS
++17 intelligence
++12 wisdom
+80
+37–61
+49.0
+3.9s
+12.6
+—
++17 intelligence
++12 wisdom
+The Alderman's Ledger
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 20
++4 intelligence
++2 wisdom
+20
+—
+—
+—
+—
+—
++4 intelligence
++2 wisdom
+The Arch-Warden's Lantern
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 46
++5 intelligence
++20 max health
++5 wisdom
+46
+—
+—
+—
+—
+—
++5 intelligence
++20 max health
++5 wisdom
+The Ashwater Ring
+Ring
+· All classes
+Lvl 78
++10 agility
++10 constitution
++110 max health
++10 strength
+78
+—
+—
+—
+—
+—
++10 agility
++10 constitution
++110 max health
++10 strength
+The Battery-Master's Apron
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 66
+13 armor
++12 intelligence
++10 wisdom
+66
+—
+—
+—
+—
+13
++12 intelligence
++10 wisdom
+The Battery-Master's Rod
+Staff · weapon
+· All classes
+Lvl 66
+30–49 dmg
+avg 39.5
+3.9s
+10.1 DPS
++14 intelligence
++9 wisdom
+66
+30–49
+39.5
+3.9s
+10.1
+—
++14 intelligence
++9 wisdom
+The Black Tree Shield
+Off hand
+· Paladin
+Lvl 80
+47 armor
++70 block
++11 constitution
+80
+—
+—
+—
+—
+47
++70 block
++11 constitution
+The Branding Iron
+Mace · weapon
+· All classes
+Lvl 25
+16–25 dmg
+avg 20.5
+3.7s
+5.5 DPS
++1 crit chance
++3 strength
+25
+16–25
+20.5
+3.7s
+5.5
+—
++1 crit chance
++3 strength
+The Cantor's Knife
+Dagger · weapon
+· All classes
+Lvl 40
+19–29 dmg
+avg 24.0
+2.1s
+11.4 DPS
++5 agility
++4 crit chance
+40
+19–29
+24.0
+2.1s
+11.4
+—
++5 agility
++4 crit chance
+The Captain's Backsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 43
+47–70 dmg
+avg 58.5
+4.3s
+13.6 DPS
++2 agility
++2 crit chance
++5 strength
+43
+47–70
+58.5
+4.3s
+13.6
+—
++2 agility
++2 crit chance
++5 strength
+The Captain's Tricorne
+Head
+· All classes
+Lvl 43
+9 armor
++4 agility
++2 crit chance
+43
+—
+—
+—
+—
+9
++4 agility
++2 crit chance
+The Cart-Master's Ledger
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 35
++1 crit chance
++6 intelligence
++4 wisdom
+35
+—
+—
+—
+—
+—
++1 crit chance
++6 intelligence
++4 wisdom
+The Cellarer's Keys
+Ring
+· All classes
+Lvl 48
++2 agility
++3 constitution
++30 max health
++3 strength
+48
+—
+—
+—
+—
+—
++2 agility
++3 constitution
++30 max health
++3 strength
+The Champion's Favour
+Ring
+· All classes
+Lvl 79
++10 agility
++10 constitution
++113 max health
++10 strength
+79
+—
+—
+—
+—
+—
++10 agility
++10 constitution
++113 max health
++10 strength
+The Champion's Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 79
+89–133 dmg
+avg 111.0
+4.3s
+25.8 DPS
++6 crit chance
++13 strength
+79
+89–133
+111.0
+4.3s
+25.8
+—
++6 crit chance
++13 strength
+The Champion's Plate
+Chest
+· Warrior, Priest, Paladin
+Lvl 79
+48 armor
++13 constitution
++12 strength
+79
+—
+—
+—
+—
+48
++13 constitution
++12 strength
+The Clear Blade
+Sword · weapon
+· two-handed
+· All classes
+Lvl 50
+53–79 dmg
+avg 66.0
+4.3s
+15.3 DPS
++3 crit chance
++30 max health
++7 strength
+50
+53–79
+66.0
+4.3s
+15.3
+—
++3 crit chance
++30 max health
++7 strength
+The Crossing Book
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 58
++6 intelligence
++25 max health
++6 wisdom
+58
+—
+—
+—
+—
+—
++6 intelligence
++25 max health
++6 wisdom
+The Dry Staff
+Staff · weapon
+· All classes
+Lvl 50
+23–37 dmg
+avg 30.0
+3.9s
+7.7 DPS
++10 intelligence
++20 max health
++6 wisdom
+50
+23–37
+30.0
+3.9s
+7.7
+—
++10 intelligence
++20 max health
++6 wisdom
+The Engine Crank
+Hammer · weapon
+· All classes
+Lvl 80
+58–86 dmg
+avg 72.0
+3.6s
+20.0 DPS
++10 constitution
++12 strength
+80
+58–86
+72.0
+3.6s
+20.0
+—
++10 constitution
++12 strength
+The Engine's Tables
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 80
++12 intelligence
++101 max health
++12 wisdom
+80
+—
+—
+—
+—
+—
++12 intelligence
++101 max health
++12 wisdom
+The Engine-Warden's Gloves
+Hands
+· All classes
+Lvl 80
+15 armor
++11 agility
++5 crit chance
+80
+—
+—
+—
+—
+15
++11 agility
++5 crit chance
+The Ferry Captain's Hook
+Axe · weapon
+· All classes
+Lvl 62
+42–62 dmg
+avg 52.0
+3.4s
+15.3 DPS
++3 agility
++3 crit chance
++6 strength
+62
+42–62
+52.0
+3.4s
+15.3
+—
++3 agility
++3 crit chance
++6 strength
+The Ferry Seal
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 62
++7 intelligence
++35 max health
++7 wisdom
+62
+—
+—
+—
+—
+—
++7 intelligence
++35 max health
++7 wisdom
+The First Out's Torc
+Ring
+· All classes
+Lvl 31
++3 constitution
++20 max health
++3 strength
+31
+—
+—
+—
+—
+—
++3 constitution
++20 max health
++3 strength
+The Font Ewer
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 40
++3 intelligence
++20 max health
++5 wisdom
+40
+—
+—
+—
+—
+—
++3 intelligence
++20 max health
++5 wisdom
+The Forage-Master's Tally
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 54
++6 intelligence
++25 max health
++5 wisdom
+54
+—
+—
+—
+—
+—
++6 intelligence
++25 max health
++5 wisdom
+The Founder's Hammer
+Hammer · weapon
+· All classes
+Lvl 33
+23–34 dmg
+avg 28.5
+3.6s
+7.9 DPS
++3 constitution
++5 strength
+33
+23–34
+28.5
+3.6s
+7.9
+—
++3 constitution
++5 strength
+The Founder's Order Book
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 33
++5 intelligence
++4 wisdom
+33
+—
+—
+—
+—
+—
++5 intelligence
++4 wisdom
+The Founders' Charter
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 41
++5 intelligence
++20 max health
++5 wisdom
+41
+—
+—
+—
+—
+—
++5 intelligence
++20 max health
++5 wisdom
+The Fount Ring
+Ring
+· All classes
+Lvl 40
++3 agility
++3 intelligence
++20 max health
++3 strength
+40
+—
+—
+—
+—
+—
++3 agility
++3 intelligence
++20 max health
++3 strength
+The Freedom of Saltreve
+Ring
+· All classes
+Lvl 67
++7 agility
++7 constitution
++77 max health
++7 strength
+67
+—
+—
+—
+—
+—
++7 agility
++7 constitution
++77 max health
++7 strength
+The Gap Banner
+Off hand
+· All classes
+Lvl 73
+5 armor
++8 agility
++7 constitution
++95 max health
++7 strength
+73
+—
+—
+—
+—
+5
++8 agility
++7 constitution
++95 max health
++7 strength
+The Gap Commander's Axe
+Axe · weapon
+· All classes
+Lvl 74
+53–79 dmg
+avg 66.0
+3.4s
+19.4 DPS
++4 crit chance
++11 strength
+74
+53–79
+66.0
+3.4s
+19.4
+—
++4 crit chance
++11 strength
+The Gap Commander's Coat
+Chest
+· All classes
+Lvl 74
+27 armor
++11 agility
++8 constitution
++5 dodge
+74
+—
+—
+—
+—
+27
++11 agility
++8 constitution
++5 dodge
+The Gap Seal
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 74
++11 intelligence
++83 max health
++11 wisdom
+74
+—
+—
+—
+—
+—
++11 intelligence
++83 max health
++11 wisdom
+The Gardener's Billhook
+Axe · weapon
+· All classes
+Lvl 48
+30–46 dmg
+avg 38.0
+3.4s
+11.2 DPS
++3 constitution
++5 strength
+48
+30–46
+38.0
+3.4s
+11.2
+—
++3 constitution
++5 strength
+The Gardener's Smock
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 48
+10 armor
++3 constitution
++6 intelligence
++6 wisdom
+48
+—
+—
+—
+—
+10
++3 constitution
++6 intelligence
++6 wisdom
+The Gatehouse Ring
+Ring
+· All classes
+Lvl 79
++10 agility
++10 constitution
++113 max health
++10 strength
+79
+—
+—
+—
+—
+—
++10 agility
++10 constitution
++113 max health
++10 strength
+The Gauger's Cowl
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 41
+6 armor
++4 intelligence
++4 wisdom
+41
+—
+—
+—
+—
+6
++4 intelligence
++4 wisdom
+The Gauger's Ledger
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 41
++5 intelligence
++15 max health
++5 wisdom
+41
+—
+—
+—
+—
+—
++5 intelligence
++15 max health
++5 wisdom
+The Gauging Rod
+Staff · weapon
+· All classes
+Lvl 41
+17–28 dmg
+avg 22.5
+3.9s
+5.8 DPS
++8 intelligence
++5 wisdom
+41
+17–28
+22.5
+3.9s
+5.8
+—
++8 intelligence
++5 wisdom
+The Heights Pin
+Off hand
+· All classes
+Lvl 70
+5 armor
++8 agility
++7 constitution
++86 max health
++7 strength
+70
+—
+—
+—
+—
+5
++8 agility
++7 constitution
++86 max health
++7 strength
+The Horse-Master's Axe
+Axe · weapon
+· All classes
+Lvl 79
+57–85 dmg
+avg 71.0
+3.4s
+20.9 DPS
++5 crit chance
++12 strength
+79
+57–85
+71.0
+3.4s
+20.9
+—
++5 crit chance
++12 strength
+The Horse-Master's Coat
+Chest
+· All classes
+Lvl 79
+29 armor
++12 agility
++9 constitution
++6 dodge
+79
+—
+—
+—
+—
+29
++12 agility
++9 constitution
++6 dodge
+The Keeper's Gauge-Rod
+Mace · weapon
+· All classes
+Lvl 50
+31–47 dmg
+avg 39.0
+3.7s
+10.5 DPS
++5 strength
++5 wisdom
+50
+31–47
+39.0
+3.7s
+10.5
+—
++5 strength
++5 wisdom
+The Kindlers' Primer
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 80
++12 intelligence
++101 max health
++12 wisdom
+80
+—
+—
+—
+—
+—
++12 intelligence
++101 max health
++12 wisdom
+The King's Commission
+Off hand
+· All classes
+Lvl 51
+3 armor
++2 agility
++4 constitution
++2 intelligence
++40 max health
++2 strength
+51
+—
+—
+—
+—
+3
++2 agility
++4 constitution
++2 intelligence
++40 max health
++2 strength
+The King's Favour
+Ring
+· All classes
+Lvl 50
++4 constitution
++3 intelligence
++40 max health
++3 strength
+50
+—
+—
+—
+—
+—
++4 constitution
++3 intelligence
++40 max health
++3 strength
+The Lightless Ring
+Ring
+· All classes
+Lvl 42
++3 agility
++2 crit chance
++3 strength
+42
+—
+—
+—
+—
+—
++3 agility
++2 crit chance
++3 strength
+The Long Chain
+Mace · weapon
+· All classes
+Lvl 20
+13–20 dmg
+avg 16.5
+3.6s
+4.6 DPS
++2 crit chance
++2 strength
+20
+13–20
+16.5
+3.6s
+4.6
+—
++2 crit chance
++2 strength
+The Lower Fort's Ring
+Ring
+· All classes
+Lvl 70
++4 crit chance
++9 intelligence
++9 wisdom
+70
+—
+—
+—
+—
+—
++4 crit chance
++9 intelligence
++9 wisdom
+The Lower Fort's Spear
+Spear · weapon
+· All classes
+Lvl 70
+42–64 dmg
+avg 53.0
+3.4s
+15.6 DPS
++6 accuracy
++10 agility
+70
+42–64
+53.0
+3.4s
+15.6
+—
++6 accuracy
++10 agility
+The Margrave's Gauntlets
+Hands
+· Warrior, Priest, Paladin
+Lvl 80
+21 armor
++10 constitution
++11 strength
+80
+—
+—
+—
+—
+21
++10 constitution
++11 strength
+The Margrave's Mail
+Chest
+· All classes
+Lvl 80
+30 armor
++12 agility
++9 constitution
++6 dodge
+80
+—
+—
+—
+—
+30
++12 agility
++9 constitution
++6 dodge
+The Margrave's Signet
+Ring
+· All classes
+Lvl 80
++5 crit chance
++11 intelligence
++11 wisdom
+80
+—
+—
+—
+—
+—
++5 crit chance
++11 intelligence
++11 wisdom
+The Margrave's Sword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 80
+90–135 dmg
+avg 112.5
+4.3s
+26.2 DPS
++6 crit chance
++13 strength
+80
+90–135
+112.5
+4.3s
+26.2
+—
++6 crit chance
++13 strength
+The Mender's Lamp
+Off hand
+· All classes
+Lvl 76
+6 armor
++9 agility
++8 constitution
++104 max health
++8 strength
+76
+—
+—
+—
+—
+6
++9 agility
++8 constitution
++104 max health
++8 strength
+The Mother's Eye
+Ring
+· All classes
+Lvl 25
++2 crit chance
++2 intelligence
++10 max health
++2 wisdom
+25
+—
+—
+—
+—
+—
++2 crit chance
++2 intelligence
++10 max health
++2 wisdom
+The Muster Roll
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 51
++5 intelligence
++20 max health
++5 wisdom
+51
+—
+—
+—
+—
+—
++5 intelligence
++20 max health
++5 wisdom
+The One-Armed Gauntlet
+Hands
+· Warrior, Priest, Paladin
+Lvl 76
+20 armor
++9 constitution
++10 strength
+76
+—
+—
+—
+—
+20
++9 constitution
++10 strength
+The Outrider Captain's Sabre
+Sword · weapon
+· All classes
+Lvl 51
+32–47 dmg
+avg 39.5
+3.0s
+13.2 DPS
++3 agility
++3 crit chance
++4 strength
+51
+32–47
+39.5
+3.0s
+13.2
+—
++3 agility
++3 crit chance
++4 strength
+The Palisade Captain's Glaive
+Spear · weapon
+· All classes
+Lvl 79
+48–73 dmg
+avg 60.5
+3.4s
+17.8 DPS
++7 accuracy
++12 agility
+79
+48–73
+60.5
+3.4s
+17.8
+—
++7 accuracy
++12 agility
+The Porter's Boots
+Feet
+· Warrior, Paladin, Priest
+Lvl 39
+10 armor
++3 constitution
++2 strength
+39
+—
+—
+—
+—
+10
++3 constitution
++2 strength
+The Porter's Keyring
+Ring
+· All classes
+Lvl 39
++2 agility
++2 constitution
++25 max health
++2 strength
+39
+—
+—
+—
+—
+—
++2 agility
++2 constitution
++25 max health
++2 strength
+The Postern Key
+Off hand
+· All classes
+Lvl 62
+4 armor
++6 agility
++5 constitution
++62 max health
++5 strength
+62
+—
+—
+—
+—
+4
++6 agility
++5 constitution
++62 max health
++5 strength
+The Precentor's Pitch-Pipe
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 49
++6 intelligence
++6 wisdom
+49
+—
+—
+—
+—
+—
++6 intelligence
++6 wisdom
+The Prior's Cup
+Off hand
+· All classes
+Lvl 40
+4 armor
++5 constitution
++40 max health
++4 wisdom
+40
+—
+—
+—
+—
+4
++5 constitution
++40 max health
++4 wisdom
+The Prior's Habit
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 40
+9 armor
++3 constitution
++4 intelligence
++6 wisdom
+40
+—
+—
+—
+—
+9
++3 constitution
++4 intelligence
++6 wisdom
+The Queen's Cutlass
+Sword · weapon
+· All classes
+Lvl 47
+30–46 dmg
+avg 38.0
+2.6s
+14.6 DPS
++4 agility
++3 crit chance
++3 strength
+47
+30–46
+38.0
+2.6s
+14.6
+—
++4 agility
++3 crit chance
++3 strength
+The Queen's Pruning Knife
+Dagger · weapon
+· All classes
+Lvl 47
+23–35 dmg
+avg 29.0
+2.0s
+14.5 DPS
++5 agility
++4 crit chance
+47
+23–35
+29.0
+2.0s
+14.5
+—
++5 agility
++4 crit chance
+The Queen's Sea-Coat
+Chest
+· All classes
+Lvl 47
+16 armor
++5 agility
++2 constitution
++3 dodge
+47
+—
+—
+—
+—
+16
++5 agility
++2 constitution
++3 dodge
+The Range Tables
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 66
++9 intelligence
++59 max health
++9 wisdom
+66
+—
+—
+—
+—
+—
++9 intelligence
++59 max health
++9 wisdom
+The Ration Book
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 63
++7 intelligence
++40 max health
++7 wisdom
+63
+—
+—
+—
+—
+—
++7 intelligence
++40 max health
++7 wisdom
+The Reeve's Token
+Off hand
+· All classes
+Lvl 74
+5 armor
++9 agility
++8 constitution
++98 max health
++8 strength
+74
+—
+—
+—
+—
+5
++9 agility
++8 constitution
++98 max health
++8 strength
+The Reserve Captain's Sword
+Sword · weapon
+· All classes
+Lvl 76
+49–71 dmg
+avg 60.0
+3.0s
+20.0 DPS
++7 agility
++4 crit chance
++10 strength
+76
+49–71
+60.0
+3.0s
+20.0
+—
++7 agility
++4 crit chance
++10 strength
+The Reserve's Banner Pin
+Off hand
+· All classes
+Lvl 76
+6 armor
++9 agility
++8 constitution
++104 max health
++8 strength
+76
+—
+—
+—
+—
+6
++9 agility
++8 constitution
++104 max health
++8 strength
+The Rising Bell
+Hammer · weapon
+· All classes
+Lvl 40
+26–39 dmg
+avg 32.5
+3.6s
+9.0 DPS
++3 constitution
++5 strength
+40
+26–39
+32.5
+3.6s
+9.0
+—
++3 constitution
++5 strength
+The Route Book
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 69
++8 intelligence
++58 max health
++8 wisdom
+69
+—
+—
+—
+—
+—
++8 intelligence
++58 max health
++8 wisdom
+The Sap Lantern
+Off hand
+· All classes
+Lvl 64
+5 armor
++6 agility
++5 constitution
++68 max health
++5 strength
+64
+—
+—
+—
+—
+5
++6 agility
++5 constitution
++68 max health
++5 strength
+The Sap-Captain's Pick
+Axe · weapon
+· All classes
+Lvl 64
+45–67 dmg
+avg 56.0
+3.4s
+16.5 DPS
++3 crit chance
++8 strength
+64
+45–67
+56.0
+3.4s
+16.5
+—
++3 crit chance
++8 strength
+The Sergeant's Halberd
+Spear · weapon
+· All classes
+Lvl 56
+33–50 dmg
+avg 41.5
+3.4s
+12.2 DPS
++3 accuracy
++4 agility
++4 strength
+56
+33–50
+41.5
+3.4s
+12.2
+—
++3 accuracy
++4 agility
++4 strength
+The Shepherd's Crook
+Staff · weapon
+· All classes
+Lvl 26
+9–15 dmg
+avg 12.0
+3.9s
+3.1 DPS
++4 intelligence
++10 max health
++4 wisdom
+26
+9–15
+12.0
+3.9s
+3.1
+—
++4 intelligence
++10 max health
++4 wisdom
+The Siege-Marshal's Plate
+Chest
+· Warrior, Priest, Paladin
+Lvl 68
+41 armor
++10 constitution
++9 strength
+68
+—
+—
+—
+—
+41
++10 constitution
++9 strength
+The Siege-Marshal's Ring
+Ring
+· All classes
+Lvl 68
++7 agility
++7 constitution
++80 max health
++7 strength
+68
+—
+—
+—
+—
+—
++7 agility
++7 constitution
++80 max health
++7 strength
+The Siege-Marshal's Sword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 68
+76–113 dmg
+avg 94.5
+4.3s
+22.0 DPS
++4 crit chance
++10 strength
+68
+76–113
+94.5
+4.3s
+22.0
+—
++4 crit chance
++10 strength
+The Star of the Vanguard
+Off hand
+· All classes
+Lvl 79
+6 armor
++10 agility
++9 constitution
++113 max health
++9 strength
+79
+—
+—
+—
+—
+6
++10 agility
++9 constitution
++113 max health
++9 strength
+The Stirrup Ring
+Ring
+· All classes
+Lvl 79
++5 crit chance
++11 intelligence
++11 wisdom
+79
+—
+—
+—
+—
+—
++5 crit chance
++11 intelligence
++11 wisdom
+The Sub-Prior's Habit
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 50
+10 armor
++3 constitution
++5 intelligence
++7 wisdom
+50
+—
+—
+—
+—
+10
++3 constitution
++5 intelligence
++7 wisdom
+The Sub-Prior's Seal
+Off hand
+· All classes
+Lvl 50
+6 armor
++5 constitution
++3 intelligence
++45 max health
++5 wisdom
+50
+—
+—
+—
+—
+6
++5 constitution
++3 intelligence
++45 max health
++5 wisdom
+The Tanner's Tally
+Off hand
+· All classes
+Lvl 30
+2 armor
++2 constitution
++2 crit chance
+30
+—
+—
+—
+—
+2
++2 constitution
++2 crit chance
+The Upturned Cup
+Off hand
+· All classes
+Lvl 50
+4 armor
++5 constitution
++50 max health
++3 strength
++5 wisdom
+50
+—
+—
+—
+—
+4
++5 constitution
++50 max health
++3 strength
++5 wisdom
+The Vanguard's Orders
+Off hand
+· Mage, Priest, Dikles, Spiritmancer
+Lvl 75
++10 intelligence
++76 max health
++10 wisdom
+75
+—
+—
+—
+—
+—
++10 intelligence
++76 max health
++10 wisdom
+The Warden's Blade
+Sword · weapon
+· two-handed
+· All classes
+Lvl 40
+42–63 dmg
+avg 52.5
+4.3s
+12.2 DPS
++2 crit chance
++5 strength
+40
+42–63
+52.5
+4.3s
+12.2
+—
++2 crit chance
++5 strength
+The Warden's Glaive
+Spear · weapon
+· All classes
+Lvl 59
+36–54 dmg
+avg 45.0
+3.4s
+13.2 DPS
++4 accuracy
++5 agility
++4 strength
+59
+36–54
+45.0
+3.4s
+13.2
+—
++4 accuracy
++5 agility
++4 strength
+The Water Gate Key
+Off hand
+· All classes
+Lvl 47
++4 constitution
++30 max health
++3 strength
++3 wisdom
+47
+—
+—
+—
+—
+—
++4 constitution
++30 max health
++3 strength
++3 wisdom
+The Yeoman's Halberd
+Spear · weapon
+· All classes
+Lvl 48
+28–43 dmg
+avg 35.5
+3.4s
+10.4 DPS
++3 accuracy
++4 agility
++3 strength
+48
+28–43
+35.5
+3.4s
+10.4
+—
++3 accuracy
++4 agility
++3 strength
+Thornwood Rod
+Staff · weapon
+· All classes
+Lvl 1
+2–4 dmg
+avg 3.0
+3.7s
+0.8 DPS
++1 intelligence
++1 wisdom
+1
+2–4
+3.0
+3.7s
+0.8
+—
++1 intelligence
++1 wisdom
+Tide Ring
+Ring
+· All classes
+Lvl 46
++2 agility
++2 intelligence
++25 max health
++2 strength
+46
+—
+—
+—
+—
+—
++2 agility
++2 intelligence
++25 max health
++2 strength
+Tideblade
+Sword · weapon
+· two-handed
+· All classes
+Lvl 46
+50–75 dmg
+avg 62.5
+4.3s
+14.5 DPS
++2 crit chance
++5 strength
+46
+50–75
+62.5
+4.3s
+14.5
+—
++2 crit chance
++5 strength
+Topiary Shield
+Off hand
+· Paladin
+Lvl 48
+24 armor
++38 block
++4 constitution
+48
+—
+—
+—
+—
+24
++38 block
++4 constitution
+Tower Shield
+Off hand
+· Paladin
+Lvl 10
+8 armor
++20 block
+10
+—
+—
+—
+—
+8
++20 block
+Training Shield
+Off hand
+· Paladin
+Lvl 1
+3 armor
++10 block
+1
+—
+—
+—
+—
+3
++10 block
+Trapper's Knot
+Ring
+· All classes
+Lvl 4
++1 constitution
+4
+—
+—
+—
+—
+—
++1 constitution
+Tuna Steak
+Food & potions
+· All classes
+Lvl 1
++85 health
+1
+—
+—
+—
+—
+—
++85 health
+Tunnel-Hide Jerkin
+Chest
+· All classes
+Lvl 42
+15 armor
++5 agility
++3 dodge
+42
+—
+—
+—
+—
+15
++5 agility
++3 dodge
+Tunneller's Hood
+Head
+· All classes
+Lvl 64
+13 armor
++7 agility
++3 dodge
+64
+—
+—
+—
+—
+13
++7 agility
++3 dodge
+Tup's Horn Helm
+Head
+· All classes
+Lvl 36
+10 armor
++3 constitution
++3 strength
+36
+—
+—
+—
+—
+10
++3 constitution
++3 strength
+Unbranded Hide Leggings
+Legs
+· All classes
+Lvl 24
+8 armor
++2 agility
++2 constitution
+24
+—
+—
+—
+—
+8
++2 agility
++2 constitution
+Vanguard Axe
+Axe · weapon
+· All classes
+Lvl 76
+53–79 dmg
+avg 66.0
+3.4s
+19.4 DPS
++4 crit chance
++10 strength
+76
+53–79
+66.0
+3.4s
+19.4
+—
++4 crit chance
++10 strength
+Vanguard Cuirass
+Chest
+· Warrior, Priest, Paladin
+Lvl 77
+46 armor
++11 constitution
++10 strength
+77
+—
+—
+—
+—
+46
++11 constitution
++10 strength
+Vanguard Dirk
+Dagger · weapon
+· All classes
+Lvl 75
+39–58 dmg
+avg 48.5
+2.1s
+23.1 DPS
++11 agility
++6 crit chance
+75
+39–58
+48.5
+2.1s
+23.1
+—
++11 agility
++6 crit chance
+Vanguard Gauntlets
+Hands
+· Warrior, Priest, Paladin
+Lvl 75
+19 armor
++8 constitution
++9 strength
+75
+—
+—
+—
+—
+19
++8 constitution
++9 strength
+Vanguard Glaive
+Spear · weapon
+· All classes
+Lvl 76
+45–68 dmg
+avg 56.5
+3.4s
+16.6 DPS
++6 accuracy
++10 agility
+76
+45–68
+56.5
+3.4s
+16.6
+—
++6 accuracy
++10 agility
+Vanguard Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 77
+84–126 dmg
+avg 105.0
+4.3s
+24.4 DPS
++5 crit chance
++11 strength
+77
+84–126
+105.0
+4.3s
+24.4
+—
++5 crit chance
++11 strength
+Vanguard Greaves
+Legs
+· Warrior, Priest, Paladin
+Lvl 76
+33 armor
++10 constitution
++9 strength
+76
+—
+—
+—
+—
+33
++10 constitution
++9 strength
+Vanguard Helm
+Head
+· Warrior, Priest, Paladin
+Lvl 75
+23 armor
++9 constitution
++9 strength
+75
+—
+—
+—
+—
+23
++9 constitution
++9 strength
+Vanguard Mace
+Mace · weapon
+· All classes
+Lvl 76
+50–75 dmg
+avg 62.5
+3.7s
+16.9 DPS
++9 strength
++9 wisdom
+76
+50–75
+62.5
+3.7s
+16.9
+—
++9 strength
++9 wisdom
+Vanguard Maul
+Hammer · weapon
+· All classes
+Lvl 76
+53–79 dmg
+avg 66.0
+3.6s
+18.3 DPS
++8 constitution
++10 strength
+76
+53–79
+66.0
+3.6s
+18.3
+—
++8 constitution
++10 strength
+Vanguard Ration
+Food & potions
+· All classes
+Lvl 1
++700 health
+1
+—
+—
+—
+—
+—
++700 health
+Vanguard Ring
+Ring
+· All classes
+Lvl 76
++8 agility
++8 constitution
++94 max health
++8 strength
+76
+—
+—
+—
+—
+—
++8 agility
++8 constitution
++94 max health
++8 strength
+Vanguard Sabatons
+Feet
+· Warrior, Priest, Paladin
+Lvl 75
+19 armor
++9 constitution
++8 strength
+75
+—
+—
+—
+—
+19
++9 constitution
++8 strength
+Vanguard Shield
+Off hand
+· Paladin
+Lvl 76
+44 armor
++66 block
++9 constitution
+76
+—
+—
+—
+—
+44
++66 block
++9 constitution
+Vanguard Staff
+Staff · weapon
+· All classes
+Lvl 76
+34–56 dmg
+avg 45.0
+3.9s
+11.5 DPS
++15 intelligence
++10 wisdom
+76
+34–56
+45.0
+3.9s
+11.5
+—
++15 intelligence
++10 wisdom
+Vanguard Sword
+Sword · weapon
+· All classes
+Lvl 75
+47–68 dmg
+avg 57.5
+3.0s
+19.2 DPS
++6 agility
++4 crit chance
++9 strength
+75
+47–68
+57.5
+3.0s
+19.2
+—
++6 agility
++4 crit chance
++9 strength
+Vanguard Warbow
+Bow · weapon
+· two-handed
+· All classes
+Lvl 77
+68–104 dmg
+avg 86.0
+3.8s
+22.6 DPS
++11 agility
++5 crit chance
+77
+68–104
+86.0
+3.8s
+22.6
+—
++11 agility
++5 crit chance
+Velvet Cap
+Head
+· Mage, Dikles, Spiritmancer
+Lvl 48
+5 armor
++4 intelligence
++4 wisdom
+48
+—
+—
+—
+—
+5
++4 intelligence
++4 wisdom
+Velvet Gloves
+Hands
+· Mage, Dikles, Spiritmancer
+Lvl 48
+4 armor
++4 intelligence
++3 wisdom
+48
+—
+—
+—
+—
+4
++4 intelligence
++3 wisdom
+Velvet Hose
+Legs
+· Mage, Dikles, Spiritmancer
+Lvl 49
+6 armor
++4 intelligence
++4 wisdom
+49
+—
+—
+—
+—
+6
++4 intelligence
++4 wisdom
+Velvet Robe
+Chest
+· Mage, Dikles, Spiritmancer
+Lvl 50
+9 armor
++8 intelligence
++6 wisdom
+50
+—
+—
+—
+—
+9
++8 intelligence
++6 wisdom
+Velvet Slippers
+Feet
+· Mage, Dikles, Spiritmancer
+Lvl 48
+4 armor
++3 intelligence
++4 wisdom
+48
+—
+—
+—
+—
+4
++3 intelligence
++4 wisdom
+Verderer's Boots
+Feet
+· All classes
+Lvl 19
+5 armor
++2 agility
++1 dodge
+19
+—
+—
+—
+—
+5
++2 agility
++1 dodge
+Wading Boots
+Feet
+· All classes
+Lvl 58
+10 armor
++4 agility
++3 dodge
+58
+—
+—
+—
+—
+10
++4 agility
++3 dodge
+Wading Breeches
+Legs
+· All classes
+Lvl 58
+15 armor
++5 agility
++3 constitution
++2 dodge
+58
+—
+—
+—
+—
+15
++5 agility
++3 constitution
++2 dodge
+Wall Partisan
+Spear · weapon
+· All classes
+Lvl 64
+37–56 dmg
+avg 46.5
+3.4s
+13.7 DPS
++4 accuracy
++7 agility
+64
+37–56
+46.5
+3.4s
+13.7
+—
++4 accuracy
++7 agility
+Wall Shield
+Off hand
+· Paladin
+Lvl 64
+36 armor
++54 block
++6 constitution
+64
+—
+—
+—
+—
+36
++54 block
++6 constitution
+Wall Sword
+Sword · weapon
+· All classes
+Lvl 63
+39–56 dmg
+avg 47.5
+3.0s
+15.8 DPS
++3 agility
++2 crit chance
++6 strength
+63
+39–56
+47.5
+3.0s
+15.8
+—
++3 agility
++2 crit chance
++6 strength
+Watch Cuirass
+Chest
+· Warrior, Priest, Paladin
+Lvl 65
+38 armor
++8 constitution
++7 strength
+65
+—
+—
+—
+—
+38
++8 constitution
++7 strength
+Watch Gauntlets
+Hands
+· Warrior, Priest, Paladin
+Lvl 63
+15 armor
++5 constitution
++6 strength
+63
+—
+—
+—
+—
+15
++5 constitution
++6 strength
+Watch Greatsword
+Sword · weapon
+· two-handed
+· All classes
+Lvl 65
+70–104 dmg
+avg 87.0
+4.3s
+20.2 DPS
++3 crit chance
++8 strength
+65
+70–104
+87.0
+4.3s
+20.2
+—
++3 crit chance
++8 strength
+Watch Greaves
+Legs
+· Warrior, Priest, Paladin
+Lvl 64
+27 armor
++7 constitution
++6 strength
+64
+—
+—
+—
+—
+27
++7 constitution
++6 strength
+Watch Sabatons
+Feet
+· Warrior, Priest, Paladin
+Lvl 63
+15 armor
++6 constitution
++5 strength
+63
+—
+—
+—
+—
+15
++6 constitution
++5 strength
+Watch Sallet
+Head
+· Warrior, Priest, Paladin
+Lvl 63
+19 armor
++6 constitution
++6 strength
+63
+—
+—
+—
+—
+19
++6 constitution
++6 strength
+Watch Staff
+Staff · weapon
+· All classes
+Lvl 64
+28–46 dmg
+avg 37.0
+3.9s
+9.5 DPS
++12 intelligence
++7 wisdom
+64
+28–46
+37.0
+3.9s
+9.5
+—
++12 intelligence
++7 wisdom
+Waystone Ring
+Ring
+· All classes
+Lvl 10
++2 mp5
++1 wisdom
+10
+—
+—
+—
+—
+—
++2 mp5
++1 wisdom
+Whisperwood Staff
+Staff · weapon
+· All classes
+Lvl 1
+1–4 dmg
+avg 2.5
+4.0s
+0.6 DPS
++1 intelligence
++1 wisdom
+1
+1–4
+2.5
+4.0s
+0.6
+—
++1 intelligence
++1 wisdom
+Wickham Mill Plate
+Chest
+· Warrior, Priest, Paladin
+Lvl 56
+31 armor
++6 constitution
++5 strength
+56
+—
+—
+—
+—
+31
++6 constitution
++5 strength
+Widowmaker
+Dagger · weapon
+· All classes
+Lvl 16
+8–12 dmg
+avg 10.0
+2.1s
+4.8 DPS
++2 agility
++3 crit chance
+16
+8–12
+10.0
+2.1s
+4.8
+—
++2 agility
++3 crit chance
+Willow Staff
+Staff · weapon
+· All classes
+Lvl 16
+5–11 dmg
+avg 8.0
+3.9s
+2.1 DPS
++4 intelligence
++2 wisdom
+16
+5–11
+8.0
+3.9s
+2.1
+—
++4 intelligence
++2 wisdom
+Windlass Mace
+Mace · weapon
+· All classes
+Lvl 45
+29–45 dmg
+avg 37.0
+3.7s
+10.0 DPS
++4 strength
++4 wisdom
+45
+29–45
+37.0
+3.7s
+10.0
+—
++4 strength
++4 wisdom
+Withy Cap
+Head
+· All classes
+Lvl 14
+3 armor
+14
+—
+—
+—
+—
+3
+—
+Withy-Cutter's Axe
+Axe · weapon
+· All classes
+Lvl 45
+27–42 dmg
+avg 34.5
+3.4s
+10.1 DPS
++2 constitution
++4 strength
+45
+27–42
+34.5
+3.4s
+10.1
+—
++2 constitution
++4 strength
+Wolfstooth Band
+Ring
+· All classes
+Lvl 3
++1 agility
+3
+—
+—
+—
+—
+—
++1 agility
+Woodcutter's Axe
+Tool · axe
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Woodworker's Saw
+Tool · saw
+· All classes
+Lvl 1
+1
+—
+—
+—
+—
+—
+—
+Worn Boots
+Feet
+· All classes
+Lvl 1
+1 armor
+1
+—
+—
+—
+—
+1
+—
+Worn Dirk
+Dagger · weapon
+· All classes
+Lvl 1
+2–3 dmg
+avg 2.5
+2.4s
+1.0 DPS
+1
+2–3
+2.5
+2.4s
+1.0
+—
+—
+Wyrmkeeper's Crook
+Staff · weapon
+· All classes
+Lvl 25
+8–15 dmg
+avg 11.5
+3.9s
+2.9 DPS
++5 intelligence
++3 wisdom
+25
+8–15
+11.5
+3.9s
+2.9
+—
++5 intelligence
++3 wisdom
+Wyrmkeeper's Gauntlets
+Hands
+· All classes
+Lvl 18
+5 armor
++1 constitution
++2 strength
+18
+—
+—
+—
+—
+5
++1 constitution
++2 strength
+Wyrmmaster's Ring
+Ring
+· All classes
+Lvl 25
++3 constitution
++20 max health
++2 strength
+25
+—
+—
+—
+—
+—
++3 constitution
++20 max health
++2 strength
+We can't find the internet
+Attempting to reconnect
+Something went wrong!
+Attempting to reconnect

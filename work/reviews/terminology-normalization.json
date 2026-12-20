@@ -1,0 +1,311 @@
+{
+  "generatedAt": "2026-12-18T17:28:49.317Z",
+  "rules": [
+    {
+      "id": "ash-tree",
+      "from": "梣",
+      "to": "白蜡"
+    },
+    {
+      "id": "menders-a",
+      "from": "缝补者",
+      "to": "疗伤者"
+    },
+    {
+      "id": "menders-b",
+      "from": "医者",
+      "to": "疗伤者"
+    },
+    {
+      "id": "kindler-abbess-a",
+      "from": "投火女院长",
+      "to": "燃火女院长"
+    },
+    {
+      "id": "kindler-abbess-b",
+      "from": "司火女院长",
+      "to": "燃火女院长"
+    },
+    {
+      "id": "kindlers-a",
+      "from": "投火者",
+      "to": "燃火者"
+    },
+    {
+      "id": "kindlers-b",
+      "from": "司火者",
+      "to": "燃火者"
+    },
+    {
+      "id": "kindlers-c",
+      "from": "司火师",
+      "to": "燃火者"
+    },
+    {
+      "id": "kindlers-d",
+      "from": "纵火者",
+      "to": "燃火者"
+    },
+    {
+      "id": "outrider-captain",
+      "from": "斥候队长",
+      "to": "游骑兵队长"
+    },
+    {
+      "id": "ebbing",
+      "from": "退潮镇",
+      "to": "埃宾"
+    },
+    {
+      "id": "ninetines-a",
+      "from": "九叉老鹿",
+      "to": "老九叉"
+    },
+    {
+      "id": "ninetines-b",
+      "from": "老九十九",
+      "to": "老九叉"
+    },
+    {
+      "id": "ninetines-c",
+      "from": "老鹿“老九叉”",
+      "to": "老九叉"
+    },
+    {
+      "id": "gyrth-a",
+      "from": "吉尔思",
+      "to": "格尔斯"
+    },
+    {
+      "id": "gyrth-wyrm",
+      "from": "格斯巨龙",
+      "to": "格尔斯龙"
+    },
+    {
+      "id": "black-wat",
+      "from": "黑瓦特",
+      "to": "黑沃特"
+    },
+    {
+      "id": "likenesses-a",
+      "from": "拟形水影",
+      "to": "拟像"
+    },
+    {
+      "id": "likenesses-b",
+      "from": "摹容",
+      "to": "拟像"
+    },
+    {
+      "id": "first-brand-a",
+      "from": "初印之龙",
+      "to": "初烙"
+    },
+    {
+      "id": "first-brand-b",
+      "from": "第一烙印",
+      "to": "初烙"
+    },
+    {
+      "id": "marshal-weapon",
+      "from": "执法官短杖",
+      "to": "元帅权杖"
+    },
+    {
+      "id": "marshal-rank",
+      "from": "执法官",
+      "to": "元帅"
+    },
+    {
+      "id": "melt-sick-a",
+      "from": "融水病患",
+      "to": "融疫者"
+    },
+    {
+      "id": "melt-sick-b",
+      "from": "融水病",
+      "to": "融疫"
+    },
+    {
+      "id": "malachy",
+      "from": "马拉基",
+      "to": "马拉奇"
+    },
+    {
+      "id": "ysane",
+      "from": "伊萨妮",
+      "to": "伊珊"
+    },
+    {
+      "id": "ysane-cup",
+      "from": "伊珊的酒杯",
+      "to": "伊珊之杯"
+    },
+    {
+      "id": "word-downstream",
+      "from": "顺流传信",
+      "to": "顺流传言"
+    },
+    {
+      "id": "hagg-inn",
+      "from": "牧贩客栈",
+      "to": "哈格客栈"
+    },
+    {
+      "id": "hanger-axe",
+      "from": "悬木斧",
+      "to": "汉格斧"
+    },
+    {
+      "id": "hanger-wood",
+      "from": "悬木林",
+      "to": "汉格伍德"
+    },
+    {
+      "id": "hask",
+      "from": "哈斯的盾墙盾",
+      "to": "哈斯克的盾墙盾"
+    },
+    {
+      "id": "fennick-hythe",
+      "from": "芬尼克的渡口",
+      "to": "芬尼克渡口"
+    },
+    {
+      "id": "hospice-a",
+      "from": "善堂",
+      "to": "安养院"
+    },
+    {
+      "id": "hospice-b",
+      "from": "收容所",
+      "to": "安养院"
+    },
+    {
+      "id": "hospice-c",
+      "from": "医所",
+      "to": "安养院"
+    },
+    {
+      "id": "postern",
+      "from": "后门",
+      "to": "边门"
+    },
+    {
+      "id": "bridge-warden-a",
+      "from": "桥守卫",
+      "to": "桥戍官"
+    },
+    {
+      "id": "bridge-warden-blade",
+      "from": "守卫之刃",
+      "to": "桥戍官之刃"
+    },
+    {
+      "id": "bridge-warden-glaive",
+      "from": "守卫的长柄刀",
+      "to": "桥戍官的长柄刀"
+    },
+    {
+      "id": "wardens-lodge",
+      "from": "守望者小屋",
+      "to": "守林人小屋"
+    },
+    {
+      "id": "wyrmkeeper-a",
+      "from": "蛟龙看守",
+      "to": "驯龙人"
+    },
+    {
+      "id": "wyrmkeeper-b",
+      "from": "龙兽看守",
+      "to": "驯龙人"
+    },
+    {
+      "id": "wyrmmaster",
+      "from": "御龙大师",
+      "to": "御龙总管"
+    },
+    {
+      "id": "wyrm-general",
+      "from": "蛟龙",
+      "to": "龙兽"
+    },
+    {
+      "id": "hartwood",
+      "from": "哈特伍德",
+      "to": "牡鹿林"
+    },
+    {
+      "id": "beaver-pond",
+      "from": "河狸塘",
+      "to": "河狸池"
+    },
+    {
+      "id": "sallow-river",
+      "from": "苍柳泽",
+      "to": "苍柳河"
+    },
+    {
+      "id": "hoarfrost-deserters",
+      "from": "霜寒逃兵",
+      "to": "白霜逃兵"
+    },
+    {
+      "id": "armor-word",
+      "from": "甲胄",
+      "to": "护甲"
+    },
+    {
+      "id": "arming-sword",
+      "from": "王冠骑士剑",
+      "to": "王冠武装剑"
+    },
+    {
+      "id": "hythe-port",
+      "from": "港口",
+      "to": "海港"
+    },
+    {
+      "id": "bull-femur",
+      "from": "公驼鹿腿骨",
+      "to": "公驼鹿股骨"
+    },
+    {
+      "id": "miners-pickaxe",
+      "from": "矿镐",
+      "to": "矿工镐"
+    },
+    {
+      "id": "diggers-shovel",
+      "from": "挖掘铲",
+      "to": "挖掘工的铲子"
+    },
+    {
+      "id": "tarn-gate",
+      "from": "暗湖门",
+      "to": "暗湖关"
+    }
+  ],
+  "counts": {},
+  "totalChangedStrings": 0,
+  "additions": 174,
+  "overrides": 9,
+  "patchCounts": {},
+  "patchSkipped": {
+    "bronze-saw": 1,
+    "ebbing-eelskin-boots": 1,
+    "navvys-pick": 1
+  },
+  "packCounts": {},
+  "packSkipped": {
+    "cl105-duplicate": 1,
+    "cl15-frost": 1,
+    "cl15-heating": 1,
+    "cl48-fine": 1,
+    "cl90-icepick": 1,
+    "cl92-quarter": 1
+  },
+  "patchFailures": [],
+  "packFailures": []
+}

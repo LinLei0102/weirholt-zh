@@ -1,0 +1,1489 @@
+{
+  "generatedAt": "2026-12-18T15:27:13.392Z",
+  "ok": true,
+  "stats": {
+    "items": {
+      "files": 3,
+      "translated": 723,
+      "total": 723
+    },
+    "quests": {
+      "files": 5,
+      "translated": 149,
+      "total": 149,
+      "asks": 233,
+      "rewards": 419,
+      "names": 423,
+      "namesNotInQuestData": [
+        "The Clear Well",
+        "The Hollow",
+        "The Hoarfrost Band",
+        "The Reach",
+        "The West Gate",
+        "The Sinks",
+        "The Scar",
+        "Brood Scar",
+        "The Lower Works",
+        "Mother's Pit",
+        "The Fount",
+        "The Long Rest",
+        "The Ice Falls",
+        "The Hall",
+        "The Ashmark",
+        "The Cuttings",
+        "The Settling Ponds",
+        "The Stair",
+        "The Weir Lock",
+        "The Queen's Fountain",
+        "The King's Road",
+        "The Toll Bridge",
+        "The Ox Gate",
+        "The East Road",
+        "The East Gate",
+        "The Brede Road",
+        "The Eel Fen",
+        "The Lower Fort",
+        "The Upper Forts",
+        "The Thin Fields",
+        "The Ash Bridge",
+        "The King's Water",
+        "The Quiet",
+        "Free Traders"
+      ]
+    },
+    "changelog": {
+      "files": 3,
+      "translated": 138,
+      "total": 138
+    },
+    "cards": {
+      "translated": 302,
+      "kept": 2
+    }
+  },
+  "conflictCount": 203,
+  "conflicts": [
+    {
+      "key": "A Marshal's Baton",
+      "existing": "元帅权杖",
+      "incoming": "执法官短杖",
+      "domain": "item.name",
+      "slug": "marshals-baton"
+    },
+    {
+      "key": "A short staff of black wood capped with brass at both ends. Marshal Tenley has three. She says this is the one she doesn't throw.",
+      "existing": "一根黑木短杖，两端包着黄铜。坦利元帅有三根。她说这一根是她从不扔出去的那根。",
+      "incoming": "一根黑木短杖，两端包着黄铜。坦利执法官有三根。她说这一根是她从不扔出去的那根。",
+      "domain": "item.description",
+      "slug": "marshals-baton"
+    },
+    {
+      "key": "A Mender's Satchel",
+      "existing": "疗伤者的挎包",
+      "incoming": "缝补者的挎包",
+      "domain": "item.name",
+      "slug": "menders-satchel"
+    },
+    {
+      "key": "Silver, with an ash tree cut in the bezel, and round it in small letters a family's name that means nothing here.",
+      "existing": "银质，戒面刻着一棵白蜡树，周围以细小的字环刻着一个在此地毫无意义的家族姓氏。",
+      "incoming": "银质，戒面刻着一棵梣树，周围以细小的字环刻着一个在此地毫无意义的家族姓氏。",
+      "domain": "item.description",
+      "slug": "ashmark-signet"
+    },
+    {
+      "key": "A plain ash staff that hums faintly with stored power.",
+      "existing": "一根朴素的白蜡木法杖，因蕴藏的力量而微微嗡鸣。",
+      "incoming": "一根朴素的梣木法杖，因蕴藏的力量而微微嗡鸣。",
+      "domain": "item.description",
+      "slug": "apprentice-staff"
+    },
+    {
+      "key": "Ashwood Staff",
+      "existing": "白蜡木法杖",
+      "incoming": "梣木法杖",
+      "domain": "item.name",
+      "slug": "ashwood-staff"
+    },
+    {
+      "key": "An ash punting pole cut down to a staff, iron-shod at the foot. It has felt the bottom of every reach on the river.",
+      "existing": "一根白蜡木撑船篙截短成的法杖，底端包铁。河上每一段宽阔的水域，它都曾探过底。",
+      "incoming": "一根梣木撑船篙截短成的法杖，底端包铁。河上每一段宽阔的水域，它都曾探过底。",
+      "domain": "item.description",
+      "slug": "ebbing-quant-staff"
+    },
+    {
+      "key": "Battery Kindler's Staff",
+      "existing": "炮台燃火者法杖",
+      "incoming": "炮台司火师法杖",
+      "domain": "item.name",
+      "slug": "battery-staff"
+    },
+    {
+      "key": "Bearded Axe of the Hythe",
+      "existing": "海港长须斧",
+      "incoming": "王冠港长须斧",
+      "domain": "item.name",
+      "slug": "crown-bearded-axe"
+    },
+    {
+      "key": "Ash, eight feet, with a hook under the point. Every ship out of the Hythe carries a rack of them.",
+      "existing": "白蜡木杆，长八英尺，矛尖下带一只钩。凡是驶出海港的船，都会备上一架。",
+      "incoming": "梣木杆，长八英尺，矛尖下带一只钩。凡是驶出王冠港的船，都会备上一架。",
+      "domain": "item.description",
+      "slug": "crown-boarding-pike"
+    },
+    {
+      "key": "Three barbed tines on an ash haft, worn pale where one man's hand held it for twenty years.",
+      "existing": "白蜡木杆上装着三根带倒钩的矛齿，其中一处被一只手握了二十年，磨得发白。",
+      "incoming": "梣木杆上装着三根带倒钩的矛齿，其中一处被一只手握了二十年，磨得发白。",
+      "domain": "item.description",
+      "slug": "bracks-eel-spear"
+    },
+    {
+      "key": "A bronze saw blade in a hazel frame. It bites on the push.",
+      "existing": "青铜锯条装在榛木锯架上，往前推时，锯齿才咬进木头。",
+      "incoming": "青铜锯条装在榛木锯架上，推出去时最咬木。",
+      "domain": "item.description",
+      "slug": "bronze-saw"
+    },
+    {
+      "key": "A square bronze head on an ash haft. Subtle it is not.",
+      "existing": "白蜡木柄上安着方正的青铜锤头。它可跟含蓄沾不上边。",
+      "incoming": "梣木柄上安着方正的青铜锤头。它可跟含蓄沾不上边。",
+      "domain": "item.description",
+      "slug": "bronze-warhammer"
+    },
+    {
+      "key": "A long ash goad with an iron point. There is no horse to use it on.",
+      "existing": "白蜡木长杆，装着铁尖。却已经没有马可供它驱赶了。",
+      "incoming": "梣木长杆，装着铁尖。却已经没有马可供它驱赶了。",
+      "domain": "item.description",
+      "slug": "carters-goad"
+    },
+    {
+      "key": "Ash, with a cross-piece for hanging a lantern from. The host's chaplain walks the lines with it at night.",
+      "existing": "白蜡木所制，带一根挂灯笼用的横木。军中的随军牧师夜里拄着它巡视防线。",
+      "incoming": "梣木所制，带一根挂灯笼用的横木。军中的随军牧师夜里拄着它巡视防线。",
+      "domain": "item.description",
+      "slug": "chaplains-staff"
+    },
+    {
+      "key": "Cloudy Chest Agility Tincture",
+      "existing": "浑浊型胸部敏捷酊剂",
+      "incoming": "浑浊胸部敏捷酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-agility-tincture"
+    },
+    {
+      "key": "Cloudy Chest Armor Tincture",
+      "existing": "浑浊型胸部护甲酊剂",
+      "incoming": "浑浊胸部护甲酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-armor-tincture"
+    },
+    {
+      "key": "Cloudy Chest Charisma Tincture",
+      "existing": "浑浊型胸部魅力酊剂",
+      "incoming": "浑浊胸部魅力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-charisma-tincture"
+    },
+    {
+      "key": "Cloudy Chest Constitution Tincture",
+      "existing": "浑浊型胸部体质酊剂",
+      "incoming": "浑浊胸部体质酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-constitution-tincture"
+    },
+    {
+      "key": "Cloudy Chest Crit Chance Tincture",
+      "existing": "浑浊型胸部暴击率酊剂",
+      "incoming": "浑浊胸部暴击率酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-crit-tincture"
+    },
+    {
+      "key": "Cloudy Chest Dodge Tincture",
+      "existing": "浑浊型胸部闪避酊剂",
+      "incoming": "浑浊胸部闪避酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-dodge-tincture"
+    },
+    {
+      "key": "Cloudy Chest Health Every 5 Seconds Tincture",
+      "existing": "浑浊型胸部生命回复酊剂（每 5 秒）",
+      "incoming": "浑浊胸部每 5 秒回复生命酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-hp5-tincture"
+    },
+    {
+      "key": "Cloudy Chest Intelligence Tincture",
+      "existing": "浑浊型胸部智力酊剂",
+      "incoming": "浑浊胸部智力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-intelligence-tincture"
+    },
+    {
+      "key": "Cloudy Chest Mana Every 5 Seconds Tincture",
+      "existing": "浑浊型胸部法力回复酊剂（每 5 秒）",
+      "incoming": "浑浊胸部每 5 秒回复法力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-mp5-tincture"
+    },
+    {
+      "key": "Cloudy Chest Max Health Tincture",
+      "existing": "浑浊型胸部最大生命酊剂",
+      "incoming": "浑浊胸部最大生命酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-max-hp-tincture"
+    },
+    {
+      "key": "Cloudy Chest Strength Tincture",
+      "existing": "浑浊型胸部力量酊剂",
+      "incoming": "浑浊胸部力量酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-strength-tincture"
+    },
+    {
+      "key": "Cloudy Chest Wisdom Tincture",
+      "existing": "浑浊型胸部智慧酊剂",
+      "incoming": "浑浊胸部智慧酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-chest-wisdom-tincture"
+    },
+    {
+      "key": "Cloudy Feet Agility Tincture",
+      "existing": "浑浊型脚部敏捷酊剂",
+      "incoming": "浑浊脚部敏捷酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-feet-agility-tincture"
+    },
+    {
+      "key": "Cloudy Feet Armor Tincture",
+      "existing": "浑浊型脚部护甲酊剂",
+      "incoming": "浑浊脚部护甲酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-feet-armor-tincture"
+    },
+    {
+      "key": "Cloudy Feet Attack Speed Tincture",
+      "existing": "浑浊型脚部攻击速度酊剂",
+      "incoming": "浑浊脚部攻击速度酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-feet-attack-speed-tincture"
+    },
+    {
+      "key": "Cloudy Feet Charisma Tincture",
+      "existing": "浑浊型脚部魅力酊剂",
+      "incoming": "浑浊脚部魅力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-feet-charisma-tincture"
+    },
+    {
+      "key": "Cloudy Feet Constitution Tincture",
+      "existing": "浑浊型脚部体质酊剂",
+      "incoming": "浑浊脚部体质酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-feet-constitution-tincture"
+    },
+    {
+      "key": "Cloudy Feet Dodge Tincture",
+      "existing": "浑浊型脚部闪避酊剂",
+      "incoming": "浑浊脚部闪避酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-feet-dodge-tincture"
+    },
+    {
+      "key": "Cloudy Feet Intelligence Tincture",
+      "existing": "浑浊型脚部智力酊剂",
+      "incoming": "浑浊脚部智力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-feet-intelligence-tincture"
+    },
+    {
+      "key": "Cloudy Feet Strength Tincture",
+      "existing": "浑浊型脚部力量酊剂",
+      "incoming": "浑浊脚部力量酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-feet-strength-tincture"
+    },
+    {
+      "key": "Cloudy Feet Wisdom Tincture",
+      "existing": "浑浊型脚部智慧酊剂",
+      "incoming": "浑浊脚部智慧酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-feet-wisdom-tincture"
+    },
+    {
+      "key": "Cloudy Hands Accuracy Tincture",
+      "existing": "浑浊型手部命中酊剂",
+      "incoming": "浑浊手部命中酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-accuracy-tincture"
+    },
+    {
+      "key": "Cloudy Hands Agility Tincture",
+      "existing": "浑浊型手部敏捷酊剂",
+      "incoming": "浑浊手部敏捷酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-agility-tincture"
+    },
+    {
+      "key": "Cloudy Hands Armor Tincture",
+      "existing": "浑浊型手部护甲酊剂",
+      "incoming": "浑浊手部护甲酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-armor-tincture"
+    },
+    {
+      "key": "Cloudy Hands Attack Speed Tincture",
+      "existing": "浑浊型手部攻击速度酊剂",
+      "incoming": "浑浊手部攻击速度酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-attack-speed-tincture"
+    },
+    {
+      "key": "Cloudy Hands Charisma Tincture",
+      "existing": "浑浊型手部魅力酊剂",
+      "incoming": "浑浊手部魅力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-charisma-tincture"
+    },
+    {
+      "key": "Cloudy Hands Constitution Tincture",
+      "existing": "浑浊型手部体质酊剂",
+      "incoming": "浑浊手部体质酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-constitution-tincture"
+    },
+    {
+      "key": "Cloudy Hands Crit Chance Tincture",
+      "existing": "浑浊型手部暴击率酊剂",
+      "incoming": "浑浊手部暴击率酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-crit-tincture"
+    },
+    {
+      "key": "Cloudy Hands Dodge Tincture",
+      "existing": "浑浊型手部闪避酊剂",
+      "incoming": "浑浊手部闪避酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-dodge-tincture"
+    },
+    {
+      "key": "Cloudy Hands Health Every 5 Seconds Tincture",
+      "existing": "浑浊型手部生命回复酊剂（每 5 秒）",
+      "incoming": "浑浊手部每 5 秒回复生命酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-hp5-tincture"
+    },
+    {
+      "key": "Cloudy Hands Intelligence Tincture",
+      "existing": "浑浊型手部智力酊剂",
+      "incoming": "浑浊手部智力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-intelligence-tincture"
+    },
+    {
+      "key": "Cloudy Hands Mana Every 5 Seconds Tincture",
+      "existing": "浑浊型手部法力回复酊剂（每 5 秒）",
+      "incoming": "浑浊手部每 5 秒回复法力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-mp5-tincture"
+    },
+    {
+      "key": "Cloudy Hands Strength Tincture",
+      "existing": "浑浊型手部力量酊剂",
+      "incoming": "浑浊手部力量酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-strength-tincture"
+    },
+    {
+      "key": "Cloudy Hands Wisdom Tincture",
+      "existing": "浑浊型手部智慧酊剂",
+      "incoming": "浑浊手部智慧酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-hands-wisdom-tincture"
+    },
+    {
+      "key": "Cloudy Head Accuracy Tincture",
+      "existing": "浑浊型头部命中酊剂",
+      "incoming": "浑浊头部命中酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-accuracy-tincture"
+    },
+    {
+      "key": "Cloudy Head Agility Tincture",
+      "existing": "浑浊型头部敏捷酊剂",
+      "incoming": "浑浊头部敏捷酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-agility-tincture"
+    },
+    {
+      "key": "Cloudy Head Armor Tincture",
+      "existing": "浑浊型头部护甲酊剂",
+      "incoming": "浑浊头部护甲酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-armor-tincture"
+    },
+    {
+      "key": "Cloudy Head Charisma Tincture",
+      "existing": "浑浊型头部魅力酊剂",
+      "incoming": "浑浊头部魅力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-charisma-tincture"
+    },
+    {
+      "key": "Cloudy Head Constitution Tincture",
+      "existing": "浑浊型头部体质酊剂",
+      "incoming": "浑浊头部体质酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-constitution-tincture"
+    },
+    {
+      "key": "Cloudy Head Crit Chance Tincture",
+      "existing": "浑浊型头部暴击率酊剂",
+      "incoming": "浑浊头部暴击率酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-crit-tincture"
+    },
+    {
+      "key": "Cloudy Head Dodge Tincture",
+      "existing": "浑浊型头部闪避酊剂",
+      "incoming": "浑浊头部闪避酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-dodge-tincture"
+    },
+    {
+      "key": "Cloudy Head Intelligence Tincture",
+      "existing": "浑浊型头部智力酊剂",
+      "incoming": "浑浊头部智力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-intelligence-tincture"
+    },
+    {
+      "key": "Cloudy Head Max Health Tincture",
+      "existing": "浑浊型头部最大生命酊剂",
+      "incoming": "浑浊头部最大生命酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-max-hp-tincture"
+    },
+    {
+      "key": "Cloudy Head Strength Tincture",
+      "existing": "浑浊型头部力量酊剂",
+      "incoming": "浑浊头部力量酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-strength-tincture"
+    },
+    {
+      "key": "Cloudy Head Wisdom Tincture",
+      "existing": "浑浊型头部智慧酊剂",
+      "incoming": "浑浊头部智慧酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-head-wisdom-tincture"
+    },
+    {
+      "key": "Cloudy Legs Agility Tincture",
+      "existing": "浑浊型腿部敏捷酊剂",
+      "incoming": "浑浊腿部敏捷酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-legs-agility-tincture"
+    },
+    {
+      "key": "Cloudy Legs Armor Tincture",
+      "existing": "浑浊型腿部护甲酊剂",
+      "incoming": "浑浊腿部护甲酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-legs-armor-tincture"
+    },
+    {
+      "key": "Cloudy Legs Charisma Tincture",
+      "existing": "浑浊型腿部魅力酊剂",
+      "incoming": "浑浊腿部魅力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-legs-charisma-tincture"
+    },
+    {
+      "key": "Cloudy Legs Constitution Tincture",
+      "existing": "浑浊型腿部体质酊剂",
+      "incoming": "浑浊腿部体质酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-legs-constitution-tincture"
+    },
+    {
+      "key": "Cloudy Legs Dodge Tincture",
+      "existing": "浑浊型腿部闪避酊剂",
+      "incoming": "浑浊腿部闪避酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-legs-dodge-tincture"
+    },
+    {
+      "key": "Cloudy Legs Intelligence Tincture",
+      "existing": "浑浊型腿部智力酊剂",
+      "incoming": "浑浊腿部智力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-legs-intelligence-tincture"
+    },
+    {
+      "key": "Cloudy Legs Strength Tincture",
+      "existing": "浑浊型腿部力量酊剂",
+      "incoming": "浑浊腿部力量酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-legs-strength-tincture"
+    },
+    {
+      "key": "Cloudy Legs Wisdom Tincture",
+      "existing": "浑浊型腿部智慧酊剂",
+      "incoming": "浑浊腿部智慧酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-legs-wisdom-tincture"
+    },
+    {
+      "key": "Cloudy Main-hand Weapon Damage Tincture",
+      "existing": "浑浊型主手武器伤害酊剂",
+      "incoming": "浑浊主手武器伤害酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-weapon-damage-tincture"
+    },
+    {
+      "key": "Cloudy Main-hand Weapon Speed Tincture",
+      "existing": "浑浊型主手武器速度酊剂",
+      "incoming": "浑浊主手武器速度酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-weapon-speed-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Agility Tincture",
+      "existing": "浑浊型副手敏捷酊剂",
+      "incoming": "浑浊副手敏捷酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-agility-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Armor Tincture",
+      "existing": "浑浊型副手护甲酊剂",
+      "incoming": "浑浊副手护甲酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-armor-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Block Tincture",
+      "existing": "浑浊型副手格挡酊剂",
+      "incoming": "浑浊副手格挡酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-block-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Charisma Tincture",
+      "existing": "浑浊型副手魅力酊剂",
+      "incoming": "浑浊副手魅力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-charisma-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Constitution Tincture",
+      "existing": "浑浊型副手体质酊剂",
+      "incoming": "浑浊副手体质酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-constitution-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Crit Chance Tincture",
+      "existing": "浑浊型副手暴击率酊剂",
+      "incoming": "浑浊副手暴击率酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-crit-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Intelligence Tincture",
+      "existing": "浑浊型副手智力酊剂",
+      "incoming": "浑浊副手智力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-intelligence-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Max Health Tincture",
+      "existing": "浑浊型副手最大生命酊剂",
+      "incoming": "浑浊副手最大生命酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-max-hp-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Spirit Time Tincture",
+      "existing": "浑浊型副手灵体持续时间酊剂",
+      "incoming": "浑浊副手灵体持续时间酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-spirit-duration-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Strength Tincture",
+      "existing": "浑浊型副手力量酊剂",
+      "incoming": "浑浊副手力量酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-strength-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Weapon Damage Tincture",
+      "existing": "浑浊型副手武器伤害酊剂",
+      "incoming": "浑浊副手武器伤害酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-weapon-damage-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Weapon Speed Tincture",
+      "existing": "浑浊型副手武器速度酊剂",
+      "incoming": "浑浊副手武器速度酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-weapon-speed-tincture"
+    },
+    {
+      "key": "Cloudy Off-hand Wisdom Tincture",
+      "existing": "浑浊型副手智慧酊剂",
+      "incoming": "浑浊副手智慧酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-offhand-wisdom-tincture"
+    },
+    {
+      "key": "Cloudy Ring Accuracy Tincture",
+      "existing": "浑浊型戒指命中酊剂",
+      "incoming": "浑浊戒指命中酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-accuracy-tincture"
+    },
+    {
+      "key": "Cloudy Ring Agility Tincture",
+      "existing": "浑浊型戒指敏捷酊剂",
+      "incoming": "浑浊戒指敏捷酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-agility-tincture"
+    },
+    {
+      "key": "Cloudy Ring Charisma Tincture",
+      "existing": "浑浊型戒指魅力酊剂",
+      "incoming": "浑浊戒指魅力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-charisma-tincture"
+    },
+    {
+      "key": "Cloudy Ring Constitution Tincture",
+      "existing": "浑浊型戒指体质酊剂",
+      "incoming": "浑浊戒指体质酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-constitution-tincture"
+    },
+    {
+      "key": "Cloudy Ring Crit Chance Tincture",
+      "existing": "浑浊型戒指暴击率酊剂",
+      "incoming": "浑浊戒指暴击率酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-crit-tincture"
+    },
+    {
+      "key": "Cloudy Ring Damage Tincture",
+      "existing": "浑浊型戒指伤害酊剂",
+      "incoming": "浑浊戒指伤害酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-damage-tincture"
+    },
+    {
+      "key": "Cloudy Ring Dodge Tincture",
+      "existing": "浑浊型戒指闪避酊剂",
+      "incoming": "浑浊戒指闪避酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-dodge-tincture"
+    },
+    {
+      "key": "Cloudy Ring Health Every 5 Seconds Tincture",
+      "existing": "浑浊型戒指生命回复酊剂（每 5 秒）",
+      "incoming": "浑浊戒指每 5 秒回复生命酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-hp5-tincture"
+    },
+    {
+      "key": "Cloudy Ring Intelligence Tincture",
+      "existing": "浑浊型戒指智力酊剂",
+      "incoming": "浑浊戒指智力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-intelligence-tincture"
+    },
+    {
+      "key": "Cloudy Ring Mana Every 5 Seconds Tincture",
+      "existing": "浑浊型戒指法力回复酊剂（每 5 秒）",
+      "incoming": "浑浊戒指每 5 秒回复法力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-mp5-tincture"
+    },
+    {
+      "key": "Cloudy Ring Max Health Tincture",
+      "existing": "浑浊型戒指最大生命酊剂",
+      "incoming": "浑浊戒指最大生命酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-max-hp-tincture"
+    },
+    {
+      "key": "Cloudy Ring Strength Tincture",
+      "existing": "浑浊型戒指力量酊剂",
+      "incoming": "浑浊戒指力量酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-strength-tincture"
+    },
+    {
+      "key": "Cloudy Ring Wisdom Tincture",
+      "existing": "浑浊型戒指智慧酊剂",
+      "incoming": "浑浊戒指智慧酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-ring-wisdom-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Accuracy Tincture",
+      "existing": "浑浊型武器命中酊剂",
+      "incoming": "浑浊武器命中酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-accuracy-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Agility Tincture",
+      "existing": "浑浊型武器敏捷酊剂",
+      "incoming": "浑浊武器敏捷酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-agility-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Attack Speed Tincture",
+      "existing": "浑浊型武器攻击速度酊剂",
+      "incoming": "浑浊武器攻击速度酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-attack-speed-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Charisma Tincture",
+      "existing": "浑浊型武器魅力酊剂",
+      "incoming": "浑浊武器魅力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-charisma-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Constitution Tincture",
+      "existing": "浑浊型武器体质酊剂",
+      "incoming": "浑浊武器体质酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-constitution-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Crit Chance Tincture",
+      "existing": "浑浊型武器暴击率酊剂",
+      "incoming": "浑浊武器暴击率酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-crit-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Damage Tincture",
+      "existing": "浑浊型武器伤害酊剂",
+      "incoming": "浑浊武器伤害酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-damage-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Intelligence Tincture",
+      "existing": "浑浊型武器智力酊剂",
+      "incoming": "浑浊武器智力酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-intelligence-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Max Health Tincture",
+      "existing": "浑浊型武器最大生命酊剂",
+      "incoming": "浑浊武器最大生命酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-max-hp-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Strength Tincture",
+      "existing": "浑浊型武器力量酊剂",
+      "incoming": "浑浊武器力量酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-strength-tincture"
+    },
+    {
+      "key": "Cloudy Weapon Wisdom Tincture",
+      "existing": "浑浊型武器智慧酊剂",
+      "incoming": "浑浊武器智慧酊剂",
+      "domain": "item.name",
+      "slug": "cloudy-weapon-wisdom-tincture"
+    },
+    {
+      "key": "Ash, shod with iron at the foot, and notched at the top for every crossing.",
+      "existing": "白蜡木手杖，杖脚包铁，杖顶每翻越一次便添一道刻痕。",
+      "incoming": "梣木手杖，杖脚包铁，杖顶每翻越一次便添一道刻痕。",
+      "domain": "item.description",
+      "slug": "coll-walking-staff"
+    },
+    {
+      "key": "Crown Arming Sword",
+      "existing": "王冠武装剑",
+      "incoming": "王冠骑士剑",
+      "domain": "item.name",
+      "slug": "crown-arming-sword"
+    },
+    {
+      "key": "A cordial of wild thyme off the downs, sharp and sweet. The Menders make it for the wounded.",
+      "existing": "用丘陵上采来的野百里香酿成的甘露，辛冽而甘甜。疗伤者们把它制来给伤者饮用。",
+      "incoming": "用丘陵上采来的野百里香酿成的甘露，辛冽而甘甜。缝补者们把它制来给伤者饮用。",
+      "domain": "item.description",
+      "slug": "downs-cordial"
+    },
+    {
+      "key": "Ebbing Eel Pie",
+      "existing": "埃宾鳗鱼派",
+      "incoming": "退潮镇鳗鱼派",
+      "domain": "item.name",
+      "slug": "ebbing-eel-pie"
+    },
+    {
+      "key": "Eel Glaive",
+      "existing": "鳗鱼长戟",
+      "incoming": "退潮镇鳗鱼长戟",
+      "domain": "item.name",
+      "slug": "ebbing-eel-glaive"
+    },
+    {
+      "key": "A many-tined fork on an ash pole, for eels. The barbs go in easily. Getting them out is the eel's business.",
+      "existing": "白蜡木杆上的多齿鱼叉，专捕鳗鱼。倒钩扎进去容易，拔出来就是鳗鱼自己的事了。",
+      "incoming": "梣木杆上的多齿鱼叉，专捕鳗鱼。倒钩扎进去容易，拔出来就是鳗鱼自己的事了。",
+      "domain": "item.description",
+      "slug": "eel-spear"
+    },
+    {
+      "key": "Soft boots that grip a wet plank. Ferrymen wear nothing else.",
+      "existing": "柔软的靴子，抓地牢靠，踩在湿木板上也不滑。摆渡人除了这个，什么都不穿。",
+      "incoming": "柔软的靴子，抓地牢靠，踩在湿木板上也不滑。摆渡人脚上只穿这个。",
+      "domain": "item.description",
+      "slug": "ebbing-eelskin-boots"
+    },
+    {
+      "key": "Fell Ash Staff",
+      "existing": "荒原白蜡木法杖",
+      "incoming": "荒原梣木法杖",
+      "domain": "item.name",
+      "slug": "fell-ash-staff"
+    },
+    {
+      "key": "Mountain ash, cut from a gill and shod with iron at both ends.",
+      "existing": "山白蜡木，取自一道山涧，两端包铁。",
+      "incoming": "山梣木，取自一道山涧，两端包铁。",
+      "domain": "item.description",
+      "slug": "fell-ash-staff"
+    },
+    {
+      "key": "Greased to the knee. They have been in the Sallow and come out again.",
+      "existing": "靴筒上的油脂一直抹到膝头。它们进过苍柳河，又从那里面走了出来。",
+      "incoming": "靴筒上的油脂一直抹到膝头。它们进过苍柳泽，又从那里面走了出来。",
+      "domain": "item.description",
+      "slug": "fenmans-boots"
+    },
+    {
+      "key": "Hanger Axe",
+      "existing": "汉格斧",
+      "incoming": "悬木斧",
+      "domain": "item.name",
+      "slug": "hanger-axe"
+    },
+    {
+      "key": "A woodman's axe from Hanger Wood, ground to an edge for something other than beech.",
+      "existing": "这把伐木斧来自汉格伍德，重新磨利的锋刃要对付的已不只是山毛榉。",
+      "incoming": "这把伐木斧来自悬木林，重新磨利的锋刃要对付的已不只是山毛榉。",
+      "domain": "item.description",
+      "slug": "hanger-axe"
+    },
+    {
+      "key": "Black oak shod with brass, notched every foot for sounding the Hythe at low water.",
+      "existing": "包着黄铜的黑色橡木杖，每隔一英尺刻一道痕，用来测低潮时海港的水深。",
+      "incoming": "黑橡木制成，杖脚包铜，每隔一英尺刻一道槽，用于在低潮时探测港口水深。",
+      "domain": "item.description",
+      "slug": "crown-harbourmasters-staff"
+    },
+    {
+      "key": "Polished antler, cut from a tine Old Ninetines shed ten autumns ago.",
+      "existing": "抛光鹿角，取自老九叉十个秋天前脱落的一根角枝。",
+      "incoming": "抛光鹿角，取自老鹿“老九十九”十个秋天前脱落的一根角枝。",
+      "domain": "item.description",
+      "slug": "harts-horn-ring"
+    },
+    {
+      "key": "Hask's Shieldwall Shield",
+      "existing": "哈斯克的盾墙盾",
+      "incoming": "哈斯的盾墙盾",
+      "domain": "item.name",
+      "slug": "hasks-shield"
+    },
+    {
+      "key": "Hospice Hammer",
+      "existing": "安养院锤",
+      "incoming": "善堂锤",
+      "domain": "item.name",
+      "slug": "hospice-hammer"
+    },
+    {
+      "key": "Hospice Shield",
+      "existing": "安养院盾",
+      "incoming": "善堂盾",
+      "domain": "item.name",
+      "slug": "hospice-shield"
+    },
+    {
+      "key": "Hythe Ring",
+      "existing": "海港戒指",
+      "incoming": "渡口角戒",
+      "domain": "item.name",
+      "slug": "hythe-ring"
+    },
+    {
+      "key": "A ring of horn, polished by a long time on somebody's finger. Fennick's Hythe was full of them.",
+      "existing": "一枚角制指环，在某人指间戴了许久，早已磨得光亮。芬尼克渡口到处都是这种东西。",
+      "incoming": "一枚角制指环，在某人指间戴了许久，早已磨得光亮。芬尼克的渡口到处都是这种东西。",
+      "domain": "item.description",
+      "slug": "hythe-ring"
+    },
+    {
+      "key": "A needle of grey iron, made to find the gaps in armour.",
+      "existing": "一根灰铁铸成的细针，专为刺入护甲的缝隙而制。",
+      "incoming": "一根灰铁铸成的细针，专为刺入甲胄的缝隙而制。",
+      "domain": "item.description",
+      "slug": "iron-stiletto"
+    },
+    {
+      "key": "Likeness Mask",
+      "existing": "拟像面具",
+      "incoming": "摹容面具",
+      "domain": "item.name",
+      "slug": "likeness-mask"
+    },
+    {
+      "key": "A pick from the gangs that cut the Long Tunnel, left halfway, and found.",
+      "existing": "来自开凿长隧道的那群工人的一把镐，被落在半路，又被人捡了回来。",
+      "incoming": "来自开凿长隧道的那群工人，活计半途而废，镐却被人捡了回来。",
+      "domain": "item.description",
+      "slug": "navvys-pick"
+    },
+    {
+      "key": "The Outrider Captain's Sabre",
+      "existing": "游骑兵队长的马刀",
+      "incoming": "斥候队长的马刀",
+      "domain": "item.name",
+      "slug": "outrider-captains-sabre"
+    },
+    {
+      "key": "The Postern Key",
+      "existing": "边门钥匙",
+      "incoming": "后门钥匙",
+      "domain": "item.name",
+      "slug": "postern-key"
+    },
+    {
+      "key": "A miner's pick with an axe blade on the other side of the head, for digging under walls and for the men on them.",
+      "existing": "一把矿工镐，另一端装着斧刃，既能用来挖穿城墙脚下，也能用来对付城墙上的人。",
+      "incoming": "一把矿镐，另一端装着斧刃，既能用来挖穿城墙脚下，也能用来对付城墙上的人。",
+      "domain": "item.description",
+      "slug": "sap-captains-pick"
+    },
+    {
+      "key": "The Warden's Blade",
+      "existing": "桥戍官之刃",
+      "incoming": "守卫之刃",
+      "domain": "item.name",
+      "slug": "wardens-blade"
+    },
+    {
+      "key": "The Warden's Glaive",
+      "existing": "桥戍官的长柄刀",
+      "incoming": "守卫的长柄刀",
+      "domain": "item.name",
+      "slug": "wardens-glaive"
+    },
+    {
+      "key": "A long blade on a longer pole, for reaching over a barricade. The Bridge-Warden kept it oiled and kept it out of the rain, which on the Brede is an achievement.",
+      "existing": "长杆上装着长刃，用来越过路障够取目标。桥戍官把它擦得油亮，从不叫它淋雨——在布雷德河上，这可不容易。",
+      "incoming": "长杆上装着长刃，用来越过路障够取目标。桥守卫把它擦得油亮，从不叫它淋雨——在布雷德河上，这可不容易。",
+      "domain": "item.description",
+      "slug": "wardens-glaive"
+    },
+    {
+      "key": "Tup's Horn Helm",
+      "existing": "种公羊角盔",
+      "incoming": "公羊角盔",
+      "domain": "item.name",
+      "slug": "tups-horn-helm"
+    },
+    {
+      "key": "Unbranded Hide Leggings",
+      "existing": "无印龙兽皮护腿",
+      "incoming": "无印蛟龙皮护腿",
+      "domain": "item.name",
+      "slug": "unbranded-hide-leggings"
+    },
+    {
+      "key": "Pale wyrm-hide, unmarked from one end to the other.",
+      "existing": "一张苍白的龙兽皮，从这头到那头都光洁无痕。",
+      "incoming": "一张苍白的蛟龙皮，从这头到那头都光洁无痕。",
+      "domain": "item.description",
+      "slug": "unbranded-hide-leggings"
+    },
+    {
+      "key": "Soft-soled, for galleries and long corridors. They make no sound at all.",
+      "existing": "软底便鞋，适合在廊道与长廊里穿。走起来悄无声息。",
+      "incoming": "软底便鞋，适合画廊与长廊里穿。走起来悄无声息。",
+      "domain": "item.description",
+      "slug": "crown-velvet-slippers"
+    },
+    {
+      "key": "Wyrmkeeper's Crook",
+      "existing": "驯龙人的曲杖",
+      "incoming": "蛟龙看守的曲杖",
+      "domain": "item.name",
+      "slug": "wyrmkeepers-crook"
+    },
+    {
+      "key": "A keeper's crook, for turning a wyrm's head without getting in front of it. She had a great many of them in the pit.",
+      "existing": "驯龙人的牧杖，用来拨转龙兽的头，又不至于让自己挡在它正前方。她在龙兽坑里备了许多根这样的杖。",
+      "incoming": "驯龙人的牧杖，用来拨转蛟龙的头，又不至于让自己挡在它正前方。她在蛟龙坑里备了许多根这样的杖。",
+      "domain": "item.description",
+      "slug": "wyrmkeepers-crook"
+    },
+    {
+      "key": "Wyrmkeeper's Gauntlets",
+      "existing": "驯龙人的护手",
+      "incoming": "蛟龙看守的护手",
+      "domain": "item.name",
+      "slug": "wyrmkeepers-gauntlets"
+    },
+    {
+      "key": "Thick leather to the elbow, scored all over. A wyrm's mouth is gentler than it looks, and not by much.",
+      "existing": "厚实的皮革护手一直包到手肘，上面布满划痕。龙兽的嘴比看上去温和些——也仅限于一点点。",
+      "incoming": "厚实的皮革护手一直包到手肘，上面布满划痕。蛟龙的嘴比看上去温和些——也仅限于一点点。",
+      "domain": "item.description",
+      "slug": "wyrmkeepers-gauntlets"
+    },
+    {
+      "key": "Wyrmmaster's Ring",
+      "existing": "御龙总管的戒指",
+      "incoming": "御龙大师的戒指",
+      "domain": "item.name",
+      "slug": "wyrmmasters-ring"
+    },
+    {
+      "key": "Iron, a wyrm biting its own tail. The Master of the King's Wyrms wore it, and gave it away.",
+      "existing": "铁制的戒指，造型是一条咬住自己尾巴的龙兽。国王的御龙总管曾戴着它，后来将它送了人。",
+      "incoming": "铁制的戒指，造型是一条咬住自己尾巴的蛟龙。国王的御龙总管曾戴着它，后来将它送了人。",
+      "domain": "item.description",
+      "slug": "wyrmmasters-ring"
+    },
+    {
+      "key": "Prior Malachy",
+      "existing": "马拉奇院长",
+      "incoming": "马拉基院长",
+      "domain": "quest.names",
+      "slug": ""
+    },
+    {
+      "key": "Malachy",
+      "existing": "马拉奇",
+      "incoming": "马拉基",
+      "domain": "quest.names",
+      "slug": ""
+    },
+    {
+      "key": "Wyrmkeeper's Gauntlets",
+      "existing": "驯龙人的护手",
+      "incoming": "蛟龙看守的护手",
+      "domain": "quest.rewards",
+      "slug": "left-behind"
+    },
+    {
+      "key": "Old Ninetines",
+      "existing": "老九叉",
+      "incoming": "九叉老鹿",
+      "domain": "quest.name",
+      "slug": "old-ninetines"
+    },
+    {
+      "key": "The First Brand",
+      "existing": "初烙",
+      "incoming": "初印之龙",
+      "domain": "quest.name",
+      "slug": "the-first-brand"
+    },
+    {
+      "key": "Wyrmmaster's Ring",
+      "existing": "御龙总管的戒指",
+      "incoming": "御龙大师的戒指",
+      "domain": "quest.rewards",
+      "slug": "the-pale-mother"
+    },
+    {
+      "key": "Prior Malachy",
+      "existing": "马拉奇院长",
+      "incoming": "马拉基院长",
+      "domain": "quest.giver",
+      "slug": "asked"
+    },
+    {
+      "key": "Slay Prior Malachy",
+      "existing": "击杀马拉奇院长",
+      "incoming": "击杀马拉基院长",
+      "domain": "quest.asks",
+      "slug": "the-head-of-the-water"
+    },
+    {
+      "key": "3 Ebbing Eel Pie",
+      "existing": "埃宾鳗鱼派 ×3",
+      "incoming": "退潮镇鳗鱼派 ×3",
+      "domain": "quest.rewards",
+      "slug": "eel-rent"
+    },
+    {
+      "key": "Wickham Mill is grinding the March's wheat for them, and they've made a fort of it. A shieldwall on the bridge over the race, and their fire-throwers, the Kindlers, on the knap and the mill roof: they drop burning stones on anyone in the meadows from four fields off. When the warning comes, move. Don't stand and look at it. There's a ford below the mill tail, and the cows know it, and so, I'd guess, do they. Take the bridge or go round, quiet their Kindlers, and bring down the sergeant who holds the place.",
+      "existing": "威克姆磨坊正在替他们磨休耕边境的麦子，他们已把那里修成了一座堡垒。水磨引水道的桥头横着一堵盾墙，他们的掷火兵——燃火者——守在小丘和磨坊屋顶上，隔着四块田，把烧着的石头砸向草场上的任何人。听见预警就动，别傻站着看。磨坊尾水下方有处浅滩，牛认得路，我猜他们也认得。夺桥也好，绕过去也好，先解决他们的燃火者，再放倒把守此地的那个中士。",
+      "incoming": "威克姆磨坊正在替他们磨休耕边境的麦子，他们已把那里修成了一座堡垒。水磨引水道的桥头横着一堵盾墙，他们的掷火兵——纵火者——守在小丘和磨坊屋顶上，隔着四块田，把烧着的石头砸向草场上的任何人。听见预警就动，别傻站着看。磨坊尾水下方有处浅滩，牛认得路，我猜他们也认得。夺桥也好，绕过去也好，先解决他们的纵火者，再放倒把守此地的那个中士。",
+      "domain": "quest.description",
+      "slug": "the-mill"
+    },
+    {
+      "key": "Slay Kindler ×3",
+      "existing": "击杀燃火者 ×3",
+      "incoming": "击杀纵火者 ×3",
+      "domain": "quest.asks",
+      "slug": "the-mill"
+    },
+    {
+      "key": "The bridge is the road to Saltreve, so it's the one that matters. There's a barricade on the middle arch, and on Gallows Knoll above the far end, their Kindlers. Anyone who walks up to that barricade gets a stone on his head from the knoll. I've lost nine men that way and the bridge hasn't noticed. So don't go up the bridge. Go over the ford, now it's ours, and come down on the knoll from behind. Quiet the battery. Then take the barricade from the side they don't watch, and bring down the Warden who holds it.",
+      "existing": "桥是通往盐岸城的路，所以这座桥最要紧。中间那道桥拱上设了路障，对岸桥头上方的绞刑丘上，是他们的燃火者。谁走近那座路障，丘上就朝他当头砸下一块石头。我这样折了九个人，桥却像没事人一样。所以别沿桥硬冲。浅滩如今是我们的了，从那儿过河，绕到绞刑丘背后往下打。悄无声息地解决炮阵。再从他们不设防的那一侧拿下路障，干掉守在那里的桥头看守长。",
+      "incoming": "桥是通往盐岸城的路，所以这座桥最要紧。中间那道桥拱上设了路障，对岸桥头上方的绞刑丘上，是他们的纵火者。谁走近那座路障，丘上就朝他当头砸下一块石头。我这样折了九个人，桥却像没事人一样。所以别沿桥硬冲。浅滩如今是我们的了，从那儿过河，绕到绞刑丘背后往下打。悄无声息地解决炮阵。再从他们不设防的那一侧拿下路障，干掉守在那里的桥头看守长。",
+      "domain": "quest.description",
+      "slug": "gallows-knoll"
+    },
+    {
+      "key": "Slay Battery Kindler ×4",
+      "existing": "击杀炮阵燃火者 ×4",
+      "incoming": "击杀炮阵纵火者 ×4",
+      "domain": "quest.asks",
+      "slug": "gallows-knoll"
+    },
+    {
+      "key": "Postern",
+      "existing": "边门",
+      "incoming": "后门",
+      "domain": "quest.name",
+      "slug": "postern"
+    },
+    {
+      "key": "Saltreve's been shut in since midsummer, and nobody's been in or out but the odd pigeon. The Marshal wants to know if it can hold, and what it needs, and the only way to know is to ask. There's a postern on the north side, at the end of the host's own trench. Get to it, knock three times and then twice, and ask for Captain Harrow. Don't get caught in the trench: the wall of it's a man's width, and they know it.",
+      "existing": "从仲夏起盐岸城就被封死了，除了偶尔一只鸽子，没人进出。元帅想知道城里守不守得住、缺些什么，而弄清这些的唯一办法就是去问。北面有扇边门，就在敌军自己挖的壕沟尽头。摸到那儿，先敲三下，再敲两下，说要找哈罗上尉。别在壕沟里被逮住：沟壁只有一人宽，他们清楚这一点。",
+      "incoming": "从仲夏起盐岸城就被封死了，除了偶尔一只鸽子，没人进出。元帅想知道城里守不守得住、缺些什么，而弄清这些的唯一办法就是去问。北面有扇后门，就在敌军自己挖的壕沟尽头。摸到那儿，先敲三下，再敲两下，说要找哈罗上尉。别在壕沟里被逮住：沟壁只有一人宽，他们清楚这一点。",
+      "domain": "quest.description",
+      "slug": "postern"
+    },
+    {
+      "key": "The Postern Key",
+      "existing": "边门钥匙",
+      "incoming": "后门钥匙",
+      "domain": "quest.rewards",
+      "slug": "postern"
+    },
+    {
+      "key": "There are forty in the hospital and broth for twenty. If you go out by the postern, and you will, and you come across meat, any meat, bring it back to me. I'll not ask what it was.",
+      "existing": "医院里有四十个人，粥只够二十个人的份。你要是从边门出去——你一定会出去的——碰见了肉，什么肉都行，就带回来给我。我不会问那是什么肉。",
+      "incoming": "医院里有四十个人，粥只够二十个人的份。你要是从后门出去——你一定会出去的——碰见了肉，什么肉都行，就带回来给我。我不会问那是什么肉。",
+      "domain": "quest.description",
+      "slug": "short-rations"
+    },
+    {
+      "key": "Their hounds go out at night round the walls, and anyone who goes out by the postern after dark doesn't come back the same. Thin them out.",
+      "existing": "他们的猎犬夜里绕着城墙转，天黑后从边门出去的人，回来时都不再是原来的样子。削掉它们一些。",
+      "incoming": "他们的猎犬夜里绕着城墙转，天黑后从后门出去的人，回来时都不再是原来的样子。削掉它们一些。",
+      "domain": "quest.description",
+      "slug": "the-hounds"
+    },
+    {
+      "key": "You've seen the stones come over. Every few minutes, day and night, from the battery on Copse Hill: on the lines, on the walls, into the market. They've a woman up there with a book, and she knows every street in Saltreve by its number. Go out by the postern, round by the south lines, and up the hill. Put the fires out, and close the book.",
+      "existing": "你见过那些巨石飞过来的样子。日日夜夜，每隔几分钟，就从林丘上的炮阵飞来：砸在防线上，砸在城墙上，落进集市里。山上有个女人守着一本册子，盐岸城每条街的编号她都记得一清二楚。从边门出去，绕过南边防线，上山。把火灭了，把册子合上。",
+      "incoming": "你见过那些巨石飞过来的样子。日日夜夜，每隔几分钟，就从林丘上的炮阵飞来：砸在防线上，砸在城墙上，落进集市里。山上有个女人守着一本册子，盐岸城每条街的编号她都记得一清二楚。从后门出去，绕过南边防线，上山。把火灭了，把册子合上。",
+      "domain": "quest.description",
+      "slug": "copse-hill"
+    },
+    {
+      "key": "Slay Kindler of the Great Battery ×4",
+      "existing": "击杀主炮阵燃火者 ×4",
+      "incoming": "击杀主炮阵纵火者 ×4",
+      "domain": "quest.asks",
+      "slug": "copse-hill"
+    },
+    {
+      "key": "Slay Kindler of the Heights ×6",
+      "existing": "击杀高地燃火者 ×6",
+      "incoming": "击杀高地纵火者 ×6",
+      "domain": "quest.asks",
+      "slug": "the-heights"
+    },
+    {
+      "key": "The Hospice",
+      "existing": "安养院",
+      "incoming": "收容所",
+      "domain": "quest.name",
+      "slug": "the-hospice"
+    },
+    {
+      "key": "There's a hospice down the lane south of the road, past the fields. The Menders keep it. Every soldier the host sends home hurt goes there, carried over the Gap on a door. Your captain's quartermaster has been to look at it; he wants their stores. They have no stores. They have broth for twenty and forty in the beds. If you go down there, go with something in your hands. The wolves have meat on them, what there is.",
+      "existing": "顺着大路往南的巷子走下去，过了田地，有一座安养院。是疗伤者照看的地方。凡是大军送回乡的伤兵，都躺在一扇门板上被抬过隘口，送到那里。你们上尉的军需官已经去瞧过了，他想要他们的物资。他们根本没有物资。他们只有够二十个人喝的稀粥，床上却躺着四十个人。你要是下去，手里带点东西去。狼身上还有肉，虽说不多。",
+      "incoming": "顺着大路往南的巷子走下去，过了田地，有一座收容所。是疗伤者照看的地方。凡是大军送回乡的伤兵，都躺在一扇门板上被抬过隘口，送到那里。你们上尉的军需官已经去瞧过了，他想要他们的物资。他们根本没有物资。他们只有够二十个人喝的稀粥，床上却躺着四十个人。你要是下去，手里带点东西去。狼身上还有肉，虽说不多。",
+      "domain": "quest.description",
+      "slug": "the-hospice"
+    },
+    {
+      "key": "The Menders' Hospice: The Hospice Yard",
+      "existing": "疗伤者安养院：安养院院子",
+      "incoming": "疗伤者收容所：收容所院子",
+      "domain": "quest.place",
+      "slug": "thin-broth"
+    },
+    {
+      "key": "· The Menders' Hospice: The Hospice Yard",
+      "existing": "· 疗伤者安养院：安养院院子",
+      "incoming": "· 疗伤者收容所：收容所院子",
+      "domain": "quest.place",
+      "slug": "thin-broth"
+    },
+    {
+      "key": "His camp's at the end of the road: a palisade, a shieldwall in the gate, riders in the horse lines, a school of Kindlers with an engine the size of a barn, a chapel of Menders, and in the middle the Margrave and his household. Every trick his army has, all in one place. It'll take ten of you, and the best ten we have. Go in. Beat him. Bring him to the table.",
+      "existing": "他的营盘扎在大路尽头：木栅围成壁垒，门口横着盾墙，拴马栏里有骑手，一队燃火者带着一架谷仓那么大的器械，一座疗伤者的礼拜堂，而正中央是边境侯和他的家臣。他的军队会使的每一样手段，全都聚在这一处了。要你们十个人去，还得是我们最精锐的十个。进去。打败他。把他带到谈判桌前来。",
+      "incoming": "他的营盘扎在大路尽头：木栅围成壁垒，门口横着盾墙，拴马栏里有骑手，一队纵火者带着一架谷仓那么大的器械，一座疗伤者的礼拜堂，而正中央是边境侯和他的家臣。他的军队会使的每一样手段，全都聚在这一处了。要你们十个人去，还得是我们最精锐的十个。进去。打败他。把他带到谈判桌前来。",
+      "domain": "quest.description",
+      "slug": "the-margraves-camp"
+    },
+    {
+      "key": "Old Ninetines",
+      "existing": "老九叉",
+      "incoming": "九叉老鹿",
+      "domain": "quest.names",
+      "slug": ""
+    },
+    {
+      "key": "The First Brand",
+      "existing": "初烙",
+      "incoming": "初印之龙",
+      "domain": "quest.names",
+      "slug": ""
+    },
+    {
+      "key": "The Menders' Hospice: The Hospice Yard",
+      "existing": "疗伤者安养院：安养院院子",
+      "incoming": "疗伤者收容所：收容所院子",
+      "domain": "quest.names",
+      "slug": ""
+    },
+    {
+      "key": "The Menders' Hospice",
+      "existing": "疗伤者安养院",
+      "incoming": "疗伤者收容所",
+      "domain": "quest.names",
+      "slug": ""
+    },
+    {
+      "key": "Menders' Hospice",
+      "existing": "疗伤者安养院",
+      "incoming": "疗伤者收容所",
+      "domain": "quest.names",
+      "slug": ""
+    },
+    {
+      "key": "The Hospice Yard",
+      "existing": "安养院院子",
+      "incoming": "收容所院子",
+      "domain": "quest.names",
+      "slug": ""
+    },
+    {
+      "key": "The Hospice",
+      "existing": "安养院",
+      "incoming": "收容所",
+      "domain": "quest.names",
+      "slug": ""
+    },
+    {
+      "key": "Kindlers",
+      "existing": "燃火者",
+      "incoming": "纵火者",
+      "domain": "quest.names",
+      "slug": ""
+    },
+    {
+      "key": "Battery Kindler",
+      "existing": "炮阵燃火者",
+      "incoming": "炮阵投火者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Grey Mender",
+      "existing": "灰衣疗伤者",
+      "incoming": "灰衣医者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "GyrthWyrm",
+      "existing": "格尔斯龙",
+      "incoming": "格斯巨龙",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Kindler",
+      "existing": "燃火者",
+      "incoming": "投火者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Kindler of the Camp",
+      "existing": "营地燃火者",
+      "incoming": "营地投火者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Kindler of the Great Battery",
+      "existing": "主炮阵燃火者",
+      "incoming": "主炮阵投火者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Kindler of the Heights",
+      "existing": "高地燃火者",
+      "incoming": "高地投火者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Kindler of the Line",
+      "existing": "战线燃火者",
+      "incoming": "战线投火者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Kindler of the School",
+      "existing": "修会燃火者",
+      "incoming": "修会投火者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Kindler of the Tors",
+      "existing": "岩峰燃火者",
+      "incoming": "岩峰投火者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Likenesses",
+      "existing": "拟像",
+      "incoming": "拟形水影",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Melt-Sick Bruiser",
+      "existing": "融疫打手",
+      "incoming": "融水病打手",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Melt-Sick Hound",
+      "existing": "融疫猎犬",
+      "incoming": "融水病猎犬",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Melt-Sick Thief",
+      "existing": "融疫盗贼",
+      "incoming": "融水病盗贼",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Mender of the Chapel",
+      "existing": "礼拜堂疗伤者",
+      "incoming": "礼拜堂医者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Mender of the Gap",
+      "existing": "隘口疗伤者",
+      "incoming": "隘口医者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Mender of the Heath",
+      "existing": "荒原疗伤者",
+      "incoming": "荒原医者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Mender of the Line",
+      "existing": "战线疗伤者",
+      "incoming": "战线医者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Mender of the Reserve",
+      "existing": "预备队疗伤者",
+      "incoming": "预备队医者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Mender of the Siege",
+      "existing": "围城疗伤者",
+      "incoming": "围城医者",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "Old Ninetines",
+      "existing": "老九叉",
+      "incoming": "九叉老鹿",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "The First Brand",
+      "existing": "初烙",
+      "incoming": "初印之龙",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "The Kindler-Abbess",
+      "existing": "燃火女院长",
+      "incoming": "投火女院长",
+      "domain": "cards",
+      "slug": ""
+    },
+    {
+      "key": "The Melt-Sick",
+      "existing": "融疫者",
+      "incoming": "融水病患",
+      "domain": "cards",
+      "slug": ""
+    }
+  ],
+  "updatedLocaleEntries": 3866
+}

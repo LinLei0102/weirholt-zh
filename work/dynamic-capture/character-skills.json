@@ -1,0 +1,270 @@
+{
+  "capturedAt": "2026-12-19T02:57:47.607Z",
+  "body": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 514 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\n\nWeirholt\n\nWelcome, Wayfareradte.\n\nTamarack Reach · 2 adventurers online\n\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT",
+  "htmlButtons": [
+    {
+      "id": "leaderboard-button",
+      "text": "Ranks",
+      "click": "ranks_toggle",
+      "value": null
+    },
+    {
+      "id": "meter-button",
+      "text": "Meter",
+      "click": "meter_toggle",
+      "value": null
+    },
+    {
+      "id": "teleport-button",
+      "text": "Teleport",
+      "click": "teleport_toggle",
+      "value": null
+    },
+    {
+      "id": "more-tools-button",
+      "text": "More",
+      "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+      "value": null
+    },
+    {
+      "id": "welcome-dismiss",
+      "text": "",
+      "click": "[[\"hide\",{\"to\":\"#welcome\",\"transition\":[[\"ease-in\",\"duration-200\"],[\"opacity-100\"],[\"opacity-0\",\"-translate-y-2\"]]}],[\"push\",{\"event\":\"welcome_dismiss\"}]]",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "Main",
+      "click": "stats_tab",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "Guild",
+      "click": "stats_tab",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "Effects",
+      "click": "stats_tab",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "Group",
+      "click": "stats_tab",
+      "value": null
+    },
+    {
+      "id": "stat-points-hint",
+      "text": "1 stat point to spend CHARACTER",
+      "click": "open_level_up",
+      "value": null
+    },
+    {
+      "id": "inventory-button",
+      "text": "Inventory",
+      "click": "open_inventory",
+      "value": null
+    },
+    {
+      "id": "level-up-button",
+      "text": "Character 2 points to spend",
+      "click": "open_level_up",
+      "value": null
+    },
+    {
+      "id": "quests-button",
+      "text": "Quests",
+      "click": "open_quests",
+      "value": null
+    },
+    {
+      "id": "examine-button",
+      "text": "Examine",
+      "click": "examine_target",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "north",
+      "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "south",
+      "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "east",
+      "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "west",
+      "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+      "value": null
+    },
+    {
+      "id": "edit-hotbar",
+      "text": "",
+      "click": "open_hotbar",
+      "value": null
+    },
+    {
+      "id": "hotbar-1",
+      "text": "1",
+      "click": "hotbar",
+      "value": null
+    },
+    {
+      "id": "attack-button",
+      "text": "Attack",
+      "click": "attack_target",
+      "value": null
+    },
+    {
+      "id": "stop-attack-button",
+      "text": "Stop",
+      "click": "stop_attack",
+      "value": null
+    },
+    {
+      "id": "auto-stance-aggressive",
+      "text": "Aggressive",
+      "click": "rotation_stance",
+      "value": null
+    },
+    {
+      "id": "auto-stance-defensive",
+      "text": "Defensive",
+      "click": "rotation_stance",
+      "value": null
+    },
+    {
+      "id": "auto-grind-button",
+      "text": "Auto-grind OFF",
+      "click": "rotation_toggle_auto",
+      "value": null
+    },
+    {
+      "id": "rotation-button",
+      "text": "Rotation",
+      "click": "rotation_open",
+      "value": null
+    },
+    {
+      "id": "ability-points-hint",
+      "text": "1 ability point to spend",
+      "click": "open_level_up",
+      "value": null
+    },
+    {
+      "id": "ability-bash",
+      "text": "skill: Bash 10 rage",
+      "click": "use_ability",
+      "value": null
+    },
+    {
+      "id": "ability-info-bash",
+      "text": "",
+      "click": "show_ability",
+      "value": "4"
+    },
+    {
+      "id": "display-button-console",
+      "text": "",
+      "click": "display_open",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "Say",
+      "click": "set_channel",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "BCast",
+      "click": "set_channel",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "Group",
+      "click": "set_channel",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "Guild",
+      "click": "set_channel",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "N",
+      "click": "move",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "W",
+      "click": "move",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "",
+      "click": "command",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "E",
+      "click": "move",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "S",
+      "click": "move",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "U",
+      "click": "move",
+      "value": null
+    },
+    {
+      "id": "",
+      "text": "D",
+      "click": "move",
+      "value": null
+    },
+    {
+      "id": "node-19",
+      "text": "Sand Bar DIGGING Digging 10 100/100",
+      "click": "gather",
+      "value": "19"
+    },
+    {
+      "id": "station-kiln",
+      "text": "Kiln MASONRY CRAFT",
+      "click": "craft_open",
+      "value": null
+    },
+    {
+      "id": "station-mason_bench",
+      "text": "Mason's Bench MASONRY CRAFT",
+      "click": "craft_open",
+      "value": null
+    }
+  ]
+}

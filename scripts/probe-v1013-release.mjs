@@ -1,0 +1,22 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const BASE='https://weirholt.com',edge='C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const cid=(char.url.match(/id=(\d+)/)||[])[1];
+const trace=JSON.parse(fs.readFileSync('work/dynamic-capture/v1013-roam-2.json','utf8')).trace;const START=process.argv[2]!==undefined?Number(process.argv[2]):trace.length-1;
+const browser=await chromium.launch({executablePath:edge,headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1000}});await ctx.addInitScript({path:'userscript/weirholt-zh.user.js'});
+const page=await ctx.newPage();const out={capturedAt:new Date().toISOString(),cid,api:null,phase:'start',reverse:{done:trace.length-1-START,total:trace.length,skipped:[],errors:[]},targets:{},milestones:[],combat:[],errors:[]};
+page.on('pageerror',e=>out.errors.push('pageerror '+e.message));page.on('console',m=>{if(m.type()==='error')out.errors.push('console '+m.text().slice(0,200));});
+const save=()=>fs.writeFileSync('work/dynamic-capture/v1013-release-overlay.json',JSON.stringify(out,null,2));
+const clean=s=>(s||'').replace(/\s+/g,' ').trim();
+async function state(){return await page.evaluate(()=>{const c=s=>(s||'').replace(/\s+/g,' ').trim();return {api:{version:window.__WEIRHOLT_ZH__?.version,enabled:window.__WEIRHOLT_ZH__?.getEnabled?.()},coord:c(document.querySelector('#coordinates')?.innerText),scene:c(document.querySelector('#scene-name')?.innerText),zone:c(document.querySelector('#zone-name')?.innerText),titles:[...document.querySelectorAll('#minimap [title]')].map(e=>c(e.getAttribute('title'))).filter(Boolean),body:(document.body.innerText||'').slice(0,2500),logs:[...document.querySelectorAll('#console p')].slice(-14).map(p=>c(p.innerText))};});}
+async function move(dir){const before=clean(await page.locator('#coordinates').innerText().catch(()=>''));const hit=await page.evaluate(d=>{const bs=[...document.querySelectorAll('#scene-exits button')];const b=bs.find(x=>(x.getAttribute('phx-click')||'').includes('"dir":"'+d+'"'));if(!b)return false;b.click();return true;},dir);if(!hit)return {ok:false,why:'missing '+dir,before};for(let i=0;i<40;i++){await page.waitForTimeout(90);const c=clean(await page.locator('#coordinates').innerText().catch(()=>''));if(c&&c!==before)return {ok:true,before,after:c};}return {ok:false,why:'no change '+before,before};}
+const opp={north:'south',south:'north',east:'west',west:'east',up:'down',down:'up'};const targets=['落叶松苔沼','霜覆空地','河狸池','捕兽者小屋','焦木林','静水'];
+async function record(where){const s=await state();out.api=s.api;for(const t of targets){if(!out.targets[t]&&s.titles.some(x=>x.includes(t))){out.targets[t]={where,coord:s.coord,scene:s.scene,title:s.titles.find(x=>x.includes(t))};}}const ctext=s.logs.filter(x=>/攻击你|冲了进来|卷入|这里。/.test(x));if(ctext.length)for(const x of ctext){if(!out.combat.includes(x))out.combat.push(x);}return s;}
+try{
+await page.goto(BASE+'/play/'+cid,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000}).catch(()=>{});await page.waitForTimeout(2300);
+out.phase='reverse';let s=await record('start');out.milestones.push({where:'start',coord:s.coord,scene:s.scene,zone:s.zone,api:s.api});
+for(let i=START;i>=0;i--){const via=(trace[i].via||'').replace('Move ','');const dir=opp[via]||via;let res=await move(dir);if(!res.ok&&/^missing /.test(res.why||'')){out.reverse.skipped.push({i,via,dir,why:res.why,coord:res.before});continue;}for(let a=0;!res.ok&&a<3;a++){await page.waitForTimeout(400);res=await move(dir);}if(!res.ok){out.reverse.errors.push({i,via,dir,...res});break;}out.reverse.done++;if(out.reverse.done%30===0){await record('reverse');save();}}
+s=await record('reverse-end');out.milestones.push({where:'reverse-end',coord:s.coord,scene:s.scene,zone:s.zone,api:s.api});await page.screenshot({path:'work/dynamic-capture/v1013-overlay-return.png'});
+out.phase='done';
+}catch(e){out.errors.push('fatal '+e.message);}finally{save();console.log(JSON.stringify({api:out.api,phase:out.phase,reverse:out.reverse,errors:out.errors,targets:out.targets,milestones:out.milestones,combat:out.combat.slice(0,6)},null,1));await browser.close();}

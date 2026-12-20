@@ -1,0 +1,166 @@
+{
+  "capturedAt": "2026-12-18T17:06:37.056Z",
+  "trace": [
+    {
+      "cmd": "/s",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ],
+      "after": {
+        "zone": "Hollowbrook",
+        "coords": "6, 1",
+        "scene": "Cobbled Street"
+      }
+    },
+    {
+      "cmd": "/s",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ],
+      "after": {
+        "zone": "Hollowbrook",
+        "coords": "6, 2",
+        "scene": "Town Square"
+      }
+    },
+    {
+      "cmd": "/w",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ],
+      "after": {
+        "zone": "Hollowbrook",
+        "coords": "5, 2",
+        "scene": "Town Square"
+      }
+    },
+    {
+      "cmd": "/w",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ],
+      "after": {
+        "zone": "Hollowbrook",
+        "coords": "4, 2",
+        "scene": "Town Square"
+      }
+    },
+    {
+      "cmd": "/w",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ],
+      "after": {
+        "zone": "Hollowbrook",
+        "coords": "3, 2",
+        "scene": "Town Square"
+      }
+    },
+    {
+      "cmd": "/s",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ],
+      "after": {
+        "zone": "Hollowbrook",
+        "coords": "3, 3",
+        "scene": "Town Square"
+      }
+    },
+    {
+      "cmd": "/w",
+      "newLogs": [
+        "Cobbles swept clean of everything but leaves. Your footsteps are the loudest thing here.",
+        "Town Square"
+      ],
+      "after": {
+        "zone": "Hollowbrook",
+        "coords": "2, 3",
+        "scene": "Town Square"
+      }
+    },
+    {
+      "cmd": "/w",
+      "newLogs": [
+        "A narrow street between shuttered fronts. Every lantern is trimmed and filled. None is lit.",
+        "Cobbled Street"
+      ],
+      "after": {
+        "zone": "Hollowbrook",
+        "coords": "1, 3",
+        "scene": "Cobbled Street"
+      }
+    },
+    {
+      "cmd": "/w",
+      "newLogs": [
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+        "West Gate"
+      ],
+      "after": {
+        "zone": "Hollowbrook",
+        "coords": "0, 3",
+        "scene": "West Gate"
+      }
+    }
+  ],
+  "boundary": [
+    {
+      "dir": "north",
+      "newZone": "Hollowbrook",
+      "newCoords": "0, 2",
+      "newScene": "The Gatekeeper's House",
+      "newDesc": "A ring of keys hangs on its hook. The hook beside it is empty.",
+      "newLogs": [
+        "A ring of keys hangs on its hook. The hook beside it is empty.",
+        "The Gatekeeper's House"
+      ],
+      "moved": true,
+      "returnMoved": true,
+      "returnLogs": [
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+        "West Gate"
+      ]
+    },
+    {
+      "dir": "south",
+      "newZone": "Hollowbrook",
+      "newCoords": "0, 4",
+      "newScene": "The Carter's Yard",
+      "newDesc": "Harness hangs on the wall. There is no cart and no horse. Ruts lead out toward the West Gate.",
+      "newLogs": [
+        "Harness hangs on the wall. There is no cart and no horse. Ruts lead out toward the West Gate.",
+        "The Carter's Yard"
+      ],
+      "moved": true,
+      "returnMoved": true,
+      "returnLogs": [
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+        "West Gate"
+      ]
+    },
+    {
+      "dir": "west",
+      "newZone": "Tamarack Reach",
+      "newCoords": "23, 10",
+      "newScene": "Edge of the Reach",
+      "newDesc": "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ],
+      "moved": true,
+      "returnMoved": true,
+      "returnLogs": [
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+        "West Gate"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,374 @@
+{
+  "capturedAt": "2026-12-19T09:11:48.682Z",
+  "states": {
+    "raw-before": {
+      "hotbar": "<div id=\"hotbar\" class=\"grid min-w-0 flex-1 grid-cols-4 gap-1 sm:flex-none sm:grid-cols-[repeat(8,minmax(0,5.5rem))]\">\n      <button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" title=\"Empty slot: click to choose\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-dashed border-base-content/15 text-base-content/30 hover:border-primary/50 hover:text-base-content/60\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    1\n  </span>\n  \n    <span phx-r=\"\" class=\"hero-plus-micro size-3.5\" data-phx-id=\"m64-phx-GPKctolbL803gAmi\"></span>\n  \n  \n</button>\n    </div>",
+      "slot1": "<button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" title=\"Empty slot: click to choose\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-dashed border-base-content/15 text-base-content/30 hover:border-primary/50 hover:text-base-content/60\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    1\n  </span>\n  \n    <span phx-r=\"\" class=\"hero-plus-micro size-3.5\" data-phx-id=\"m64-phx-GPKctolbL803gAmi\"></span>\n  \n  \n</button>",
+      "attrs": [
+        {
+          "tag": "BUTTON",
+          "id": "hotbar-1",
+          "title": "Empty slot: click to choose",
+          "dataTooltip": null,
+          "text": "1"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "dataTooltip": null,
+          "text": "skill:\nBash\n10 rage"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-info-bash",
+          "title": "About Bash",
+          "dataTooltip": null,
+          "text": ""
+        }
+      ],
+      "bashTitles": [
+        {
+          "id": "ability-bash",
+          "tag": "BUTTON",
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition hover:bg-primary/20 active:sc",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use."
+        },
+        {
+          "id": "ability-info-bash",
+          "tag": "BUTTON",
+          "cls": "shrink-0 border-l border-base-content/10 px-0.5 text-base-content/30 transition hover:bg-base-300 hover:text-base-content",
+          "title": "About Bash"
+        }
+      ],
+      "allIds": [
+        "hotbar",
+        "hotbar-1"
+      ],
+      "modalOpen": false
+    },
+    "raw-options": {
+      "slot1": "<select id=\"hotbar-slot-1\" name=\"hotbar[1]\" class=\"w-full select\">\n      <option value=\"\">Empty</option>\n      <optgroup label=\"Skills &amp; spells\"><option value=\"ability:bash\">Bash (skill)</option></optgroup><optgroup label=\"Food &amp; potions\"><option value=\"item:baked-potato\">Baked Potato (×1)</option></optgroup>\n    </select>",
+      "allSelects": [
+        {
+          "id": "hotbar-slot-1",
+          "options": [
+            {
+              "v": "",
+              "t": "Empty"
+            },
+            {
+              "v": "ability:bash",
+              "t": "Bash (skill)"
+            },
+            {
+              "v": "item:baked-potato",
+              "t": "Baked Potato (×1)"
+            }
+          ]
+        },
+        {
+          "id": "hotbar-slot-2",
+          "options": [
+            {
+              "v": "",
+              "t": "Empty"
+            },
+            {
+              "v": "ability:bash",
+              "t": "Bash (skill)"
+            },
+            {
+              "v": "item:baked-potato",
+              "t": "Baked Potato (×1)"
+            }
+          ]
+        },
+        {
+          "id": "hotbar-slot-3",
+          "options": [
+            {
+              "v": "",
+              "t": "Empty"
+            },
+            {
+              "v": "ability:bash",
+              "t": "Bash (skill)"
+            },
+            {
+              "v": "item:baked-potato",
+              "t": "Baked Potato (×1)"
+            }
+          ]
+        }
+      ]
+    },
+    "raw-assigned-bash": {
+      "hotbar": "<div id=\"hotbar\" class=\"grid min-w-0 flex-1 grid-cols-4 gap-1 sm:flex-none sm:grid-cols-[repeat(8,minmax(0,5.5rem))]\">\n      <button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" title=\"Bash: Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-violet-400/40 bg-violet-500/10 text-violet-700 hover:bg-violet-500/20 dark:text-violet-200\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    1\n  </span>\n  \n    <span class=\"relative w-full truncate px-0.5 text-center\">Bash</span>\n  \n  \n</button><button data-phx-id=\"m119-phx-GPKctolbL803gAmi\" phx-r=\"\" id=\"hotbar-2\" phx-click=\"hotbar\" phx-value-slot=\"2\" title=\"Empty slot: click to choose\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-dashed border-base-content/15 text-base-content/30 hover:border-primary/50 hover:text-base-content/60\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    2\n  </span>\n  \n    <span data-phx-id=\"m120-phx-GPKctolbL803gAmi\" phx-r=\"\" class=\"hero-plus-micro size-3.5\"></span>\n  \n  \n</button>\n    </div>",
+      "slot1": "<button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" title=\"Bash: Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-violet-400/40 bg-violet-500/10 text-violet-700 hover:bg-violet-500/20 dark:text-violet-200\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    1\n  </span>\n  \n    <span class=\"relative w-full truncate px-0.5 text-center\">Bash</span>\n  \n  \n</button>",
+      "attrs": [
+        {
+          "tag": "BUTTON",
+          "id": "hotbar-1",
+          "title": "Bash: Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.",
+          "dataTooltip": null,
+          "text": "1\nBash"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "hotbar-2",
+          "title": "Empty slot: click to choose",
+          "dataTooltip": null,
+          "text": "2"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "dataTooltip": null,
+          "text": "skill:\nBash\n10 rage"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-info-bash",
+          "title": "About Bash",
+          "dataTooltip": null,
+          "text": ""
+        }
+      ],
+      "bashTitles": [
+        {
+          "id": "hotbar-1",
+          "tag": "BUTTON",
+          "cls": "group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semib",
+          "title": "Bash: Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for."
+        },
+        {
+          "id": "ability-bash",
+          "tag": "BUTTON",
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition hover:bg-primary/20 active:sc",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use."
+        },
+        {
+          "id": "ability-info-bash",
+          "tag": "BUTTON",
+          "cls": "shrink-0 border-l border-base-content/10 px-0.5 text-base-content/30 transition hover:bg-base-300 hover:text-base-content",
+          "title": "About Bash"
+        }
+      ],
+      "allIds": [
+        "hotbar",
+        "hotbar-1",
+        "hotbar-2",
+        "hotbar-editor",
+        "hotbar-editor-title",
+        "hotbar-form",
+        "hotbar-slot-1",
+        "hotbar-slot-2",
+        "hotbar-slot-3",
+        "hotbar-slot-4",
+        "hotbar-slot-5",
+        "hotbar-slot-6",
+        "hotbar-slot-7",
+        "hotbar-slot-8"
+      ],
+      "modalOpen": true
+    },
+    "raw-hover-slot1": {
+      "hotbar": "<div id=\"hotbar\" class=\"grid min-w-0 flex-1 grid-cols-4 gap-1 sm:flex-none sm:grid-cols-[repeat(8,minmax(0,5.5rem))]\">\n      <button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" title=\"Bash: Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-violet-400/40 bg-violet-500/10 text-violet-700 hover:bg-violet-500/20 dark:text-violet-200\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    1\n  </span>\n  \n    <span class=\"relative w-full truncate px-0.5 text-center\">Bash</span>\n  \n  \n</button><button data-phx-id=\"m119-phx-GPKctolbL803gAmi\" phx-r=\"\" id=\"hotbar-2\" phx-click=\"hotbar\" phx-value-slot=\"2\" title=\"Empty slot: click to choose\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-dashed border-base-content/15 text-base-content/30 hover:border-primary/50 hover:text-base-content/60\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    2\n  </span>\n  \n    <span data-phx-id=\"m120-phx-GPKctolbL803gAmi\" phx-r=\"\" class=\"hero-plus-micro size-3.5\"></span>\n  \n  \n</button>\n    </div>",
+      "slot1": "<button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" title=\"Bash: Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-violet-400/40 bg-violet-500/10 text-violet-700 hover:bg-violet-500/20 dark:text-violet-200\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    1\n  </span>\n  \n    <span class=\"relative w-full truncate px-0.5 text-center\">Bash</span>\n  \n  \n</button>",
+      "attrs": [
+        {
+          "tag": "BUTTON",
+          "id": "hotbar-1",
+          "title": "Bash: Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.",
+          "dataTooltip": null,
+          "text": "1\nBash"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "hotbar-2",
+          "title": "Empty slot: click to choose",
+          "dataTooltip": null,
+          "text": "2"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "dataTooltip": null,
+          "text": "skill:\nBash\n10 rage"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-info-bash",
+          "title": "About Bash",
+          "dataTooltip": null,
+          "text": ""
+        }
+      ],
+      "bashTitles": [
+        {
+          "id": "hotbar-1",
+          "tag": "BUTTON",
+          "cls": "group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semib",
+          "title": "Bash: Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for."
+        },
+        {
+          "id": "ability-bash",
+          "tag": "BUTTON",
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition hover:bg-primary/20 active:sc",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use."
+        },
+        {
+          "id": "ability-info-bash",
+          "tag": "BUTTON",
+          "cls": "shrink-0 border-l border-base-content/10 px-0.5 text-base-content/30 transition hover:bg-base-300 hover:text-base-content",
+          "title": "About Bash"
+        }
+      ],
+      "allIds": [
+        "hotbar",
+        "hotbar-1",
+        "hotbar-2",
+        "hotbar-editor",
+        "hotbar-editor-title",
+        "hotbar-form",
+        "hotbar-slot-1",
+        "hotbar-slot-2",
+        "hotbar-slot-3",
+        "hotbar-slot-4",
+        "hotbar-slot-5",
+        "hotbar-slot-6",
+        "hotbar-slot-7",
+        "hotbar-slot-8"
+      ],
+      "modalOpen": true
+    },
+    "raw-restored": {
+      "hotbar": "<div id=\"hotbar\" class=\"grid min-w-0 flex-1 grid-cols-4 gap-1 sm:flex-none sm:grid-cols-[repeat(8,minmax(0,5.5rem))]\">\n      <button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" title=\"Empty slot: click to choose\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-dashed border-base-content/15 text-base-content/30 hover:border-primary/50 hover:text-base-content/60\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    1\n  </span>\n  \n    <span data-phx-id=\"m122-phx-GPKctolbL803gAmi\" phx-r=\"\" class=\"hero-plus-micro size-3.5\"></span>\n  \n  \n</button>\n    </div>",
+      "slot1": "<button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" title=\"Empty slot: click to choose\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-dashed border-base-content/15 text-base-content/30 hover:border-primary/50 hover:text-base-content/60\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    1\n  </span>\n  \n    <span data-phx-id=\"m122-phx-GPKctolbL803gAmi\" phx-r=\"\" class=\"hero-plus-micro size-3.5\"></span>\n  \n  \n</button>",
+      "attrs": [
+        {
+          "tag": "BUTTON",
+          "id": "hotbar-1",
+          "title": "Empty slot: click to choose",
+          "dataTooltip": null,
+          "text": "1"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "dataTooltip": null,
+          "text": "skill:\nBash\n10 rage"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-info-bash",
+          "title": "About Bash",
+          "dataTooltip": null,
+          "text": ""
+        }
+      ],
+      "bashTitles": [
+        {
+          "id": "ability-bash",
+          "tag": "BUTTON",
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition hover:bg-primary/20 active:sc",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use."
+        },
+        {
+          "id": "ability-info-bash",
+          "tag": "BUTTON",
+          "cls": "shrink-0 border-l border-base-content/10 px-0.5 text-base-content/30 transition hover:bg-base-300 hover:text-base-content",
+          "title": "About Bash"
+        }
+      ],
+      "allIds": [
+        "hotbar",
+        "hotbar-1",
+        "hotbar-editor",
+        "hotbar-editor-title",
+        "hotbar-form",
+        "hotbar-slot-1",
+        "hotbar-slot-2",
+        "hotbar-slot-3",
+        "hotbar-slot-4",
+        "hotbar-slot-5",
+        "hotbar-slot-6",
+        "hotbar-slot-7",
+        "hotbar-slot-8"
+      ],
+      "modalOpen": true
+    },
+    "raw-after-close": {
+      "hotbar": "<div id=\"hotbar\" class=\"grid min-w-0 flex-1 grid-cols-4 gap-1 sm:flex-none sm:grid-cols-[repeat(8,minmax(0,5.5rem))]\">\n      <button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" title=\"Empty slot: click to choose\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-dashed border-base-content/15 text-base-content/30 hover:border-primary/50 hover:text-base-content/60\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    1\n  </span>\n  \n    <span data-phx-id=\"m122-phx-GPKctolbL803gAmi\" phx-r=\"\" class=\"hero-plus-micro size-3.5\"></span>\n  \n  \n</button>\n    </div>",
+      "slot1": "<button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" title=\"Empty slot: click to choose\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-dashed border-base-content/15 text-base-content/30 hover:border-primary/50 hover:text-base-content/60\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\">\n  \n  <span class=\"absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50\">\n    1\n  </span>\n  \n    <span data-phx-id=\"m122-phx-GPKctolbL803gAmi\" phx-r=\"\" class=\"hero-plus-micro size-3.5\"></span>\n  \n  \n</button>",
+      "attrs": [
+        {
+          "tag": "BUTTON",
+          "id": "hotbar-1",
+          "title": "Empty slot: click to choose",
+          "dataTooltip": null,
+          "text": "1"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "dataTooltip": null,
+          "text": "skill:\nBash\n10 rage"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-info-bash",
+          "title": "About Bash",
+          "dataTooltip": null,
+          "text": ""
+        }
+      ],
+      "bashTitles": [
+        {
+          "id": "ability-bash",
+          "tag": "BUTTON",
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition hover:bg-primary/20 active:sc",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use."
+        },
+        {
+          "id": "ability-info-bash",
+          "tag": "BUTTON",
+          "cls": "shrink-0 border-l border-base-content/10 px-0.5 text-base-content/30 transition hover:bg-base-300 hover:text-base-content",
+          "title": "About Bash"
+        }
+      ],
+      "allIds": [
+        "hotbar",
+        "hotbar-1",
+        "hotbar-editor",
+        "hotbar-editor-title",
+        "hotbar-form",
+        "hotbar-slot-1",
+        "hotbar-slot-2",
+        "hotbar-slot-3",
+        "hotbar-slot-4",
+        "hotbar-slot-5",
+        "hotbar-slot-6",
+        "hotbar-slot-7",
+        "hotbar-slot-8"
+      ],
+      "modalOpen": true
+    }
+  },
+  "errors": [
+    "hover locator.hover: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('#hotbar-1')\u001b[22m\n\u001b[2m    - locator resolved to <button phx-r=\"\" id=\"hotbar-1\" phx-click=\"hotbar\" phx-value-slot=\"1\" data-phx-id=\"m63-phx-GPKctolbL803gAmi\" title=\"Bash: Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.\" class=\"group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-violet-400/40 bg-viol…>…</button>\u001b[22m\n\u001b[2m  - attempting hover action\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is visible and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div phx-r=\"\" phx-key=\"Escape\" id=\"hotbar-editor\" phx-window-keydown=\"close_hotbar\" data-phx-id=\"m107-phx-GPKctolbL803gAmi\" class=\"fixed inset-0 flex items-center justify-center bg-black/60 p-4 z-40\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m    - waiting 20ms\u001b[22m\n\u001b[2m    2 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is visible and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div phx-r=\"\" phx-key=\"Escape\" id=\"hotbar-editor\" phx-window-keydown=\"close_hotbar\" data-phx-id=\"m107-phx-GPKctolbL803gAmi\" class=\"fixed inset-0 flex items-center justify-center bg-black/60 p-4 z-40\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 100ms\u001b[22m\n\u001b[2m    9 × waiting for element to be visible and stable\u001b[22m\n\u001b[2m      - element is visible and stable\u001b[22m\n\u001b[2m      - scrolling into view if needed\u001b[22m\n\u001b[2m      - done scrolling\u001b[22m\n\u001b[2m      - <div phx-r=\"\" phx-key=\"Escape\" id=\"hotbar-editor\" phx-window-keydown=\"close_hotbar\" data-phx-id=\"m107-phx-GPKctolbL803gAmi\" class=\"fixed inset-0 flex items-center justify-center bg-black/60 p-4 z-40\">…</div> intercepts pointer events\u001b[22m\n\u001b[2m    - retrying hover action\u001b[22m\n\u001b[2m      - waiting 500ms\u001b[22m\n"
+  ],
+  "stateNames": [
+    "raw-before",
+    "raw-options",
+    "raw-assigned-bash",
+    "raw-hover-slot1",
+    "raw-restored",
+    "raw-after-close"
+  ]
+}

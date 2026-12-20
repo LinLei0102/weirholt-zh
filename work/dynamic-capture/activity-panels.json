@@ -1,0 +1,967 @@
+{
+  "capturedAt": "2026-12-19T02:48:21.346Z",
+  "panels": {
+    "questAccept": [
+      "Quest accepted: Hands for the Harvest."
+    ],
+    "inventory": {
+      "newLogs": [],
+      "tail": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 241 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n3.81%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n8 (3.81%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\nNEXT\nMarta is here, waiting to hear how it went.\nTalk\nQuest accepted: Hands for the Harvest.\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\nMarta, Marta's General Goods, is here.\nMarta's General Goods\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\nAdventurers online: 2.\nWelcome to Weirholt, Wayfareradte.\nGAINS THIS SESSION\nLoot, gold and experience add up here.\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n?\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nA quest is ready to hand in\nMarta\nMarta's General Goods\nShop\nQuest\nInventory · Wayfareradte\nGear\nTools\nMaterials\n3\nEQUIPPED\nDamage 8-15 · Armor 13\nMAIN HAND\nRusty Longsword\nRemove\nOFF HAND\nEmpty\nHEAD\nEmpty\nCHEST\nChainmail Shirt\nRemove\nHANDS\nEmpty\nLEGS\nEmpty\nFEET\nWorn Boots\nRemove\nRING\nEmpty\nBACKPACK\n1\nAny stat\nStrength\nConstitution\nAgility\nIntelligence\nWisdom\nCharisma\nAccuracy\nDodge\nCrit chance\nAttack speed\nDamage\nArmor\nBlock\nParry\nRiposte\nDouble attack\nAbsorb\nMax health\nMax health per 10 weapon proficiency\nParry per 100 weapon proficiency\nDamage over time crit chance (tenths of a percent)\nDamage over time crit damage\nMana regen in combat\nHealth every 5 seconds\nMana every 5 seconds\nSpirits\nSpirit time\nSpirit power\nSpell damage when a spirit falls\nThreat\nLess threat from healing\nAll\nWeapons\nArmor\nConsumables\nLeather Cap\nHEAD\nWear\nLeather Cap\nHead\nNothing worn in your head slot\nArmor\n1\n+1\nBetter than nothing.\nWear",
+      "buttons": [
+        {
+          "tag": "BUTTON",
+          "id": "inventory-button",
+          "type": null,
+          "text": "Inventory",
+          "click": "open_inventory",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "type": null,
+          "text": "skill:\nBash\n10 rage",
+          "click": "use_ability",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "type": null,
+          "text": "Close",
+          "click": "close_inventory",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "inventory-tab-gear",
+          "type": "button",
+          "text": "Gear",
+          "click": "inventory_tab",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "inventory-tab-tools",
+          "type": "button",
+          "text": "Tools",
+          "click": "inventory_tab",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "inventory-tab-materials",
+          "type": "button",
+          "text": "Materials\n3",
+          "click": "inventory_tab",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "type": "button",
+          "text": "MAIN HAND\nRusty Longsword",
+          "click": "inventory_select",
+          "value": "16634",
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "type": "button",
+          "text": "CHEST\nChainmail Shirt",
+          "click": "inventory_select",
+          "value": "16635",
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "type": "button",
+          "text": "FEET\nWorn Boots",
+          "click": "inventory_select",
+          "value": "16636",
+          "disabled": false
+        },
+        {
+          "tag": "INPUT",
+          "id": "inventory-search",
+          "type": "search",
+          "text": "",
+          "click": null,
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "SELECT",
+          "id": "inventory-stat",
+          "type": null,
+          "text": "Any stat\nStrength\nConstitution\nAgility\nIntelligence\nWisdom\nCharisma\nAccuracy\nDodge\nCrit chance\nAttack speed\nDamage\nArmor\nBlock\nParry\nRiposte\nDouble attack\nAbsor",
+          "click": null,
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "type": "button",
+          "text": "Leather Cap\nHEAD",
+          "click": "inventory_select",
+          "value": "16637",
+          "disabled": false
+        }
+      ]
+    },
+    "craft": {
+      "newLogs": [],
+      "tail": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 240 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n3.81%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n8 (3.81%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\nNEXT\nMarta is here, waiting to hear how it went.\nTalk\nQuest accepted: Hands for the Harvest.\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\nMarta, Marta's General Goods, is here.\nMarta's General Goods\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\nAdventurers online: 2.\nWelcome to Weirholt, Wayfareradte.\nGAINS THIS SESSION\nLoot, gold and experience add up here.\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n?\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nA quest is ready to hand in\nMarta\nMarta's General Goods\nShop\nQuest\nHearth\nDRAG TO MOVE\nCooking\nLv 1\n0/100 XP\nRoast Meat\nLv 1 · 4.0s\n0/1 Pine Logs\n4/1 Raw Meat\n1 Roast Meat\nCan make 0\nX1\nX10\nALL\nNettle Soup\nNeeds Cooking 5\n0/2 Nettle\n0/1 Pine Logs\n4/1 Raw Meat\n1 Nettle Soup\nCan make 0\nX1\nX10\nALL\nVenison Roast x2\nNeeds Cooking 8\n0/1 Pine Logs\n0/1 Venison\n2 Roast Meat\nCan make 0\nX1\nX10\nALL\nMyrtle-Smoked Venison\nNeeds Cooking 18\n0/2 Bog Myrtle\n0/1 Charcoal\n0/1 Venison\n1 Myrtle-Smoked Venison\nCan make 0\nX1\nX10\nALL",
+      "buttons": [
+        {
+          "tag": "BUTTON",
+          "id": "station-hearth",
+          "type": "button",
+          "text": "Hearth\nCOOKING\nCRAFT",
+          "click": "craft_open",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "close-crafting",
+          "type": null,
+          "text": "Close",
+          "click": "craft_close",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-roast-meat-craft-1",
+          "type": "button",
+          "text": "X1",
+          "click": "craft_start",
+          "value": "73",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-roast-meat-craft-10",
+          "type": "button",
+          "text": "X10",
+          "click": "craft_start",
+          "value": "73",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-roast-meat-craft-all",
+          "type": "button",
+          "text": "ALL",
+          "click": "craft_start",
+          "value": "73",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-nettle-soup-craft-1",
+          "type": "button",
+          "text": "X1",
+          "click": "craft_start",
+          "value": "74",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-nettle-soup-craft-10",
+          "type": "button",
+          "text": "X10",
+          "click": "craft_start",
+          "value": "74",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-nettle-soup-craft-all",
+          "type": "button",
+          "text": "ALL",
+          "click": "craft_start",
+          "value": "74",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-venison-roast-craft-1",
+          "type": "button",
+          "text": "X1",
+          "click": "craft_start",
+          "value": "75",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-venison-roast-craft-10",
+          "type": "button",
+          "text": "X10",
+          "click": "craft_start",
+          "value": "75",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-venison-roast-craft-all",
+          "type": "button",
+          "text": "ALL",
+          "click": "craft_start",
+          "value": "75",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-myrtle-smoked-venison-craft-1",
+          "type": "button",
+          "text": "X1",
+          "click": "craft_start",
+          "value": "76",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-myrtle-smoked-venison-craft-10",
+          "type": "button",
+          "text": "X10",
+          "click": "craft_start",
+          "value": "76",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "recipe-myrtle-smoked-venison-craft-all",
+          "type": "button",
+          "text": "ALL",
+          "click": "craft_start",
+          "value": "76",
+          "disabled": true
+        }
+      ]
+    },
+    "shop": {
+      "newLogs": [],
+      "tail": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 240 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n3.81%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n8 (3.81%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\nNEXT\nMarta is here, waiting to hear how it went.\nTalk\nQuest accepted: Hands for the Harvest.\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\nMarta, Marta's General Goods, is here.\nMarta's General Goods\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\nAdventurers online: 2.\nWelcome to Weirholt, Wayfareradte.\nGAINS THIS SESSION\nLoot, gold and experience add up here.\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n?\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nA quest is ready to hand in\nMarta\nMarta's General Goods\nShop\nQuest\nMarta · Marta's General Goods\n0\nMarta: \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\nBuy\nSell\nBaked Potato\nrestores 12 health\n4g\nBuy\n×5\nWorn Boots\n1 armor\n6g\nBuy\nLeather Cap\n1 armor\n8g\nBuy\nRoast Meat\nrestores 22 health\n8g\nBuy\n×5\nBread\nrestores 30 health\n10g\nBuy\n×5\nLeather Gloves\n1 armor\n20g\nBuy\nMinor Healing Potion\nrestores 35 health\n25g\nBuy\n×5\nMinor Mana Potion\nrestores 25 mana\n25g\nBuy\n×5\nLeather Leggings\n2 armor\n35g\nBuy\nHealing Potion\nrestores 80 health\n70g\nBuy\n×5",
+      "buttons": [
+        {
+          "tag": "BUTTON",
+          "id": "npc-shop-marta",
+          "type": "button",
+          "text": "Shop",
+          "click": "open_shop",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "npc-quest-marta",
+          "type": "button",
+          "text": "Quest",
+          "click": "open_quests",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "type": null,
+          "text": "Close",
+          "click": "close_shop",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "shop-tabs-buy",
+          "type": null,
+          "text": "Buy",
+          "click": "shop_tab",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "shop-tabs-sell",
+          "type": null,
+          "text": "Sell",
+          "click": "shop_tab",
+          "value": null,
+          "disabled": false
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-baked-potato",
+          "type": null,
+          "text": "Buy",
+          "click": "buy",
+          "value": "20",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-5-baked-potato",
+          "type": null,
+          "text": "×5",
+          "click": "buy",
+          "value": "20",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-worn-boots",
+          "type": null,
+          "text": "Buy",
+          "click": "buy",
+          "value": "45",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-leather-cap",
+          "type": null,
+          "text": "Buy",
+          "click": "buy",
+          "value": "19",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-roast-meat",
+          "type": null,
+          "text": "Buy",
+          "click": "buy",
+          "value": "51",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-5-roast-meat",
+          "type": null,
+          "text": "×5",
+          "click": "buy",
+          "value": "51",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-bread",
+          "type": null,
+          "text": "Buy",
+          "click": "buy",
+          "value": "22",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-5-bread",
+          "type": null,
+          "text": "×5",
+          "click": "buy",
+          "value": "22",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-leather-gloves",
+          "type": null,
+          "text": "Buy",
+          "click": "buy",
+          "value": "2",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-minor-healing-potion",
+          "type": null,
+          "text": "Buy",
+          "click": "buy",
+          "value": "33",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-5-minor-healing-potion",
+          "type": null,
+          "text": "×5",
+          "click": "buy",
+          "value": "33",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-minor-mana-potion",
+          "type": null,
+          "text": "Buy",
+          "click": "buy",
+          "value": "43",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-5-minor-mana-potion",
+          "type": null,
+          "text": "×5",
+          "click": "buy",
+          "value": "43",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-leather-leggings",
+          "type": null,
+          "text": "Buy",
+          "click": "buy",
+          "value": "47",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-healing-potion",
+          "type": null,
+          "text": "Buy",
+          "click": "buy",
+          "value": "37",
+          "disabled": true
+        },
+        {
+          "tag": "BUTTON",
+          "id": "buy-5-healing-potion",
+          "type": null,
+          "text": "×5",
+          "click": "buy",
+          "value": "37",
+          "disabled": true
+        }
+      ]
+    }
+  },
+  "timeline": [
+    {
+      "t": "2026-12-19T02:48:21.352Z",
+      "phase": "init",
+      "n": 12640,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-19T02:48:21.352Z",
+      "phase": "init",
+      "n": 12641,
+      "text": "Adventurers online: 2."
+    },
+    {
+      "t": "2026-12-19T02:48:21.352Z",
+      "phase": "init",
+      "n": 12642,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-19T02:48:21.352Z",
+      "phase": "init",
+      "n": 12643,
+      "text": "Marta's General Goods"
+    },
+    {
+      "t": "2026-12-19T02:48:21.352Z",
+      "phase": "init",
+      "n": 12644,
+      "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+    },
+    {
+      "t": "2026-12-19T02:48:21.352Z",
+      "phase": "init",
+      "n": 12645,
+      "text": "Marta, Marta's General Goods, is here."
+    },
+    {
+      "t": "2026-12-19T02:48:21.352Z",
+      "phase": "init",
+      "n": 12646,
+      "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+    },
+    {
+      "t": "2026-12-19T02:48:23.249Z",
+      "phase": "accept2wait",
+      "n": 12648,
+      "text": "Quest accepted: Hands for the Harvest."
+    }
+  ],
+  "initialLogs": [
+    "Welcome to Weirholt, Wayfareradte.",
+    "Adventurers online: 2.",
+    "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+    "Marta's General Goods",
+    "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+    "Marta, Marta's General Goods, is here.",
+    "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+  ],
+  "questBodyAfter": "Quests · Marta\nMarta\nJournal\n\nMarta: \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nREADY TO HAND IN\nHands for the Harvest\nLv 1\n\nMarta's cousin knows every root and bulb in the Reach and will not work on an empty stomach. Bring meat for the pot and feathers for a bed, and there will be roots and greens on Marta's shelves again.\n\nBring Raw Meat\n4/4\nBring Grouse Feather\n4/4\n\n20 experience · 15 gold\n\nHand in\nIN PROGRESS\nEmpty Larder\nLv 1\n\nMarta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.\n\nBring Raw Meat\n4/6\n\n24 experience · 15 gold · 2 Bread\n\nKills count as you make them; things to bring are taken when you hand the quest in.\nAll quests",
+  "stationCount": 1,
+  "stationId": "station-hearth",
+  "final": {
+    "scene": "Marta's General Goods",
+    "coords": "3, 0",
+    "logs": [
+      {
+        "n": 12640,
+        "text": "Welcome to Weirholt, Wayfareradte."
+      },
+      {
+        "n": 12641,
+        "text": "Adventurers online: 2."
+      },
+      {
+        "n": 12642,
+        "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+      },
+      {
+        "n": 12643,
+        "text": "Marta's General Goods"
+      },
+      {
+        "n": 12644,
+        "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+      },
+      {
+        "n": 12645,
+        "text": "Marta, Marta's General Goods, is here."
+      },
+      {
+        "n": 12646,
+        "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+      },
+      {
+        "n": 12648,
+        "text": "Quest accepted: Hands for the Harvest."
+      }
+    ],
+    "all": [
+      {
+        "tag": "BUTTON",
+        "id": "leaderboard-button",
+        "type": "button",
+        "text": "Ranks",
+        "click": "ranks_toggle",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "meter-button",
+        "type": "button",
+        "text": "Meter",
+        "click": "meter_toggle",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "teleport-button",
+        "type": "button",
+        "text": "Teleport",
+        "click": "teleport_toggle",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "more-tools-button",
+        "type": "button",
+        "text": "More",
+        "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "A",
+        "id": "changelog-link",
+        "type": null,
+        "text": "Updates\nNew",
+        "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "A",
+        "id": "wiki-link",
+        "type": null,
+        "text": "Wiki",
+        "click": null,
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "A",
+        "id": "discord-link",
+        "type": null,
+        "text": "Discord",
+        "click": null,
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "A",
+        "id": null,
+        "type": null,
+        "text": "Quit",
+        "click": null,
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "Main",
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "Guild",
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "Effects",
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "Group",
+        "click": "stats_tab",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "stat-points-hint",
+        "type": null,
+        "text": "1 stat point to spend\nCHARACTER",
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "inventory-button",
+        "type": null,
+        "text": "Inventory",
+        "click": "open_inventory",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "level-up-button",
+        "type": null,
+        "text": "Character\n2\npoints to spend",
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "quests-button",
+        "type": null,
+        "text": "Quests",
+        "click": "open_quests",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "examine-button",
+        "type": null,
+        "text": "Examine",
+        "click": "examine_target",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": "button",
+        "text": "south",
+        "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "next-step-talk",
+        "type": "button",
+        "text": "Talk",
+        "click": "[[\"push\",{\"value\":{\"npc\":2},\"event\":\"open_quests\"}]]",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "edit-hotbar",
+        "type": null,
+        "text": "Edit the action bar",
+        "click": "open_hotbar",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "hotbar-1",
+        "type": null,
+        "text": "1",
+        "click": "hotbar",
+        "value": "1",
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "attack-button",
+        "type": null,
+        "text": "Attack",
+        "click": "attack_target",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "stop-attack-button",
+        "type": null,
+        "text": "Stop",
+        "click": "stop_attack",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "auto-stance-aggressive",
+        "type": "button",
+        "text": "Aggressive",
+        "click": "rotation_stance",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "auto-stance-defensive",
+        "type": "button",
+        "text": "Defensive",
+        "click": "rotation_stance",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "auto-grind-button",
+        "type": null,
+        "text": "Auto-grind\nOFF",
+        "click": "rotation_toggle_auto",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "rotation-button",
+        "type": null,
+        "text": "Rotation",
+        "click": "rotation_open",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ability-points-hint",
+        "type": null,
+        "text": "1 ability point to spend",
+        "click": "open_level_up",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ability-bash",
+        "type": null,
+        "text": "skill:\nBash\n10 rage",
+        "click": "use_ability",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "ability-info-bash",
+        "type": null,
+        "text": "",
+        "click": "show_ability",
+        "value": "4",
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "display-button-console",
+        "type": "button",
+        "text": "Display settings",
+        "click": "display_open",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": "button",
+        "text": "Say",
+        "click": "set_channel",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": "button",
+        "text": "BCast",
+        "click": "set_channel",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": "button",
+        "text": "Group",
+        "click": "set_channel",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": "button",
+        "text": "Guild",
+        "click": "set_channel",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "tag": "INPUT",
+        "id": "command-input",
+        "type": "text",
+        "text": "",
+        "click": null,
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "N",
+        "click": "move",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "W",
+        "click": "move",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "Look around",
+        "click": "command",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "E",
+        "click": "move",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "S",
+        "click": "move",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "U",
+        "click": "move",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": null,
+        "type": null,
+        "text": "D",
+        "click": "move",
+        "value": null,
+        "disabled": true
+      },
+      {
+        "tag": "BUTTON",
+        "id": "station-hearth",
+        "type": "button",
+        "text": "Hearth\nCOOKING\nCRAFT",
+        "click": "craft_open",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "npc-shop-marta",
+        "type": "button",
+        "text": "Shop",
+        "click": "open_shop",
+        "value": null,
+        "disabled": false
+      },
+      {
+        "tag": "BUTTON",
+        "id": "npc-quest-marta",
+        "type": "button",
+        "text": "Quest",
+        "click": "open_quests",
+        "value": null,
+        "disabled": false
+      }
+    ],
+    "body": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 240 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n3.81%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n8 (3.81%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nMarta is here, waiting to hear how it went.\nTalk\n\nQuest accepted: Hands for the Harvest.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n?\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nA quest is ready to hand in\nMarta\nMarta's General Goods\nShop\nQuest",
+    "newLogs": []
+  }
+}

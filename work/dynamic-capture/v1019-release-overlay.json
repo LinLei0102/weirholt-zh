@@ -1,0 +1,573 @@
+{
+  "capturedAt": "2026-12-20T07:12:52.933Z",
+  "version": "1.0.19",
+  "cid": "634",
+  "mode": "Live command/stance-button flow captured on the raw page and on the real userscript-loaded page (auto-grind is restored to OFF). The screenshot still-on line was not naturally triggered in this probe and was verified by DOM injection on both real pages, with toggle restore/re-localize; not claimed as native random trigger.",
+  "errors": [],
+  "raw": {
+    "flow": {
+      "collected": [
+        {
+          "phase": "raw: ensure off",
+          "fresh": [
+            {
+              "id": 73403,
+              "cls": "text-stone-200",
+              "text": "Auto-grind is already off."
+            }
+          ]
+        },
+        {
+          "phase": "click aggressive",
+          "fresh": [
+            {
+              "id": 73404,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "Auto-grind is aggressive: you fight whatever is in the room with you."
+            }
+          ]
+        },
+        {
+          "phase": "click defensive",
+          "fresh": [
+            {
+              "id": 73405,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "Auto-grind is defensive: you only fight what attacks you."
+            }
+          ]
+        },
+        {
+          "phase": "click defensive again",
+          "fresh": [
+            {
+              "id": 73406,
+              "cls": "text-stone-200",
+              "text": "Auto-grind is already defensive."
+            }
+          ]
+        },
+        {
+          "phase": "click aggressive again",
+          "fresh": [
+            {
+              "id": 73407,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "Auto-grind is aggressive: you fight whatever is in the room with you."
+            }
+          ]
+        },
+        {
+          "phase": "click aggressive duplicate",
+          "fresh": [
+            {
+              "id": 73408,
+              "cls": "text-stone-200",
+              "text": "Auto-grind is already aggressive."
+            }
+          ]
+        },
+        {
+          "phase": "toggle on aggressive",
+          "fresh": [
+            {
+              "id": 73410,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation)."
+            },
+            {
+              "id": 73409,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "Auto-grind is on: you fight whatever is in the room with you."
+            }
+          ]
+        },
+        {
+          "phase": "auto on while on",
+          "fresh": [
+            {
+              "id": 73411,
+              "cls": "text-stone-200",
+              "text": "Auto-grind is already on."
+            }
+          ]
+        },
+        {
+          "phase": "toggle off in between",
+          "fresh": [
+            {
+              "id": 73412,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "Auto-grind is off. You finish the fight you're in."
+            }
+          ]
+        },
+        {
+          "phase": "toggle on again",
+          "fresh": [
+            {
+              "id": 73415,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation)."
+            },
+            {
+              "id": 73414,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "Auto-grind is on: you fight whatever is in the room with you."
+            }
+          ]
+        },
+        {
+          "phase": "switch defensive while on",
+          "fresh": [
+            {
+              "id": 73416,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "Auto-grind is defensive: you only fight what attacks you."
+            }
+          ]
+        },
+        {
+          "phase": "turn off",
+          "fresh": [
+            {
+              "id": 73417,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "Auto-grind is off. You finish the fight you're in."
+            }
+          ]
+        },
+        {
+          "phase": "defensive while off",
+          "fresh": [
+            {
+              "id": 73418,
+              "cls": "text-stone-200",
+              "text": "Auto-grind is already defensive."
+            }
+          ]
+        },
+        {
+          "phase": "turn on defensive",
+          "fresh": [
+            {
+              "id": 73420,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation)."
+            },
+            {
+              "id": 73419,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "Auto-grind is on: you only fight what attacks you."
+            }
+          ]
+        },
+        {
+          "phase": "turn off again",
+          "fresh": [
+            {
+              "id": 73421,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "Auto-grind is off. You finish the fight you're in."
+            }
+          ]
+        },
+        {
+          "phase": "already off",
+          "fresh": [
+            {
+              "id": 73422,
+              "cls": "text-stone-200",
+              "text": "Auto-grind is already off."
+            }
+          ]
+        },
+        {
+          "phase": "stop no target",
+          "fresh": [
+            {
+              "id": 73423,
+              "cls": "text-stone-200",
+              "text": "You aren't attacking anything."
+            }
+          ]
+        }
+      ],
+      "injected": "Auto-grind is still on (aggressive). Type /auto off to stop.",
+      "injectedClass": "whitespace-pre-wrap text-sky-300",
+      "injectedSpan": 1,
+      "state": {
+        "grind": "OFF",
+        "stanceAgg": "false",
+        "stanceDef": "true"
+      }
+    }
+  },
+  "overlay": {
+    "flow": {
+      "collected": [
+        {
+          "phase": "overlay: ensure off",
+          "fresh": [
+            {
+              "id": 73430,
+              "cls": "text-stone-200",
+              "text": "自动刷怪已经关闭。"
+            }
+          ]
+        },
+        {
+          "phase": "click aggressive",
+          "fresh": [
+            {
+              "id": 73431,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "自动刷怪处于进攻姿态：你会与房间里的任何生物战斗。"
+            }
+          ]
+        },
+        {
+          "phase": "click defensive",
+          "fresh": [
+            {
+              "id": 73432,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "自动刷怪处于防御姿态：你只会与攻击你的生物战斗。"
+            }
+          ]
+        },
+        {
+          "phase": "click defensive again",
+          "fresh": [
+            {
+              "id": 73433,
+              "cls": "text-stone-200",
+              "text": "自动刷怪已经处于防御姿态。"
+            }
+          ]
+        },
+        {
+          "phase": "click aggressive again",
+          "fresh": [
+            {
+              "id": 73434,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "自动刷怪处于进攻姿态：你会与房间里的任何生物战斗。"
+            }
+          ]
+        },
+        {
+          "phase": "click aggressive duplicate",
+          "fresh": [
+            {
+              "id": 73435,
+              "cls": "text-stone-200",
+              "text": "自动刷怪已经处于进攻姿态。"
+            }
+          ]
+        },
+        {
+          "phase": "toggle on aggressive",
+          "fresh": [
+            {
+              "id": 73437,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。"
+            },
+            {
+              "id": 73436,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "自动刷怪已开启：你会与房间里的任何生物战斗。"
+            }
+          ]
+        },
+        {
+          "phase": "auto on while on",
+          "fresh": [
+            {
+              "id": 73438,
+              "cls": "text-stone-200",
+              "text": "自动刷怪已经开启。"
+            }
+          ]
+        },
+        {
+          "phase": "toggle off in between",
+          "fresh": [
+            {
+              "id": 73439,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "自动刷怪已关闭。你会打完当前这场战斗。"
+            }
+          ]
+        },
+        {
+          "phase": "toggle on again",
+          "fresh": [
+            {
+              "id": 73442,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。"
+            },
+            {
+              "id": 73441,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "自动刷怪已开启：你会与房间里的任何生物战斗。"
+            }
+          ]
+        },
+        {
+          "phase": "switch defensive while on",
+          "fresh": [
+            {
+              "id": 73443,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "自动刷怪处于防御姿态：你只会与攻击你的生物战斗。"
+            }
+          ]
+        },
+        {
+          "phase": "turn off",
+          "fresh": [
+            {
+              "id": 73444,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "自动刷怪已关闭。你会打完当前这场战斗。"
+            }
+          ]
+        },
+        {
+          "phase": "defensive while off",
+          "fresh": [
+            {
+              "id": 73445,
+              "cls": "text-stone-200",
+              "text": "自动刷怪已经处于防御姿态。"
+            }
+          ]
+        },
+        {
+          "phase": "turn on defensive",
+          "fresh": [
+            {
+              "id": 73447,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。"
+            },
+            {
+              "id": 73446,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "自动刷怪已开启：你只会与攻击你的生物战斗。"
+            }
+          ]
+        },
+        {
+          "phase": "turn off again",
+          "fresh": [
+            {
+              "id": 73448,
+              "cls": "whitespace-pre-wrap text-sky-300",
+              "text": "自动刷怪已关闭。你会打完当前这场战斗。"
+            }
+          ]
+        },
+        {
+          "phase": "already off",
+          "fresh": [
+            {
+              "id": 73449,
+              "cls": "text-stone-200",
+              "text": "自动刷怪已经关闭。"
+            }
+          ]
+        },
+        {
+          "phase": "stop no target",
+          "fresh": [
+            {
+              "id": 73450,
+              "cls": "text-stone-200",
+              "text": "你没有在攻击任何目标。"
+            }
+          ]
+        }
+      ],
+      "injected": "自动刷怪仍在开启（进攻姿态）。输入 /auto off 即可停止。",
+      "injectedClass": "whitespace-pre-wrap text-sky-300",
+      "injectedSpan": 1,
+      "state": {
+        "grind": "关",
+        "stanceAgg": "false",
+        "stanceDef": "true"
+      }
+    },
+    "restored": {
+      "logs": [
+        "You aren't attacking anything.",
+        "Auto-grind is already off.",
+        "Auto-grind is off. You finish the fight you're in.",
+        "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).",
+        "Auto-grind is on: you only fight what attacks you.",
+        "Auto-grind is already defensive.",
+        "Auto-grind is off. You finish the fight you're in.",
+        "Auto-grind is defensive: you only fight what attacks you.",
+        "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).",
+        "Auto-grind is on: you fight whatever is in the room with you.",
+        "Auto-grind is off. You finish the fight you're in.",
+        "Auto-grind is already on.",
+        "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).",
+        "Auto-grind is on: you fight whatever is in the room with you.",
+        "Auto-grind is already aggressive.",
+        "Auto-grind is aggressive: you fight whatever is in the room with you.",
+        "Auto-grind is already defensive.",
+        "Auto-grind is defensive: you only fight what attacks you.",
+        "Auto-grind is aggressive: you fight whatever is in the room with you.",
+        "Auto-grind is already off.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood",
+        "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+        "Adventurers online: 2.",
+        "Welcome to Weirholt, Wayfareradte."
+      ],
+      "injected": "Auto-grind is still on (aggressive). Type /auto off to stop.",
+      "injectedClass": "whitespace-pre-wrap text-sky-300",
+      "injectedSpan": true
+    },
+    "relocalized": {
+      "logs": [
+        "你没有在攻击任何目标。",
+        "自动刷怪已经关闭。",
+        "自动刷怪已关闭。你会打完当前这场战斗。",
+        "你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。",
+        "自动刷怪已开启：你只会与攻击你的生物战斗。",
+        "自动刷怪已经处于防御姿态。",
+        "自动刷怪已关闭。你会打完当前这场战斗。",
+        "自动刷怪处于防御姿态：你只会与攻击你的生物战斗。",
+        "你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。",
+        "自动刷怪已开启：你会与房间里的任何生物战斗。",
+        "自动刷怪已关闭。你会打完当前这场战斗。",
+        "自动刷怪已经开启。",
+        "你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。",
+        "自动刷怪已开启：你会与房间里的任何生物战斗。",
+        "自动刷怪已经处于进攻姿态。",
+        "自动刷怪处于进攻姿态：你会与房间里的任何生物战斗。",
+        "自动刷怪已经处于防御姿态。",
+        "自动刷怪处于防御姿态：你只会与攻击你的生物战斗。",
+        "自动刷怪处于进攻姿态：你会与房间里的任何生物战斗。",
+        "自动刷怪已经关闭。",
+        "黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。",
+        "云杉林",
+        "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+        "当前在线冒险者：2 人。",
+        "欢迎来到维尔霍尔特，Wayfareradte。"
+      ],
+      "injected": "自动刷怪仍在开启（进攻姿态）。输入 /auto off 即可停止。",
+      "injectedClass": "whitespace-pre-wrap text-sky-300",
+      "injectedSpan": true
+    }
+  },
+  "checks": [
+    {
+      "name": "raw page has no userscript API",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "overlay API version is 1.0.19",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "raw live-flow captured every auto-grind stance/status line and attack status",
+      "ok": true,
+      "detail": {
+        "missingRaw": [],
+        "rawTexts": [
+          "Auto-grind is already off.",
+          "Auto-grind is aggressive: you fight whatever is in the room with you.",
+          "Auto-grind is defensive: you only fight what attacks you.",
+          "Auto-grind is already defensive.",
+          "Auto-grind is already aggressive.",
+          "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).",
+          "Auto-grind is on: you fight whatever is in the room with you.",
+          "Auto-grind is already on.",
+          "Auto-grind is off. You finish the fight you're in.",
+          "Auto-grind is on: you only fight what attacks you.",
+          "You aren't attacking anything."
+        ]
+      }
+    },
+    {
+      "name": "overlay live-flow translated every auto-grind stance/status line and attack status",
+      "ok": true,
+      "detail": {
+        "missingZh": [],
+        "leftoverEnInOverlay": [],
+        "overlayTexts": [
+          "自动刷怪已经关闭。",
+          "自动刷怪处于进攻姿态：你会与房间里的任何生物战斗。",
+          "自动刷怪处于防御姿态：你只会与攻击你的生物战斗。",
+          "自动刷怪已经处于防御姿态。",
+          "自动刷怪已经处于进攻姿态。",
+          "你还没有技能循环，因此只会普通挥击。请用“技能循环”按钮设置一套（或输入 /rotation）。",
+          "自动刷怪已开启：你会与房间里的任何生物战斗。",
+          "自动刷怪已经开启。",
+          "自动刷怪已关闭。你会打完当前这场战斗。",
+          "自动刷怪已开启：你只会与攻击你的生物战斗。",
+          "你没有在攻击任何目标。"
+        ]
+      }
+    },
+    {
+      "name": "raw page injected screenshot line stays English with class and span",
+      "ok": true,
+      "detail": {
+        "injected": "Auto-grind is still on (aggressive). Type /auto off to stop.",
+        "injectedClass": "whitespace-pre-wrap text-sky-300",
+        "injectedSpan": 1
+      }
+    },
+    {
+      "name": "overlay translated screenshot still-on notice and kept class/span",
+      "ok": true,
+      "detail": {
+        "injected": "自动刷怪仍在开启（进攻姿态）。输入 /auto off 即可停止。",
+        "injectedClass": "whitespace-pre-wrap text-sky-300",
+        "injectedSpan": 1
+      }
+    },
+    {
+      "name": "overlay toggled off restores exact English still-on notice and span",
+      "ok": true,
+      "detail": {
+        "injected": "Auto-grind is still on (aggressive). Type /auto off to stop.",
+        "hasEn": true
+      }
+    },
+    {
+      "name": "overlay toggled on re-localizes still-on notice",
+      "ok": true,
+      "detail": {
+        "injected": "自动刷怪仍在开启（进攻姿态）。输入 /auto off 即可停止。",
+        "hasZh": true
+      }
+    },
+    {
+      "name": "both flows leave auto-grind off",
+      "ok": true,
+      "detail": {
+        "raw": {
+          "grind": "OFF",
+          "stanceAgg": "false",
+          "stanceDef": "true"
+        },
+        "overlay": {
+          "grind": "关",
+          "stanceAgg": "false",
+          "stanceDef": "true"
+        }
+      }
+    }
+  ],
+  "ok": true
+}

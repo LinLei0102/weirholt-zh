@@ -1,0 +1,930 @@
+{
+  "task": "changelog-b",
+  "goal": "Simplified Chinese (zh-CN) localization for Weirholt, a browser MMORPG.",
+  "style": "Natural, literary yet concise game Chinese. Faithful to meaning; no omissions, no summaries. Consistent terminology per docs/glossary.md and existing locales/zh-CN.json.",
+  "output": "Write only valid UTF-8 JSON to the assigned output file. Do not edit any shared project files.",
+  "instructions": [
+    "Translate every changelog entry title and every block into fluent Simplified Chinese, preserving the full meaning and exact numbers, levels, item/skill names and commands.",
+    "Keep the blocks array length, order and types unchanged. For type \"p\" return {\"type\":\"p\",\"text\":\"<Chinese>\"}; for type \"ul\" return {\"type\":\"ul\",\"items\":[\"...\",...]} with the same number and order of list items.",
+    "Use docs/glossary.md terms for classes, stats, locations and UI features. Keep literal commands such as /help, /look, /n, /cast fireball, /g unchanged inside the Chinese sentence.",
+    "Do not translate dates or index.",
+    "Output JSON shape: {\"entries\":{\"<index>\":{\"title\":\"...\",\"blocks\":[{\"type\":\"p\",\"text\":\"...\"},{\"type\":\"ul\",\"items\":[\"...\"]}]}}}",
+    "Do not omit, merge or summarize any entries/blocks/list items.",
+    "Return only the JSON file content written to your assigned path; reply with a short summary and any uncertain terms."
+  ],
+  "entries": [
+    {
+      "index": 46,
+      "date": "2026-12-01T17:43:35Z",
+      "category": "New",
+      "title": "Bronze, iron and steel tools",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Brannoc's anvil now makes better tools, and better tools work faster."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Every character has a Smith's Hammer in a new tool slot, and smithing needs it equipped. Brannoc sells another for 1 gold.",
+            "Smith an axe, pickaxe, shovel or hammer in bronze (Smithing 8), iron (18) or steel (28), from 3 bars and 2 pine logs each.",
+            "Each tier is 10% faster than the one before: a steel tool works in 70% of the time. A better hammer smiths faster too.",
+            "Iron veins run through the Rime Gallery and Blue Ice Passage of Rimefall Hollow. They need Mining 15 and a bronze pickaxe or better; a padlock on a node shows what it asks for.",
+            "At the furnace, Iron Bars take Smelting 15 (2 iron ore, 2 coal) and Steel Bars Smelting 25 (an iron bar and 2 coal).",
+            "The Tools tab shows each tool's tier."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 47,
+      "date": "2026-12-01T12:00:00Z",
+      "category": "Interface",
+      "title": "A tidier inventory, with item comparison",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Gear tab of the Inventory is easier to read:"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "What you wear and what you carry are one line each, with a tag saying where a piece goes. Your total damage and armor sit above your gear.",
+            "Click anything to see it in full in a panel at the side: its damage, armor and every bonus, its affixes and what it can be used for.",
+            "A piece from your backpack is compared with what you wear in its slot, stat by stat, so an upgrade shows in green and a loss in red.",
+            "Potions and food still have their Use button on their line, and tinctures say what they will work on."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 48,
+      "date": "2026-12-01T12:00:00Z",
+      "category": "New",
+      "title": "Smelting and Smithing at Brannoc's forge",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Brannoc's forge has a furnace and an anvil, and anyone may use them. They're listed under Stations in the room; click one, or type craft, to see what it makes."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Tin veins and coal seams now turn up in Tamarack Reach beside the copper.",
+            "At the furnace, Smelting turns copper ore and coal into Copper Bars, and from level 5 copper, tin and coal into Bronze Bars.",
+            "At the anvil, Smithing makes Nails from copper bars and, from level 5, Rivets from bronze. Hinges need level 10.",
+            "Each craft takes a few seconds, and you can queue 1, 10 or all you have the materials for: craft copper bar all. A fight pauses it; walking away stops it.",
+            "The more levels you have over a recipe, the faster you work, and the more often a batch turns out fine or better and gives a little extra.",
+            "Both skills go to level 50 and show on the Character Sheet under Crafting proficiencies."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 49,
+      "date": "2026-11-30T12:00:00Z",
+      "category": "Interface",
+      "title": "A simpler skill window",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Skills, spells and passives on the Character Sheet are now a list on the left, ordered by the level you get them at. Click one to see all about it on the right, and to unlock it or raise its rank there."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Tabs pick what the list shows: Skill, Spell, Passive, All and Learned.",
+            "Anything at its top rank moves from its own tab to Learned. Abilities without ranks move as soon as you learn them.",
+            "A sparkle marks what you can spend an ability point on right now.",
+            "The arrow keys, Home and End move through the tabs and the list."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 50,
+      "date": "2026-11-30T12:00:00Z",
+      "category": "New",
+      "title": "Filter cards and hunts by zone",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "The Cards window has a zone picker: choose a zone to see only the cards found there (dungeons included), and how many of them you own.",
+            "The Hunt window has one too. With a zone chosen, the list shows only what lives there, and a hunt you start keeps to that zone: it walks there if it has to, and leaves the same creatures alone anywhere else."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 51,
+      "date": "2026-11-30T12:00:00Z",
+      "category": "Interface",
+      "title": "Damage numbers in colour",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The damage in the console is now coloured by its kind: fire red, poison green, frost light blue, arcane pink, holy gold, nature teal, spirit indigo, and physical white. Hover a number to see its kind."
+        }
+      ]
+    },
+    {
+      "index": 52,
+      "date": "2026-11-30T12:00:00Z",
+      "category": "New",
+      "title": "Kill ten of a creature to hunt it",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hunting a creature no longer takes its card. Kill 10 of a kind and that character can hunt it."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "The Hunt window lists every creature you have started on, with your count (7/10) and how many are left. You're told in the console when one unlocks.",
+            "A kill counts for everyone in the room who shared it: the whole group, and everyone who fought a world boss. Kills made before this update weren't counted.",
+            "Each character keeps its own count.",
+            "If your account owns a creature's card, the characters you have now can still hunt it.",
+            "Creature cards still drop and still complete sets. The set bonuses are what they are for now.",
+            "Auto-gathering is unchanged: it still takes the node's card."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 53,
+      "date": "2026-11-30T12:00:00Z",
+      "category": "Interface",
+      "title": "Crits and double attacks stand out",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Your critical hits (weapon, skill and spell), critical heals and double attacks, and critical hits against you, are now written in the console in larger, bold, brighter text."
+        }
+      ]
+    },
+    {
+      "index": 54,
+      "date": "2026-11-30T12:00:00Z",
+      "category": "New",
+      "title": "Weapon damage and weapon speed tinctures",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The tinctures dungeon bosses leave can now work on a weapon's own damage or speed."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Weapon Damage tinctures named for a hand move both ends of a weapon's damage up or down by 1. Weapon Speed tinctures make it swing 0.1 seconds faster or slower. As with the others it's an even gamble, and it lasts.",
+            "Each is made for one hand: *Main-hand* or *Off-hand*. Any weapon held there will do, and only that weapon changes.",
+            "A weapon can't be made to swing faster than once every half second."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 55,
+      "date": "2026-11-30T12:00:00Z",
+      "category": "New",
+      "title": "Leave the dungeon together",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When a group's leader walks out of a dungeon, everyone in the group who is inside it walks out with them, even in the middle of a fight."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "A member's auto-run carries on if the run was cleared, and is called off if it wasn't."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 56,
+      "date": "2026-11-30T12:00:00Z",
+      "category": "Interface",
+      "title": "No more overhealing in the console",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A heal that lands on someone already at full health no longer writes a line in the console, and one that partly overheals shows only the health it gave back. The damage meter counts healing as it did."
+        }
+      ]
+    },
+    {
+      "index": 57,
+      "date": "2026-11-30T12:00:00Z",
+      "category": "New",
+      "title": "Groups of up to twenty",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A group can now hold twenty adventurers, enough to take on a world boss together."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Dungeons are still built for five. When a bigger group goes in, the first five share the run and anyone after them is told it is full.",
+            "The Group tab shows how many you are, and scrolls when the list gets long."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 58,
+      "date": "2026-11-30T00:46:39Z",
+      "category": "New",
+      "title": "Quest marks on the map",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The minimap now shows where your quest business is."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "A yellow ! marks someone with a quest for you.",
+            "A yellow ? marks someone you can hand a quest in to. It wins over a ! in the same room.",
+            "Someone beyond the edge of the map is pinned, faded, to the edge in their direction, so you always know which way to walk. Hover a mark to see what it is."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 59,
+      "date": "2026-11-29T12:00:00Z",
+      "category": "New",
+      "title": "The level cap is now 100",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The level cap is now 100, up from 50. Every level still earns a stat point and an ability point."
+        }
+      ]
+    },
+    {
+      "index": 60,
+      "date": "2026-11-29T12:00:00Z",
+      "category": "New",
+      "title": "The King's Chase and the Pale Mother",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A new zone for levels 18 to 25, south of Tamarack Reach: the King's Chase, the royal forest where the King's wyrms are bred. It is the largest zone in the game by far."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Walk in from the south edge of the Reach's spruce. The King's Ride runs straight down the middle, from the Wardens' Lodge at the top to the Mother's Pit at the bottom, and the country gets harder the further down it you go: the Hartwood, the Coppice over the water, the Sinks and the Brood Scar.",
+            "At the Wardens' Lodge, Corwen Hale and Tamsin Reed have eleven quests between them, one of them a daily, and Goodwife Orla keeps a larder of food and potions.",
+            "Three named creatures are worth looking for: Old Ninetines, Black Wat and the First Brand.",
+            "Three new card sets: *The King's Chase*, *Poachers* and *The Brood*."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "At the bottom of the ride waits the game's first world boss, the Pale Mother. She is built for a crowd of about twenty, can't be stunned, and has a blow for her target and two that hit everyone around her."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Everyone who fights her (or heals someone who does) shares the kill: each gets the full experience, their own gold and their own roll at her loot, and the kill counts for all their quests. You don't need to be in one group.",
+            "Everyone online hears when she falls. She comes back two hours later."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 61,
+      "date": "2026-11-28T12:00:00Z",
+      "category": "New",
+      "title": "Followers go into dungeons with you",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When you follow someone in your group and they step into a dungeon, you now go in right after them, into the same run. Before, you were left standing at the entrance."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "If a mob has you pinned, you go in as soon as you can move.",
+            "You still need the dungeon's level to get in."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 62,
+      "date": "2026-11-28T12:00:00Z",
+      "category": "New",
+      "title": "Dungeon mastery and auto-run",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every dungeon now keeps track of how well you know it."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Land the killing blow on 100 of its creatures and 10 of its bosses to master it. Your progress shows on the dungeon's entrance and while you're inside. In a group, a kill counts only for whoever lands the final blow.",
+            "Once you've mastered a dungeon, Auto-run plays it for you. It walks you to each creature in turn, saving the boss for last, and fights with auto-grind. When the run is cleared it walks you out and takes you back in for another.",
+            "The fights are real, so the loot is too. If you fall, the auto-run stops. Stop it yourself any time with the Stop button or autorun stop.",
+            "Start it from the entrance or from inside the dungeon, with the button or by typing autorun (or ar)."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 63,
+      "date": "2026-11-28T12:00:00Z",
+      "category": "New",
+      "title": "Tinctures from dungeon bosses",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dungeon bosses sometimes drop a tincture, a new kind of item that changes a piece of your gear for good."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Each is made for one slot and one stat, and named for them: a *Cloudy Head Strength Tincture* works on the strength of what you wear on your head.",
+            "Use it from your backpack. The piece worn in that slot must already have some of the stat.",
+            "It's a gamble: half the time the stat goes up by 1, half the time down by 1. The change stays with the piece, in storage and in trades too.",
+            "Cloudy is the only quality for now."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 64,
+      "date": "2026-11-27T12:00:00Z",
+      "category": "Fix",
+      "title": "Word Downstream points you to the ferryman",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Brother Halvard's Word Downstream now tells you to speak to the ferryman at Sallow Ferry before you go on to Brother Wystan. Wystan can't take the quest in until you have.",
+            "Already on it and stuck at Wystan? Head back to the ferry, open Hob's tab in the quest window, then return to Wystan."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 65,
+      "date": "2026-11-27T12:00:00Z",
+      "category": "New",
+      "title": "Every guild compound comes with its Guild Hall",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "Your guild's compound now starts with a level 1 Guild Hall on its centre square, free. Guild perks can be spent there straight away.",
+            "The centre square is still the gate: you leave for town from inside the hall.",
+            "Guilds that hadn't built a hall get one on their centre square. A hall your guild already built moves there and keeps its level; the land it stood on stays yours.",
+            "Upgrading the hall works as before."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 66,
+      "date": "2026-11-27T12:00:00Z",
+      "category": "Fix",
+      "title": "Defensive auto-grind leaves bystanders alone",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "In the defensive stance, auto-grind's spells and skills that hit every enemy in the room now hit only the creatures already fighting you. Creatures that cower from you, or are minding their own business, are left alone.",
+            "The rotation's enemies condition counts only the creatures fighting you, too.",
+            "Casting one yourself still hits everything in the room."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 67,
+      "date": "2026-11-27T12:00:00Z",
+      "category": "Interface",
+      "title": "Gold, experience and loot back in the log",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "On wide screens, the experience and gold you earn and the things you loot show up in the log again, not only in the gains tally beside it."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 68,
+      "date": "2026-11-27T12:00:00Z",
+      "category": "Balance",
+      "title": "Longer chases, and creatures that cower",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "A creature fighting you now chases you up to eight rooms from where the chase began, up from three.",
+            "Creatures that attack on sight leave you alone if they are 6 or more levels below you. They cower instead, and you'll see it in the log. You can still attack them, and they fight back.",
+            "Bosses never cower.",
+            "When a creature attacks you, you're held in place for 1 second before you can move away, down from 2.5 seconds."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 69,
+      "date": "2026-11-27T12:00:00Z",
+      "category": "New",
+      "title": "Creatures give chase",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Walking away from a fight no longer ends it on the spot."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "A creature fighting you follows you into the next room and keeps attacking.",
+            "It chases you up to three rooms from where the chase began. Get further than that and it gives up and walks back.",
+            "Once it has nobody left to fight, it walks back the same way, and it attacks anyone it finds on the way if it's aggressive.",
+            "Bosses never leave their rooms, and a creature that is frozen, bound or stunned can't follow: Frost Nova, Entangling Roots and Garrote are good ways to get clear.",
+            "Nothing follows you into another zone."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 70,
+      "date": "2026-11-27T06:24:45Z",
+      "category": "New",
+      "title": "The wilds come alive",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Creatures no longer wait on one spot for you to find them."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Out in the wilds, everything that lives in a stretch of country turns up anywhere in it and wanders about: beavers all over the Beaver Pond, hares and grouse through the Spruce Wood, herons along the Still Water.",
+            "The Low Road's deserters keep to their camp round the toll house, but move about inside it.",
+            "In the dungeons the creatures roam their part of the halls too, so a quiet room may not stay quiet. Bosses stay where they are.",
+            "Named creatures, such as the bull moose of the muskeg, still keep to their own ground.",
+            "A creature in a fight, or stunned, stays put. One that wanders in on you behaves as it would anywhere: if it's aggressive, it attacks."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 71,
+      "date": "2026-11-25T12:00:00Z",
+      "category": "Interface",
+      "title": "Filter gear by stat",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Looking for strength, crit or armor? Every list of equipment can now filter by stat."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "A new Has stat filter on the wiki's item list, in the Storage window and on your inventory's backpack shows only gear that adds the stat you pick: any attribute, or a combat stat such as crit chance, dodge or attack speed.",
+            "The stats an item rolled count too, so a Plain Band *of the Fox* shows up under crit chance.",
+            "Once a stat is picked, you can also sort the wiki and storage lists by how much of it each piece gives."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 72,
+      "date": "2026-11-25T12:00:00Z",
+      "category": "New",
+      "title": "The Guild Hall",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Guilds can now build a Guild Hall on their land, and guild perks are spent there."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Building it: the leader or an officer stands on claimed land (not the Gate), opens the compound's Map and presses Build the Guild Hall (or types hall build). It costs 200 Pine Logs, 200 Dirt and 100 Copper Ore from guild storage.",
+            "Perks are spent in the hall: spending or resetting perk points now happens only while standing in your Guild Hall. The guild window still shows your perks anywhere. The leader and officers can both spend them now.",
+            "Perk cap: a perk now holds 5 points with a level 1 hall, and every hall upgrade adds one more. Upgrade the hall from inside it (Upgrade the hall on the Map, or hall upgrade). Each level costs more, with Wolf Pelts from level 3 and Bear Claws from level 5. There is no top level.",
+            "Points you already spent are kept, even above 5. They just can't go higher until your hall's cap passes them. A reset gives every point back, but they can only be spent again up to the hall's cap, so the reset button warns you first.",
+            "Guilds without a hall keep their perks, but can't spend new points until they build one."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 73,
+      "date": "2026-11-25T12:00:00Z",
+      "category": "New",
+      "title": "Guild compounds",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every guild now has its own land. From Hollowbrook or Sallowford, press the new Compound button in the top bar (or type compound) to walk out to it."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "It starts small: one square, the Gate, in the middle of an 11 by 11 grid. Only members of the guild can go in.",
+            "Clearing land is a chore for everyone: pines, hills and rock outcrops stand on most of the land around you. Any member can work the ones next to the guild's land with the right tool (axe, shovel or pickaxe). It gives skill XP and nothing else: no logs, dirt or ore, no cards. Each one takes 1,000 actions in the first ring and a third more in each ring out, and the guild wears it down together over as many sessions as it takes.",
+            "Claiming land: once a square is cleared (open meadow needs no clearing), the guild's leader or an officer can claim it with the Claim button or claim. It is paid for with materials donated to guild storage: 20 Pine Logs, 20 Dirt and 10 Copper Ore in the first ring, more further out, and some loot from the third ring on.",
+            "The map: the Map button under the minimap (or compound while you're there) shows the whole grid, the square you stand on and what claiming it costs.",
+            "Going back: walk to the Gate and press Leave (or type leave). You come back to the town you left from. Logging out on your land puts you in that town too.",
+            "Coming next: the Guild Hall, the first building on your land."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 74,
+      "date": "2026-11-25T12:00:00Z",
+      "category": "New",
+      "title": "Account and guild storage",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You now have somewhere to keep things besides your backpack. Open the new Storage button in the top bar (or type storage). You can look anywhere, but things only go in and out while you are in a town: Hollowbrook or Sallowford."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Account storage is shared by every character on your account, with no limit. Store gear, food and potions from your backpack and any materials from your bag, and take them out again on any character.",
+            "Deposit All puts your whole backpack and materials bag into account storage in one click. The gear you are wearing and your equipped tools stay on.",
+            "Guild storage holds up to 20 pieces of equipment that any member can put in or take out, so gear can be passed around the guild.",
+            "Materials given to the guild stay with the guild. There is no limit on them, but once donated they can't be taken back out by anyone, so the window asks before you give.",
+            "Both have the same search, slot, weapon type, class and sort filters as the wiki's item list, for what's in storage and for what you carry."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 75,
+      "date": "2026-11-25T12:00:00Z",
+      "category": "New",
+      "title": "A card set for the melt-sick",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The cards of Rimefall Hollow's Sled Hound and the Cold Cellars now make a set: The Melt-Sick."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Cards: Sled Hound, Melt-Sick Thief, Melt-Sick Hound, Melt-Sick Bruiser and Captain Ysane Coldhand.",
+            "Bonus: +1 damage and +10 max HP for every character on your account once you own all five.",
+            "If you already own those cards, the set is complete as soon as this update is live.",
+            "Rare creatures now drop their cards 1 time in 50, the same as any other creature. It used to be 1 in 100."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 76,
+      "date": "2026-11-24T12:00:00Z",
+      "category": "Interface",
+      "title": "A tidier play screen",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The play screen has been rearranged so nothing needs a scrollbar and the log wastes less room."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Where you are: a card above the log shows the room's name, description and exits (click an exit to walk). The log no longer repeats the description every time you step into a room; look still does.",
+            "Repeats fold up: a line just like the one before it adds a ×2, ×3… badge instead of a new line, so gathering and long fights stop flooding the log.",
+            "Gains this session: on a wide screen, experience, gold, loot and gathered materials add up in a lane beside the log instead of filling it. Clear starts the tally again.",
+            "Action bar: your hotbar, Attack and Stop, your skills and spells, and the auto-grind switches now sit together under the log.",
+            "Movement has moved under the minimap.",
+            "Window buttons (Ranks, Meter, Cards, Hunt, Auto-gather, Teleport, Keys, Display) are in the top bar.",
+            "Crowded rooms: creatures of one kind that nobody has touched stack into one row with a count, like Wolverine ×5. Click the arrow beside it to see each one. Only the Room Targets list scrolls when a room is packed."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 77,
+      "date": "2026-11-24T12:00:00Z",
+      "category": "Interface",
+      "title": "Gathering nodes on the minimap",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Trees, veins and dirt patches are now marked on your minimap, so you no longer have to search the Reach room by room."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "A small diamond marks every room with a node: yellow for a Pine Tree, orange for a Copper Vein, brown for a Dirt Patch.",
+            "A node too far away to be on the minimap shows as a faded diamond on the minimap's edge, in its direction. Walk that way and it comes into view.",
+            "Hover a room on the minimap to see which node is there."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 78,
+      "date": "2026-11-24T12:00:00Z",
+      "category": "New",
+      "title": "Gathering moves into the world",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Gathering is now something you do yourself, out in the world. Expeditions, hirelings and crafting are gone; crafting will come back in a later update."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Nodes: Pine Trees, Copper Veins and Dirt Patches grow in Tamarack Reach, two of each at a time. Click one in Room Targets (or type gather) to work it. Each action takes 3 seconds and gives 1 Pine Logs, Copper Ore or Dirt. A node lasts about 5 minutes; when it is worked out it turns up again elsewhere in the Reach 30 seconds later.",
+            "Sharing: anyone can work the same node. The more people on it, the slower each action, up to twice as slow.",
+            "Tools: everyone now carries a Woodcutter's Axe, a Miner's Pickaxe and a Digger's Shovel. Keep the right one equipped on the new Tools tab of your inventory. Brannoc sells spares.",
+            "Proficiencies: Woodcutting, Mining and Digging level up as you gather, 1 experience per action, shown on your Character Sheet. A new Gathering leaderboard replaces Expeditions.",
+            "Fights come first: being attacked, or attacking, stops the swing you were on. Gathering picks up again by itself when the fight is over.",
+            "Cards: every action has a 1 in 2,000 chance to drop the node's card, and the three make the set *Tools of the Trade* (+5% gathering experience). A node's card unlocks Auto-gather for it, which walks you from node to node like Hunt does.",
+            "What you gather goes on the new Materials tab of your inventory and sells for 1 gold each.",
+            "Paid out: every material from the old gathering and crafting, any unclaimed expedition haul, and any crafting-only items in your backpack have been sold for you at shop prices, and the gold is in your purse. Gear you are wearing is untouched. Quest loot such as pelts and tokens is unchanged.",
+            "Four favours that used to win a hireling (Hands for the Harvest, The Girdled Pines, The Dammed Creek, A Pick for Hire) now pay gold."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 79,
+      "date": "2026-11-24T12:00:00Z",
+      "category": "New",
+      "title": "Server news: new levels and card finds",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The whole server now hears when someone does well."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "When anyone reaches a new level or finds a collectible card, everyone online sees it in the console, in gold: \"Aria has reached level 5!\" or \"Aria has found a collectible card: Bull Moose!\"",
+            "You don't get a second line for your own: you still see your usual level-up and card messages.",
+            "Too chatty? Hide it with the new Server news filter in the console settings."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 80,
+      "date": "2026-11-24T12:00:00Z",
+      "category": "Fix",
+      "title": "Your buffs come with you into the next zone",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Buffs no longer vanish when you change zones."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Walking into another zone, teleporting, or going into or out of a dungeon keeps your buffs, weapon coatings such as Deadly Poison, wards and heals over time, with the time they had left.",
+            "Harmful effects such as poisons and debuffs on you stay behind.",
+            "Logging out, dying or stepping into the arena still clears them."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 81,
+      "date": "2026-11-24T12:00:00Z",
+      "category": "Balance",
+      "title": "Cards drop far more often, and you level up on your own",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Collectible cards are much easier to come by, and levelling up no longer waits for you."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "A kill now drops the creature's card 1 in 50 times, up from 1 in 250.",
+            "Rare spawns, the lone creatures that are slow to come back, drop theirs 1 in 100 times. The Bull Moose and the Works Hound are rare spawns.",
+            "You level up the moment your experience bar fills, with a full heal and your new points ready to spend. Leftover experience carries into the next level.",
+            "Since you can't sit on a full bar any more, the old rule that halved your experience gains while you did is gone."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 82,
+      "date": "2026-11-24T08:22:18Z",
+      "category": "New",
+      "title": "Hunt the creatures whose cards you own",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every card in your album is now a creature you can hunt."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Open the Hunt window (button on the play screen, the Hunt button in your card album, or type hunt) and pick the creatures you're after.",
+            "The hunt walks you to the nearest one that is alive, across zones if need be, and starts the fight. Turn on auto-grind to fight it with your rotation.",
+            "It waits while you fight or are dead, waits for your quarry to respawn when none is left, and keeps to the open world: no dungeons, arena or PvP zones.",
+            "Type hunt stop or press Stop to call it off."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 83,
+      "date": "2026-11-24T02:17:38Z",
+      "category": "Interface",
+      "title": "Bot characters during server tests",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Now and then we test how the server holds up by sending a crowd of bot characters into the world for a short while."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "You'll know them by their names, which all start with \"Bot\". They hunt on their own and don't talk, trade or join groups or guilds.",
+            "They are on no leaderboard and don't show in who, and they are gone when the test ends."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 84,
+      "date": "2026-11-23T12:00:00Z",
+      "category": "Interface",
+      "title": "Filter your backpack",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Inventory window can now narrow down a crowded backpack."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Type in the search box to show only items whose name matches.",
+            "Pick Weapons, Armor or Consumables to show just that kind, or All for everything.",
+            "The filter clears each time you open the window, so nothing stays hidden by accident."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 85,
+      "date": "2026-11-23T12:00:00Z",
+      "category": "New",
+      "title": "Cards are shared by all your characters",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Your card collection now belongs to your account, not to one character."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Every card any of your characters had found is now in one album that all of them share, dated from when it was first found.",
+            "A card you already own won't drop again for any of your characters, so an alt can't find the same card twice.",
+            "A set completed by any mix of your characters grants its bonus to all of them.",
+            "The Cards leaderboard now ranks accounts, each under its highest-level character."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 86,
+      "date": "2026-11-23T12:00:00Z",
+      "category": "New",
+      "title": "Teleport to a town",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Once you are far enough along a town's quests, you can go straight back to its well from anywhere in the open world."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Hollowbrook opens once you have completed *Clean to the Source*.",
+            "Sallowford opens once you have completed *The Count*.",
+            "Open the Teleport window (button on the play screen, or press T) to see every town and what unlocks it, or type teleport sallowford (tp for short).",
+            "You can't teleport in the middle of a fight, from inside a dungeon, or while dead, and only once every 15 minutes."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 87,
+      "date": "2026-11-23T12:00:00Z",
+      "category": "Balance",
+      "title": "Cards drop much more often",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Collectible cards are now far easier to find: a kill drops the creature's card 1 in 250 times, up from 1 in 700."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Everything else about cards is unchanged: the card still goes to whoever struck the killing blow, and a card you already own never drops again."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 88,
+      "date": "2026-11-23T12:00:00Z",
+      "category": "New",
+      "title": "A wiki, starting with every item",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "There is now a wiki for adventurers, linked from the top of the site and from the play screen. Its first page lists every item in the game."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Search item names and descriptions, and filter by slot, weapon type, or the class that can use them.",
+            "Sort by name, level, average damage, damage per second or armour, high to low or low to high.",
+            "Can equip: when you're logged in, pick one of your characters to see only what they can wear right now, by class and level.",
+            "Click an item for its full description and numbers, and where to find it: which creatures drop it, who sells it, which quests give it and how it is crafted.",
+            "Every search is in the page's address, so you can share it."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 89,
+      "date": "2026-11-23T12:00:00Z",
+      "category": "New",
+      "title": "Creatures on the move",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Some creatures no longer wait in one spot for you to find them."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "The timber wolves of the Burnt Stand, in Tamarack Reach, now roam its burnt rows, moving on every so often. Watch the console: you'll see a wolf wander off, or wander in.",
+            "A wolf that wanders into your room attacks on sight, as it would have if you had walked in on it.",
+            "Nothing moves on in the middle of a fight: a creature you are fighting, or casting at, stays put until it's over.",
+            "A wolf comes back where it first appeared, and there are as many as before."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 90,
+      "date": "2026-11-23T12:00:00Z",
+      "category": "New",
+      "title": "Three new drops, and a weapon that slows",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Three new items to hunt for, and the first weapon that does something extra when it lands."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Ice Pick Bruiser (Warrior, level 7): a two-handed hammer, 9-17 damage. Each hit has a 10% chance to slow the enemy's attacks by 5% for 6 seconds. The slow doesn't stack, but another hit while it lasts starts it over. Dropped by the Ice-Pick Bruisers of Rimefall Hollow.",
+            "Bull Moose Femur (Paladin, level 5): a one-handed hammer, 5-9 damage, +1 CON. Dropped by the Bull Moose of the Reach.",
+            "Bear Tooth Ring (level 12): +2 damage. Dropped by grizzlies on the Low Road.",
+            "A weapon's on-hit effect is listed with its stats wherever the item is shown.",
+            "Warriors can wield a hammer, as long as it takes both hands."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 91,
+      "date": "2026-11-22T12:00:00Z",
+      "category": "New",
+      "title": "Dungeon bosses fight back harder",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every dungeon boss now has an ability of its own: a heavy blow it winds up before it lands."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "When a boss starts winding up, the room is warned in orange in the console, with the ability's name and who it is aimed at (\"the whole room!\" for one that hits everyone). The boss's name in Room Targets shows the ability while it gathers itself.",
+            "A few seconds later the blow lands. It can't miss and is never a critical hit, but armour softens it and a shield can block it.",
+            "Some abilities strike the boss's target; others hit everyone in the room. The boss doesn't swing while it winds up.",
+            "Captain Ysane Coldhand, Brother Osric and the likenesses each have one; the Guest in the Well has two.",
+            "The damage meter counts these blows under damage taken, by the boss's name."
+          ]
+        }
+      ]
+    }
+  ]
+}

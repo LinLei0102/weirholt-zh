@@ -1,0 +1,162 @@
+Weirholt
+Wiki
+Changelog
+Register
+Log in
+What's new
+Changelog
+Every update to the world, newest first.
+Search the changelog
+All
+New
+Balance
+Fix
+Interface
+26 updates match.
+Nothing matches that. Try another word or category.
+Interface
+17 Dec 2026
+Join us on Discord
+The top bar of the game now has a Discord link to the community server, next to Updates and Wiki. It opens in a new tab, so your character stays in the world.
+Interface
+8 Dec 2026
+A welcome as you enter the world
+When you enter the world, a card with the Weirholt mark now greets you by name and says where you are and how many adventurers are online. It goes away by itself after a few seconds, or when you click it.
+Interface
+8 Dec 2026
+Weirholt has a mark of its own
+Weirholt now has a logo: a wooded hill above a weir. It sits beside the name on the log-in and sign-up pages and in the bar at the top of the screen, and it's the icon on your browser tab and on your phone's home screen if you save the site there.
+Interface
+8 Dec 2026
+Weirholt in the game too
+The bar at the top of the play screen now says Weirholt, and so does the greeting when you enter the world.
+Interface
+8 Dec 2026
+The front door says Weirholt
+The log-in and sign-up pages now carry the game's name, Weirholt, in the heading, the bar at the top and the browser tab.
+Interface
+8 Dec 2026
+The map shows where you can leave the area
+Rooms with a way into another area now have a cyan border on the map, and a small cyan arrow on the side the way out leaves by. Hover over one to see where it leads.
+When you stand in one of those rooms, the line under the map also says where each way out goes, for example "North to Hollowbrook".
+Interface
+3 Dec 2026
+A warning before the server restarts
+When an update is about to go live, everyone online gets a message and a countdown across the top of the screen. The server restarts when it reaches zero, and your game reconnects by itself once the update is up.
+Interface
+2 Dec 2026
+Hunt a missing card from the album
+A card you haven't found, of a creature you've killed enough of to hunt, has a Hunt button in the Card collection: click it to set off after that creature.
+Cards no longer grow huge when a row holds only a few of them.
+Interface
+2 Dec 2026
+Card sets on one row, and a Not found filter
+In the Card collection, each set's cards now sit on a single row, however many the set holds.
+A Not found yet button shows only the cards you're still missing. It works with the zone picker, so you can see what's left to find where you're hunting.
+Interface
+1 Dec 2026
+A crafting board, and recipes in the wiki
+The Leaderboard has a Crafting board: the most crafting experience, with each crafter's total level across the crafts.
+The wiki has a Recipes page: everything each station makes, the skill and level it needs, its tool, and what goes in. An item's page now says where it can be crafted.
+Interface
+1 Dec 2026
+A tidier inventory, with item comparison
+The Gear tab of the Inventory is easier to read:
+What you wear and what you carry are one line each, with a tag saying where a piece goes. Your total damage and armor sit above your gear.
+Click anything to see it in full in a panel at the side: its damage, armor and every bonus, its affixes and what it can be used for.
+A piece from your backpack is compared with what you wear in its slot, stat by stat, so an upgrade shows in green and a loss in red.
+Potions and food still have their Use button on their line, and tinctures say what they will work on.
+Interface
+30 Nov 2026
+A simpler skill window
+Skills, spells and passives on the Character Sheet are now a list on the left, ordered by the level you get them at. Click one to see all about it on the right, and to unlock it or raise its rank there.
+Tabs pick what the list shows: Skill, Spell, Passive, All and Learned.
+Anything at its top rank moves from its own tab to Learned. Abilities without ranks move as soon as you learn them.
+A sparkle marks what you can spend an ability point on right now.
+The arrow keys, Home and End move through the tabs and the list.
+Interface
+30 Nov 2026
+Damage numbers in colour
+The damage in the console is now coloured by its kind: fire red, poison green, frost light blue, arcane pink, holy gold, nature teal, spirit indigo, and physical white. Hover a number to see its kind.
+Interface
+30 Nov 2026
+Crits and double attacks stand out
+Your critical hits (weapon, skill and spell), critical heals and double attacks, and critical hits against you, are now written in the console in larger, bold, brighter text.
+Interface
+30 Nov 2026
+No more overhealing in the console
+A heal that lands on someone already at full health no longer writes a line in the console, and one that partly overheals shows only the health it gave back. The damage meter counts healing as it did.
+Interface
+27 Nov 2026
+Gold, experience and loot back in the log
+On wide screens, the experience and gold you earn and the things you loot show up in the log again, not only in the gains tally beside it.
+Interface
+25 Nov 2026
+Filter gear by stat
+Looking for strength, crit or armor? Every list of equipment can now filter by stat.
+A new Has stat filter on the wiki's item list, in the Storage window and on your inventory's backpack shows only gear that adds the stat you pick: any attribute, or a combat stat such as crit chance, dodge or attack speed.
+The stats an item rolled count too, so a Plain Band *of the Fox* shows up under crit chance.
+Once a stat is picked, you can also sort the wiki and storage lists by how much of it each piece gives.
+Interface
+24 Nov 2026
+A tidier play screen
+The play screen has been rearranged so nothing needs a scrollbar and the log wastes less room.
+Where you are: a card above the log shows the room's name, description and exits (click an exit to walk). The log no longer repeats the description every time you step into a room; look still does.
+Repeats fold up: a line just like the one before it adds a ×2, ×3… badge instead of a new line, so gathering and long fights stop flooding the log.
+Gains this session: on a wide screen, experience, gold, loot and gathered materials add up in a lane beside the log instead of filling it. Clear starts the tally again.
+Action bar: your hotbar, Attack and Stop, your skills and spells, and the auto-grind switches now sit together under the log.
+Movement has moved under the minimap.
+Window buttons (Ranks, Meter, Cards, Hunt, Auto-gather, Teleport, Keys, Display) are in the top bar.
+Crowded rooms: creatures of one kind that nobody has touched stack into one row with a count, like Wolverine ×5. Click the arrow beside it to see each one. Only the Room Targets list scrolls when a room is packed.
+Interface
+24 Nov 2026
+Gathering nodes on the minimap
+Trees, veins and dirt patches are now marked on your minimap, so you no longer have to search the Reach room by room.
+A small diamond marks every room with a node: yellow for a Pine Tree, orange for a Copper Vein, brown for a Dirt Patch.
+A node too far away to be on the minimap shows as a faded diamond on the minimap's edge, in its direction. Walk that way and it comes into view.
+Hover a room on the minimap to see which node is there.
+Interface
+24 Nov 2026
+Bot characters during server tests
+Now and then we test how the server holds up by sending a crowd of bot characters into the world for a short while.
+You'll know them by their names, which all start with "Bot". They hunt on their own and don't talk, trade or join groups or guilds.
+They are on no leaderboard and don't show in who, and they are gone when the test ends.
+Interface
+23 Nov 2026
+Filter your backpack
+The Inventory window can now narrow down a crowded backpack.
+Type in the search box to show only items whose name matches.
+Pick Weapons, Armor or Consumables to show just that kind, or All for everything.
+The filter clears each time you open the window, so nothing stays hidden by accident.
+Interface
+20 Nov 2026
+The character sheet explains its numbers
+The character sheet now tells you what your numbers do.
+Hover over an attribute (or tap it) to see what a point in it buys, what it adds for you right now and which of your abilities scale with it.
+Every skill and spell has a "How it adds up" line. Open it to see what the ability does in your hands and what that is made of: its base, your level, the attribute it scales with, your proficiency, its rank and your critical chance.
+Interface
+19 Nov 2026
+Spend stat points in the Level Up window
+Stat points are spent in the Level Up window now, next to your abilities, and Respec lives there too. The character sheet still shows your attributes and points you to the window when you have points to spend; the Level Up badge counts both kinds of points.
+Interface
+19 Nov 2026
+A Level Up window for every skill, spell and passive
+The abilities panel is now Active Abilities: just the skills and spells you can use, ready to click.
+The Level Up button opens a window with your experience, the level-up itself, and every skill, spell and passive your class has, with what each costs, what it does and when it unlocks. Spend ability points there.
+The button shows a badge while you have ability points to spend. Press L to open it (rebindable).
+Interface
+19 Nov 2026
+Cycle through targets from the keyboard
+Press to step to the next target in Room Targets and Shift+ for the previous one, mobs first, then players, wrapping around. Both keys can be rebound in Key bindings.
+Interface
+19 Nov 2026
+See DoTs and debuffs on mobs; Room Targets redesigned
+Room Targets shows each mob as a card with a level badge coloured by difficulty, a health bar with percent, and chips for the effects on it.
+Your current target lists each effect's name and ticks left.
+The same spell from several players stacks (x2, x3); other players' effects are dashed.
+Timers count down and blink as they run out.
+Better screen reader support: health bars, targets and tabs are labelled, and the Effects tab lists your own effects.
+We can't find the internet
+Attempting to reconnect
+Something went wrong!
+Attempting to reconnect

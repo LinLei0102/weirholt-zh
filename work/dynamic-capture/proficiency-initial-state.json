@@ -1,0 +1,415 @@
+{
+  "scene": "Spruce Wood",
+  "desc": "Black spruce, close and dark, hung with old man's beard.",
+  "zone": "Tamarack Reach",
+  "coords": "22, 8",
+  "logs": [
+    {
+      "n": 20339,
+      "text": "Welcome to Weirholt, Wayfareradte.",
+      "html": "<p id=\"log-20339\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m57-phx-GPKVYintdXh_aJrS\" phx-r=\"\">Welcome to Weirholt, Wayfareradte.</span></p>"
+    },
+    {
+      "n": 20340,
+      "text": "Adventurers online: 2.",
+      "html": "<p id=\"log-20340\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m58-phx-GPKVYintdXh_aJrS\" phx-r=\"\">Adventurers online: 2.</span></p>"
+    },
+    {
+      "n": 20341,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+      "html": "<p id=\"log-20341\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m59-phx-GPKVYintdXh_aJrS\" phx-r=\"\">Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).</span></p>"
+    },
+    {
+      "n": 20342,
+      "text": "Spruce Wood",
+      "html": "<p id=\"log-20342\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m104-phx-GPKVYintdXh_aJrS\" phx-r=\"\">Spruce Wood</span></p>"
+    },
+    {
+      "n": 20343,
+      "text": "Black spruce, close and dark, hung with old man's beard.",
+      "html": "<p id=\"log-20343\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m105-phx-GPKVYintdXh_aJrS\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>"
+    },
+    {
+      "n": 20344,
+      "text": "A Snowshoe Hare is here.",
+      "html": "<p id=\"log-20344\" class=\"text-orange-300\" data-phx-stream=\"1\"><span data-phx-id=\"m106-phx-GPKVYintdXh_aJrS\" phx-r=\"\">A Snowshoe Hare is here.</span></p>"
+    }
+  ],
+  "logCount": 6,
+  "buttons": [
+    {
+      "id": "leaderboard-button",
+      "text": "Ranks",
+      "title": "The leaderboards: who stands where (R)",
+      "disabled": false
+    },
+    {
+      "id": "meter-button",
+      "text": "Meter",
+      "title": "The damage meter: you and your group (M)",
+      "disabled": false
+    },
+    {
+      "id": "teleport-button",
+      "text": "Teleport",
+      "title": "Teleport to a town you have unlocked (T)",
+      "disabled": false
+    },
+    {
+      "id": "more-tools-button",
+      "text": "More",
+      "title": "More windows",
+      "disabled": false
+    },
+    {
+      "id": "cards-button",
+      "text": "Cards",
+      "title": "Your collectible cards and their sets (K)",
+      "disabled": false
+    },
+    {
+      "id": "storage-button",
+      "text": "Storage",
+      "title": "Your account and guild storage (use it in a town)",
+      "disabled": false
+    },
+    {
+      "id": "compound-button",
+      "text": "Compound",
+      "title": "Go out to your guild's land from a town, or see its map when you are there",
+      "disabled": false
+    },
+    {
+      "id": "hunt-button",
+      "text": "Hunt",
+      "title": "Hunt the creatures you have killed enough of",
+      "disabled": false
+    },
+    {
+      "id": "autogather-button",
+      "text": "Auto-gather",
+      "title": "Gather the nodes whose cards you own, one after another",
+      "disabled": false
+    },
+    {
+      "id": "keybindings-button",
+      "text": "Keys",
+      "title": "Change your hotkeys",
+      "disabled": false
+    },
+    {
+      "id": "display-button",
+      "text": "Display",
+      "title": "What the log shows, and the chat window",
+      "disabled": false
+    },
+    {
+      "id": "welcome-dismiss",
+      "text": "",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "Main",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "Guild",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "Effects",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "Group",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "stat-points-hint",
+      "text": "1 stat point to spend\nCHARACTER",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "inventory-button",
+      "text": "Inventory",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "level-up-button",
+      "text": "Character\n2\npoints to spend",
+      "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+      "disabled": false
+    },
+    {
+      "id": "quests-button",
+      "text": "Quests",
+      "title": "Your quests, and what the people here ask of you",
+      "disabled": false
+    },
+    {
+      "id": "examine-button",
+      "text": "Examine",
+      "title": "Look at your target",
+      "disabled": true
+    },
+    {
+      "id": "mobile-auto-grind",
+      "text": "Auto-grind\n \n Tap to fight on your own\n \n \n \n off",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "mobile-auto-stance-aggressive",
+      "text": "Aggressive",
+      "title": "Aggressive: fight whatever is in the room",
+      "disabled": false
+    },
+    {
+      "id": "mobile-auto-stance-defensive",
+      "text": "Defensive",
+      "title": "Defensive: only fight what attacks you",
+      "disabled": false
+    },
+    {
+      "id": "mobile-rotation-edit",
+      "text": "Set up",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "mobile-move-north",
+      "text": "N",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "mobile-move-south",
+      "text": "S",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "mobile-move-west",
+      "text": "W",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "mobile-move-east",
+      "text": "E",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "mobile-move-up",
+      "text": "Up",
+      "title": null,
+      "disabled": true
+    },
+    {
+      "id": "mobile-move-down",
+      "text": "Down",
+      "title": null,
+      "disabled": true
+    },
+    {
+      "id": "",
+      "text": "north",
+      "title": "Move north",
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "south",
+      "title": "Move south",
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "east",
+      "title": "Move east",
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "west",
+      "title": "Move west",
+      "disabled": false
+    },
+    {
+      "id": "edit-hotbar",
+      "text": "",
+      "title": "Choose what's on the action bar",
+      "disabled": false
+    },
+    {
+      "id": "hotbar-1",
+      "text": "1",
+      "title": "Empty slot: click to choose",
+      "disabled": false
+    },
+    {
+      "id": "attack-button",
+      "text": "Attack",
+      "title": "Auto-attack your target",
+      "disabled": true
+    },
+    {
+      "id": "stop-attack-button",
+      "text": "Stop",
+      "title": null,
+      "disabled": true
+    },
+    {
+      "id": "auto-stance-aggressive",
+      "text": "Aggressive",
+      "title": "Aggressive: fight whatever is in the room",
+      "disabled": false
+    },
+    {
+      "id": "auto-stance-defensive",
+      "text": "Defensive",
+      "title": "Defensive: only fight what attacks you",
+      "disabled": false
+    },
+    {
+      "id": "auto-grind-button",
+      "text": "Auto-grind\nOFF",
+      "title": "Fight for you and cast your rotation, until you turn it off",
+      "disabled": false
+    },
+    {
+      "id": "rotation-button",
+      "text": "Rotation",
+      "title": "Set what auto-grind casts, and when",
+      "disabled": false
+    },
+    {
+      "id": "ability-points-hint",
+      "text": "1 ability point to spend",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "ability-bash",
+      "text": "skill:\nBash\n10 rage",
+      "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+      "disabled": false
+    },
+    {
+      "id": "ability-info-bash",
+      "text": "",
+      "title": "About Bash",
+      "disabled": false
+    },
+    {
+      "id": "display-button-console",
+      "text": "",
+      "title": "Display: what the log shows, and the chat window",
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "Say",
+      "title": "Send plain text to Say",
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "BCast",
+      "title": "Send plain text to BCast",
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "Group",
+      "title": "Join a group first",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "text": "Guild",
+      "title": "Join a guild first",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "text": "N",
+      "title": "Move north",
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "W",
+      "title": "Move west",
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "E",
+      "title": "Move east",
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "S",
+      "title": "Move south",
+      "disabled": false
+    },
+    {
+      "id": "",
+      "text": "U",
+      "title": "Move up",
+      "disabled": true
+    },
+    {
+      "id": "",
+      "text": "D",
+      "title": "Move down",
+      "disabled": true
+    },
+    {
+      "id": "mob-155",
+      "text": "1\nLevel\n1\nSnowshoe Hare\n100%",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "mobile-tab-fight",
+      "text": "Fight",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "mobile-tab-world",
+      "text": "World\n \n 1",
+      "title": null,
+      "disabled": false
+    },
+    {
+      "id": "mobile-tab-hero",
+      "text": "Hero\n \n 2",
+      "title": null,
+      "disabled": false
+    }
+  ],
+  "mobs": [
+    {
+      "id": "mob-155",
+      "text": "1\nLevel\n1\nSnowshoe Hare\n100%"
+    }
+  ],
+  "bodyProf": [],
+  "bodyTail": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\n-- ms\nUpdates\nNew\nWiki\nDiscord\nQuit\n\nWeirholt\n\nWelcome, Wayfareradte.\n\nTamarack Reach · 2 adventurers online\n\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n17.14%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n36 (17.14%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nSpruce Wood\nnorth\nsouth\neast\nwest\n\nBlack spruce, close and dark, hung with old man's beard.\n\nA Snowshoe Hare is here.\n\nSpruce Wood\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n22, 8\n▶\n▼\nSpruce Wood\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nCREATURES\n1\n1\nLevel\n1\nSnowshoe Hare\n100%"
+}

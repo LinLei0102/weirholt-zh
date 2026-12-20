@@ -1,0 +1,4 @@
+{
+  "text": "GAINS THIS SESSION\n\nLoot, gold and experience add up here.",
+  "html": "\n  <div class=\"flex shrink-0 items-center justify-between border-b border-base-content/10 px-2 py-1.5\">\n    <span class=\"font-sans text-[10px] font-semibold uppercase tracking-wider text-stone-400\">\n      Gains this session\n    </span>\n    \n  </div>\n  <div class=\"min-h-0 flex-1 space-y-2 overflow-y-auto p-2 [scrollbar-width:thin]\">\n    <p class=\"font-sans italic text-stone-500\">\n      Loot, gold and experience add up here.\n    </p>\n    \n    \n    \n  </div>\n"
+}

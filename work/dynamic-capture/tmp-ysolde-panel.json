@@ -1,0 +1,54 @@
+{
+  "text": "Quests · Old Ysolde\nOld Ysolde\nJournal\n\nOld Ysolde: \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's asked for it back.\"\n\nAVAILABLE\nThe Girdled Pines\nLv 2\n\nPorcupines are stripping the bark off the good pines and a woodcutter Ysolde knows has given up on the stand. Clear them out and the stand will be worth cutting again.\n\nSlay Porcupine\n×5\n\n36 experience · 20 gold\n\nAccept\nKills count as you make them; things to bring are taken when you hand the quest in.\nAll quests",
+  "html": "\n  <div class=\"dialog-pop flex max-h-full w-full flex-col rounded-box border border-base-content/15 bg-base-100 shadow-2xl max-w-2xl\" phx-click-away=\"close_quests\" role=\"dialog\" aria-labelledby=\"quests-title\">\n    <div class=\"flex items-center justify-between gap-2 border-b border-base-content/10 px-4 py-2\">\n      <h2 id=\"quests-title\" class=\"flex min-w-0 items-center gap-2 font-semibold\">\n        <span data-phx-id=\"m151-phx-GPLmYyMUh1cZELih\" phx-r=\"\" class=\"hero-book-open size-5 shrink-0 text-primary\"></span>\n        <span class=\"truncate\">Quests · Old Ysolde</span>\n      </h2>\n      <div class=\"flex items-center gap-2\">\n        \n        <button phx-click=\"close_quests\" class=\"btn btn-ghost btn-sm btn-square\" aria-label=\"Close\">\n          <span data-phx-id=\"m152-phx-GPLmYyMUh1cZELih\" phx-r=\"\" class=\"hero-x-mark size-5\"></span>\n        </button>\n      </div>\n    </div>\n    <div class=\"min-h-0 flex-1 overflow-y-auto\">\n      \n  <div phx-r=\"\" class=\"space-y-3 p-4\">\n    <div data-phx-id=\"m153-phx-GPLmYyMUh1cZELih\" phx-r=\"\" id=\"quest-tabs\" class=\"flex gap-0.5\">\n  <button id=\"quest-tabs-npc-4\" phx-click=\"quest_tab\" phx-value-tab=\"npc-4\" class=\"btn btn-xs flex-1 px-1 btn-primary\" aria-pressed=\"true\">\n    Old Ysolde\n  </button><button id=\"quest-tabs-journal\" phx-click=\"quest_tab\" phx-value-tab=\"journal\" class=\"btn btn-xs flex-1 px-1 \" aria-pressed=\"false\">\n    Journal\n  </button>\n</div>\n\n    \n\n    <div data-phx-id=\"m154-phx-GPLmYyMUh1cZELih\" phx-r=\"\" id=\"quest-board\" class=\"space-y-3\">\n  <p class=\"rounded-lg border border-base-content/10 bg-base-200/60 p-2.5 text-sm italic text-base-content/70\">\n    <span class=\"font-semibold not-italic text-base-content\">Old Ysolde:</span> \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's asked for it back.\"\n  </p>\n\n  \n\n  \n\n  <section aria-labelledby=\"quests-available-title\">\n    <h3 data-phx-id=\"m155-phx-GPLmYyMUh1cZELih\" phx-r=\"\" id=\"quests-available-title\" class=\"mb-1 flex items-center justify-between text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n  Available\n</h3>\n    <ul id=\"quests-available\" class=\"space-y-1.5\">\n      <li data-phx-id=\"m156-phx-GPLmYyMUh1cZELih\" phx-r=\"\" id=\"quest-available-the-girdled-pines\" class=\"flex items-start gap-3 rounded-md border px-3 py-2 transition border-amber-400/40 bg-amber-400/5\">\n  <div class=\"min-w-0 flex-1\">\n    <div class=\"flex flex-wrap items-center gap-x-2 gap-y-0.5\">\n      <span class=\"font-semibold\">The Girdled Pines</span>\n      <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\" title=\"For level 2 and up\">\n        Lv 2\n      </span>\n      \n    </div>\n    <p class=\"mt-0.5 text-xs text-base-content/70\">\n      Porcupines are stripping the bark off the good pines and a woodcutter Ysolde knows has given up on the stand. Clear them out and the stand will be worth cutting again.\n    </p>\n    <ul class=\"mt-1.5 space-y-0.5\">\n      <li class=\"flex items-center gap-1.5 text-xs \">\n        <span data-phx-id=\"m157-phx-GPLmYyMUh1cZELih\" phx-r=\"\" class=\"hero-minus-circle-micro size-3.5 shrink-0 text-base-content/40\"></span>\n        <span class=\"min-w-0 truncate\">Slay Porcupine</span>\n        <span class=\"font-mono text-[11px]\">\n          ×5\n        </span>\n      </li>\n    </ul>\n    <p class=\"mt-1.5 flex flex-wrap items-center gap-x-1 text-[11px] text-base-content/60\">\n      <span data-phx-id=\"m158-phx-GPLmYyMUh1cZELih\" phx-r=\"\" class=\"hero-gift-micro size-3 text-amber-400\"></span>\n      36 experience · 20 gold\n    </p>\n    \n  </div>\n  <div class=\"shrink-0\">\n          <button phx-r=\"\" id=\"quest-accept-the-girdled-pines\" type=\"button\" phx-click=\"quest_accept\" phx-value-id=\"11\" phx-value-npc=\"4\" class=\"btn btn-xs btn-primary\">\n            Accept\n          </button>\n        </div>\n</li>\n    </ul>\n  </section>\n\n  \n</div>\n    \n  </div>\n  \n    </div>\n    <div class=\"flex flex-wrap items-center justify-between gap-2 border-t border-base-content/10 px-4 py-2\">\n      \n    <span phx-r=\"\" class=\"text-xs text-base-content/50\">\n      Kills count as you make them; things to bring are taken when you hand the quest in.\n    </span>\n    \n    <a phx-r=\"\" id=\"quests-wiki-link\" href=\"/wiki/quests?character=634&amp;status=todo\" target=\"_blank\" rel=\"noopener\" class=\"btn btn-ghost btn-xs shrink-0 gap-1\" title=\"Every quest in the wiki, with the ones you haven't done\">\n      <span data-phx-id=\"m159-phx-GPLmYyMUh1cZELih\" phx-r=\"\" class=\"hero-book-open-micro size-4\"></span> All quests\n    </a>\n  \n    </div>\n  </div>\n",
+  "all": [
+    {
+      "id": "quests-button",
+      "txt": "Quests"
+    },
+    {
+      "id": "quests",
+      "txt": "Quests · Old Ysolde Old Ysolde Journal Old Ysolde: \"Staves, trinkets, things that hum at night. The stall was standing e"
+    },
+    {
+      "id": "quests-title",
+      "txt": "Quests · Old Ysolde"
+    },
+    {
+      "id": "quest-tabs",
+      "txt": "Old Ysolde Journal"
+    },
+    {
+      "id": "quest-tabs-npc-4",
+      "txt": "Old Ysolde"
+    },
+    {
+      "id": "quest-tabs-journal",
+      "txt": "Journal"
+    },
+    {
+      "id": "quest-board",
+      "txt": "Old Ysolde: \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's aske"
+    },
+    {
+      "id": "quests-available-title",
+      "txt": "AVAILABLE"
+    },
+    {
+      "id": "quests-available",
+      "txt": "The Girdled Pines Lv 2 Porcupines are stripping the bark off the good pines and a woodcutter Ysolde knows has given up o"
+    },
+    {
+      "id": "quest-available-the-girdled-pines",
+      "txt": "The Girdled Pines Lv 2 Porcupines are stripping the bark off the good pines and a woodcutter Ysolde knows has given up o"
+    },
+    {
+      "id": "quest-accept-the-girdled-pines",
+      "txt": "Accept"
+    },
+    {
+      "id": "quests-wiki-link",
+      "txt": "All quests"
+    }
+  ]
+}

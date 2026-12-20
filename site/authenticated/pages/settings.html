@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<!DOCTYPE html><html phx-r="" lang="en" data-theme="light" data-theme-source="system"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="JgspNwd2cGM9ahEMbCtSUykKNCMlHypDkMXvJBB1EY_G4g1gJ8DonXm1">
+    <link rel="icon" href="/favicon-b973150a2c1888e8765163127335d40c.ico?vsn=d" sizes="48x48">
+    <link rel="icon" href="/images/favicon-8a54dd45355c459e0bdf55f1a217444c.svg?vsn=d" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png?vsn=d">
+    <title phx-r="" data-default="Weirholt">Log in · Weirholt</title>
+    <link phx-track-static="" rel="stylesheet" href="/assets/css/app-0da2253e99492c69af8f837748c153f7.css?vsn=d">
+    <script defer="" phx-track-static="" type="text/javascript" src="/assets/js/app-818495310f94009ad8ac8df0756abe88.js?vsn=d">
+    </script>
+    <script>
+      (() => {
+        const systemTheme = () => matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+
+        const setTheme = (theme) => {
+          if (theme === "system") {
+            localStorage.removeItem("phx:theme");
+            document.documentElement.setAttribute("data-theme", systemTheme());
+            document.documentElement.setAttribute("data-theme-source", "system");
+          } else {
+            localStorage.setItem("phx:theme", theme);
+            document.documentElement.setAttribute("data-theme", theme);
+            document.documentElement.setAttribute("data-theme-source", "user");
+          }
+        };
+        if (!document.documentElement.hasAttribute("data-theme")) {
+          setTheme(localStorage.getItem("phx:theme") || "system");
+        }
+        window.addEventListener("storage", (e) => e.key === "phx:theme" && setTheme(e.newValue || "system"));
+        window.addEventListener("phx:set-theme", (e) => setTheme(e.target.dataset.phxTheme));
+
+        matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+          if (document.documentElement.getAttribute("data-theme-source") === "system") {
+            document.documentElement.setAttribute("data-theme", systemTheme());
+          }
+        });
+      })();
+    </script>
+  </head>
+  <body data-phx-root-id="">
+    <div id="phx-GPJdYvc9gGUIHKTh" data-phx-main="" data-phx-session="SFMyNTY.g2gDaAJhBnQAAAAIdwJpZG0AAAAUcGh4LUdQSmRZdmM5Z0dVSUhLVGh3B3Nlc3Npb250AAAAAHcEdmlld3ccRWxpeGlyLlJwZ1dlYi5Vc2VyTGl2ZS5Mb2dpbncKcGFyZW50X3BpZHcDbmlsdwZyb3V0ZXJ3FEVsaXhpci5ScGdXZWIuUm91dGVydwhyb290X3BpZHcDbmlsdwlyb290X3ZpZXd3HEVsaXhpci5ScGdXZWIuVXNlckxpdmUuTG9naW53EWxpdmVfc2Vzc2lvbl9uYW1ldwxjdXJyZW50X3VzZXJuBgBQ62uJogFiAAFRgA.s6ewt71S2zo_xD4Nh4YelamyL7elHglqjSxexjsYGck" data-phx-static="SFMyNTY.g2gDaAJhBnQAAAADdwJpZG0AAAAUcGh4LUdQSmRZdmM5Z0dVSUhLVGh3BWZsYXNodAAAAAFtAAAABWVycm9ybQAAAC1Zb3UgbXVzdCByZS1hdXRoZW50aWNhdGUgdG8gYWNjZXNzIHRoaXMgcGFnZS53CmFzc2lnbl9uZXdsAAAAAXcNY3VycmVudF9zY29wZWpuBgBQ62uJogFiAAFRgA.6kMIiQtfz9LPNRR2iM7I7Wt6gvnZXaTgWEy7O9qhsjo" data-phx-root-id="phx-GPJdYvc9gGUIHKTh" class="phx-connected"><header phx-r="" class="navbar flex-wrap gap-x-2 gap-y-0 px-4 sm:px-6 lg:px-8 border-b border-base-300">
+  <div class="flex-1">
+    <a phx-r="" href="/" data-phx-link="redirect" data-phx-link-state="push" class="flex w-fit items-center gap-2 font-semibold tracking-wide" data-phx-id="m1-phx-GPJdYvc9gGUIHKTh">
+      <svg phx-r="" id="nav-logo" class="size-7 shrink-0 text-primary" viewBox="0 0 32 32" fill="none" role="img" aria-label="Weirholt" xmlns="http://www.w3.org/2000/svg" data-phx-id="m2-phx-GPJdYvc9gGUIHKTh">
+  <path fill="currentColor" d="M3 20.5C6.5 14.5 10.5 12 16 12s9.5 2.5 13 8.5Z"></path>
+  <path fill="currentColor" d="M11.5 4.5 15 13H8Z"></path>
+  <path fill="currentColor" d="M19.5 2 23.6 12.5h-8.2Z"></path>
+  <path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 23.5H29"></path>
+  <path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4.5 28.5q2.75-2.4 5.5 0t5.5 0t5.5 0t5.5 0"></path>
+</svg>
+      <span phx-r="" id="nav-brand">Weirholt</span>
+    </a>
+  </div>
+
+  <input id="nav-menu-toggle" type="checkbox" class="peer sr-only sm:hidden" aria-label="Menu">
+  <label id="nav-menu-button" for="nav-menu-toggle" class="btn btn-ghost btn-sm btn-square transition-colors peer-checked:bg-base-200 peer-focus-visible:outline-2 peer-focus-visible:outline-primary sm:hidden" aria-hidden="true">
+    <span phx-r="" class="hero-bars-3 size-5" data-phx-id="m3-phx-GPJdYvc9gGUIHKTh"></span>
+  </label>
+
+  <nav id="nav-links" class="hidden w-full peer-checked:block sm:block sm:w-auto" aria-label="Main">
+    <ul class="flex flex-col gap-1 border-t border-base-300 py-2 text-sm sm:flex-row sm:flex-wrap sm:items-center sm:justify-end sm:border-0 sm:px-1 sm:py-0 [&amp;_.btn]:w-full [&amp;_.btn]:justify-start sm:[&amp;_.btn]:w-auto sm:[&amp;_.btn]:justify-center">
+      <li>
+        <a phx-r="" href="/wiki" data-phx-link="redirect" data-phx-link-state="push" id="nav-wiki" class="btn btn-ghost btn-sm" data-phx-id="m4-phx-GPJdYvc9gGUIHKTh">
+          Wiki
+        </a>
+      </li>
+
+      <li>
+        <a phx-r="" href="/changelog" data-phx-link="redirect" data-phx-link-state="push" id="nav-changelog" class="btn btn-ghost btn-sm" data-phx-id="m5-phx-GPJdYvc9gGUIHKTh">
+          Changelog
+        </a>
+      </li>
+
+      
+        <li class="order-first px-3 pb-1 text-xs text-base-content/60 sm:order-none sm:px-2 sm:pb-0 sm:text-sm">
+          Wayfindera4e1d29d
+        </li>
+
+        
+
+        <li>
+          <a phx-r="" href="/characters" data-phx-link="redirect" data-phx-link-state="push" class="btn btn-ghost btn-sm" data-phx-id="m6-phx-GPJdYvc9gGUIHKTh">Characters</a>
+        </li>
+
+        <li>
+          <a phx-r="" href="/users/settings" class="btn btn-ghost btn-sm" data-phx-id="m7-phx-GPJdYvc9gGUIHKTh">Settings</a>
+        </li>
+
+        <li>
+          <a phx-r="" href="/users/log-out" data-method="delete" data-csrf="Dj4Jcjd4QjZMeQg-GXxSehBxPzYlMXcZCxx3zLpd4JFuA01NsCOznv0k" data-to="/users/log-out" class="btn btn-ghost btn-sm" data-phx-id="m8-phx-GPJdYvc9gGUIHKTh">
+            Log out
+          </a>
+        </li>
+      
+
+      <li class="px-3 pt-1 sm:px-0 sm:pt-0">
+        <div class="w-fit"><div phx-r="" class="card relative flex flex-row items-center border-2 border-base-300 bg-base-300 rounded-full" data-phx-id="m9-phx-GPJdYvc9gGUIHKTh">
+  <div class="absolute w-1/3 h-full rounded-full border-1 border-base-200 bg-base-100 brightness-200 left-0 [[data-theme=light]_&amp;]:left-1/3 [[data-theme=dark]_&amp;]:left-2/3 [[data-theme-source=system]_&amp;]:!left-0 transition-[left]"></div>
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="system">
+    <span phx-r="" class="hero-computer-desktop-micro size-4 opacity-75 hover:opacity-100" data-phx-id="m10-phx-GPJdYvc9gGUIHKTh"></span>
+  </button>
+
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="light">
+    <span phx-r="" class="hero-sun-micro size-4 opacity-75 hover:opacity-100" data-phx-id="m11-phx-GPJdYvc9gGUIHKTh"></span>
+  </button>
+
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="dark">
+    <span phx-r="" class="hero-moon-micro size-4 opacity-75 hover:opacity-100" data-phx-id="m12-phx-GPJdYvc9gGUIHKTh"></span>
+  </button>
+</div></div>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main phx-r="" class="px-4 py-12 sm:px-6 lg:px-8">
+  <div class="mx-auto space-y-4 max-w-6xl">
+    
+  <div phx-r="" id="auth-page" class="mx-auto grid max-w-4xl overflow-hidden rounded-2xl border border-base-300 bg-base-100 md:grid-cols-[1.15fr_1fr]" data-phx-id="m13-phx-GPJdYvc9gGUIHKTh">
+  <section id="world-panel" class="order-2 border-t border-base-300 bg-base-200/60 p-6 md:order-1 md:border-t-0 md:border-r sm:p-8">
+    <div class="flex items-center gap-3">
+      <svg phx-r="" id="auth-logo" class="size-10 shrink-0 text-primary sm:size-11" viewBox="0 0 32 32" fill="none" role="img" aria-label="Weirholt" xmlns="http://www.w3.org/2000/svg" data-phx-id="m14-phx-GPJdYvc9gGUIHKTh">
+  <path fill="currentColor" d="M3 20.5C6.5 14.5 10.5 12 16 12s9.5 2.5 13 8.5Z"></path>
+  <path fill="currentColor" d="M11.5 4.5 15 13H8Z"></path>
+  <path fill="currentColor" d="M19.5 2 23.6 12.5h-8.2Z"></path>
+  <path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 23.5H29"></path>
+  <path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4.5 28.5q2.75-2.4 5.5 0t5.5 0t5.5 0t5.5 0"></path>
+</svg>
+      <h1 id="auth-brand" class="font-serif text-3xl tracking-wide">Weirholt</h1>
+    </div>
+    <p class="mt-1 text-sm text-base-content/60">A multiplayer text RPG</p>
+
+    <dl class="mt-6 grid grid-cols-3 gap-2">
+      <div id="world-online" class="rounded-lg bg-base-300/50 px-3 py-2.5">
+        <dt class="text-xs text-base-content/60">Online now</dt>
+        <dd class="text-xl font-semibold tabular-nums">0</dd>
+      </div><div id="world-adventurers" class="rounded-lg bg-base-300/50 px-3 py-2.5">
+        <dt class="text-xs text-base-content/60">Adventurers</dt>
+        <dd class="text-xl font-semibold tabular-nums">16</dd>
+      </div><div id="world-classes" class="rounded-lg bg-base-300/50 px-3 py-2.5">
+        <dt class="text-xs text-base-content/60">Classes</dt>
+        <dd class="text-xl font-semibold tabular-nums">7</dd>
+      </div>
+    </dl>
+
+    <div class="mt-6">
+      <h2 class="text-xs font-medium uppercase tracking-wider text-base-content/50">
+        Latest news
+      </h2>
+      <ul id="world-news" class="mt-2 divide-y divide-base-300">
+        <li id="news-186">
+          <a phx-r="" href="/changelog" data-phx-link="redirect" data-phx-link-state="push" class="group flex items-center gap-2 py-2.5 text-sm transition-colors hover:text-primary" data-phx-id="m15-phx-GPJdYvc9gGUIHKTh">
+            <span phx-r="" class="shrink-0 rounded-md bg-base-300/70 px-2 py-0.5 text-[11px] capitalize text-base-content/70">
+              ui
+            </span>
+            <span phx-r="" class="truncate">Join us on Discord</span>
+            <span phx-r="" class="hero-arrow-right-micro ml-auto size-4 shrink-0 opacity-0 transition-opacity group-hover:opacity-60" data-phx-id="m16-phx-GPJdYvc9gGUIHKTh"></span>
+          </a>
+        </li><li id="news-185">
+          <a phx-r="" href="/changelog" data-phx-link="redirect" data-phx-link-state="push" class="group flex items-center gap-2 py-2.5 text-sm transition-colors hover:text-primary" data-phx-id="m17-phx-GPJdYvc9gGUIHKTh">
+            <span phx-r="" class="shrink-0 rounded-md bg-base-300/70 px-2 py-0.5 text-[11px] capitalize text-base-content/70">
+              balance
+            </span>
+            <span phx-r="" class="truncate">The Underwell opens at level 12</span>
+            <span phx-r="" class="hero-arrow-right-micro ml-auto size-4 shrink-0 opacity-0 transition-opacity group-hover:opacity-60" data-phx-id="m18-phx-GPJdYvc9gGUIHKTh"></span>
+          </a>
+        </li><li id="news-184">
+          <a phx-r="" href="/changelog" data-phx-link="redirect" data-phx-link-state="push" class="group flex items-center gap-2 py-2.5 text-sm transition-colors hover:text-primary" data-phx-id="m19-phx-GPJdYvc9gGUIHKTh">
+            <span phx-r="" class="shrink-0 rounded-md bg-base-300/70 px-2 py-0.5 text-[11px] capitalize text-base-content/70">
+              feature
+            </span>
+            <span phx-r="" class="truncate">Train your companions</span>
+            <span phx-r="" class="hero-arrow-right-micro ml-auto size-4 shrink-0 opacity-0 transition-opacity group-hover:opacity-60" data-phx-id="m20-phx-GPJdYvc9gGUIHKTh"></span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="order-1 p-6 md:order-2 sm:p-8">
+    
+    
+    <div phx-r="" id="reauthenticate" class="mb-6">
+      <h2 class="text-lg font-semibold">Log in again</h2>
+      <p class="mt-1 text-sm text-base-content/60">
+        You need to reauthenticate to perform sensitive actions on your account.
+      </p>
+    </div>
+
+    <form phx-r="" action="/users/log-in" method="post" phx-submit="submit" class="space-y-1" id="login_form" data-phx-id="m21-phx-GPJdYvc9gGUIHKTh">
+  
+  <input name="_csrf_token" type="hidden" hidden="" value="Dj4Jcjd4QjZMeQg-GXxSehBxPzYlMXcZCxx3zLpd4JFuA01NsCOznv0k">
+  
+      <div phx-r="" class="fieldset mb-2" data-phx-id="m22-phx-GPJdYvc9gGUIHKTh">
+  <label for="login_form_username">
+    <span class="label mb-1">Username</span>
+    <input type="text" name="user[username]" id="login_form_username" value="Wayfindera4e1d29d" class="w-full input" required="" readonly="" autocomplete="username" phx-mounted="[[&quot;focus&quot;,{}]]" autocapitalize="none" spellcheck="false">
+  </label>
+  
+</div>
+      <div phx-r="" class="fieldset mb-2" data-phx-id="m23-phx-GPJdYvc9gGUIHKTh">
+  <label for="user_password">
+    <span class="label mb-1">Password</span>
+    <input type="password" name="user[password]" id="user_password" class="w-full input" required="" autocomplete="current-password" spellcheck="false">
+  </label>
+  
+</div>
+      <label phx-r="" id="remember-me" class="flex cursor-pointer items-center gap-2 py-2 text-sm text-base-content/70">
+        <input type="hidden" name="user[remember_me]" value="false">
+        <input type="checkbox" id="remember-me-input" name="user[remember_me]" value="true" checked="" class="checkbox checkbox-sm checkbox-primary"> Keep me logged in on this device
+      </label>
+      <button phx-r="" id="login-button" class="btn btn-primary w-full transition-transform active:scale-[0.98]" phx-disable-with="Logging in...">
+        Log in <span aria-hidden="true">→</span>
+      </button>
+    
+</form>
+
+    
+  
+  </section>
+</div>
+
+  </div>
+</main>
+<div phx-r="" id="flash-group" aria-live="polite" data-phx-id="m24-phx-GPJdYvc9gGUIHKTh">
+   <div phx-r="" id="flash-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#flash-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r="" class="hero-exclamation-circle size-5 shrink-0" data-phx-id="m25-phx-GPJdYvc9gGUIHKTh"></span>
+    <div>
+      
+      <p>You must re-authenticate to access this page.</p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r="" class="hero-x-mark size-5 opacity-40 group-hover:opacity-70" data-phx-id="m26-phx-GPJdYvc9gGUIHKTh"></span>
+    </button>
+  </div>
+</div>
+  <div phx-r="" id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden="" phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r="" class="hero-exclamation-circle size-5 shrink-0" data-phx-id="m27-phx-GPJdYvc9gGUIHKTh"></span>
+    <div>
+      <p class="font-semibold">We can't find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r="" class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin" data-phx-id="m28-phx-GPJdYvc9gGUIHKTh"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r="" class="hero-x-mark size-5 opacity-40 group-hover:opacity-70" data-phx-id="m29-phx-GPJdYvc9gGUIHKTh"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r="" id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden="" phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r="" class="hero-exclamation-circle size-5 shrink-0" data-phx-id="m30-phx-GPJdYvc9gGUIHKTh"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r="" class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin" data-phx-id="m31-phx-GPJdYvc9gGUIHKTh"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r="" class="hero-x-mark size-5 opacity-40 group-hover:opacity-70" data-phx-id="m32-phx-GPJdYvc9gGUIHKTh"></span>
+    </button>
+  </div>
+</div>
+</div></div>
+  
+<canvas width="1440" height="15" style="position: fixed; padding: 0px; margin: 0px; right: 0px; left: 0px; top: 0px; z-index: 100001; display: none; opacity: 0.05;"></canvas></body></html>

@@ -1,0 +1,288 @@
+{
+  "capturedAt": "2026-12-20T07:27:25.735Z",
+  "version": "1.0.20",
+  "cid": "634",
+  "mode": "Live next-step hand-in hint observed on the real game page in Hollowbrook (unresolved ? marker); numbered 7, unresolved ?, and zero-width-character 7 variants verified by DOM injection on the real userscript-loaded page, including toggle restore/re-localize.",
+  "errors": [],
+  "raw": {
+    "text": {
+      "raw": "\n    Go back to Marta (the ? on the map) to hand in a quest.\n  ",
+      "norm": "Go back to Marta (the ? on the map) to hand in a quest.",
+      "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+      "children": 0
+    },
+    "label": "Next",
+    "labelCls": "font-semibold uppercase tracking-wide text-primary",
+    "inj7": null,
+    "injQ": null,
+    "injZw": null
+  },
+  "overlay": {
+    "text": {
+      "raw": "\n    回到玛塔那里（地图上的标记）交付任务。\n  ",
+      "norm": "回到玛塔那里（地图上的标记）交付任务。",
+      "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+      "children": 0
+    },
+    "label": "下一步",
+    "labelCls": "font-semibold uppercase tracking-wide text-primary",
+    "inj7": null,
+    "injQ": null,
+    "injZw": null,
+    "injected": {
+      "text": {
+        "raw": "\n    回到玛塔那里（地图上的标记）交付任务。\n  ",
+        "norm": "回到玛塔那里（地图上的标记）交付任务。",
+        "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+        "children": 0
+      },
+      "label": "下一步",
+      "labelCls": "font-semibold uppercase tracking-wide text-primary",
+      "inj7": {
+        "raw": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+        "norm": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+        "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+        "children": 0
+      },
+      "injQ": {
+        "raw": "回到布拉诺克那里（地图上的标记）交付任务。",
+        "norm": "回到布拉诺克那里（地图上的标记）交付任务。",
+        "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+        "children": 0
+      },
+      "injZw": {
+        "raw": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+        "norm": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+        "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+        "children": 0
+      }
+    }
+  },
+  "restored": {
+    "text": {
+      "raw": "\n    Go back to Marta (the ? on the map) to hand in a quest.\n  ",
+      "norm": "Go back to Marta (the ? on the map) to hand in a quest.",
+      "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+      "children": 0
+    },
+    "label": "Next",
+    "labelCls": "font-semibold uppercase tracking-wide text-primary",
+    "inj7": {
+      "raw": "Go back to Brannoc (the 7 on the map) to hand in a quest.",
+      "norm": "Go back to Brannoc (the 7 on the map) to hand in a quest.",
+      "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+      "children": 0
+    },
+    "injQ": {
+      "raw": "Go back to Brannoc (the ? on the map) to hand in a quest.",
+      "norm": "Go back to Brannoc (the ? on the map) to hand in a quest.",
+      "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+      "children": 0
+    },
+    "injZw": {
+      "raw": "Go back to Brannoc (the ​7 on the map) to hand in a quest.",
+      "norm": "Go back to Brannoc (the 7 on the map) to hand in a quest.",
+      "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+      "children": 0
+    }
+  },
+  "relocalized": {
+    "text": {
+      "raw": "\n    回到玛塔那里（地图上的标记）交付任务。\n  ",
+      "norm": "回到玛塔那里（地图上的标记）交付任务。",
+      "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+      "children": 0
+    },
+    "label": "下一步",
+    "labelCls": "font-semibold uppercase tracking-wide text-primary",
+    "inj7": {
+      "raw": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+      "norm": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+      "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+      "children": 0
+    },
+    "injQ": {
+      "raw": "回到布拉诺克那里（地图上的标记）交付任务。",
+      "norm": "回到布拉诺克那里（地图上的标记）交付任务。",
+      "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+      "children": 0
+    },
+    "injZw": {
+      "raw": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+      "norm": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+      "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+      "children": 0
+    }
+  },
+  "checks": [
+    {
+      "name": "raw page has no userscript API",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "overlay API version is 1.0.20",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "raw live next-step is English hand-in hint with unresolved marker",
+      "ok": true,
+      "detail": {
+        "text": {
+          "raw": "\n    Go back to Marta (the ? on the map) to hand in a quest.\n  ",
+          "norm": "Go back to Marta (the ? on the map) to hand in a quest.",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "label": "Next",
+        "labelCls": "font-semibold uppercase tracking-wide text-primary",
+        "inj7": null,
+        "injQ": null,
+        "injZw": null
+      }
+    },
+    {
+      "name": "overlay live next-step translated to Chinese with Next label",
+      "ok": true,
+      "detail": {
+        "text": {
+          "raw": "\n    回到玛塔那里（地图上的标记）交付任务。\n  ",
+          "norm": "回到玛塔那里（地图上的标记）交付任务。",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "label": "下一步",
+        "labelCls": "font-semibold uppercase tracking-wide text-primary",
+        "inj7": null,
+        "injQ": null,
+        "injZw": null,
+        "injected": {
+          "text": {
+            "raw": "\n    回到玛塔那里（地图上的标记）交付任务。\n  ",
+            "norm": "回到玛塔那里（地图上的标记）交付任务。",
+            "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+            "children": 0
+          },
+          "label": "下一步",
+          "labelCls": "font-semibold uppercase tracking-wide text-primary",
+          "inj7": {
+            "raw": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+            "norm": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+            "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+            "children": 0
+          },
+          "injQ": {
+            "raw": "回到布拉诺克那里（地图上的标记）交付任务。",
+            "norm": "回到布拉诺克那里（地图上的标记）交付任务。",
+            "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+            "children": 0
+          },
+          "injZw": {
+            "raw": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+            "norm": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+            "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+            "children": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "overlay injected Brannoc numbered, unresolved and hidden-char hints translated",
+      "ok": true,
+      "detail": {
+        "text": {
+          "raw": "\n    回到玛塔那里（地图上的标记）交付任务。\n  ",
+          "norm": "回到玛塔那里（地图上的标记）交付任务。",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "label": "下一步",
+        "labelCls": "font-semibold uppercase tracking-wide text-primary",
+        "inj7": {
+          "raw": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+          "norm": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "injQ": {
+          "raw": "回到布拉诺克那里（地图上的标记）交付任务。",
+          "norm": "回到布拉诺克那里（地图上的标记）交付任务。",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "injZw": {
+          "raw": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+          "norm": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        }
+      }
+    },
+    {
+      "name": "overlay toggled off restores exact English next-step and injected hints",
+      "ok": true,
+      "detail": {
+        "text": {
+          "raw": "\n    Go back to Marta (the ? on the map) to hand in a quest.\n  ",
+          "norm": "Go back to Marta (the ? on the map) to hand in a quest.",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "label": "Next",
+        "labelCls": "font-semibold uppercase tracking-wide text-primary",
+        "inj7": {
+          "raw": "Go back to Brannoc (the 7 on the map) to hand in a quest.",
+          "norm": "Go back to Brannoc (the 7 on the map) to hand in a quest.",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "injQ": {
+          "raw": "Go back to Brannoc (the ? on the map) to hand in a quest.",
+          "norm": "Go back to Brannoc (the ? on the map) to hand in a quest.",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "injZw": {
+          "raw": "Go back to Brannoc (the ​7 on the map) to hand in a quest.",
+          "norm": "Go back to Brannoc (the 7 on the map) to hand in a quest.",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        }
+      }
+    },
+    {
+      "name": "overlay toggled on re-localizes live next-step and injected hints",
+      "ok": true,
+      "detail": {
+        "text": {
+          "raw": "\n    回到玛塔那里（地图上的标记）交付任务。\n  ",
+          "norm": "回到玛塔那里（地图上的标记）交付任务。",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "label": "下一步",
+        "labelCls": "font-semibold uppercase tracking-wide text-primary",
+        "inj7": {
+          "raw": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+          "norm": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "injQ": {
+          "raw": "回到布拉诺克那里（地图上的标记）交付任务。",
+          "norm": "回到布拉诺克那里（地图上的标记）交付任务。",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        },
+        "injZw": {
+          "raw": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+          "norm": "回到布拉诺克那里（地图上的 7 号标记）交付任务。",
+          "cls": "line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1",
+          "children": 0
+        }
+      }
+    }
+  ],
+  "ok": true
+}

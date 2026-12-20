@@ -1,0 +1,1209 @@
+{
+  "items": {
+    "ebbing-tide-tables": {
+      "name": "潮汐表册",
+      "subtitle": "副手 · 45 级",
+      "description": "未来二十年河口每一次潮汐，都由某位极有耐心的人推算出来。"
+    },
+    "waybill-book": {
+      "name": "运单簿",
+      "subtitle": "副手 · 41 级",
+      "description": "三十年来每一匹出行的马、每一匹归来的马，都记在上面。最后半年却是空白。"
+    },
+    "sallow-seized-brandy": {
+      "name": "一桶查没的白兰地",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "一小桶法国白兰地，桶底烙着税关的印记。捧着它，连手都暖了。"
+    },
+    "chapter-daybook": {
+      "name": "分会日志簿",
+      "subtitle": "副手 · 37 级",
+      "description": "文书的簿子，划着格线，写了一半。字迹十分工整。"
+    },
+    "face-in-the-glass": {
+      "name": "镜中面孔",
+      "subtitle": "戒指 · 50 级",
+      "description": "一枚澄澈的玻璃戒指。若盯着它看得够久，就会看见一位你认识的人，然后你便不敢再看。"
+    },
+    "crown-guild-ledger": {
+      "name": "公会账簿",
+      "subtitle": "副手 · 48 级",
+      "description": "红色装订，黄铜搭扣，账线分作三色。每一页都收支两清。"
+    },
+    "keepers-second-seal": {
+      "name": "守护者的第二枚印戒",
+      "subtitle": "戒指 · 40 级",
+      "description": "灰铁铸成，素环套着素环。这是威斯坦的东西。他说自己再也用不上一枚印章了。"
+    },
+    "letter-of-answer": {
+      "name": "回函",
+      "subtitle": "副手 · 80 级",
+      "description": "罗莎蒙德夫人致灰烬领回信的副本，已经签字盖印：每年秋天由王室出资供应粮食，直至灰烬领的收成恢复如初。她把副本留给了你，因为她觉得你会想要。"
+    },
+    "marshals-baton": {
+      "name": "执法官短杖",
+      "subtitle": "副手 · 55 级",
+      "description": "一根黑木短杖，两端包着黄铜。坦利执法官有三根。她说这一根是她从不扔出去的那根。"
+    },
+    "menders-satchel": {
+      "name": "缝补者的挎包",
+      "subtitle": "副手 · 53 级",
+      "description": "灰色帆布包：针、肠线、亚麻布、一小瓶烈酒，还有一本记着名字的小册子。那些名字要么被逐一划去，要么被打上了勾。"
+    },
+    "new-tin-cup": {
+      "name": "新锡杯",
+      "subtitle": "副手 · 20 级",
+      "description": "他从链子上把它解下来交给了你。他还有一只。"
+    },
+    "post-horn": {
+      "name": "邮号",
+      "subtitle": "副手 · 42 级",
+      "description": "一支长长的黄铜号角，带着凹痕。进镇时吹响了它，于是客栈便备好了一匹鞍马。"
+    },
+    "stolen-signet": {
+      "name": "偷来的印戒",
+      "subtitle": "戒指 · 43 级",
+      "description": "黄金打制，上面刻着别人的纹章。还没有人上门来找过。"
+    },
+    "acolyte-vestments": {
+      "name": "侍僧锁甲",
+      "subtitle": "胸部 · 1 级",
+      "description": "一袭短锁甲衫，外罩绣满祷文的浅色罩袍。"
+    },
+    "aegis-of-dawn": {
+      "name": "黎明之盾",
+      "subtitle": "副手 · 15 级",
+      "description": "打磨得锃亮，能把光反照进敌人的眼里。"
+    },
+    "ashmark-signet": {
+      "name": "灰烬领印戒",
+      "subtitle": "戒指 · 51 级",
+      "description": "银质，戒面刻着一棵梣树，周围以细小的字环刻着一个在此地毫无意义的家族姓氏。"
+    },
+    "ancestor-staff": {
+      "name": "先祖法杖",
+      "subtitle": "法杖 · 武器 · 10 级",
+      "description": "杖身刻着在你之前所有持杖者的名字。"
+    },
+    "apprentice-staff": {
+      "name": "学徒法杖",
+      "subtitle": "法杖 · 武器 · 1 级",
+      "description": "一根朴素的梣木法杖，因蕴藏的力量而微微嗡鸣。"
+    },
+    "sallow-arch-walkers-boots": {
+      "name": "踏拱者之靴",
+      "subtitle": "脚部 · 45 级",
+      "description": "软底靴，脚背下缝有绳索，专为行走墙顶而制。"
+    },
+    "sallow-arch-walkers-greaves": {
+      "name": "踏拱者胫甲",
+      "subtitle": "腿部 · 46 级",
+      "description": "铁胫甲配绳底靴，为狂风中的窄墙而制。"
+    },
+    "ashmark-oatcake": {
+      "name": "灰烬领燕麦饼",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "灰烬领的一种硬扁燕麦饼，大半是麸皮。寒港的孩子们把它卖给先锋队，转头又把挣来的钱吃下了肚。"
+    },
+    "ashwood-staff": {
+      "name": "梣木法杖",
+      "subtitle": "法杖 · 武器 · 70 级",
+      "description": "用低坡上一棵烧焦的树削成的法杖，外面焦黑，内里发白。它比看上去要轻。"
+    },
+    "baked-potato": {
+      "name": "烤马铃薯",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "外皮焦脆，内里绵软。"
+    },
+    "bandit-cutlass": {
+      "name": "强盗弯刀",
+      "subtitle": "剑 · 武器 · 4 级",
+      "description": "弯曲的刀身上满是缺口。上一任主人不会想念它。"
+    },
+    "ebbing-quant-staff": {
+      "name": "驳船夫的撑篙",
+      "subtitle": "法杖 · 武器 · 46 级",
+      "description": "一根梣木撑船篙截短成的法杖，底端包铁。河上每一段宽阔的水域，它都曾探过底。"
+    },
+    "barricade-helm": {
+      "name": "街垒头盔",
+      "subtitle": "头部 · 59 级",
+      "description": "桥戍官的头盔，额前锻打着灰烬领的黑色树徽，旁边还有一处凹痕，是桥上飞石留下的手笔。"
+    },
+    "barrow-iron-blade": {
+      "name": "古冢铁刃",
+      "subtitle": "剑 · 武器 · 31 级 · 双手",
+      "description": "出自长形古冢的长剑，岁月将它染得乌黑，刃口却依然锋利。"
+    },
+    "crown-bastion-shield": {
+      "name": "堡垒盾",
+      "subtitle": "副手 · 49 级",
+      "description": "橡木为底、钢为面，盾面上绘着该城的王冠，王冠之下是大海。"
+    },
+    "battery-staff": {
+      "name": "炮台司火师法杖",
+      "subtitle": "法杖 · 武器 · 59 级",
+      "description": "一根长法杖，杖端装着铁火篮，已被煤烟熏黑。整根杖从上到下都透着暖意，而且久久不散。"
+    },
+    "bear-tooth-ring": {
+      "name": "熊牙戒指",
+      "subtitle": "戒指 · 12 级",
+      "description": "一枚灰熊的上犬齿，比拇指还长，用生牛皮绳缚在一只皮环上。"
+    },
+    "crown-bearded-axe": {
+      "name": "王冠港长须斧",
+      "subtitle": "斧 · 武器 · 48 级",
+      "description": "船用战斧，用来在风暴中砍断桅杆。斧刃下缘的长须长得足以钩住缆绳。"
+    },
+    "bearhide-vest": {
+      "name": "熊皮背心",
+      "subtitle": "胸部 · 5 级",
+      "description": "厚实、蓬乱而保暖，至今仍有熊的味道。"
+    },
+    "bellfounders-hammer": {
+      "name": "铸钟师之锤",
+      "subtitle": "锤 · 武器 · 38 级",
+      "description": "为给钟调音而制。它落在敌人身上时会轻响一声，音色清亮。"
+    },
+    "birch-focus": {
+      "name": "白桦法器",
+      "subtitle": "副手 · 6 级",
+      "description": "一根雕花桦木短杖，杖尖镶着一颗蓝宝石。"
+    },
+    "black-wats-coat": {
+      "name": "黑沃特的外套",
+      "subtitle": "胸部 · 22 级",
+      "description": "护林官的制服外套，由一位穷裁缝拆开缝线改宽，好给一位更魁梧的人穿。"
+    },
+    "crown-boarding-pike": {
+      "name": "接舷长矛",
+      "subtitle": "长矛 · 武器 · 49 级",
+      "description": "梣木杆，长八英尺，矛尖下带一只钩。凡是驶出王冠港的船，都会备上一架。"
+    },
+    "boatmans-gloves": {
+      "name": "船夫手套",
+      "subtitle": "手部 · 58 级",
+      "description": "贴手的手套，掌心粗糙，好攥住湿滑的缆绳。"
+    },
+    "boatmans-hood": {
+      "name": "船夫兜帽",
+      "subtitle": "头部 · 58 级",
+      "description": "船夫的蜡布兜帽，硬得如同木板，能挡雨水，也能挡下几分刀锋。"
+    },
+    "bone-breakers-ring": {
+      "name": "碎骨者戒指",
+      "subtitle": "戒指 · 38 级",
+      "description": "一只黄骨制成的戒指，曾经裂开一次，又长合在了一起。"
+    },
+    "bracks-eel-spear": {
+      "name": "布拉克的鳗鱼矛",
+      "subtitle": "长矛 · 武器 · 15 级",
+      "description": "梣木杆上装着三根带倒钩的矛齿，其中一处被一只手握了二十年，磨得发白。"
+    },
+    "bracken-ring": {
+      "name": "蕨叶戒指",
+      "subtitle": "戒指 · 29 级",
+      "description": "铜制的戒指，弯卷成一片初生蕨叶的模样。"
+    },
+    "brandscale-greaves": {
+      "name": "初烙鳞胫甲",
+      "subtitle": "腿部 · 25 级",
+      "description": "取自初烙肋侧的鳞片，每一片都刻着一枚符印的一角。"
+    },
+    "bread": {
+      "name": "面包",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "一个圆面包，还热着。"
+    },
+    "brede-longbow": {
+      "name": "布雷德长弓",
+      "subtitle": "弓 · 武器 · 59 级 · 双手",
+      "description": "一张紫杉长弓，平时收在蜡袋里防潮，弓梢的包头下还藏着一根备用弓弦，河上的弓手都是这样养护弓的。"
+    },
+    "bridge-axe": {
+      "name": "桥斧",
+      "subtitle": "斧 · 武器 · 58 级",
+      "description": "木匠用的斧头，本是为在匆忙间劈下桥板而备，如今磨利了刃，用来砍别的东西。"
+    },
+    "bridge-toll-ring": {
+      "name": "桥税戒指",
+      "subtitle": "戒指 · 59 级",
+      "description": "以一枚通行税筹码改制的戒指，一面是国王的头像，一面是一座桥。桥戍官戴着它图个吉利。"
+    },
+    "bronze-axe": {
+      "name": "青铜斧",
+      "subtitle": "工具 · 斧 · 1 级",
+      "description": "青铜斧头的伐木斧，装在一根松木柄上。"
+    },
+    "bronze-chisel": {
+      "name": "青铜凿",
+      "subtitle": "工具 · 凿 · 1 级",
+      "description": "青铜凿，刃口经过淬硬。凿在实处时会发出清响。"
+    },
+    "bronze-dagger": {
+      "name": "青铜匕首",
+      "subtitle": "匕首 · 武器 · 1 级",
+      "description": "短小、迅捷，又便于藏匿。谁都能用得顺手。"
+    },
+    "bronze-gauntlets": {
+      "name": "青铜护手甲",
+      "subtitle": "手部 · 4 级",
+      "description": "铆接在野猪皮手套上的青铜甲片。"
+    },
+    "bronze-hammer": {
+      "name": "青铜锤",
+      "subtitle": "工具 · 锤 · 1 级",
+      "description": "青铜锻锤，锤头比看上去要沉。"
+    },
+    "bronze-helm": {
+      "name": "青铜头盔",
+      "subtitle": "头部 · 2 级",
+      "description": "一顶简单的无面甲头盔，由青铜锤打而成。"
+    },
+    "bronze-knife": {
+      "name": "青铜刀",
+      "subtitle": "工具 · 刀 · 1 级",
+      "description": "青铜剥皮刀，薄而弯，刃口经久耐用。"
+    },
+    "bronze-needle": {
+      "name": "青铜针",
+      "subtitle": "工具 · 针 · 1 级",
+      "description": "一个针套里装着青铜针与锥子，用来缝制皮革和亚麻布。"
+    },
+    "bronze-pestle": {
+      "name": "青铜杵",
+      "subtitle": "工具 · 杵 · 1 级",
+      "description": "包着青铜的杵，配一只从不缺口的厚重研钵。"
+    },
+    "bronze-pickaxe": {
+      "name": "青铜镐",
+      "subtitle": "工具 · 镐 · 1 级",
+      "description": "长尖的青铜镐，用来对付不肯轻易脱落的矿石。"
+    },
+    "bronze-saw": {
+      "name": "青铜锯",
+      "subtitle": "工具 · 锯 · 1 级",
+      "description": "青铜锯条装在榛木锯架上，推出去时最咬木。"
+    },
+    "bronze-shovel": {
+      "name": "青铜铲",
+      "subtitle": "工具 · 铲 · 1 级",
+      "description": "松木柄上的青铜铲，连冻土也能铲开。"
+    },
+    "bronze-sickle": {
+      "name": "青铜镰",
+      "subtitle": "工具 · 镰 · 1 级",
+      "description": "青铜镰刀，刃口带细密锯齿，茎秆一碰就断。"
+    },
+    "bronze-sword": {
+      "name": "青铜剑",
+      "subtitle": "剑 · 武器 · 3 级 · 双手",
+      "description": "叶片形的剑身，泛着温暖的金色光泽。"
+    },
+    "bronze-warhammer": {
+      "name": "青铜战锤",
+      "subtitle": "锤 · 武器 · 4 级",
+      "description": "梣木柄上安着方正的青铜锤头。它可跟含蓄沾不上边。"
+    },
+    "brood-shell-shield": {
+      "name": "巢壳盾",
+      "subtitle": "副手 · 24 级",
+      "description": "一片有一指厚的蛋壳，边缘包着铁。曾有什么东西从里面孵了出来。"
+    },
+    "broodfang": {
+      "name": "巢牙",
+      "subtitle": "剑 · 武器 · 25 级 · 双手",
+      "description": "一颗与剑等长的獠牙，装上了剑柄。把它弄出来可不容易。"
+    },
+    "buff-coat": {
+      "name": "黄牛皮大衣",
+      "subtitle": "胸部 · 53 级",
+      "description": "一件黄牛皮长外套，能挡下刀砍。上面还带着制革坊的气味。梅布说这味道会散掉，其实并没有。"
+    },
+    "buff-leather-boots": {
+      "name": "黄牛皮靴",
+      "subtitle": "脚部 · 51 级",
+      "description": "及股的长筒马靴，膝口翻折下来便于步行。看这鞋跟的磨损，走过不少长路。"
+    },
+    "buff-leather-breeches": {
+      "name": "黄牛皮马裤",
+      "subtitle": "腿部 · 52 级",
+      "description": "头一个星期硬得像木板，此后却能顶上十年。"
+    },
+    "buff-leather-cap": {
+      "name": "黄牛皮帽",
+      "subtitle": "头部 · 51 级",
+      "description": "厚实的牛皮，上油染成黄色，额前缝着一根钢条。"
+    },
+    "buff-leather-gloves": {
+      "name": "黄牛皮手套",
+      "subtitle": "手部 · 51 级",
+      "description": "长及肘部的护手，掌心开了一道缝，握起来更牢。"
+    },
+    "bull-moose-femur": {
+      "name": "公驼鹿股骨",
+      "subtitle": "锤 · 武器 · 5 级",
+      "description": "一根和手臂一样长的股骨，硬得近乎钢铁。打人的是带关节的那一头。"
+    },
+    "cabbage-stew": {
+      "name": "卷心菜浓汤",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "一碗浓稠的炖菜，吃了顶饱又暖身。"
+    },
+    "cairn-ring": {
+      "name": "石堆戒指",
+      "subtitle": "戒指 · 70 级",
+      "description": "粗铁制成的戒指，赶牲口的人会在山口顶端的石堆上留下这种戒指，祈求下山路上平安。"
+    },
+    "captains-rime-coat": {
+      "name": "队长的雾凇大衣",
+      "subtitle": "胸部 · 8 级",
+      "description": "锁子甲外罩着狼皮长袄。霜已经长进了甲环里，再也化不掉了。"
+    },
+    "captains-spyglass": {
+      "name": "队长的单筒望远镜",
+      "subtitle": "副手 · 58 级",
+      "description": "奥多·布雷克自己的单筒望远镜，铜框皮身，镜片横裂了一道。他说拿到手时就已裂了。他说透过裂缝反而看得更清楚。"
+    },
+    "carriers-boots": {
+      "name": "背夫之靴",
+      "subtitle": "脚部 · 35 级",
+      "description": "艾达·加罗的备用靴子。登上高岭口的次数比谁的靴子都多。"
+    },
+    "cart-road-greaves": {
+      "name": "车道胫甲",
+      "subtitle": "腿部 · 35 级",
+      "description": "皮革外覆铁片，胫骨处被车尾板磨出了痕。"
+    },
+    "carters-coat": {
+      "name": "车夫外套",
+      "subtitle": "胸部 · 34 级",
+      "description": "一件抹了油脂的羊毛长大衣，长及脚踝，专为坐在雪地里的马车上赶车而穿。"
+    },
+    "carters-goad": {
+      "name": "车夫刺棒",
+      "subtitle": "长矛 · 武器 · 35 级",
+      "description": "梣木长杆，装着铁尖。却已经没有马可供它驱赶了。"
+    },
+    "carters-reins": {
+      "name": "车夫缰绳",
+      "subtitle": "手部 · 19 级",
+      "description": "湿透的绳缠在手上。它曾牵引的东西，已经重归于水。"
+    },
+    "chainmail-shirt": {
+      "name": "锁子甲衫",
+      "subtitle": "胸部 · 1 级",
+      "description": "沉重、吵闹，却让人格外安心。"
+    },
+    "chandlers-cap": {
+      "name": "蜡烛匠帽",
+      "subtitle": "头部 · 63 级",
+      "description": "一顶出自蜡烛匠作坊街的毡帽。那里的匠人做出的蜡烛，如今镇上已经匀不出多余的了。"
+    },
+    "chandlers-gown": {
+      "name": "蜡烛匠长袍",
+      "subtitle": "胸部 · 65 级",
+      "description": "上等羊毛制成的长袍，带着牛脂的气味，深口袋里塞着灯芯。"
+    },
+    "chandlers-leggings": {
+      "name": "蜡烛匠长裤",
+      "subtitle": "腿部 · 64 级",
+      "description": "羊毛长裤，膝头不止补过一次。"
+    },
+    "chandlers-mitts": {
+      "name": "蜡烛匠连指手套",
+      "subtitle": "手部 · 63 级",
+      "description": "羊毛连指手套，掌心上了蜡。"
+    },
+    "chandlers-shoes": {
+      "name": "蜡烛匠便鞋",
+      "subtitle": "脚部 · 63 级",
+      "description": "本是铺子里穿的软底鞋，如今却穿上了城墙。"
+    },
+    "chaplains-cassock": {
+      "name": "随军牧师法衣",
+      "subtitle": "胸部 · 53 级",
+      "description": "黑色长法衣，下摆有一个装书的口袋，书就在里面。"
+    },
+    "chaplains-hood": {
+      "name": "随军牧师兜帽",
+      "subtitle": "头部 · 51 级",
+      "description": "灰色羊毛，兜领宽深，便于在雨中祈祷。"
+    },
+    "chaplains-leggings": {
+      "name": "随军牧师长裤",
+      "subtitle": "腿部 · 52 级",
+      "description": "细密针织的羊毛裤，因常年跪祷，两边膝头都打了补丁。"
+    },
+    "chaplains-mitts": {
+      "name": "随军牧师露指手套",
+      "subtitle": "手部 · 51 级",
+      "description": "羊毛露指手套，便于在寒冷的墓前翻动书页。"
+    },
+    "chaplains-ring": {
+      "name": "随军牧师戒指",
+      "subtitle": "戒指 · 52 级",
+      "description": "素银戒指，一侧被拇指摩挲得薄了。"
+    },
+    "chaplains-shoes": {
+      "name": "随军牧师便鞋",
+      "subtitle": "脚部 · 51 级",
+      "description": "朴素的黑色厚底鞋，适合久站在潮湿的教堂墓园里。"
+    },
+    "chaplains-staff": {
+      "name": "随军牧师法杖",
+      "subtitle": "法杖 · 武器 · 52 级",
+      "description": "梣木所制，带一根挂灯笼用的横木。军中的随军牧师夜里拄着它巡视防线。"
+    },
+    "choir-ring": {
+      "name": "唱诗班戒指",
+      "subtitle": "戒指 · 40 级",
+      "description": "这样的戒指一共打了十二枚，一模一样。这只是其中之一。"
+    },
+    "cistern-plate": {
+      "name": "蓄水池板甲",
+      "subtitle": "胸部 · 50 级",
+      "description": "在国王蓄水池的水底躺了三百年的古钢，竟半点锈迹也没有。"
+    },
+    "clerks-gloves": {
+      "name": "文书手套",
+      "subtitle": "手部 · 12 级",
+      "description": "露指，便于翻页。指尖上的墨迹怎么也洗不干净。"
+    },
+    "climbers-helm": {
+      "name": "攀爬者头盔",
+      "subtitle": "头部 · 38 级",
+      "description": "贴头的铁盔，内衬羊毛，盔顶在低矮的廊道顶棚上磕出了凹痕。"
+    },
+    "cloudy-chest-agility-tincture": {
+      "name": "浑浊胸部敏捷酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-armor-tincture": {
+      "name": "浑浊胸部护甲酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-charisma-tincture": {
+      "name": "浑浊胸部魅力酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-constitution-tincture": {
+      "name": "浑浊胸部体质酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-crit-tincture": {
+      "name": "浑浊胸部暴击率酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-dodge-tincture": {
+      "name": "浑浊胸部闪避酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-hp5-tincture": {
+      "name": "浑浊胸部每 5 秒回复生命酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-intelligence-tincture": {
+      "name": "浑浊胸部智力酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-mp5-tincture": {
+      "name": "浑浊胸部每 5 秒回复法力酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-max-hp-tincture": {
+      "name": "浑浊胸部最大生命酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-strength-tincture": {
+      "name": "浑浊胸部力量酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-chest-wisdom-tincture": {
+      "name": "浑浊胸部智慧酊剂",
+      "subtitle": "酊剂 · 胸部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-feet-agility-tincture": {
+      "name": "浑浊脚部敏捷酊剂",
+      "subtitle": "酊剂 · 脚部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-feet-armor-tincture": {
+      "name": "浑浊脚部护甲酊剂",
+      "subtitle": "酊剂 · 脚部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-feet-attack-speed-tincture": {
+      "name": "浑浊脚部攻击速度酊剂",
+      "subtitle": "酊剂 · 脚部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-feet-charisma-tincture": {
+      "name": "浑浊脚部魅力酊剂",
+      "subtitle": "酊剂 · 脚部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-feet-constitution-tincture": {
+      "name": "浑浊脚部体质酊剂",
+      "subtitle": "酊剂 · 脚部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-feet-dodge-tincture": {
+      "name": "浑浊脚部闪避酊剂",
+      "subtitle": "酊剂 · 脚部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-feet-intelligence-tincture": {
+      "name": "浑浊脚部智力酊剂",
+      "subtitle": "酊剂 · 脚部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-feet-strength-tincture": {
+      "name": "浑浊脚部力量酊剂",
+      "subtitle": "酊剂 · 脚部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-feet-wisdom-tincture": {
+      "name": "浑浊脚部智慧酊剂",
+      "subtitle": "酊剂 · 脚部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-accuracy-tincture": {
+      "name": "浑浊手部命中酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-agility-tincture": {
+      "name": "浑浊手部敏捷酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-armor-tincture": {
+      "name": "浑浊手部护甲酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-attack-speed-tincture": {
+      "name": "浑浊手部攻击速度酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-charisma-tincture": {
+      "name": "浑浊手部魅力酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-constitution-tincture": {
+      "name": "浑浊手部体质酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-crit-tincture": {
+      "name": "浑浊手部暴击率酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-dodge-tincture": {
+      "name": "浑浊手部闪避酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-hp5-tincture": {
+      "name": "浑浊手部每 5 秒回复生命酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-intelligence-tincture": {
+      "name": "浑浊手部智力酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-mp5-tincture": {
+      "name": "浑浊手部每 5 秒回复法力酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-strength-tincture": {
+      "name": "浑浊手部力量酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-hands-wisdom-tincture": {
+      "name": "浑浊手部智慧酊剂",
+      "subtitle": "酊剂 · 手部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-accuracy-tincture": {
+      "name": "浑浊头部命中酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-agility-tincture": {
+      "name": "浑浊头部敏捷酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-armor-tincture": {
+      "name": "浑浊头部护甲酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-charisma-tincture": {
+      "name": "浑浊头部魅力酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-constitution-tincture": {
+      "name": "浑浊头部体质酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-crit-tincture": {
+      "name": "浑浊头部暴击率酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-dodge-tincture": {
+      "name": "浑浊头部闪避酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-intelligence-tincture": {
+      "name": "浑浊头部智力酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-max-hp-tincture": {
+      "name": "浑浊头部最大生命酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-strength-tincture": {
+      "name": "浑浊头部力量酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-head-wisdom-tincture": {
+      "name": "浑浊头部智慧酊剂",
+      "subtitle": "酊剂 · 头部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-legs-agility-tincture": {
+      "name": "浑浊腿部敏捷酊剂",
+      "subtitle": "酊剂 · 腿部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-legs-armor-tincture": {
+      "name": "浑浊腿部护甲酊剂",
+      "subtitle": "酊剂 · 腿部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-legs-charisma-tincture": {
+      "name": "浑浊腿部魅力酊剂",
+      "subtitle": "酊剂 · 腿部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-legs-constitution-tincture": {
+      "name": "浑浊腿部体质酊剂",
+      "subtitle": "酊剂 · 腿部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-legs-dodge-tincture": {
+      "name": "浑浊腿部闪避酊剂",
+      "subtitle": "酊剂 · 腿部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-legs-intelligence-tincture": {
+      "name": "浑浊腿部智力酊剂",
+      "subtitle": "酊剂 · 腿部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-legs-strength-tincture": {
+      "name": "浑浊腿部力量酊剂",
+      "subtitle": "酊剂 · 腿部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-legs-wisdom-tincture": {
+      "name": "浑浊腿部智慧酊剂",
+      "subtitle": "酊剂 · 腿部 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-weapon-damage-tincture": {
+      "name": "浑浊主手武器伤害酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你手持的武器里，或许能让它更胜几分，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-weapon-speed-tincture": {
+      "name": "浑浊主手武器速度酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你手持的武器里，或许能让它更胜几分，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-agility-tincture": {
+      "name": "浑浊副手敏捷酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-armor-tincture": {
+      "name": "浑浊副手护甲酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-block-tincture": {
+      "name": "浑浊副手格挡酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-charisma-tincture": {
+      "name": "浑浊副手魅力酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-constitution-tincture": {
+      "name": "浑浊副手体质酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-crit-tincture": {
+      "name": "浑浊副手暴击率酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-intelligence-tincture": {
+      "name": "浑浊副手智力酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-max-hp-tincture": {
+      "name": "浑浊副手最大生命酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-spirit-duration-tincture": {
+      "name": "浑浊副手灵体持续时间酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-strength-tincture": {
+      "name": "浑浊副手力量酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-weapon-damage-tincture": {
+      "name": "浑浊副手武器伤害酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你手持的武器里，或许能让它更胜几分，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-weapon-speed-tincture": {
+      "name": "浑浊副手武器速度酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你手持的武器里，或许能让它更胜几分，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-offhand-wisdom-tincture": {
+      "name": "浑浊副手智慧酊剂",
+      "subtitle": "酊剂 · 副手 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-accuracy-tincture": {
+      "name": "浑浊戒指命中酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-agility-tincture": {
+      "name": "浑浊戒指敏捷酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-charisma-tincture": {
+      "name": "浑浊戒指魅力酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-constitution-tincture": {
+      "name": "浑浊戒指体质酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-crit-tincture": {
+      "name": "浑浊戒指暴击率酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-damage-tincture": {
+      "name": "浑浊戒指伤害酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-dodge-tincture": {
+      "name": "浑浊戒指闪避酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-hp5-tincture": {
+      "name": "浑浊戒指每 5 秒回复生命酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-intelligence-tincture": {
+      "name": "浑浊戒指智力酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-mp5-tincture": {
+      "name": "浑浊戒指每 5 秒回复法力酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-max-hp-tincture": {
+      "name": "浑浊戒指最大生命酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-strength-tincture": {
+      "name": "浑浊戒指力量酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-ring-wisdom-tincture": {
+      "name": "浑浊戒指智慧酊剂",
+      "subtitle": "酊剂 · 戒指 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-accuracy-tincture": {
+      "name": "浑浊武器命中酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-agility-tincture": {
+      "name": "浑浊武器敏捷酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-attack-speed-tincture": {
+      "name": "浑浊武器攻击速度酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-charisma-tincture": {
+      "name": "浑浊武器魅力酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-constitution-tincture": {
+      "name": "浑浊武器体质酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-crit-tincture": {
+      "name": "浑浊武器暴击率酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-damage-tincture": {
+      "name": "浑浊武器伤害酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-intelligence-tincture": {
+      "name": "浑浊武器智力酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-max-hp-tincture": {
+      "name": "浑浊武器最大生命酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-strength-tincture": {
+      "name": "浑浊武器力量酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "cloudy-weapon-wisdom-tincture": {
+      "name": "浑浊武器智慧酊剂",
+      "subtitle": "酊剂 · 武器 · 1 级",
+      "description": "一只塞紧瓶塞的小药瓶，里面的液体微微发浑。把它揉进你穿戴的装备里，或许能让它添几分成色，也或许会损它几分。事前谁也说不准。"
+    },
+    "coach-guards-mace": {
+      "name": "驿车护卫钉锤",
+      "subtitle": "钉锤 · 武器 · 42 级",
+      "description": "铁头钉锤，带一根可挂在车夫座位上的皮带。皮带是新的。"
+    },
+    "coilhide-gloves": {
+      "name": "盘蟒皮手套",
+      "subtitle": "手部 · 25 级",
+      "description": "取自盘蟒腹内侧的柔软白皮，那里从未被烙印烫到。"
+    },
+    "coldhands-ice-axe": {
+      "name": "寒手冰镐",
+      "subtitle": "斧 · 武器 · 8 级",
+      "description": "一把带长镐尖的登山斧。她握过的那段斧柄上结着白霜。"
+    },
+    "coll-leggings": {
+      "name": "高岭口护腿",
+      "subtitle": "腿部 · 36 级",
+      "description": "羊毛外面罩着上蜡的皮革，从脚踝到胯部系带束紧，以抵御风雪。"
+    },
+    "coll-walking-staff": {
+      "name": "高岭口行山杖",
+      "subtitle": "法杖 · 武器 · 35 级",
+      "description": "梣木手杖，杖脚包铁，杖顶每翻越一次便添一道刻痕。"
+    },
+    "sallow-coping-maul": {
+      "name": "压顶石锤",
+      "subtitle": "锤 · 武器 · 46 级",
+      "description": "石匠安放压顶石用的大锤，锤头上打着导水丘的印记。"
+    },
+    "corrie-staff": {
+      "name": "山洼法杖",
+      "subtitle": "法杖 · 武器 · 35 级",
+      "description": "取自在山湖之上孤零零长着的一棵树的浅色木料。握在手里总是冰凉的。"
+    },
+    "crown-poniard": {
+      "name": "宫廷匕首",
+      "subtitle": "匕首 · 武器 · 48 级",
+      "description": "细得像拆信刀，也一样惹眼。朝臣们佩戴它，只为了那份体面。"
+    },
+    "crab-cakes": {
+      "name": "蟹饼",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "蟹肉拌上面包屑煎制而成。"
+    },
+    "crenel-mace": {
+      "name": "城垛钉锤",
+      "subtitle": "钉锤 · 武器 · 64 级",
+      "description": "带钩刺的钉锤，用来把云梯从城墙垛口钩翻下去。如今守城卫队里这样的锤子多的是。"
+    },
+    "crown-arming-sword": {
+      "name": "王冠骑士剑",
+      "subtitle": "剑 · 武器 · 48 级",
+      "description": "一柄朴素的十字护手剑，正是国王禁卫佩着却从不拔出的那种。"
+    },
+    "crown-greatsword": {
+      "name": "王冠港巨剑",
+      "subtitle": "剑 · 武器 · 49 级 · 双手",
+      "description": "在公会会馆验过：受一记重击，绕着铁砧角弯折，再受一击。剑身根部钤着商团的王冠印记。"
+    },
+    "crown-steel-cuirass": {
+      "name": "王冠钢胸甲",
+      "subtitle": "胸部 · 50 级",
+      "description": "胸甲与背甲，经烤蓝打磨。它生来就是要让人从大厅的另一头一眼望见。"
+    },
+    "crown-steel-gauntlets": {
+      "name": "王冠钢护手甲",
+      "subtitle": "手部 · 48 级",
+      "description": "母鹿皮手套上覆着分指的钢板，合拢握剑柄时灵活得如同赤手。"
+    },
+    "crown-steel-greaves": {
+      "name": "王冠钢胫甲",
+      "subtitle": "腿部 · 49 级",
+      "description": "从大腿护到脚踝的板甲，膝部以铰链活动。赫丝特·邓莫尔亲自为它量身调校。"
+    },
+    "crown-steel-helm": {
+      "name": "王冠钢头盔",
+      "subtitle": "头部 · 48 级",
+      "description": "贴头的钢盔，额前嵌着一顶黄铜王冠。面甲用铰链开合，上了油。"
+    },
+    "crown-steel-sabatons": {
+      "name": "王冠钢甲靴",
+      "subtitle": "脚部 · 48 级",
+      "description": "叠片钢甲覆在脚面。走在王宫的石板上会发出清脆的响声。"
+    },
+    "dawnbreaker": {
+      "name": "破晓者",
+      "subtitle": "锤 · 武器 · 16 级",
+      "description": "每次落下都像钟鸣一般响亮。附近的人一听便知发生了什么。"
+    },
+    "diggers-shovel": {
+      "name": "挖掘工的铲子",
+      "subtitle": "工具 · 铲 · 1 级",
+      "description": "一把平头铲，握柄已被磨得光滑。"
+    },
+    "downs-cordial": {
+      "name": "丘陵甘露",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "用丘陵上采来的野百里香酿成的甘露，辛冽而甘甜。缝补者们把它制来给伤者饮用。"
+    },
+    "downs-ring": {
+      "name": "丘陵戒指",
+      "subtitle": "戒指 · 76 级",
+      "description": "一枚灰烬领灰石磨成的戒指，光滑得像一枚蛋，是在寒港用一块面包从孩子手里买来的。"
+    },
+    "downs-worsted-gown": {
+      "name": "丘陵精纺长袍",
+      "subtitle": "胸部 · 43 级",
+      "description": "深棕色的长袍，口袋很深，是驿站的文书常穿的那种。"
+    },
+    "downs-worsted-hood": {
+      "name": "丘陵精纺兜帽",
+      "subtitle": "头部 · 41 级",
+      "description": "丘陵羊身上剪下的厚羊毛，染成蕨丛的褐色。"
+    },
+    "downs-worsted-leggings": {
+      "name": "丘陵精纺长裤",
+      "subtitle": "腿部 · 42 级",
+      "description": "针织细密而保暖，一边膝头用另一种褐色打了补丁。"
+    },
+    "downs-worsted-mitts": {
+      "name": "丘陵精纺露指手套",
+      "subtitle": "手部 · 41 级",
+      "description": "露指，便于在寒冷的屋子里分拣信件。"
+    },
+    "downs-worsted-slippers": {
+      "name": "丘陵精纺便鞋",
+      "subtitle": "脚部 · 41 级",
+      "description": "毡化的羊毛鞋底，专为夜里走客栈的后楼梯而备。"
+    },
+    "drakehorn-helm": {
+      "name": "龙兽角盔",
+      "subtitle": "头部 · 25 级",
+      "description": "盔顶沿中线嵌着一排白角，正是龙兽长角的地方。"
+    },
+    "drove-boots": {
+      "name": "赶牲靴",
+      "subtitle": "脚部 · 26 级",
+      "description": "钉了鞋钉的荒原靴。它们走过很远的路，还要走得更远。"
+    },
+    "drove-dirk": {
+      "name": "赶牲长匕",
+      "subtitle": "匕首 · 武器 · 31 级",
+      "description": "长匕首，角制握柄。赶牲人带着它上路，可不是为了对付羊。"
+    },
+    "drove-shield": {
+      "name": "赶牲盾",
+      "subtitle": "副手 · 28 级",
+      "description": "橡木板外蒙兽皮，包铁边。活脱脱一扇微缩的寨门。"
+    },
+    "drovers-cudgel": {
+      "name": "赶牲人短棍",
+      "subtitle": "钉锤 · 武器 · 27 级",
+      "description": "黑刺李木的瘤节，拳头大小，箍着一道铁环。"
+    },
+    "drovers-jerkin": {
+      "name": "赶牲人皮袄",
+      "subtitle": "胸部 · 27 级",
+      "description": "厚实的油浸皮革，为的是在路上走一个月也能挡雨。"
+    },
+    "drovers-leggings": {
+      "name": "赶牲人皮裤",
+      "subtitle": "腿部 · 28 级",
+      "description": "皮革马裤，两边膝头都补着更好的皮子。"
+    },
+    "drovers-pie": {
+      "name": "赶牲人馅饼",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "羊肉和洋葱，盖着一层结实得能站人的酥皮。"
+    },
+    "ebbing-eel-pie": {
+      "name": "退潮镇鳗鱼派",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "鳗鱼配欧芹，裹在烫面酥皮里，还带着渡口客栈的余温。"
+    },
+    "ebbing-eel-glaive": {
+      "name": "退潮镇鳗鱼长戟",
+      "subtitle": "长矛 · 武器 · 46 级",
+      "description": "一支有五根扁平齿的长鳗鱼矛。要么学会把它掷直，要么就挨饿。"
+    },
+    "eel-knife": {
+      "name": "鳗鱼刀",
+      "subtitle": "匕首 · 武器 · 20 级",
+      "description": "刀身窄而柔韧，快得足以给还在扭动的东西剥皮。"
+    },
+    "eel-spear": {
+      "name": "鳗鱼矛",
+      "subtitle": "长矛 · 武器 · 58 级",
+      "description": "梣木杆上的多齿鱼叉，专捕鳗鱼。倒钩扎进去容易，拔出来就是鳗鱼自己的事了。"
+    },
+    "ebbing-gutting-knife": {
+      "name": "剖鳗刀",
+      "subtitle": "匕首 · 武器 · 45 级",
+      "description": "薄而带钩，锋利无比。手柄是软木做的，掉进水里会浮起来。"
+    },
+    "ebbing-eelskin-boots": {
+      "name": "鳗鱼皮靴",
+      "subtitle": "脚部 · 44 级",
+      "description": "柔软的靴子，抓地牢靠，踩在湿木板上也不滑。摆渡人脚上只穿这个。"
+    },
+    "ebbing-eelskin-breeches": {
+      "name": "鳗鱼皮马裤",
+      "subtitle": "腿部 · 45 级",
+      "description": "涉水马裤，大腿以下用鳗鱼皮，往上则是皮革。走起来不会吱嘎作响。"
+    },
+    "eelskin-gloves": {
+      "name": "鳗鱼皮手套",
+      "subtitle": "手部 · 14 级",
+      "description": "薄而坚韧，总也干不透。"
+    },
+    "ebbing-eelskin-gloves": {
+      "name": "鳗鱼皮手套",
+      "subtitle": "手部 · 44 级",
+      "description": "薄而坚韧，还带点滑溜。捕鳗人对它赞不绝口。"
+    },
+    "ebbing-eelskin-hood": {
+      "name": "鳗鱼皮兜帽",
+      "subtitle": "头部 · 45 级",
+      "description": "毛毡外覆鳗鱼皮，颜色深暗，质地柔韧。雨水落在上面，就像落在鸭背上一样滑走。"
+    },
+    "ebbing-eelskin-jerkin": {
+      "name": "鳗鱼皮上衣",
+      "subtitle": "胸部 · 46 级",
+      "description": "一条条鳗鱼皮密密缝在皮革上。隐约透着一股河水的味道。"
+    },
+    "emerald-ring": {
+      "name": "祖母绿戒指",
+      "subtitle": "戒指 · 8 级",
+      "description": "银戒圈上镶着一颗绿宝石，戴上后手指都轻快了几分。"
+    },
+    "eyrie-talon": {
+      "name": "鹰巢之爪",
+      "subtitle": "匕首 · 武器 · 35 级",
+      "description": "薄如爪的钩刃，是在岩台的白骨间拾到的。"
+    },
+    "fang-of-the-pale-mother": {
+      "name": "苍白之母的尖牙",
+      "subtitle": "匕首 · 武器 · 25 级",
+      "description": "她的一颗小牙。她的小牙可多得是。"
+    },
+    "farriers-hammer": {
+      "name": "蹄铁匠锤",
+      "subtitle": "锤 · 武器 · 20 级",
+      "description": "本是给拉车的马钉蹄铁用的。订了十二辆车所需的量，后来却又作罢了。"
+    },
+    "fell-ash-staff": {
+      "name": "荒原梣木法杖",
+      "subtitle": "法杖 · 武器 · 27 级",
+      "description": "山梣木，取自一道山涧，两端包铁。"
+    },
+    "fell-mutton-stew": {
+      "name": "荒原羊肉炖汤",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "一碗加了大麦的羊肉炖汤，是用雨水煮的。"
+    },
+    "fell-wool-robe": {
+      "name": "荒原羊毛长袍",
+      "subtitle": "胸部 · 29 级",
+      "description": "荒原绵羊身上未染色的羊毛，厚重保暖。隐约带着羊圈的气味。"
+    },
+    "fell-iron-axe": {
+      "name": "荒原铁斧",
+      "subtitle": "斧 · 武器 · 28 级",
+      "description": "一把长须斧，拼斗与劈柴都用得上。而这两样，它都干过。"
+    },
+    "fell-iron-warhammer": {
+      "name": "荒原铁战锤",
+      "subtitle": "锤 · 武器 · 31 级",
+      "description": "方铁锤头，后带一尖，用来砸墙，也用来砸更糟的东西。"
+    }
+  }
+}

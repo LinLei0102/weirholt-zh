@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html phx-r lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="WxoxMjkJGTEPVTowKkBYJCo-Agk1NCgtcTTVAnnaB8OjN0nmuh0XFFXe">
+    <link rel="icon" href="/favicon-b973150a2c1888e8765163127335d40c.ico?vsn=d" sizes="48x48">
+    <link rel="icon" href="/images/favicon-8a54dd45355c459e0bdf55f1a217444c.svg?vsn=d" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png?vsn=d">
+    <title phx-r data-default="Weirholt">Sign up · Weirholt</title>
+    <link phx-track-static rel="stylesheet" href="/assets/css/app-0da2253e99492c69af8f837748c153f7.css?vsn=d">
+    <script defer phx-track-static type="text/javascript" src="/assets/js/app-818495310f94009ad8ac8df0756abe88.js?vsn=d">
+    </script>
+    <script>
+      (() => {
+        const systemTheme = () => matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+
+        const setTheme = (theme) => {
+          if (theme === "system") {
+            localStorage.removeItem("phx:theme");
+            document.documentElement.setAttribute("data-theme", systemTheme());
+            document.documentElement.setAttribute("data-theme-source", "system");
+          } else {
+            localStorage.setItem("phx:theme", theme);
+            document.documentElement.setAttribute("data-theme", theme);
+            document.documentElement.setAttribute("data-theme-source", "user");
+          }
+        };
+        if (!document.documentElement.hasAttribute("data-theme")) {
+          setTheme(localStorage.getItem("phx:theme") || "system");
+        }
+        window.addEventListener("storage", (e) => e.key === "phx:theme" && setTheme(e.newValue || "system"));
+        window.addEventListener("phx:set-theme", (e) => setTheme(e.target.dataset.phxTheme));
+
+        matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+          if (document.documentElement.getAttribute("data-theme-source") === "system") {
+            document.documentElement.setAttribute("data-theme", systemTheme());
+          }
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="phx-GPJcDGycQ-bCoUdB" data-phx-main data-phx-session="SFMyNTY.g2gDaAJhBnQAAAAIdwJpZG0AAAAUcGh4LUdQSmNER3ljUS1iQ29VZEJ3B3Nlc3Npb250AAAAAHcEdmlld3cjRWxpeGlyLlJwZ1dlYi5Vc2VyTGl2ZS5SZWdpc3RyYXRpb253CnBhcmVudF9waWR3A25pbHcGcm91dGVydxRFbGl4aXIuUnBnV2ViLlJvdXRlcncIcm9vdF9waWR3A25pbHcJcm9vdF92aWV3dyNFbGl4aXIuUnBnV2ViLlVzZXJMaXZlLlJlZ2lzdHJhdGlvbncRbGl2ZV9zZXNzaW9uX25hbWV3DGN1cnJlbnRfdXNlcm4GAG54VYmiAWIAAVGA.xlwjwhwLE8lmkMVbTWrjdATEJSbnoyBQQWeBqIPjG4w" data-phx-static="SFMyNTY.g2gDaAJhBnQAAAADdwJpZG0AAAAUcGh4LUdQSmNER3ljUS1iQ29VZEJ3BWZsYXNodAAAAAB3CmFzc2lnbl9uZXdsAAAAAXcNY3VycmVudF9zY29wZWpuBgBveFWJogFiAAFRgA.jjUeEDtyASp3ILmh2oFHm83eZH8382tve505egyXxxA"><header phx-r class="navbar flex-wrap gap-x-2 gap-y-0 px-4 sm:px-6 lg:px-8 border-b border-base-300">
+  <div class="flex-1">
+    <a phx-r href="/" data-phx-link="redirect" data-phx-link-state="push" class="flex w-fit items-center gap-2 font-semibold tracking-wide">
+      <svg phx-r id="nav-logo" class="size-7 shrink-0 text-primary" viewBox="0 0 32 32" fill="none" role="img" aria-label="Weirholt" xmlns="http://www.w3.org/2000/svg">
+  <path fill="currentColor" d="M3 20.5C6.5 14.5 10.5 12 16 12s9.5 2.5 13 8.5Z"></path>
+  <path fill="currentColor" d="M11.5 4.5 15 13H8Z"></path>
+  <path fill="currentColor" d="M19.5 2 23.6 12.5h-8.2Z"></path>
+  <path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 23.5H29"></path>
+  <path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4.5 28.5q2.75-2.4 5.5 0t5.5 0t5.5 0t5.5 0"></path>
+</svg>
+      <span phx-r id="nav-brand">Weirholt</span>
+    </a>
+  </div>
+
+  <input id="nav-menu-toggle" type="checkbox" class="peer sr-only sm:hidden" aria-label="Menu">
+  <label id="nav-menu-button" for="nav-menu-toggle" class="btn btn-ghost btn-sm btn-square transition-colors peer-checked:bg-base-200 peer-focus-visible:outline-2 peer-focus-visible:outline-primary sm:hidden" aria-hidden="true">
+    <span phx-r class="hero-bars-3 size-5"></span>
+  </label>
+
+  <nav id="nav-links" class="hidden w-full peer-checked:block sm:block sm:w-auto" aria-label="Main">
+    <ul class="flex flex-col gap-1 border-t border-base-300 py-2 text-sm sm:flex-row sm:flex-wrap sm:items-center sm:justify-end sm:border-0 sm:px-1 sm:py-0 [&_.btn]:w-full [&_.btn]:justify-start sm:[&_.btn]:w-auto sm:[&_.btn]:justify-center">
+      <li>
+        <a phx-r href="/wiki" data-phx-link="redirect" data-phx-link-state="push" id="nav-wiki" class="btn btn-ghost btn-sm">
+          Wiki
+        </a>
+      </li>
+
+      <li>
+        <a phx-r href="/changelog" data-phx-link="redirect" data-phx-link-state="push" id="nav-changelog" class="btn btn-ghost btn-sm">
+          Changelog
+        </a>
+      </li>
+
+      
+        <li>
+          <a phx-r href="/users/register" class="btn btn-ghost btn-sm">Register</a>
+        </li>
+
+        <li>
+          <a phx-r href="/users/log-in" class="btn btn-ghost btn-sm">Log in</a>
+        </li>
+      
+
+      <li class="px-3 pt-1 sm:px-0 sm:pt-0">
+        <div class="w-fit"><div phx-r class="card relative flex flex-row items-center border-2 border-base-300 bg-base-300 rounded-full">
+  <div class="absolute w-1/3 h-full rounded-full border-1 border-base-200 bg-base-100 brightness-200 left-0 [[data-theme=light]_&]:left-1/3 [[data-theme=dark]_&]:left-2/3 [[data-theme-source=system]_&]:!left-0 transition-[left]"></div>
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="system">
+    <span phx-r class="hero-computer-desktop-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="light">
+    <span phx-r class="hero-sun-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+
+  <button class="flex p-2 cursor-pointer w-1/3" phx-click="[[&quot;dispatch&quot;,{&quot;event&quot;:&quot;phx:set-theme&quot;}]]" data-phx-theme="dark">
+    <span phx-r class="hero-moon-micro size-4 opacity-75 hover:opacity-100"></span>
+  </button>
+</div></div>
+      </li>
+    </ul>
+  </nav>
+</header>
+
+<main phx-r class="px-4 py-12 sm:px-6 lg:px-8">
+  <div class="mx-auto space-y-4 max-w-6xl">
+    
+  <div phx-r id="auth-page" class="mx-auto grid max-w-4xl overflow-hidden rounded-2xl border border-base-300 bg-base-100 md:grid-cols-[1.15fr_1fr]">
+  <section id="world-panel" class="order-2 border-t border-base-300 bg-base-200/60 p-6 md:order-1 md:border-t-0 md:border-r sm:p-8">
+    <div class="flex items-center gap-3">
+      <svg phx-r id="auth-logo" class="size-10 shrink-0 text-primary sm:size-11" viewBox="0 0 32 32" fill="none" role="img" aria-label="Weirholt" xmlns="http://www.w3.org/2000/svg">
+  <path fill="currentColor" d="M3 20.5C6.5 14.5 10.5 12 16 12s9.5 2.5 13 8.5Z"></path>
+  <path fill="currentColor" d="M11.5 4.5 15 13H8Z"></path>
+  <path fill="currentColor" d="M19.5 2 23.6 12.5h-8.2Z"></path>
+  <path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 23.5H29"></path>
+  <path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4.5 28.5q2.75-2.4 5.5 0t5.5 0t5.5 0t5.5 0"></path>
+</svg>
+      <h1 id="auth-brand" class="font-serif text-3xl tracking-wide">Weirholt</h1>
+    </div>
+    <p class="mt-1 text-sm text-base-content/60">A multiplayer text RPG</p>
+
+    <dl class="mt-6 grid grid-cols-3 gap-2">
+      <div id="world-online" class="rounded-lg bg-base-300/50 px-3 py-2.5">
+        <dt class="text-xs text-base-content/60">Online now</dt>
+        <dd class="text-xl font-semibold tabular-nums">0</dd>
+      </div><div id="world-adventurers" class="rounded-lg bg-base-300/50 px-3 py-2.5">
+        <dt class="text-xs text-base-content/60">Adventurers</dt>
+        <dd class="text-xl font-semibold tabular-nums">16</dd>
+      </div><div id="world-classes" class="rounded-lg bg-base-300/50 px-3 py-2.5">
+        <dt class="text-xs text-base-content/60">Classes</dt>
+        <dd class="text-xl font-semibold tabular-nums">7</dd>
+      </div>
+    </dl>
+
+    <div class="mt-6">
+      <h2 class="text-xs font-medium uppercase tracking-wider text-base-content/50">
+        Latest news
+      </h2>
+      <ul id="world-news" class="mt-2 divide-y divide-base-300">
+        <li id="news-186">
+          <a phx-r href="/changelog" data-phx-link="redirect" data-phx-link-state="push" class="group flex items-center gap-2 py-2.5 text-sm transition-colors hover:text-primary">
+            <span phx-r class="shrink-0 rounded-md bg-base-300/70 px-2 py-0.5 text-[11px] capitalize text-base-content/70">
+              ui
+            </span>
+            <span phx-r class="truncate">Join us on Discord</span>
+            <span phx-r class="hero-arrow-right-micro ml-auto size-4 shrink-0 opacity-0 transition-opacity group-hover:opacity-60"></span>
+          </a>
+        </li><li id="news-185">
+          <a phx-r href="/changelog" data-phx-link="redirect" data-phx-link-state="push" class="group flex items-center gap-2 py-2.5 text-sm transition-colors hover:text-primary">
+            <span phx-r class="shrink-0 rounded-md bg-base-300/70 px-2 py-0.5 text-[11px] capitalize text-base-content/70">
+              balance
+            </span>
+            <span phx-r class="truncate">The Underwell opens at level 12</span>
+            <span phx-r class="hero-arrow-right-micro ml-auto size-4 shrink-0 opacity-0 transition-opacity group-hover:opacity-60"></span>
+          </a>
+        </li><li id="news-184">
+          <a phx-r href="/changelog" data-phx-link="redirect" data-phx-link-state="push" class="group flex items-center gap-2 py-2.5 text-sm transition-colors hover:text-primary">
+            <span phx-r class="shrink-0 rounded-md bg-base-300/70 px-2 py-0.5 text-[11px] capitalize text-base-content/70">
+              feature
+            </span>
+            <span phx-r class="truncate">Train your companions</span>
+            <span phx-r class="hero-arrow-right-micro ml-auto size-4 shrink-0 opacity-0 transition-opacity group-hover:opacity-60"></span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="order-1 p-6 md:order-2 sm:p-8">
+    <nav id="auth-tabs" class="mb-6 grid grid-cols-2 gap-1 rounded-lg bg-base-200 p-1 text-sm">
+      <a phx-r href="/users/log-in" data-phx-link="redirect" data-phx-link-state="push" id="auth-tab-log_in" class="rounded-md py-1.5 text-center font-medium transition-colors text-base-content/60 hover:text-base-content">
+        Log in
+      </a><a phx-r href="/users/register" data-phx-link="redirect" data-phx-link-state="push" id="auth-tab-sign_up" class="rounded-md py-1.5 text-center font-medium transition-colors bg-base-100 shadow-sm" aria-current="page">
+        Sign up
+      </a>
+    </nav>
+    
+    <form phx-r action="/users/log-in?_action=registered" method="post" phx-submit="save" phx-change="validate" class="space-y-1" id="registration_form">
+  
+  <input name="_csrf_token" type="hidden" hidden value="WxoxMjkJGTEPVTowKkBYJCo-Agk1NCgtcTTVAnnaB8OjN0nmuh0XFFXe">
+  
+      <div phx-r class="fieldset mb-2">
+  <label for="user_username">
+    <span class="label mb-1">Username</span>
+    <input type="text" name="user[username]" id="user_username" class="w-full input" required autocomplete="username" phx-mounted="[[&quot;focus&quot;,{}]]" autocapitalize="none" spellcheck="false">
+  </label>
+  
+</div>
+      <div phx-r class="fieldset mb-2">
+  <label for="user_password">
+    <span class="label mb-1">Password</span>
+    <input type="password" name="user[password]" id="user_password" class="w-full input" required autocomplete="new-password">
+  </label>
+  
+</div>
+      <div phx-r class="fieldset mb-2">
+  <label for="user_password_confirmation">
+    <span class="label mb-1">Confirm password</span>
+    <input type="password" name="user[password_confirmation]" id="user_password_confirmation" class="w-full input" required autocomplete="new-password">
+  </label>
+  
+</div>
+
+      <button phx-r id="register-button" phx-disable-with="Creating account..." class="btn btn-primary mt-3 w-full transition-transform active:scale-[0.98]">
+        Create an account
+      </button>
+    
+</form>
+
+    <p phx-r class="mt-6 text-center text-sm text-base-content/60">
+      No email needed: a username and a password are all there is.
+    </p>
+  
+  </section>
+</div>
+
+  </div>
+</main>
+<div phx-r id="flash-group" aria-live="polite">
+   
+  <div phx-r id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">We can&#39;t find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r class="hero-exclamation-circle size-5 shrink-0"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r class="hero-x-mark size-5 opacity-40 group-hover:opacity-70"></span>
+    </button>
+  </div>
+</div>
+</div></div>
+  </body>
+</html>

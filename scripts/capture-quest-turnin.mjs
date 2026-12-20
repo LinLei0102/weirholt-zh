@@ -1,0 +1,14 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const id=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1100}});const page=await ctx.newPage();
+await page.goto('https://weirholt.com/play/'+id,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000});await page.waitForTimeout(2200);
+async function snap(){return await page.evaluate(()=>{const t=s=>(s||'').replace(/\u00a0/g,' ').replace(/[ \t]+/g,' ').trim();const logs=[...document.querySelectorAll('#console p')].map(p=>({n:Number((p.id.match(/\d+$/)||[0])[0]),text:t(p.innerText)})).filter(x=>x.text).sort((a,b)=>a.n-b.n);const btn=[...document.querySelectorAll('button')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;}).map(e=>({id:e.id||null,text:t(e.innerText),click:e.getAttribute('phx-click'),value:e.getAttribute('phx-value-id'),disabled:e.disabled}));return {scene:t(document.querySelector('#scene-name')?.innerText),body:document.body.innerText,logs,btn};});}
+let maxLog=0;const timeline=[];async function drain(phase){const s=await snap();const nl=s.logs.filter(l=>l.n>maxLog);if(nl.length)maxLog=Math.max(...nl.map(l=>l.n));for(const l of nl)timeline.push({t:new Date().toISOString(),phase,...l});return {...s,newLogs:nl.map(l=>l.text)};}
+const out={capturedAt:new Date().toISOString(),timeline};await drain('init');
+await page.locator('#quests-button').click({timeout:5000});await page.waitForTimeout(800);let s=await drain('open');out.panelButtons=s.btn.filter(b=>/quest|hand|turn|complete|accept|abandon/i.test((b.id||'')+' '+(b.text||'')+' '+(b.click||'')));
+const hand=page.locator('#quest-turn-in-hands-for-the-harvest');out.handCount=await hand.count();
+if(out.handCount){await hand.click();s=await drain('handin');await page.waitForTimeout(1200);s=await drain('handinWait');out.after=s.body.includes('Quests ·')?s.body.slice(s.body.indexOf('Quests ·')):s.body.slice(-1800);out.afterButtons=s.btn.filter(b=>/quest|hand|turn|complete|accept|abandon/i.test((b.id||'')+' '+(b.text||'')+' '+(b.click||'')));}
+out.final=await drain('final');fs.writeFileSync('work/dynamic-capture/quest-turnin.json',JSON.stringify(out,null,2)+'\n');
+console.log(JSON.stringify({panelButtons:out.panelButtons,handCount:out.handCount,newLogs:timeline.filter(x=>/hand|quest|reward|gain|gold|experience|level|complete|Bread/i.test(x.text)&&!/^(Welcome|Adventurers|Type help|You are|VITALS|Loot)/.test(x.text)).map(x=>x.text),after:out.after?.slice(-1800),afterButtons:out.afterButtons},null,2));await browser.close();

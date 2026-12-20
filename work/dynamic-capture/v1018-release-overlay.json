@@ -1,0 +1,376 @@
+{
+  "capturedAt": "2026-12-19T14:27:02.333Z",
+  "version": "1.0.18",
+  "cid": "634",
+  "mode": "Synthetic DOM evidence on live pages: no decimal stun was naturally triggered during this probe. The same styled stun log rows were appended to the raw page and to the real built-overlay page. Only the overlay translates them. Class names, DOM children and computed styles were read from the real pages. No game action or confirmation was accepted.",
+  "screenshots": [
+    "work/dynamic-capture/v1018-release-raw.png",
+    "work/dynamic-capture/v1018-release-overlay-zh.png",
+    "work/dynamic-capture/v1018-release-overlay-en.png",
+    "work/dynamic-capture/v1018-release-overlay-rezh.png"
+  ],
+  "errors": [],
+  "raw": {
+    "initial": {
+      "scene": "Spruce Wood",
+      "zone": "Tamarack Reach",
+      "coords": "13, 9",
+      "apiPresent": false
+    },
+    "injected": {
+      "rows": {
+        "porc": {
+          "text": "The Porcupine is stunned for 2.5s!",
+          "className": "text-amber-300",
+          "computedColor": "oklch(0.879 0.169 91.605)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "children": 1,
+          "innerSpan": true,
+          "innerSpanText": "The Porcupine is stunned for 2.5s!"
+        },
+        "hare": {
+          "text": "The Snowshoe Hare is stunned for 1.5s!",
+          "className": "text-amber-300",
+          "computedColor": "oklch(0.879 0.169 91.605)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "children": 1,
+          "innerSpan": true,
+          "innerSpanText": "The Snowshoe Hare is stunned for 1.5s!"
+        },
+        "fox": {
+          "text": "The Red Fox is stunned for 0.5s!",
+          "className": "text-amber-300",
+          "computedColor": "oklch(0.879 0.169 91.605)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "children": 0,
+          "innerSpan": false,
+          "innerSpanText": ""
+        },
+        "grouse": {
+          "text": "The Spruce Grouse is stunned for 1.0s!",
+          "className": "text-amber-300",
+          "computedColor": "oklch(0.879 0.169 91.605)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "children": 0,
+          "innerSpan": false,
+          "innerSpanText": ""
+        },
+        "frac": {
+          "text": "The Porcupine is stunned for 1.25s!",
+          "className": "text-amber-300",
+          "computedColor": "oklch(0.879 0.169 91.605)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "children": 1,
+          "innerSpan": true,
+          "innerSpanText": "The Porcupine is stunned for 1.25s!"
+        },
+        "named": {
+          "text": "The Pale Mother is stunned for 2.5s!",
+          "className": "text-amber-300",
+          "computedColor": "oklch(0.879 0.169 91.605)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "children": 1,
+          "innerSpan": true,
+          "innerSpanText": "The Pale Mother is stunned for 2.5s!"
+        },
+        "integer": {
+          "text": "The Snowshoe Hare is stunned for 1s!",
+          "className": "text-amber-300",
+          "computedColor": "oklch(0.879 0.169 91.605)",
+          "fontSize": "16px",
+          "fontWeight": "400",
+          "children": 1,
+          "innerSpan": true,
+          "innerSpanText": "The Snowshoe Hare is stunned for 1s!"
+        }
+      },
+      "wrapperBackground": "rgb(12, 10, 9)"
+    }
+  },
+  "overlay": {
+    "initial": {
+      "scene": "云杉林",
+      "zone": "落叶松原",
+      "coords": "13, 9",
+      "apiPresent": true
+    },
+    "api": {
+      "present": true,
+      "version": "1.0.18",
+      "enabled": true
+    },
+    "direct": [
+      "豪猪被眩晕了 2.5 秒！",
+      "雪鞋兔被眩晕了 1.5 秒！",
+      "赤狐被眩晕了 0.5 秒！",
+      "云杉松鸡被眩晕了 1.0 秒！",
+      "豪猪被眩晕了 1.25 秒！",
+      "苍白之母被眩晕了 2.5 秒！",
+      "雪鞋兔被眩晕了 1 秒！"
+    ],
+    "zhReady": true,
+    "injected": {
+      "zh": {
+        "rows": {
+          "porc": {
+            "text": "豪猪被眩晕了 2.5 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "豪猪被眩晕了 2.5 秒！"
+          },
+          "hare": {
+            "text": "雪鞋兔被眩晕了 1.5 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "雪鞋兔被眩晕了 1.5 秒！"
+          },
+          "fox": {
+            "text": "赤狐被眩晕了 0.5 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 0,
+            "innerSpan": false,
+            "innerSpanText": ""
+          },
+          "grouse": {
+            "text": "云杉松鸡被眩晕了 1.0 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 0,
+            "innerSpan": false,
+            "innerSpanText": ""
+          },
+          "frac": {
+            "text": "豪猪被眩晕了 1.25 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "豪猪被眩晕了 1.25 秒！"
+          },
+          "named": {
+            "text": "苍白之母被眩晕了 2.5 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "苍白之母被眩晕了 2.5 秒！"
+          },
+          "integer": {
+            "text": "雪鞋兔被眩晕了 1 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "雪鞋兔被眩晕了 1 秒！"
+          }
+        },
+        "wrapperBackground": "rgb(12, 10, 9)"
+      },
+      "english": {
+        "rows": {
+          "porc": {
+            "text": "The Porcupine is stunned for 2.5s!",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "The Porcupine is stunned for 2.5s!"
+          },
+          "hare": {
+            "text": "The Snowshoe Hare is stunned for 1.5s!",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "The Snowshoe Hare is stunned for 1.5s!"
+          },
+          "fox": {
+            "text": "The Red Fox is stunned for 0.5s!",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 0,
+            "innerSpan": false,
+            "innerSpanText": ""
+          },
+          "grouse": {
+            "text": "The Spruce Grouse is stunned for 1.0s!",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 0,
+            "innerSpan": false,
+            "innerSpanText": ""
+          },
+          "frac": {
+            "text": "The Porcupine is stunned for 1.25s!",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "The Porcupine is stunned for 1.25s!"
+          },
+          "named": {
+            "text": "The Pale Mother is stunned for 2.5s!",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "The Pale Mother is stunned for 2.5s!"
+          },
+          "integer": {
+            "text": "The Snowshoe Hare is stunned for 1s!",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "The Snowshoe Hare is stunned for 1s!"
+          }
+        },
+        "wrapperBackground": "rgb(12, 10, 9)"
+      },
+      "rezh": {
+        "rows": {
+          "porc": {
+            "text": "豪猪被眩晕了 2.5 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "豪猪被眩晕了 2.5 秒！"
+          },
+          "hare": {
+            "text": "雪鞋兔被眩晕了 1.5 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "雪鞋兔被眩晕了 1.5 秒！"
+          },
+          "fox": {
+            "text": "赤狐被眩晕了 0.5 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 0,
+            "innerSpan": false,
+            "innerSpanText": ""
+          },
+          "grouse": {
+            "text": "云杉松鸡被眩晕了 1.0 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 0,
+            "innerSpan": false,
+            "innerSpanText": ""
+          },
+          "frac": {
+            "text": "豪猪被眩晕了 1.25 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "豪猪被眩晕了 1.25 秒！"
+          },
+          "named": {
+            "text": "苍白之母被眩晕了 2.5 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "苍白之母被眩晕了 2.5 秒！"
+          },
+          "integer": {
+            "text": "雪鞋兔被眩晕了 1 秒！",
+            "className": "text-amber-300",
+            "computedColor": "oklch(0.879 0.169 91.605)",
+            "fontSize": "16px",
+            "fontWeight": "400",
+            "children": 1,
+            "innerSpan": true,
+            "innerSpanText": "雪鞋兔被眩晕了 1 秒！"
+          }
+        },
+        "wrapperBackground": "rgb(12, 10, 9)"
+      }
+    },
+    "disabled": {
+      "version": "1.0.18",
+      "enabled": false,
+      "direct": [
+        "豪猪被眩晕了 2.5 秒！",
+        "雪鞋兔被眩晕了 1.5 秒！",
+        "赤狐被眩晕了 0.5 秒！",
+        "云杉松鸡被眩晕了 1.0 秒！",
+        "豪猪被眩晕了 1.25 秒！",
+        "苍白之母被眩晕了 2.5 秒！",
+        "雪鞋兔被眩晕了 1 秒！"
+      ]
+    },
+    "reenabled": {
+      "version": "1.0.18",
+      "enabled": true
+    }
+  },
+  "checks": {
+    "rawApiAbsent": true,
+    "actualOverlayLoaded": true,
+    "rawInjectedEnglish": true,
+    "directFamilyMatches": true,
+    "injectedChinese": true,
+    "stylesPreserved": true,
+    "disabledRestoresEnglish": true,
+    "disabledStateReported": true,
+    "reenabledChinese": true,
+    "screenshotsWritten": true
+  },
+  "ok": true
+}

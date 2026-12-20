@@ -1,0 +1,113 @@
+{
+  "capturedAt": "2026-12-18T17:14:24.566Z",
+  "characterId": 634,
+  "timeline": [
+    {
+      "t": "2026-12-18T17:14:18.246Z",
+      "phase": "init",
+      "n": 8752,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-18T17:14:18.246Z",
+      "phase": "init",
+      "n": 8753,
+      "text": "Adventurers online: 1."
+    },
+    {
+      "t": "2026-12-18T17:14:18.246Z",
+      "phase": "init",
+      "n": 8754,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-18T17:14:18.246Z",
+      "phase": "init",
+      "n": 8755,
+      "text": "Spruce Wood"
+    },
+    {
+      "t": "2026-12-18T17:14:18.246Z",
+      "phase": "init",
+      "n": 8756,
+      "text": "Black spruce, close and dark, hung with old man's beard."
+    },
+    {
+      "t": "2026-12-18T17:14:18.246Z",
+      "phase": "init",
+      "n": 8757,
+      "text": "A Red Fox is here."
+    },
+    {
+      "t": "2026-12-18T17:14:18.246Z",
+      "phase": "init",
+      "n": 8758,
+      "text": "A Snowshoe Hare is here."
+    },
+    {
+      "t": "2026-12-18T17:14:18.246Z",
+      "phase": "init",
+      "n": 8759,
+      "text": "A Snowshoe Hare wanders in from the north."
+    },
+    {
+      "t": "2026-12-18T17:14:18.771Z",
+      "phase": "target",
+      "n": 8760,
+      "text": "You don't see Spruce Grouse here."
+    },
+    {
+      "t": "2026-12-18T17:14:20.700Z",
+      "phase": "examine",
+      "n": 8761,
+      "text": "A Spruce Grouse wanders in from the south."
+    },
+    {
+      "t": "2026-12-18T17:14:20.700Z",
+      "phase": "examine",
+      "n": 8762,
+      "text": "A Spruce Grouse (level 1). A plump, unhurried bird that lets you walk right up to it."
+    },
+    {
+      "t": "2026-12-18T17:14:20.700Z",
+      "phase": "examine",
+      "n": 8763,
+      "text": "The Spruce Grouse is in perfect health. It's a fair fight."
+    },
+    {
+      "t": "2026-12-18T17:14:21.226Z",
+      "phase": "attack",
+      "n": 8764,
+      "text": "You attack the Spruce Grouse!"
+    },
+    {
+      "t": "2026-12-18T17:14:21.738Z",
+      "phase": "attack",
+      "n": 8765,
+      "text": "You hit the Spruce Grouse for 10 damage."
+    },
+    {
+      "t": "2026-12-18T17:14:21.738Z",
+      "phase": "attack",
+      "n": 8766,
+      "text": "You have slain the Spruce Grouse!"
+    },
+    {
+      "t": "2026-12-18T17:14:21.738Z",
+      "phase": "attack",
+      "n": 8767,
+      "text": "You gain 9 experience."
+    },
+    {
+      "t": "2026-12-18T17:14:21.738Z",
+      "phase": "attack",
+      "n": 8768,
+      "text": "You loot a Grouse Feather."
+    }
+  ],
+  "final": {
+    "hp": 58,
+    "res": 2,
+    "bodyTail": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 785 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n58 / 58\n2 / 100\n9.00%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 1\nWarrior\nExp\n9 (9.00%)\nNext level\n100\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n72\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\nQuests\nExamine\nNO SPELL EFFECTS\nSpruce Wood\nnorth\nsouth\nwest\n\nBlack spruce, close and dark, hung with old man's beard.\n\nYou loot a Grouse Feather.\n\nYou gain 9 experience.\n\nYou have slain the Spruce Grouse!\n\nYou hit the Spruce Grouse for 10 damage.\n\nYou attack the Spruce Grouse!\n\nThe Spruce Grouse is in perfect health. It's a fair fight.\n\nA Spruce Grouse (level 1). A plump, unhurried bird that lets you walk right up to it.\n\nA Spruce Grouse wanders in from the south.\n\nYou don't see Spruce Grouse here.\n\nA Snowshoe Hare wanders in from the north.\n\nA Snowshoe Hare is here.\n\nA Red Fox is here.\n\nSpruce Wood\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\nClear\nExperience\n+9\nGrouse Feather\n×1\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n23, 8\n▶\n▼\nSpruce Wood\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nCREATURES\n3\n1\nLevel\n2\nRed Fox\n100%\n2\nLevel\n1\nSnowshoe Hare\n×2\n100%"
+  }
+}

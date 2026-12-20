@@ -1,0 +1,17 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const BASE='https://weirholt.com'; const edge='C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8')); const cid=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:edge,headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1000}}); const page=await ctx.newPage(); const out={capturedAt:new Date().toISOString(),states:{},errors:[]};
+page.on('pageerror',e=>out.errors.push('pageerror '+e.message));
+async function click(sel){const l=page.locator(sel).first();if(!(await l.count()))throw new Error('missing '+sel);await l.evaluate(el=>el.click());}
+async function scan(label){out.states[label]=await page.evaluate(()=>({hotbar:document.querySelector('#hotbar')?.outerHTML||null,slot1:document.querySelector('#hotbar-1')?.outerHTML||null,attrs:[...document.querySelectorAll('#hotbar [title],#ability-list [title],[data-tooltip],#hotbar-tooltip')].map(e=>({tag:e.tagName,id:e.id||null,title:e.getAttribute('title'),dataTooltip:e.getAttribute('data-tooltip'),text:(e.innerText||'').slice(0,300)})),bashTitles:[...document.querySelectorAll('[title]')].filter(e=>/Slam your weapon|Bash:/i.test(e.getAttribute('title')||'')||/^(About )?Bash$/i.test(e.getAttribute('title')||'')).map(e=>({id:e.id||null,tag:e.tagName,cls:String(e.className||'').slice(0,130),title:e.getAttribute('title')})),allIds:[...document.querySelectorAll('[id^=hotbar]')].map(e=>e.id),modalOpen:document.body.innerText.includes('Put a skill')}));}
+try{await page.goto(BASE+'/play/'+cid,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000}).catch(()=>{});await page.waitForTimeout(2200);await scan('raw-before');
+ await click('#edit-hotbar');for(let i=0;i<4;i++){try{await page.waitForSelector('#hotbar-slot-1',{timeout:3500});break;}catch(e){if(i===3)throw e;await page.waitForTimeout(500);}}await page.waitForTimeout(500);
+ out.states['raw-options']=await page.evaluate(()=>({slot1:document.querySelector('#hotbar-slot-1')?.outerHTML||null,allSelects:[...document.querySelectorAll('[id^=hotbar-slot-]')].slice(0,3).map(s=>({id:s.id,options:[...s.options].map(o=>({v:o.value,t:o.textContent}))}))}));
+ const sel=page.locator('#hotbar-slot-1'); await sel.selectOption('ability:bash'); await page.waitForTimeout(1600); await scan('raw-assigned-bash');
+ await page.mouse.move(5,500); await page.waitForTimeout(300); await page.locator('#hotbar-1').hover({timeout:5000}).catch(e=>out.errors.push('hover '+e.message)); await page.waitForTimeout(900); await scan('raw-hover-slot1');
+ const first=await page.locator('#hotbar-slot-1').evaluate(s=>s.options[0].value).catch(()=>null); await sel.selectOption(first).catch(e=>out.errors.push('restore '+e.message)); await page.waitForTimeout(1500); await scan('raw-restored');
+ const done=page.locator('button').filter({hasText:/^Done$/}).first();if(await done.count())await done.evaluate(el=>el.click()).catch(e=>out.errors.push('done '+e.message));await page.waitForTimeout(900);await scan('raw-after-close');
+}catch(e){out.errors.push('fatal '+e.stack);}out.stateNames=Object.keys(out.states);fs.writeFileSync('work/dynamic-capture/v1010-hotbar.json',JSON.stringify(out,null,2));console.log(JSON.stringify({states:out.stateNames,errors:out.errors}));await browser.close();

@@ -1,0 +1,876 @@
+UNIQUE STRINGS ADDED BY PANELS (874)
+
+· Armor    <play-inventory>
++0.0% (0.1% a level)    <play-character>
++0% (10% a rank)    <play-character>
+×1.5 when it lands    <play-character>
+<ACE>    <play-ranks>
+0 / 100 exp    <play-character>
+0 exp    <play-ranks>
+0 items · 0 materials shown.    <play-storage>
+1 Class    <characters-new>
+1,096 exp    <play-ranks>
+1,164 exp    <play-ranks>
+10 rage · instant · 10s cooldown    <play-character>
+100% of it    <play-character>
+16th    <play-ranks>
+194,570 exp    <play-ranks>
+2 Name    <characters-new>
+2,131 exp    <play-ranks>
+2,138 exp    <play-ranks>
+2,150 exp    <play-ranks>
+2,280 exp    <play-ranks>
+2,386 exp    <play-ranks>
+3 Into the Reach    <characters-new>
+334 exp    <play-ranks>
+354 exp    <play-ranks>
+4,128 exp    <play-ranks>
+4,283 exp    <play-ranks>
+4,706 exp    <play-ranks>
+46 exp    <play-ranks>
+8–15 a hit, Strength and gear included    <play-character>
+A brawler with a two-handed blade who wades in and holds the enemy's eye, and fights on rage: every blow given or taken stokes it. Hits harder than a Paladin, but has no shield to hide behind.    <characters-new>
+A Clear Thing    <play-cards>
+A Face in the Water    <play-cards>
+A keeper of the slow cycle of rot and renewal. Dikles wither foes with poisons that pile up and linger, and can turn that rot into healing for whoever needs it most. Patient, but relentless.    <characters-new>
+A killer who fights with a dagger in each hand and coats both in poison. Quick and hard to hit, but lightly armoured: the venom does the work.    <characters-new>
+A medium who calls spirits to fight in their place. Each one stays only a short while and attacks whatever you attack. Frail alone, but never alone for long.    <characters-new>
+A multiplayer text RPG    <settings>
+A scholar of the arcane who bends fire and frost to their will. Fragile, but deadly from afar.    <characters-new>
+A servant of the light who fights in mail with a mace, and heals and blesses whoever fights beside them. Every group wants one.    <characters-new>
+A sworn protector behind a shield, with a hammer for those who test it. Blocks blows, mends between them and holds the enemy's eye so others don't have to.    <characters-new>
+Absorb    <play-inventory, play-storage>
+Account    <play-storage>
+Action bar    <play-keys>
+Action slot 1    <play-keys>
+Action slot 2    <play-keys>
+Action slot 3    <play-keys>
+Action slot 4    <play-keys>
+Action slot 5    <play-keys>
+Action slot 6    <play-keys>
+Action slot 7    <play-keys>
+Action slot 8    <play-keys>
+Active    <play-quests>
+Add a rule    <play-rotation>
+Adrenaline Rush    <play-character>
+Adventurers    <settings>
+agility    <play-character>
+Agility, Strength    <characters-new>
+Alchemy    <play-character>
+All    <play-inventory, play-character>
+All quests    <play-quests>
+All zones    <play-cards>
+Alternate    <play-keys>
+An effect you cast on a target refreshes rather than stacks: use "Seconds left" to keep it up.    <play-rotation>
+Any class    <play-storage>
+Any kill may drop the card of what you slew: 1 in 50. Any gathering action, the node's: 1 in 2000.    <play-cards>
+Any stat    <play-inventory, play-storage>
+Any type    <play-storage>
+Anything    <play-storage>
+Arch Gull    <play-cards>
+Archer of the Heights    <play-cards>
+Archer of the Palisade    <play-cards>
+Ash Wolf    <play-cards>
+Ashmark Drover    <play-cards>
+Ashmark Forager    <play-cards>
+Ashmark Lancer    <play-cards>
+Ashmark Markman    <play-cards>
+Ashmark Outrider    <play-cards>
+Ashmark Pikeman    <play-cards>
+Ashmark Reed-Rider    <play-cards>
+Ashmark Sapper    <play-cards>
+Ashmark Scout    <play-cards>
+Ashmark Veteran    <play-cards>
+Assassin    <characters-new, play-storage>
+Attack speed    <play-inventory, play-storage>
+Attack target    <play-keys>
+Attributes    <play-character>
+Average damage    <play-storage>
+Axe    <play-storage>
+Backpack    <play-inventory>
+Badger    <play-cards>
+balance    <settings>
+Bandit    <play-cards>
+Barn Rats    <play-cards>
+Barrow Hound    <play-cards>
+Barrow-Walker    <play-cards>
+Bash (skill)    <play-ability-bash>
+Battery Guard    <play-cards>
+Battery Kindler    <play-cards>
+Beaver    <play-cards>
+Beech Marten    <play-cards>
+Before the target's armour. A fraction is the chance of one more point.    <play-character>
+Best at    <characters-new>
+Better than nothing.    <play-inventory>
+Black Bear    <play-cards>
+Black Wat    <play-cards>
+Blind Eel    <play-cards>
+Blind Salamander    <play-cards>
+Block    <play-inventory, play-storage>
+Blows traded by everyone else in the room.    <play-display>
+Bog Myrtle    <play-cards>
+Bone Archer    <play-cards>
+Bow    <play-storage>
+Bracken Adder    <play-cards>
+Brake Lynx    <play-cards>
+Brede Eel    <play-cards>
+Brede Heron    <play-cards>
+Brood Drake    <play-cards>
+Brood Guardian    <play-cards>
+Brood Hatchling    <play-cards>
+Brother Below    <play-cards>
+Brother of the Choir    <play-cards>
+Brother of the Cloister    <play-cards>
+Brother of the Quiet    <play-cards>
+Brother Osric    <play-cards>
+Brown Bear    <play-cards>
+Bull Moose    <play-cards>
+Cancel    <play-rotation>
+Captain Ysane Coldhand    <play-cards>
+Card collection    <play-cards, play-keys>
+Carpentry    <play-character>
+Carrion Crow    <play-cards>
+Carrion Kite    <play-cards>
+Cellar Guard    <play-cards>
+Chainmail Shirt    <play-inventory>
+Changed your mind? A respec refunds every point, free.    <play-character>
+Changelog    <characters, characters-selected, characters-new, settings>
+Character sheet    <play-keys>
+Character Sheet · Wayfareradte    <play-character>
+Characters    <characters, characters-selected, characters-new, settings>
+charisma    <play-character>
+Chase Boar    <play-cards>
+Chat    <play-display>
+Chat in its own window    <play-display>
+chest    <play-inventory>
+Chest    <play-storage>
+Class    <characters-new>
+Classes    <settings>
+Clay Bank    <play-cards>
+Clean to the Source    <play-teleport>
+Clear Thing    <play-cards>
+Cleave    <play-character>
+Click a slot, then press the key you want. Esc cancels. Plain keys don't fire while you type in the input line; Ctrl and Alt combos do.    <play-keys>
+Close    <play-ranks, play-teleport, play-cards, play-hunt, play-autogather>
+Coal Seam    <play-cards>
+Coldharbour    <play-teleport>
+Combat    <play-keys>
+Comings and goings    <play-display>
+Complete    <play-teleport>
+constitution    <play-character>
+Constitution, Strength    <characters-new>
+Consumables    <play-inventory>
+Cooking    <play-character>
+Copper Vein    <play-cards>
+Coppice Wolf    <play-cards>
+Cougar    <play-cards>
+Coyote    <play-cards>
+Crafting    <play-ranks>
+Crafting proficiencies    <play-character>
+Crit chance    <play-inventory, play-storage>
+Critical chance 5%    <play-character>
+Crownhythe    <play-teleport>
+Crypt Ghoul    <play-cards>
+Ctrl+1    <play-keys>
+Ctrl+2    <play-keys>
+Ctrl+3    <play-keys>
+Ctrl+4    <play-keys>
+Ctrl+5    <play-keys>
+Ctrl+A    <play-keys>
+Ctrl+Num1    <play-keys>
+Ctrl+Num2    <play-keys>
+Ctrl+Num3    <play-keys>
+Ctrl+Num4    <play-keys>
+Ctrl+Num5    <play-keys>
+Culvert Warden    <play-cards>
+Cutting Goat    <play-cards>
+Dagger    <play-storage>
+Damage meter    <play-keys>
+Damage Meter    <play-meter>
+Damage over time crit chance (tenths of a percent)    <play-inventory, play-storage>
+Damage over time crit damage    <play-inventory, play-storage>
+Damage per second    <play-storage>
+Dask the Quartermaster    <play-cards>
+Deep Coal Seam    <play-cards>
+Delete Wayfareradte    <characters, characters-selected>
+Deposit All    <play-storage>
+Digging    <play-character, play-cards>
+Dikles    <characters-new, play-ranks, play-storage>
+Dirt Patch    <play-cards>
+Done    <play-keys>
+Double attack    <play-inventory, play-storage>
+drag to move    <play-meter>
+Drowned Acolyte    <play-cards>
+Each node card you own unlocks auto-gathering that kind of node.    <play-cards>
+Each point adds 0.1 mana regained every few seconds out of combat.    <play-character>
+Each point adds 0.2% chance that one of your spirits leaps in front of a blow meant for you and takes it instead (at most 75%).    <play-character>
+Each point adds 2 maximum health and 0.2 health regained every few seconds out of combat. Every 2 points add 1 armour.    <play-character>
+Each rank: +10% power, +0.5s stun    <play-character>
+Empty    <play-inventory>
+energy    <characters-new>
+Enraged Regeneration    <play-character>
+Enter    <play-keys>
+Equipped    <play-inventory>
+Errors, quests, deaths and hints always show. Changes apply to new lines.    <play-display>
+Estuary Clay    <play-cards>
+Every 2 points add 1 maximum mana.    <play-character>
+Every 2 points add 1% dodge.    <play-character>
+Every 5 points add 1 damage to each weapon hit, in either hand, and 1% to your parry (once you can parry). Strength and constitution together add 1% riposte every 5 points.    <play-character>
+Every wyrm the King ever sent after anyone came out of her.    <play-cards>
+Examine target    <play-keys>
+Exciseman    <play-cards>
+Exits    <play-display>
+Experience to level 2    <characters, characters-selected>
+Experience, gold, items and gathered materials you gain.    <play-display>
+feature    <settings>
+feet    <play-inventory>
+Feet    <play-storage>
+Fell Fox    <play-cards>
+Fen Boar    <play-cards>
+Feral Wyrmling    <play-cards>
+Ferry Guard    <play-cards>
+Focus the input line    <play-keys>
+Food & potions    <play-storage>
+Forest Wolf    <play-cards>
+Frozen Carter    <play-cards>
+Fur and Feather    <play-cards>
+Gallery Catcher    <play-cards>
+Gallery Lurker    <play-cards>
+Game kept for a King who has gone north.    <play-cards>
+Garden Wight    <play-cards>
+Gathering    <play-ranks>
+Gathering proficiencies    <play-character>
+Gear    <play-inventory>
+Giant Rat    <play-cards>
+Gityx    <play-ranks>
+Go far enough in a town's quests and you can return to its well from anywhere in the open world: not from a fight or a dungeon, and once every 15 minutes.    <play-teleport>
+Greatest guilds    <play-stats-guild>
+Greetings and words from the people of the world.    <play-display>
+Grey Heron    <play-cards>
+Grey Mender    <play-cards>
+Grey Wyrm    <play-cards>
+Greymantle    <play-cards>
+Grille Eel    <play-cards>
+Grizzly    <play-cards>
+Guard of the Fort    <play-cards>
+Guard of the Gap Fort    <play-cards>
+Guard of the Household    <play-cards>
+Guard of the Upper Forts    <play-cards>
+Guilds    <play-ranks>
+Gyrthadyn    <play-ranks>
+GyrthFerguson    <play-ranks>
+GyrthMayge    <play-ranks>
+GyrthPriyst    <play-ranks>
+GyrthSassyn    <play-ranks>
+GyrthSpyryt    <play-ranks>
+GyrthWarryor    <play-ranks>
+GyrthWyrm    <play-cards>
+Hammer    <play-storage>
+hands    <play-inventory>
+Hands    <play-storage>
+Hanger Oak    <play-cards>
+Harl the Unpaid    <play-cards>
+Has stat    <play-storage>
+Haysend Muster    <play-teleport>
+Hazel Stool    <play-cards>
+head    <play-inventory>
+Head    <play-inventory, play-storage>
+Healing    <play-meter>
+Healing, buffs and spells being cast.    <play-display>
+Heals and spells    <play-display>
+Health    <characters, characters-selected, characters-new>
+Health every 5 seconds    <play-inventory, play-storage>
+Hedge-Mage    <play-cards>
+Herbalism    <play-character, play-cards>
+Heroic Strike    <play-character>
+Highwayman    <play-cards>
+Hired Sellsword    <play-cards>
+Hits you take    <play-display>
+Hoarfrost Cutpurse    <play-cards>
+Hoarfrost Deserter    <play-cards>
+Hoarfrost Lookout    <play-cards>
+Hooded Crows    <play-cards>
+Host Carter    <play-cards>
+Household at the Bridge    <play-cards>
+How it adds up    <play-character>
+Hungry Wolf    <play-cards>
+Ice-Pick Bruiser    <play-cards>
+Ice-Tarn Pike    <play-cards>
+In storage (0)    <play-storage>
+intelligence    <play-character>
+Intelligence, Wisdom    <characters-new>
+Interface    <play-keys>
+Inventory · Wayfareradte    <play-inventory>
+Iron Vein    <play-cards>
+Items    <play-storage>
+Join us on Discord    <settings>
+Journal    <play-quests>
+Keep me logged in on this device    <settings>
+Keeper at the Font    <play-cards>
+Keeper of the Settling    <play-cards>
+Key bindings    <play-keys>
+Kills count as you make them; things to bring are taken when you hand the quest in.    <play-quests>
+Kind Answers    <play-teleport>
+Kindler    <play-cards>
+Kindler of the Camp    <play-cards>
+Kindler of the Great Battery    <play-cards>
+Kindler of the Heights    <play-cards>
+Kindler of the Line    <play-cards>
+Kindler of the School    <play-cards>
+Kindler of the Tors    <play-cards>
+Knoll Guard    <play-cards>
+Lancer of the Household    <play-cards>
+Latency: 1010 ms    <play-hunt>
+Latency: 1024 ms    <play-stats-effects>
+Latency: 507 ms    <play-quests, play-ability-bash>
+Latency: 508 ms    <play-ranks, play-inventory>
+Latency: 509 ms    <play-autogather, play-stats-guild>
+Latency: 510 ms    <play-cards>
+Latency: 512 ms    <play-rotation, play-stats-group>
+Latency: 515 ms    <play-meter, play-examine, play-display>
+Latency: 516 ms    <play-character, play-keys, play-chat-help>
+Latency: 518 ms    <play-teleport>
+Latency: 527 ms    <play-compound>
+Latency: 765 ms    <play-storage>
+Latest news    <settings>
+Leaderboards    <play-ranks, play-keys>
+Learned    <play-character>
+Learned, can rank up    <play-character>
+Learned. 10 rage, instant, 10s cooldown. Rank 1/8.    <play-ability-bash>
+Leather Cap    <play-inventory>
+Leatherworking    <play-character>
+legs    <play-inventory>
+Legs    <play-storage>
+Less threat from healing    <play-inventory, play-storage>
+Level    <play-ranks, play-storage>
+Level 1 Warrior    <characters, characters-selected, characters-new, play-ranks>
+Level 1 Warrior · Hollowbrook    <characters, characters-selected>
+Level 10    <play-character>
+Level 12 Assassin    <play-ranks>
+Level 14 Assassin    <play-ranks>
+Level 14 Paladin    <play-ranks>
+Level 14 Priest    <play-ranks>
+Level 15    <play-character>
+Level 18    <play-character>
+Level 27 Assassin    <play-ranks>
+Level 27 Dikles    <play-ranks>
+Level 27 Paladin    <play-ranks>
+Level 3    <play-character>
+Level 3 Warrior    <play-ranks>
+Level 30    <play-character>
+Level 30 Priest    <play-ranks>
+Level 44 Assassin    <play-ranks>
+Level 47 Dikles    <play-ranks>
+Level 48 Paladin    <play-ranks>
+Level 48 Spiritmancer    <play-ranks>
+Level 54 Mage    <play-ranks>
+Level 73 Warrior    <play-ranks>
+Likeness of a Carter    <play-cards>
+Likeness of a Child    <play-cards>
+Likeness of a Gatekeeper    <play-cards>
+Likeness of a Householder    <play-cards>
+Likeness of a Midwife    <play-cards>
+Likeness of an Alderman    <play-cards>
+Likenesses    <play-cards>
+Log in    <settings>
+Log in again    <settings>
+Log out    <characters, characters-selected, characters-new, settings>
+Look around    <play-keys>
+Loose Bull    <play-cards>
+Loot and experience    <play-display>
+Low to high    <play-storage>
+Lv 1    <play-character, play-cards>
+Lv 10    <play-cards>
+Lv 11    <play-cards>
+Lv 12    <play-cards>
+Lv 13    <play-cards>
+Lv 14    <play-cards>
+Lv 15    <play-cards>
+Lv 16    <play-cards>
+Lv 17    <play-cards>
+Lv 18    <play-cards>
+Lv 19    <play-cards>
+Lv 2    <play-cards>
+Lv 20    <play-cards>
+Lv 21    <play-cards>
+Lv 22    <play-cards>
+Lv 23    <play-cards>
+Lv 24    <play-cards>
+Lv 25    <play-cards>
+Lv 26    <play-cards>
+Lv 27    <play-cards>
+Lv 28    <play-cards>
+Lv 29    <play-cards>
+Lv 3    <play-cards>
+Lv 30    <play-cards>
+Lv 31    <play-cards>
+Lv 32    <play-cards>
+Lv 33    <play-cards>
+Lv 34    <play-cards>
+Lv 35    <play-cards>
+Lv 36    <play-cards>
+Lv 37    <play-cards>
+Lv 38    <play-cards>
+Lv 39    <play-cards>
+Lv 4    <play-cards>
+Lv 40    <play-cards>
+Lv 41    <play-cards>
+Lv 42    <play-cards>
+Lv 43    <play-cards>
+Lv 44    <play-cards>
+Lv 45    <play-cards>
+Lv 46    <play-cards>
+Lv 47    <play-cards>
+Lv 48    <play-cards>
+Lv 49    <play-cards>
+Lv 5    <play-cards>
+Lv 50    <play-cards>
+Lv 51    <play-cards>
+Lv 52    <play-cards>
+Lv 53    <play-cards>
+Lv 54    <play-cards>
+Lv 55    <play-cards>
+Lv 56    <play-cards>
+Lv 57    <play-cards>
+Lv 58    <play-cards>
+Lv 59    <play-cards>
+Lv 6    <play-cards>
+Lv 60    <play-cards>
+Lv 61    <play-cards>
+Lv 62    <play-cards>
+Lv 63    <play-cards>
+Lv 64    <play-cards>
+Lv 65    <play-cards>
+Lv 66    <play-cards>
+Lv 67    <play-cards>
+Lv 68    <play-cards>
+Lv 69    <play-cards>
+Lv 7    <play-cards>
+Lv 70    <play-cards>
+Lv 71    <play-cards>
+Lv 72    <play-cards>
+Lv 73    <play-cards>
+Lv 74    <play-cards>
+Lv 75    <play-cards>
+Lv 76    <play-cards>
+Lv 77    <play-cards>
+Lv 78    <play-cards>
+Lv 79    <play-cards>
+Lv 8    <play-cards>
+Lv 80    <play-cards>
+Lv 9    <play-cards>
+Lynx    <play-cards>
+Mace    <play-storage>
+Mage    <characters-new, play-storage>
+main hand    <play-inventory>
+mana    <characters-new>
+Mana every 5 seconds    <play-inventory, play-storage>
+Mana regen in combat    <play-inventory, play-storage>
+Markman at the Barricade    <play-cards>
+Markman of the Line    <play-cards>
+Masonry    <play-character>
+Masterless Dog    <play-cards>
+Materials    <play-inventory, play-storage>
+Max health    <play-inventory, play-storage>
+Max health per 10 weapon proficiency    <play-inventory, play-storage>
+Melt-Sick Bruiser    <play-cards>
+Melt-Sick Hound    <play-cards>
+Melt-Sick Thief    <play-cards>
+Mender of the Chapel    <play-cards>
+Mender of the Gap    <play-cards>
+Mender of the Heath    <play-cards>
+Mender of the Line    <play-cards>
+Mender of the Reserve    <play-cards>
+Mender of the Siege    <play-cards>
+Mill Rat    <play-cards>
+Mining    <play-character, play-cards>
+Moor Wight-Crow    <play-cards>
+Morvane the Drowned    <play-cards>
+Mountain Lynx    <play-cards>
+Move down    <play-keys>
+Move east    <play-keys>
+Move north    <play-keys>
+Move south    <play-keys>
+Move up    <play-keys>
+Move west    <play-keys>
+Movement    <play-keys>
+Muskrat    <play-cards>
+Mustered    <play-teleport>
+Name    <play-ranks, play-storage>
+Nettle Patch    <play-cards>
+New character    <characters, characters-selected, characters-new>
+Next room target    <play-keys>
+next to their name.    <play-quests>
+No active effects.    <play-stats-effects>
+No fight yet    <play-meter>
+No items in storage.    <play-storage>
+No materials in storage.    <play-storage>
+No quests yet. Look for people with    <play-quests>
+No rules yet: auto-grind only swings your weapon. Add a rule to cast something.    <play-rotation>
+Nobody has hurt anything yet.    <play-meter>
+None just now.    <characters, characters-selected>
+Not found yet    <play-cards>
+Nothing trained yet. Swing a weapon or cast a spell and it will show up here.    <play-character>
+Nothing worn in your head slot    <play-inventory>
+Novice of the School    <play-cards>
+Now: +28 maximum health, +7 armour, +2.8 health regen.    <play-character>
+Now: +3 damage. The next point of damage comes at 20.    <play-character>
+Now: +5% dodge.    <play-character>
+Num2    <play-keys>
+Num3    <play-keys>
+Num4    <play-keys>
+Num5    <play-keys>
+Num6    <play-keys>
+Num8    <play-keys>
+Num9    <play-keys>
+of 287 cards collected    <play-cards>
+off hand    <play-inventory>
+Off hand    <play-storage>
+Old Ninetines    <play-cards>
+Old Oak    <play-cards>
+Old Slateback    <play-cards>
+on this board.    <play-ranks>
+One card per creature and per kind of node. The fullest albums are on the Cards leaderboard.    <play-cards>
+One of the Rested    <play-cards>
+Online now    <settings>
+Or type: teleport <town>    <play-teleport>
+Order    <play-storage>
+Other cards    <play-cards>
+Other fights    <play-display>
+Others arriving in and leaving your room.    <play-display>
+Others reaching a new level or finding a card.    <play-display>
+Over the Top    <play-teleport>
+Overall    <play-meter>
+Pain    <play-ranks>
+Palace Guard    <play-cards>
+Paladin    <characters-new, play-storage>
+Pale Cave Cricket    <play-cards>
+Parry    <play-inventory, play-storage>
+Parry per 100 weapon proficiency    <play-inventory, play-storage>
+Passive    <play-character>
+Password    <settings>
+Pavement Adder    <play-cards>
+Peregrine    <play-cards>
+PgDn    <play-keys>
+PgUp    <play-keys>
+Pick a character to enter the world, or make a new one.    <characters, characters-selected, characters-new>
+Pick creatures you have killed enough of. The hunt walks you to the nearest one that is alive, across zones if need be, and starts the fight. It keeps to the open world.    <play-hunt>
+Pick nodes whose cards you own. Auto-gather walks you to the nearest one that is up, across zones if need be, gathers it until it is spent and moves on to the next. A fight or a death doesn't end it: only Stop does. It keeps to the open world.    <play-autogather>
+Pikeman of the Line    <play-cards>
+Pikeman of the Siege    <play-cards>
+Pine Tree    <play-cards>
+Play    <characters, characters-selected>
+Poacher    <play-cards>
+Poacher Bowman    <play-cards>
+Poachers    <play-cards>
+Pond Clay Bed    <play-cards>
+Pond Heron    <play-cards>
+Porcupine    <play-cards>
+Post-Road Wolf    <play-cards>
+Postern    <play-teleport>
+Previous room target    <play-keys>
+Priest    <characters-new, play-storage>
+Primary    <play-keys>
+Prior Malachy    <play-cards>
+Proficiencies    <play-character>
+Quests · Journal    <play-quests>
+Quests & journal    <play-keys>
+Quests under way    <characters, characters-selected>
+Quiet Carter    <play-cards>
+Quiet Cave Bear    <play-cards>
+Quiet Cave-Keeper    <play-cards>
+Quiet Conduit-Keeper    <play-cards>
+Quiet Eel-Catcher    <play-cards>
+Quiet Ewe    <play-cards>
+Quiet Grey-Iron Smith    <play-cards>
+Quiet Leat-Keeper    <play-cards>
+Quiet Mill-Hand    <play-cards>
+Quiet Ostler    <play-cards>
+Quiet Otter    <play-cards>
+Quiet Stag    <play-cards>
+Race Pike    <play-cards>
+rage    <characters-new>
+Rage    <characters, characters-selected>
+Rank 1 of 8    <play-character>
+Rank 1/8    <play-character>
+Rank up    <play-character>
+Rat Swarm    <play-cards>
+Raven    <play-cards>
+Raven Flock    <play-cards>
+Rearguard of the Host    <play-cards>
+Red Fox    <play-cards>
+Red Hind    <play-cards>
+Reed Boar    <play-cards>
+Remove    <play-inventory>
+Reserve of the Ashmark    <play-cards>
+Reset all    <play-keys>
+Rested From the Barrows    <play-cards>
+Rich Iron Seam    <play-cards>
+Rider of the Household    <play-cards>
+Riderless Horse    <play-cards>
+Ridge Eagle    <play-cards>
+Rimefall Hollow    <play-cards>
+ring    <play-inventory>
+Ring    <play-storage>
+Riposte    <play-inventory, play-storage>
+River Otter    <play-cards>
+Rolls to hit and is reduced by the target's armour.    <play-character>
+Room descriptions    <play-display>
+Room target 1    <play-keys>
+Room target 2    <play-keys>
+Room target 3    <play-keys>
+Room target 4    <play-keys>
+Room target 5    <play-keys>
+Sallow Pike    <play-cards>
+Sallowford    <play-teleport>
+Salt Crab    <play-cards>
+Saltreve    <play-teleport>
+Samoura    <play-ranks>
+Sand Bar    <play-cards>
+Sap Guard    <play-cards>
+Save    <play-rotation>
+Say, broadcast, group and guild messages go to a window you can move, hide and type in. The log keeps everything else.    <play-display>
+Scree Wolf    <play-cards>
+Search storage    <play-storage>
+Sergeant Ulric Hask    <play-cards>
+Servant Below    <play-cards>
+Server news    <play-display>
+Set bonus: +1 damage and +10 maximum health    <play-cards>
+Set bonus: +1 damage and +2 dodge    <play-cards>
+Set bonus: +10 maximum health    <play-cards>
+Set bonus: +15 maximum health    <play-cards>
+Set bonus: +2 accuracy and +2 critical chance    <play-cards>
+Set bonus: +2 critical chance and +2 damage    <play-cards>
+Set bonus: +20 maximum health    <play-cards>
+Set bonus: +4 armor and +10 maximum health    <play-cards>
+Set bonus: +4 armor and +2 critical chance    <play-cards>
+Set bonus: +5% gathering XP    <play-cards>
+Set bonus: +6 armor and +2 damage    <play-cards>
+Settings    <characters, characters-selected, characters-new, settings>
+Sewer Rat    <play-cards>
+Sewer Slime    <play-cards>
+Shared by every character on your account. No limit on what it holds.    <play-storage>
+Shelter-Keeper    <play-cards>
+Shieldwall in the Ford    <play-cards>
+Shieldwall Markman    <play-cards>
+Shieldwall of the Gate    <play-cards>
+Shift+`    <play-keys>
+Shop (next to a trader)    <play-keys>
+Show in the log    <play-display>
+Siege Hound    <play-cards>
+skill    <play-character>
+Skill    <play-character>
+Skills & spells    <play-character>
+Skirmisher of the Gap    <play-cards>
+Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.    <play-character, play-ability-bash>
+Sled Hound    <play-cards>
+Slot    <play-storage>
+Small lives of the Tamarack Reach.    <play-cards>
+Smelting    <play-character>
+Smithing    <play-character>
+Smuggler    <play-cards>
+Snapping Turtle    <play-cards>
+Snow Ram    <play-cards>
+Snowshoe Hare    <play-cards>
+Someone scratched it into the ice: don't drink the melt.    <play-cards>
+Sort by    <play-storage>
+Spear    <play-storage>
+Spell    <play-character>
+Spell damage when a spirit falls    <play-inventory, play-storage>
+Spirit power    <play-inventory, play-storage>
+Spirit time    <play-inventory, play-storage>
+Spiritmancer    <characters-new, play-storage>
+Spirits    <play-inventory, play-storage>
+Spruce Grouse    <play-cards>
+Spruce Tree    <play-cards>
+Staff    <play-storage>
+Standard-Bearer of the Reserve    <play-cards>
+Start auto-gathering    <play-autogather>
+Start hunting    <play-hunt>
+Still Heron    <play-cards>
+Stoat    <play-cards>
+Stone Outcrop    <play-cards>
+Stone-Setter    <play-cards>
+Stop attacking    <play-keys>
+Stray Hound    <play-cards>
+Strayed Wyrm    <play-cards>
+strength    <play-character>
+Strength, Constitution    <characters-new>
+Strength, Wisdom    <characters-new>
+Strongroom open    <play-storage>
+Swallow-Hole Bats    <play-cards>
+Swallow-Hole Wyrm    <play-cards>
+Sword    <play-storage>
+Sword proficiency 0    <play-character>
+Tailoring    <play-character>
+Taken    <play-meter>
+Tamarack    <play-cards>
+Tamarack Reach    <play-cards>
+Tank-Standing Hand    <play-cards>
+Tap-Villager    <play-cards>
+Targeting    <play-keys>
+Tarn Gate Warden    <play-cards>
+Tarnholm    <play-teleport>
+Teleport to    <play-teleport>
+Teleport to a town    <play-keys>
+Templar    <play-ranks>
+TestAssassin    <play-ranks>
+TestPaladin    <play-ranks>
+TestPriest    <play-ranks>
+The Arch-Warden    <play-cards>
+The Ashen Gap    <play-cards>
+The Ashmark    <play-cards>
+The Battery-Master    <play-cards>
+The Bed-Raker    <play-cards>
+The Bracken Fells    <play-cards>
+The Brede Crossings    <play-cards>
+The Bridge-Warden    <play-cards>
+The Brood    <play-cards>
+The Cantor    <play-cards>
+The Captain of the Gate    <play-cards>
+The Captain of the Lower Fort    <play-cards>
+The Captain of the Palisade    <play-cards>
+The Cart-Master    <play-cards>
+The Cold Cellars    <play-cards>
+The Conduit Hills    <play-cards>
+The Count    <play-teleport>
+The damage dealt to you.    <play-display>
+The damage you deal.    <play-display>
+The Deep Workings    <play-cards>
+The Eyrie Hen    <play-cards>
+The Fallow March    <play-cards>
+The Ferry Captain    <play-cards>
+The First Brand    <play-cards>
+The First Out    <play-cards>
+The Forage-Master    <play-cards>
+The Founder    <play-cards>
+The Fount    <play-cards>
+The Gap Commander    <play-cards>
+The Gardener    <play-cards>
+The Gauger    <play-cards>
+The Great Engine    <play-cards>
+The Guest in the Well    <play-cards>
+The High Coll    <play-cards>
+The Highwayman Captain    <play-cards>
+The Hoarfrost Band    <play-cards>
+The Keeper of the Font    <play-cards>
+The Kestrel of the Leats    <play-cards>
+The Kindler-Abbess    <play-cards>
+The King's Approach    <play-cards>
+The King's Chase    <play-cards>
+The King's Cistern    <play-cards>
+The Lammergeier    <play-cards>
+The Last of the Water    <play-cards>
+The Lead Carter    <play-cards>
+The list of exits when you look around.    <play-display>
+The Low Road    <play-cards>
+The Lower Works    <play-cards>
+The Margrave of the Ashmark    <play-cards>
+The Margrave's Camp    <play-cards>
+The Margrave's Champion    <play-cards>
+The Margrave's Household    <play-cards>
+The Master of the Horse    <play-cards>
+The Melt-Sick    <play-cards>
+The most seasoned adventurers.    <play-ranks>
+The Old Race    <play-cards>
+The Old Tup    <play-cards>
+The Outrider Captain    <play-cards>
+The Pale Mother    <play-cards>
+The paragraph about each room you walk into. Typing /look still shows it.    <play-display>
+The people, creatures and adventurers listed when you enter a room.    <play-display>
+The Porter of the Fount    <play-cards>
+The Precentor    <play-cards>
+The Quiet    <play-cards>
+The Reserve Captain    <play-cards>
+The Ring-Keeper    <play-cards>
+The Sallow Levels    <play-cards>
+The Sap-Captain    <play-cards>
+The Settled    <play-cards>
+The Siege of Saltreve    <play-cards>
+The Siege-Marshal    <play-cards>
+The Smuggler Queen    <play-cards>
+The Sub-Prior    <play-cards>
+The Thing in the Long Tunnel    <play-cards>
+The Underwell    <play-cards>
+The Underwell opens at level 12    <settings>
+The Warden of the Long Rest    <play-cards>
+The Washfold Ram    <play-cards>
+The Withy Fen    <play-cards>
+The Yeoman of the Cellar    <play-cards>
+They drank. They do not tire, and they make no sound at all.    <play-cards>
+They have done very well out of the King being away.    <play-cards>
+Thieves who came for an empty town and stayed too long.    <play-cards>
+Thin Fields    <play-teleport>
+This skill    <play-character>
+Threat    <play-inventory, play-storage>
+Timber Wolf    <play-cards>
+Tin Vein    <play-cards>
+to unlock    <play-teleport>
+Tools    <play-inventory, play-storage>
+Tools of the Trade    <play-cards>
+Tooth and Antler    <play-cards>
+Train your companions    <settings>
+Trained at a furnace, anvil or other station · top level 50    <play-character>
+Trained by gathering · top level 50    <play-character>
+Trained by use · +0.1% a level    <play-character>
+Trooper of the Household    <play-cards>
+Tunnel Bat    <play-cards>
+Tunnel Lurker    <play-cards>
+ui    <settings>
+Unbranded Wyrm    <play-cards>
+Unfinished Likeness    <play-cards>
+Unlocks at level 10    <play-character>
+Unlocks at level 15    <play-character>
+Unlocks at level 18    <play-character>
+Unlocks at level 3    <play-character>
+Unlocks at level 30    <play-character>
+Unspent points    <characters, characters-selected>
+Usable by    <play-storage>
+Username    <settings>
+Veteran of the Snowline    <play-cards>
+Voice of the Choir Below    <play-cards>
+War Cry    <play-character>
+Water Voles    <play-cards>
+Water-Meadow Flax    <play-cards>
+Water, standing up, in the shape of whoever looked down at it.    <play-cards>
+Wayfareradte says, "help"    <play-chat-help>
+Wayfindera4e1d29d    <characters, characters-selected, characters-new, settings>
+Wealth    <play-ranks>
+Weapon strike    <play-character>
+Weapon type    <play-storage>
+Weapons    <play-inventory>
+Wear    <play-inventory>
+What hunts the Reach, and what it cannot bring down.    <play-cards>
+What people say    <play-display>
+What the Reach gives to anyone who brings the right tool.    <play-cards>
+What took the road back when nobody was walking it.    <play-cards>
+While auto-grind is on, the first rule from the top that is ready (learned, off cooldown, enough rage) and whose conditions all hold is cast: at what you're fighting, or on yourself. Put emergencies first. A rule with no condition is cast whenever it's ready. A heal or buff for one ally goes to the group member its "group member" conditions find (the most hurt of them), and you count as one of your group.    <play-rotation>
+White-Tailed Buck    <play-cards>
+Who and what is here    <play-display>
+Wields two weapons    <characters-new>
+Wild Boar    <play-cards>
+Wild Flax    <play-cards>
+Wintergreen    <play-cards>
+wisdom    <play-character>
+Wisdom, Intelligence    <characters-new>
+Wolverine    <play-cards>
+Woodcutting    <play-character, play-cards>
+Works Hound    <play-cards>
+Worn Boots    <play-inventory>
+Yarrow    <play-cards>
+Yeoman Below    <play-cards>
+You are    <play-ranks>
+You are not in a guild. A guild can invite you, or you can found your own with a guild registrar for 1,000 gold, from level 5.    <play-stats-guild>
+You aren't in a guild, so you have no land to go to.    <play-compound>
+You have no kills that count yet. Kill enough of a creature, usually 10, and you can hunt it.    <play-hunt>
+You level up as soon as your experience fills the bar.    <play-character>
+You must re-authenticate to access this page.    <settings>
+You need to reauthenticate to perform sensitive actions on your account.    <settings>
+You own no node cards yet. A node's card unlocks auto-gathering that kind of node: every gathering action has a 1 in 2000 chance to drop it.    <play-autogather>
+Your album is shared by all your characters, and so are the bonuses of the sets you complete. Creature cards are for those bonuses: you don't need one to hunt its creature.    <play-cards>
+Your attacks    <play-display>
+Your bags (1)    <play-storage>
+Your characters    <characters, characters-selected, characters-new>
+Your class has no mana, so it does nothing for you.    <play-character>
+Your class summons nothing yet, so it does nothing for you.    <play-character>
+Zone    <play-cards>

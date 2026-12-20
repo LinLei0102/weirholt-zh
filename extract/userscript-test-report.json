@@ -1,0 +1,179 @@
+{
+  "generatedAt": "2026-12-20T07:48:56.900Z",
+  "checks": [
+    {
+      "name": "anonymous title localized",
+      "ok": true,
+      "detail": "登录 · 维尔霍尔特"
+    },
+    {
+      "name": "anonymous navigation localized",
+      "ok": true,
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n17\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n在此设备上保持登录\n登录\n→\n\n初次到访？ 创建账号"
+    },
+    {
+      "name": "anonymous core unit lookups",
+      "ok": true,
+      "detail": [
+        [
+          "Log in",
+          "登录"
+        ],
+        [
+          "Wiki",
+          "百科"
+        ],
+        [
+          "Changelog",
+          "更新日志"
+        ],
+        [
+          "Sign up",
+          "注册"
+        ]
+      ]
+    },
+    {
+      "name": "anonymous script stats present",
+      "ok": true,
+      "detail": {
+        "enabled": true,
+        "dictionaryEntries": 4333,
+        "patternRules": 72,
+        "textHits": 58,
+        "attributeHits": 8,
+        "scans": 2,
+        "changelogHits": 0,
+        "textTracked": 29,
+        "attrTracked": 4
+      }
+    },
+    {
+      "name": "game initial UI localized",
+      "ok": true,
+      "detail": "维尔霍尔特\n· Wayfareradte\n排行榜\n统计\n传送\n更多\n延迟：517 毫秒\n更新\n新\n百科\nDiscord\n退出\n\n维尔霍尔特\n\n欢迎， Wayfareradte.\n\n幽溪镇 · 1 名冒险者在线\n\n状态：WAYFARERADTE\n66 / 66\n0 / 100\n70.48%\n角色\n概览\n公会\n效果\n队伍\n2 级\n战士\n经验\n148 (70.48%)\n下一级\n210\n1 点属性可分配\n角色\n力量\n16\n体质\n14\n敏捷\n11\n智力\n6\n智慧\n7\n魅力\n9\n伤害\n8 - 15\n护甲\n13\n武器\n生锈长剑\n攻击速度\n4.3 秒\n命中\n74\n闪避\n10%\n暴击\n5%\n金币\n25\n菜单\n背包\n角色\n2\n点可分配\n任务\n查看\n无持续法术效果\n古玩摊\n北\n\n羽毛、骨头和磨光的石头垂挂在遮阳篷下。架子上有什么东西在滴答作响。\n\n下一步\n老伊索尔德在这里，有活儿交给你。\n交谈\n\n老伊索尔德 说：“法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：1 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n!\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n有任务给你\n老伊索尔德\n古玩摊\n商店\n任务"
+    },
+    {
+      "name": "game placeholder translated",
+      "ok": true,
+      "detail": "输入聊天内容，或输入 /help 查看命令"
+    },
+    {
+      "name": "game tooltip translated",
+      "ok": true,
+      "detail": "排行榜：查看各榜排名（R）"
+    },
+    {
+      "name": "game stats present",
+      "ok": true,
+      "detail": {
+        "enabled": true,
+        "dictionaryEntries": 4333,
+        "patternRules": 72,
+        "textHits": 281,
+        "attributeHits": 228,
+        "scans": 2,
+        "changelogHits": 0,
+        "textTracked": 120,
+        "attrTracked": 123
+      }
+    },
+    {
+      "name": "dynamic inventory panel localized",
+      "ok": true,
+      "detail": "维尔霍尔特\n· Wayfareradte\n排行榜\n统计\n传送\n更多\n延迟：517 毫秒\n更新\n新\n百科\nDiscord\n退出\n\n维尔霍尔特\n\n欢迎， Wayfareradte.\n\n幽溪镇 · 1 名冒险者在线\n\n状态：WAYFARERADTE\n66 / 66\n0 / 100\n70.48%\n角色\n概览\n公会\n效果\n队伍\n2 级\n战士\n经验\n148 (70.48%)\n下一级\n210\n1 点属性可分配\n角色\n力量\n16\n体质\n14\n敏捷\n11\n智力\n6\n智慧\n7\n魅力\n9\n伤害\n8 - 15\n护甲\n13\n武器\n生锈长剑\n攻击速度\n4.3 秒\n命中\n74\n闪避\n10%\n暴击\n5%\n金币\n25\n菜单\n背包\n角色\n2\n点可分配\n任务\n查看\n无持续法术效果\n古玩摊\n北\n\n羽毛、骨头和磨光的石头垂挂在遮阳篷下。架子上有什么东西在滴答作响。\n\n下一步\n老伊索尔德在这里，有活儿交给你。\n交谈\n\n老伊索尔德 说：“法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：1 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n!\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n有任务给你\n老伊索尔德\n古玩摊\n商店\n任务\n背包 · Wayfareradte\n装备\n工具\n材料\n5\n已装备\n伤害 8-15 · 护甲 13\n主手\n生锈长剑\n卸下\n副手\n空\n头部\n空\n胸部\n锁子甲衫\n卸下\n手部\n空\n腿部\n空\n脚部\n破旧靴子\n卸下\n戒指\n空\n背包\n3\n任意属性\n力量\n体质\n敏捷\n智力\n智慧\n魅力\n命中\n闪避\n暴击率\n攻击速度\n伤害\n护甲\n格挡\n招架\n反击\n连击\n吸收\n最大生命\n每 10 点武器熟练度提供的最大生命\n每 100 点武器熟练度提供的招架\n持续伤害暴击率（千分点）\n持续伤害暴击伤害\n战斗中法力回复\n每 5 秒回复生命\n每 5 秒回复法力\n灵体\n灵体持续时间\n灵体强度\n灵体消散时的法术伤害\n仇恨\n降低治疗产生的仇恨\n全部\n武器\n护甲\n消耗品\n烤马铃薯\n×2\n消耗品\n使用\n面包\n×2\n消耗品\n使用\n皮帽\n头部\n穿戴\n烤马铃薯 ×2\n\n消耗品\n\n恢复 12 点生命\n\n外皮焦脆，内里绵软。\n使用"
+    },
+    {
+      "name": "dynamic attributes used after mutation",
+      "ok": true,
+      "detail": {
+        "before": {
+          "enabled": true,
+          "dictionaryEntries": 4333,
+          "patternRules": 72,
+          "textHits": 281,
+          "attributeHits": 228,
+          "scans": 2,
+          "changelogHits": 0,
+          "textTracked": 120,
+          "attrTracked": 123
+        },
+        "after": {
+          "enabled": true,
+          "dictionaryEntries": 4333,
+          "patternRules": 72,
+          "textHits": 376,
+          "attributeHits": 253,
+          "scans": 2,
+          "changelogHits": 0,
+          "textTracked": 197,
+          "attrTracked": 136
+        }
+      }
+    },
+    {
+      "name": "typed command input is not rewritten",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "server-updated log gets Chinese where dictionary applies",
+      "ok": true,
+      "detail": "，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n!\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n有任务给你\n老伊索尔德\n古玩摊\n商店\n任务\n背包 · Wayfareradte\n装备\n工具\n材料\n5\n已装备\n伤害 8-15 · 护甲 13\n主手\n生锈长剑\n卸下\n副手\n空\n头部\n空\n胸部\n锁子甲衫\n卸下\n手部\n空\n腿部\n空\n脚部\n破旧靴子\n卸下\n戒指\n空\n背包\n3\n任意属性\n力量\n体质\n敏捷\n智力\n智慧\n魅力\n命中\n闪避\n暴击率\n攻击速度\n伤害\n护甲\n格挡\n招架\n反击\n连击\n吸收\n最大生命\n每 10 点武器熟练度提供的最大生命\n每 100 点武器熟练度提供的招架\n持续伤害暴击率（千分点）\n持续伤害暴击伤害\n战斗中法力回复\n每 5 秒回复生命\n每 5 秒回复法力\n灵体\n灵体持续时间\n灵体强度\n灵体消散时的法术伤害\n仇恨\n降低治疗产生的仇恨\n全部\n武器\n护甲\n消耗品\n烤马铃薯\n×2\n消耗品\n使用\n面包\n×2\n消耗品\n使用\n皮帽\n头部\n穿戴\n烤马铃薯 ×2\n\n消耗品\n\n恢复 12 点生命\n\n外皮焦脆，内里绵软。\n使用"
+    },
+    {
+      "name": "toggle off restores English",
+      "ok": true,
+      "detail": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 508 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n70.48%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n148 (70.48%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n25\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nThe Curio Stall\nnorth\n\nFeathers, bones and polished stones dangle from the awning. Something on a shelf is ticking.\n\nNEXT\nOld Ysolde is here and has work for you.\nTalk\n\nWayfareradte says, \"help\"\n\nOld Ysolde says, \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's asked for it back.\"\n\nOld Ysolde, The Curio Stall, is here.\n\nThe Curio Stall\n\nTyp"
+    },
+    {
+      "name": "toggle on re-applies Chinese",
+      "ok": true,
+      "detail": {
+        "stats": {
+          "enabled": true,
+          "dictionaryEntries": 4333,
+          "patternRules": 72,
+          "textHits": 613,
+          "attributeHits": 430,
+          "scans": 3,
+          "changelogHits": 0,
+          "textTracked": 194,
+          "attrTracked": 135
+        },
+        "slice": "维尔霍尔特\n· Wayfareradte\n排行榜\n统计\n传送\n更多\n延迟：508 毫秒\n更新\n新\n百科\nDiscord\n退出\n状态：WAYFARERADTE\n66 / 66\n0 / 100\n70.48%\n角色\n概览\n公会\n效果\n队伍\n2 级\n战士\n经验\n148 (70.48%)\n下一级\n210\n1 点属性可分配\n角色\n力量\n16\n体质\n14\n敏捷\n11\n智力\n6\n智慧\n7\n魅力\n9\n伤害\n8 - 15\n护甲\n13\n武器\n生锈长剑\n攻击速度\n4.3 秒\n命中\n74\n闪避\n10%\n暴击\n5%\n金币\n25\n菜单\n背包\n角色\n2\n点可分配\n任务\n查看\n无持续法术效果\n古玩摊\n北\n\n羽毛、骨头和磨光的石头垂挂在遮阳篷下。架子上有什么东西在滴答作响。\n\n下一步\n老伊索尔德在这里，有活儿交给你。\n交谈\n\nWayfareradte 说：“help”\n\n老伊索尔德 说：“法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮"
+      }
+    },
+    {
+      "name": "large wiki page title localized",
+      "ok": true,
+      "detail": "物品 · 百科"
+    },
+    {
+      "name": "large wiki page UI localized",
+      "ok": true,
+      "detail": {
+        "elapsedMs": 4204,
+        "stats": {
+          "enabled": true,
+          "dictionaryEntries": 4333,
+          "patternRules": 72,
+          "textHits": 6683,
+          "attributeHits": 7,
+          "scans": 2,
+          "changelogHits": 0,
+          "textTracked": 6683,
+          "attrTracked": 7
+        },
+        "head": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n\n百科\n\n物品\n\n世界上的每一件武器、护甲、戒指、食物和药水。\n\n总览\n物品\n配方\n任务\n搜索物品\n栏位\n任意栏位\n武器\n副手\n头部\n胸部\n手部\n腿部\n脚部\n戒指\n食物与药水\n武器类型\n任意类型\n剑\n斧\n钉锤\n锤\n匕首\n法杖\n长矛\n弓\n可用职业\n任意职业\n战士\n法师\n牧师\n枯荣师\n刺客\n通灵师\n圣骑士\n拥有属性\n任意属性\n力量\n体质\n敏捷\n智力\n智慧\n魅力\n命中\n闪避\n暴击率\n攻击速度\n伤害\n护甲\n格挡\n招架\n反击\n连击\n吸收\n最大生命\n每 10 点武器熟练度提供的最大生命\n每 100 点武器熟练度提供的招架\n持续伤害暴击率（千分点）\n持续伤害暴击伤害\n战斗中法力回复\n每 5 秒回复生命\n每 5 秒回复法力\n灵体\n灵体持续时间\n灵体强度\n灵体消散时的法术伤害\n仇恨\n降低治疗产生的仇恨\n可装备\n登录后使用\n排序方式\n姓名\n等级\n平均伤害\n每秒伤害\n护甲\n顺序\n从低到高\n\n世界中共有 723 件物品。\n\n物品\n等级\n伤害\n平均\n速度\n每秒伤害\n护甲\n加成与效果\n\n潮汐表册\n\n副手\n· 法师、牧师、枯荣师、通灵师\n\n45\n—\n—\n—\n—\n—\n+5 智力"
+      }
+    }
+  ],
+  "errors": [],
+  "ok": true,
+  "summary": {
+    "checks": 16,
+    "failed": 0,
+    "errors": 0
+  }
+}

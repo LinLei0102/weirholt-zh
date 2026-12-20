@@ -1,0 +1,132 @@
+Weirholt
+Wiki
+Changelog
+Register
+Log in
+What's new
+Changelog
+Every update to the world, newest first.
+Search the changelog
+All
+New
+Balance
+Fix
+Interface
+19 updates match.
+Nothing matches that. Try another word or category.
+Balance
+16 Dec 2026
+The Underwell opens at level 12
+The Underwell, through the First Arch at the bottom of the Deep Workings, can now be entered from level 12 instead of 19.
+Balance
+9 Dec 2026
+Levelling takes longer
+Quests and kills now pay less experience, so reaching the higher levels takes more hunting between quests.
+Quests pay 40% of the experience they used to.
+Kills pay 5% less.
+Balance
+3 Dec 2026
+Higher ranks of a spell cost more mana
+Each rank of a spell above the first now costs 20% more of its rank 1 mana, so rank 10 costs 2.8 times as much: Taint goes from 5 to 14 mana, Fireball from 15 to 42. The spell's tooltip shows it with its other rank bonuses.
+Energy abilities cost the same as before.
+Balance
+3 Dec 2026
+Each level takes longer than the last
+The experience for your next level now grows by 5% each level on top of the old amount: 608 instead of 500 at level 5, 1,551 instead of 1,000 at level 10, and 5,054 instead of 2,000 at level 20. Level 1 still takes 100.
+Experience you already have stays. Gathering and crafting skills level as before.
+Balance
+3 Dec 2026
+Nothing comes back in Hell
+While you wait in Hell, your health, mana and energy no longer recover. You still come back with half your health.
+Balance
+3 Dec 2026
+Stolen silver, the Deep Workings and less experience
+Nobody's Asked for It (level 7): Old Ysolde wants 25 pieces of Stolen Silver back from the gang under Rimefall Hollow.
+Stolen Silver now drops only on Rimefall Hollow's lower floor, from Ice-Pick Bruisers, Hedge-Mages and Dask the Quartermaster.
+Hired Sellswords have all moved to the upper floor, round the head of the stair.
+Toll in Silver asks for 20 Hoarfrost Deserters and no silver. If you're on it, silver you're already carrying stays in your bags for Old Ysolde.
+Creatures give 5% less experience.
+The creatures of the Deep Workings hit 5% softer.
+Balance
+3 Dec 2026
+Every weapon swings more slowly
+Every weapon now takes about 43% longer between swings. The Mage's and Spiritmancer's starting staves swing every 4.0 seconds instead of 2.8. A 1.5-second dagger now takes 2.1 seconds, and a 3.0-second hammer 4.3. Weapon damage is unchanged, so auto-attacks deal less damage per second.
+Balance
+27 Nov 2026
+Longer chases, and creatures that cower
+A creature fighting you now chases you up to eight rooms from where the chase began, up from three.
+Creatures that attack on sight leave you alone if they are 6 or more levels below you. They cower instead, and you'll see it in the log. You can still attack them, and they fight back.
+Bosses never cower.
+When a creature attacks you, you're held in place for 1 second before you can move away, down from 2.5 seconds.
+Balance
+24 Nov 2026
+Cards drop far more often, and you level up on your own
+Collectible cards are much easier to come by, and levelling up no longer waits for you.
+A kill now drops the creature's card 1 in 50 times, up from 1 in 250.
+Rare spawns, the lone creatures that are slow to come back, drop theirs 1 in 100 times. The Bull Moose and the Works Hound are rare spawns.
+You level up the moment your experience bar fills, with a full heal and your new points ready to spend. Leftover experience carries into the next level.
+Since you can't sit on a full bar any more, the old rule that halved your experience gains while you did is gone.
+Balance
+23 Nov 2026
+Cards drop much more often
+Collectible cards are now far easier to find: a kill drops the creature's card 1 in 250 times, up from 1 in 700.
+Everything else about cards is unchanged: the card still goes to whoever struck the killing blow, and a card you already own never drops again.
+Balance
+21 Nov 2026
+Cards drop more often
+Collectible cards are a little less rare: a kill now drops the creature's card 1 in 700 times, up from 1 in 1,000.
+Everything else about cards is unchanged: the card still goes to whoever struck the killing blow, and a card you already own never drops again.
+Balance
+21 Nov 2026
+Sitting on a level earns less experience
+Experience you hold past what your next level needs now slows down what you earn, until you level up.
+At 115% of what the level needs, kills and quests give half their experience.
+Every 15% more halves it again: a quarter at 130%, an eighth at 145%, and so on.
+Levelling up ends it at once. What you already hold is yours to keep and carries over as before.
+The console says when a gain was cut, and the Character Sheet shows a warning by the experience bar.
+Gold, loot and your guild's experience are not affected, and neither is anyone at the top level.
+Balance
+21 Nov 2026
+Healing draws attention
+Mobs now notice who is keeping their target alive.
+Healing is threat. Every point of health a heal gives back counts for half a point of threat, with every mob that is fighting whoever was healed.
+Heals over time are quieter. Each tick counts for half as much as a heal of the same size: a quarter of a point for each point of health.
+Only health that was actually missing counts: topping up someone who is already full draws nothing.
+Healing yourself counts with whatever is fighting you.
+Restoring mana and casting buffs cause no threat.
+A healer who out-heals what the tank is doing will find the mob turning on them, so tanks: keep hitting, and Taunt when it turns.
+Balance
+20 Nov 2026
+Constitution and Charisma now do something
+The two attributes that did nothing have a job.
+Constitution: each point above 10 adds 2 maximum health. Every character with more than 10 is a little tougher from today, and gear that gives Constitution now counts.
+Charisma: each point above 10 gives everything you summon 2% more health and 1% harder blows. Today that means the Spiritmancer's spirits; it will apply to the pet classes to come.
+The attribute tooltips on the character sheet say what each adds for you.
+Balance
+19 Nov 2026
+An even shorter pause between steps
+The pause after each step is down to 0.1 seconds. Being pinned by a mob's attack still holds you for 2.5 seconds.
+Balance
+19 Nov 2026
+A shorter pause between steps
+The pause after each step is down to 0.3 seconds, and it no longer fills the console when you move too soon: the movement pad's bar shows it. Being pinned by a mob's attack (2.5 seconds) still tells you.
+Balance
+19 Nov 2026
+Movement takes a moment; mobs can pin you
+You can no longer sprint through a zone in an instant.
+Each step needs about three quarters of a second before the next.
+When a mob attacks you, you're pinned for 2.5 seconds before you can move. Only the first attack after each step pins you, so you can always break away.
+The movement pad dims while you wait and shows a bar that drains, amber when you're pinned.
+Followers catch up with their leader as soon as they can move.
+Balance
+18 Nov 2026
+Attack speed now matches your character sheet
+Swings used to lose a little time every attack waiting for the next combat tick, so a 500 ms swing really landed every 600 ms. Leftover time now carries over, so your attacks (and mobs' attacks) come exactly as fast as your stats say.
+Balance
+14 Nov 2026
+Death sends you to Hell for a while
+A slain character waits in Hell for 30 seconds plus a second per level, then returns to the zone's spawn room with half health. Closing the tab doesn't skip the wait.
+We can't find the internet
+Attempting to reconnect
+Something went wrong!
+Attempting to reconnect

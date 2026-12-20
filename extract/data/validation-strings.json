@@ -1,0 +1,19 @@
+{
+  "note": "Captured from live registration/login validation and button loading states in headless browser plus duplicate-username server response.",
+  "register": [
+    "can only use letters, numbers, _ and -",
+    "should be at least 3 character(s)",
+    "should be at most 20 character(s)",
+    "should be at least 8 character(s)",
+    "does not match password",
+    "can't be blank",
+    "is already taken"
+  ],
+  "login": [
+    "Invalid username or password"
+  ],
+  "buttonStates": [
+    "Creating account...",
+    "Logging in..."
+  ]
+}

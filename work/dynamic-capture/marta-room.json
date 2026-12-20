@@ -1,0 +1,394 @@
+{
+  "capturedAt": "2026-12-19T02:24:40.195Z",
+  "state": {
+    "scene": "Marta's General Goods",
+    "desc": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.",
+    "exits": [
+      "south"
+    ],
+    "zone": "Hollowbrook",
+    "coords": "3, 0",
+    "max": 12516,
+    "bodyTail": " Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 248 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n3.81%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n8 (3.81%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n0\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nMarta is here and has work for you.\nTalk\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nCobbled Street\n\nTown Square\n\nTown Square\n\nTown Square\n\nCobbled Street\n\nWest Gate\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nHas a quest for you\nMarta\nMarta's General Goods\nShop\nQuest",
+    "links": [
+      {
+        "text": "Updates New",
+        "href": "/changelog"
+      },
+      {
+        "text": "Wiki",
+        "href": "/wiki/items"
+      },
+      {
+        "text": "Discord",
+        "href": "https://discord.gg/NApxc8FHG"
+      },
+      {
+        "text": "Quit",
+        "href": "/characters"
+      }
+    ],
+    "buttons": [
+      {
+        "id": "leaderboard-button",
+        "text": "Ranks",
+        "title": "The leaderboards: who stands where (R)",
+        "click": "ranks_toggle"
+      },
+      {
+        "id": "meter-button",
+        "text": "Meter",
+        "title": "The damage meter: you and your group (M)",
+        "click": "meter_toggle"
+      },
+      {
+        "id": "teleport-button",
+        "text": "Teleport",
+        "title": "Teleport to a town you have unlocked (T)",
+        "click": "teleport_toggle"
+      },
+      {
+        "id": "more-tools-button",
+        "text": "More",
+        "title": "More windows",
+        "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+      },
+      {
+        "id": "cards-button",
+        "text": "Cards",
+        "title": "Your collectible cards and their sets (K)",
+        "click": "[[\"push\",{\"event\":\"cards_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+      },
+      {
+        "id": "storage-button",
+        "text": "Storage",
+        "title": "Your account and guild storage (use it in a town)",
+        "click": "[[\"push\",{\"event\":\"storage_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+      },
+      {
+        "id": "compound-button",
+        "text": "Compound",
+        "title": "Go out to your guild's land from a town, or see its map when you are there",
+        "click": "[[\"push\",{\"event\":\"compound_button\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+      },
+      {
+        "id": "hunt-button",
+        "text": "Hunt",
+        "title": "Hunt the creatures you have killed enough of",
+        "click": "[[\"push\",{\"event\":\"hunt_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+      },
+      {
+        "id": "autogather-button",
+        "text": "Auto-gather",
+        "title": "Gather the nodes whose cards you own, one after another",
+        "click": "[[\"push\",{\"event\":\"autogather_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+      },
+      {
+        "id": "keybindings-button",
+        "text": "Keys",
+        "title": "Change your hotkeys",
+        "click": "[[\"push\",{\"event\":\"open_keybindings\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+      },
+      {
+        "id": "display-button",
+        "text": "Display",
+        "title": "What the log shows, and the chat window",
+        "click": "[[\"push\",{\"event\":\"display_open\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+      },
+      {
+        "id": "",
+        "text": "Main",
+        "title": null,
+        "click": "stats_tab"
+      },
+      {
+        "id": "",
+        "text": "Guild",
+        "title": null,
+        "click": "stats_tab"
+      },
+      {
+        "id": "",
+        "text": "Effects",
+        "title": null,
+        "click": "stats_tab"
+      },
+      {
+        "id": "",
+        "text": "Group",
+        "title": null,
+        "click": "stats_tab"
+      },
+      {
+        "id": "stat-points-hint",
+        "text": "1 stat point to spend CHARACTER",
+        "title": null,
+        "click": "open_level_up"
+      },
+      {
+        "id": "inventory-button",
+        "text": "Inventory",
+        "title": null,
+        "click": "open_inventory"
+      },
+      {
+        "id": "level-up-button",
+        "text": "Character 2 points to spend",
+        "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+        "click": "open_level_up"
+      },
+      {
+        "id": "quests-button",
+        "text": "Quests",
+        "title": "Your quests, and what the people here ask of you",
+        "click": "open_quests"
+      },
+      {
+        "id": "examine-button",
+        "text": "Examine",
+        "title": "Look at your target",
+        "click": "examine_target"
+      },
+      {
+        "id": "mobile-auto-grind",
+        "text": "Auto-grind Tap to fight on your own off",
+        "title": null,
+        "click": "rotation_toggle_auto"
+      },
+      {
+        "id": "mobile-auto-stance-aggressive",
+        "text": "Aggressive",
+        "title": "Aggressive: fight whatever is in the room",
+        "click": "rotation_stance"
+      },
+      {
+        "id": "mobile-auto-stance-defensive",
+        "text": "Defensive",
+        "title": "Defensive: only fight what attacks you",
+        "click": "rotation_stance"
+      },
+      {
+        "id": "mobile-rotation-edit",
+        "text": "Set up",
+        "title": null,
+        "click": "rotation_open"
+      },
+      {
+        "id": "mobile-move-north",
+        "text": "N",
+        "title": null,
+        "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "mobile-move-south",
+        "text": "S",
+        "title": null,
+        "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "mobile-move-west",
+        "text": "W",
+        "title": null,
+        "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "mobile-move-east",
+        "text": "E",
+        "title": null,
+        "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "mobile-move-up",
+        "text": "Up",
+        "title": null,
+        "click": "[[\"push\",{\"value\":{\"dir\":\"up\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "mobile-move-down",
+        "text": "Down",
+        "title": null,
+        "click": "[[\"push\",{\"value\":{\"dir\":\"down\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "",
+        "text": "south",
+        "title": "Move south",
+        "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]"
+      },
+      {
+        "id": "next-step-talk",
+        "text": "Talk",
+        "title": null,
+        "click": "[[\"push\",{\"value\":{\"npc\":2},\"event\":\"open_quests\"}]]"
+      },
+      {
+        "id": "edit-hotbar",
+        "text": "",
+        "title": "Choose what's on the action bar",
+        "click": "open_hotbar"
+      },
+      {
+        "id": "hotbar-1",
+        "text": "1",
+        "title": "Empty slot: click to choose",
+        "click": "hotbar"
+      },
+      {
+        "id": "attack-button",
+        "text": "Attack",
+        "title": "Auto-attack your target",
+        "click": "attack_target"
+      },
+      {
+        "id": "stop-attack-button",
+        "text": "Stop",
+        "title": null,
+        "click": "stop_attack"
+      },
+      {
+        "id": "auto-stance-aggressive",
+        "text": "Aggressive",
+        "title": "Aggressive: fight whatever is in the room",
+        "click": "rotation_stance"
+      },
+      {
+        "id": "auto-stance-defensive",
+        "text": "Defensive",
+        "title": "Defensive: only fight what attacks you",
+        "click": "rotation_stance"
+      },
+      {
+        "id": "auto-grind-button",
+        "text": "Auto-grind OFF",
+        "title": "Fight for you and cast your rotation, until you turn it off",
+        "click": "rotation_toggle_auto"
+      },
+      {
+        "id": "rotation-button",
+        "text": "Rotation",
+        "title": "Set what auto-grind casts, and when",
+        "click": "rotation_open"
+      },
+      {
+        "id": "ability-points-hint",
+        "text": "1 ability point to spend",
+        "title": null,
+        "click": "open_level_up"
+      },
+      {
+        "id": "ability-bash",
+        "text": "skill: Bash 10 rage",
+        "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+        "click": "use_ability"
+      },
+      {
+        "id": "ability-info-bash",
+        "text": "",
+        "title": "About Bash",
+        "click": "show_ability"
+      },
+      {
+        "id": "display-button-console",
+        "text": "",
+        "title": "Display: what the log shows, and the chat window",
+        "click": "display_open"
+      },
+      {
+        "id": "",
+        "text": "Say",
+        "title": "Send plain text to Say",
+        "click": "set_channel"
+      },
+      {
+        "id": "",
+        "text": "BCast",
+        "title": "Send plain text to BCast",
+        "click": "set_channel"
+      },
+      {
+        "id": "",
+        "text": "Group",
+        "title": "Join a group first",
+        "click": "set_channel"
+      },
+      {
+        "id": "",
+        "text": "Guild",
+        "title": "Join a guild first",
+        "click": "set_channel"
+      },
+      {
+        "id": "",
+        "text": "N",
+        "title": "Move north",
+        "click": "move"
+      },
+      {
+        "id": "",
+        "text": "W",
+        "title": "Move west",
+        "click": "move"
+      },
+      {
+        "id": "",
+        "text": "E",
+        "title": "Move east",
+        "click": "move"
+      },
+      {
+        "id": "",
+        "text": "S",
+        "title": "Move south",
+        "click": "move"
+      },
+      {
+        "id": "",
+        "text": "U",
+        "title": "Move up",
+        "click": "move"
+      },
+      {
+        "id": "",
+        "text": "D",
+        "title": "Move down",
+        "click": "move"
+      },
+      {
+        "id": "station-hearth",
+        "text": "Hearth COOKING CRAFT",
+        "title": "Hearth: Cooking. Click to craft.",
+        "click": "craft_open"
+      },
+      {
+        "id": "npc-shop-marta",
+        "text": "Shop",
+        "title": "Trade with Marta",
+        "click": "open_shop"
+      },
+      {
+        "id": "npc-quest-marta",
+        "text": "Quest",
+        "title": "Has a quest for you: talk to Marta",
+        "click": "open_quests"
+      },
+      {
+        "id": "mobile-tab-fight",
+        "text": "Fight",
+        "title": null,
+        "click": "mobile_tab"
+      },
+      {
+        "id": "mobile-tab-world",
+        "text": "World",
+        "title": null,
+        "click": "mobile_tab"
+      },
+      {
+        "id": "mobile-tab-hero",
+        "text": "Hero 2",
+        "title": null,
+        "click": "mobile_tab"
+      }
+    ]
+  }
+}

@@ -1,0 +1,749 @@
+{
+  "startedAt": "2026-12-19T13:18:06.047Z",
+  "seed": 1016,
+  "steps": 43,
+  "nodes": {
+    "Tamarack Reach|19, 11|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "19, 11",
+      "seen": 1
+    },
+    "Tamarack Reach|19, 12|Cold Creek": {
+      "scene": "Cold Creek",
+      "desc": "Still black water, skinned with ice at the edges.",
+      "zone": "Tamarack Reach",
+      "coords": "19, 12",
+      "seen": 1
+    },
+    "Tamarack Reach|19, 13|Cold Creek": {
+      "scene": "Cold Creek",
+      "desc": "Still black water, skinned with ice at the edges.",
+      "zone": "Tamarack Reach",
+      "coords": "19, 13",
+      "seen": 1
+    },
+    "Tamarack Reach|19, 14|Cold Creek": {
+      "scene": "Cold Creek",
+      "desc": "Still black water, skinned with ice at the edges.",
+      "zone": "Tamarack Reach",
+      "coords": "19, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|18, 14|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "18, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|17, 14|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "17, 14",
+      "seen": 1
+    },
+    "Tamarack Reach|17, 15|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "17, 15",
+      "seen": 1
+    },
+    "Tamarack Reach|16, 15|Spruce Wood": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "16, 15",
+      "seen": 1
+    },
+    "The King's Chase|23, 0|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 0",
+      "seen": 1
+    },
+    "The King's Chase|23, 1|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 1",
+      "seen": 1
+    },
+    "The King's Chase|23, 2|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 2",
+      "seen": 1
+    },
+    "The King's Chase|23, 3|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 3",
+      "seen": 1
+    },
+    "The King's Chase|23, 4|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 4",
+      "seen": 1
+    },
+    "The King's Chase|23, 5|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 5",
+      "seen": 1
+    },
+    "The King's Chase|23, 6|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 6",
+      "seen": 1
+    },
+    "The King's Chase|23, 7|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 7",
+      "seen": 1
+    },
+    "The King's Chase|23, 8|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 8",
+      "seen": 1
+    },
+    "The King's Chase|23, 9|The Hart's Ford": {
+      "scene": "The Hart's Ford",
+      "desc": "The ride crosses the water on a paved ford. Beside the stones the bank is scored in long grooves, as if something heavy had been dragged across, many times.",
+      "zone": "The King's Chase",
+      "coords": "23, 9",
+      "seen": 1
+    },
+    "The King's Chase|23, 10|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 10",
+      "seen": 1
+    },
+    "The King's Chase|23, 11|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 11",
+      "seen": 1
+    },
+    "The King's Chase|23, 12|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 12",
+      "seen": 1
+    },
+    "The King's Chase|23, 13|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 13",
+      "seen": 1
+    },
+    "The King's Chase|23, 14|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 14",
+      "seen": 1
+    },
+    "The King's Chase|23, 15|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 15",
+      "seen": 1
+    },
+    "The King's Chase|23, 16|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 16",
+      "seen": 1
+    },
+    "The King's Chase|23, 17|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 17",
+      "seen": 1
+    },
+    "The King's Chase|23, 18|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 18",
+      "seen": 1
+    },
+    "The King's Chase|23, 19|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 19",
+      "seen": 1
+    },
+    "The King's Chase|23, 20|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 20",
+      "seen": 1
+    },
+    "The King's Chase|23, 21|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 21",
+      "seen": 1
+    },
+    "The King's Chase|23, 22|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 22",
+      "seen": 1
+    },
+    "The King's Chase|23, 23|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 23",
+      "seen": 1
+    },
+    "The King's Chase|23, 24|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 24",
+      "seen": 1
+    },
+    "The King's Chase|23, 25|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 25",
+      "seen": 1
+    },
+    "The King's Chase|23, 26|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 26",
+      "seen": 1
+    },
+    "The King's Chase|23, 27|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 27",
+      "seen": 1
+    },
+    "The King's Chase|23, 28|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 28",
+      "seen": 1
+    },
+    "The King's Chase|23, 29|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 29",
+      "seen": 1
+    },
+    "The King's Chase|23, 30|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 30",
+      "seen": 1
+    },
+    "The King's Chase|23, 31|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 31",
+      "seen": 1
+    },
+    "The King's Chase|23, 32|The King's Ride": {
+      "scene": "The King's Ride",
+      "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+      "zone": "The King's Chase",
+      "coords": "23, 32",
+      "seen": 1
+    },
+    "The King's Chase|23, 33|The Pit's Rim": {
+      "scene": "The Pit's Rim",
+      "desc": "Broken ground round the lip of a pit. Iron stakes are driven in all the way round, forty of them, with a hawser of plaited hide run through the eyes. The hawser has been dragged taut toward the middle, and some of the stakes have come out.",
+      "zone": "The King's Chase",
+      "coords": "23, 33",
+      "seen": 1
+    },
+    "The King's Chase|23, 34|The Mother's Pit": {
+      "scene": "The Mother's Pit",
+      "desc": "A pit as wide as a market square, its sides worn glassy by the turning of something very large. Something fills it, coil on coil, and moves.",
+      "zone": "The King's Chase",
+      "coords": "23, 34",
+      "seen": 1
+    }
+  },
+  "edges": {
+    "Tamarack Reach|19, 11|Spruce Wood": {
+      "south": "Tamarack Reach|19, 12|Cold Creek"
+    },
+    "Tamarack Reach|19, 12|Cold Creek": {
+      "south": "Tamarack Reach|19, 13|Cold Creek"
+    },
+    "Tamarack Reach|19, 13|Cold Creek": {
+      "south": "Tamarack Reach|19, 14|Cold Creek"
+    },
+    "Tamarack Reach|19, 14|Cold Creek": {
+      "west": "Tamarack Reach|18, 14|Spruce Wood"
+    },
+    "Tamarack Reach|18, 14|Spruce Wood": {
+      "west": "Tamarack Reach|17, 14|Spruce Wood"
+    },
+    "Tamarack Reach|17, 14|Spruce Wood": {
+      "south": "Tamarack Reach|17, 15|Spruce Wood"
+    },
+    "Tamarack Reach|17, 15|Spruce Wood": {
+      "west": "Tamarack Reach|16, 15|Spruce Wood"
+    },
+    "Tamarack Reach|16, 15|Spruce Wood": {
+      "south": "The King's Chase|23, 0|The King's Ride"
+    },
+    "The King's Chase|23, 0|The King's Ride": {
+      "south": "The King's Chase|23, 1|The King's Ride"
+    },
+    "The King's Chase|23, 1|The King's Ride": {
+      "south": "The King's Chase|23, 2|The King's Ride"
+    },
+    "The King's Chase|23, 2|The King's Ride": {
+      "south": "The King's Chase|23, 3|The King's Ride"
+    },
+    "The King's Chase|23, 3|The King's Ride": {
+      "south": "The King's Chase|23, 4|The King's Ride"
+    },
+    "The King's Chase|23, 4|The King's Ride": {
+      "south": "The King's Chase|23, 5|The King's Ride"
+    },
+    "The King's Chase|23, 5|The King's Ride": {
+      "south": "The King's Chase|23, 6|The King's Ride"
+    },
+    "The King's Chase|23, 6|The King's Ride": {
+      "south": "The King's Chase|23, 7|The King's Ride"
+    },
+    "The King's Chase|23, 7|The King's Ride": {
+      "south": "The King's Chase|23, 8|The King's Ride"
+    },
+    "The King's Chase|23, 8|The King's Ride": {
+      "south": "The King's Chase|23, 9|The Hart's Ford"
+    },
+    "The King's Chase|23, 9|The Hart's Ford": {
+      "south": "The King's Chase|23, 10|The King's Ride"
+    },
+    "The King's Chase|23, 10|The King's Ride": {
+      "south": "The King's Chase|23, 11|The King's Ride"
+    },
+    "The King's Chase|23, 11|The King's Ride": {
+      "south": "The King's Chase|23, 12|The King's Ride"
+    },
+    "The King's Chase|23, 12|The King's Ride": {
+      "south": "The King's Chase|23, 13|The King's Ride"
+    },
+    "The King's Chase|23, 13|The King's Ride": {
+      "south": "The King's Chase|23, 14|The King's Ride"
+    },
+    "The King's Chase|23, 14|The King's Ride": {
+      "south": "The King's Chase|23, 15|The King's Ride"
+    },
+    "The King's Chase|23, 15|The King's Ride": {
+      "south": "The King's Chase|23, 16|The King's Ride"
+    },
+    "The King's Chase|23, 16|The King's Ride": {
+      "south": "The King's Chase|23, 17|The King's Ride"
+    },
+    "The King's Chase|23, 17|The King's Ride": {
+      "south": "The King's Chase|23, 18|The King's Ride"
+    },
+    "The King's Chase|23, 18|The King's Ride": {
+      "south": "The King's Chase|23, 19|The King's Ride"
+    },
+    "The King's Chase|23, 19|The King's Ride": {
+      "south": "The King's Chase|23, 20|The King's Ride"
+    },
+    "The King's Chase|23, 20|The King's Ride": {
+      "south": "The King's Chase|23, 21|The King's Ride"
+    },
+    "The King's Chase|23, 21|The King's Ride": {
+      "south": "The King's Chase|23, 22|The King's Ride"
+    },
+    "The King's Chase|23, 22|The King's Ride": {
+      "south": "The King's Chase|23, 23|The King's Ride"
+    },
+    "The King's Chase|23, 23|The King's Ride": {
+      "south": "The King's Chase|23, 24|The King's Ride"
+    },
+    "The King's Chase|23, 24|The King's Ride": {
+      "south": "The King's Chase|23, 25|The King's Ride"
+    },
+    "The King's Chase|23, 25|The King's Ride": {
+      "south": "The King's Chase|23, 26|The King's Ride"
+    },
+    "The King's Chase|23, 26|The King's Ride": {
+      "south": "The King's Chase|23, 27|The King's Ride"
+    },
+    "The King's Chase|23, 27|The King's Ride": {
+      "south": "The King's Chase|23, 28|The King's Ride"
+    },
+    "The King's Chase|23, 28|The King's Ride": {
+      "south": "The King's Chase|23, 29|The King's Ride"
+    },
+    "The King's Chase|23, 29|The King's Ride": {
+      "south": "The King's Chase|23, 30|The King's Ride"
+    },
+    "The King's Chase|23, 30|The King's Ride": {
+      "south": "The King's Chase|23, 31|The King's Ride"
+    },
+    "The King's Chase|23, 31|The King's Ride": {
+      "south": "The King's Chase|23, 32|The King's Ride"
+    },
+    "The King's Chase|23, 32|The King's Ride": {
+      "south": "The King's Chase|23, 33|The Pit's Rim"
+    },
+    "The King's Chase|23, 33|The Pit's Rim": {
+      "south": "The King's Chase|23, 34|The Mother's Pit"
+    }
+  },
+  "scenes": {
+    "Spruce Wood": {
+      "descs": {
+        "Black spruce, close and dark, hung with old man's beard.": 5
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    },
+    "Cold Creek": {
+      "descs": {
+        "Still black water, skinned with ice at the edges.": 3
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    },
+    "The King's Ride": {
+      "descs": {
+        "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.": 32
+      },
+      "zones": [
+        "The King's Chase"
+      ]
+    },
+    "The Hart's Ford": {
+      "descs": {
+        "The ride crosses the water on a paved ford. Beside the stones the bank is scored in long grooves, as if something heavy had been dragged across, many times.": 1
+      },
+      "zones": [
+        "The King's Chase"
+      ]
+    },
+    "The Pit's Rim": {
+      "descs": {
+        "Broken ground round the lip of a pit. Iron stakes are driven in all the way round, forty of them, with a hawser of plaited hide run through the eyes. The hawser has been dragged taut toward the middle, and some of the stakes have come out.": 1
+      },
+      "zones": [
+        "The King's Chase"
+      ]
+    },
+    "The Mother's Pit": {
+      "descs": {
+        "A pit as wide as a market square, its sides worn glassy by the turning of something very large. Something fills it, coil on coil, and moves.": 1
+      },
+      "zones": [
+        "The King's Chase"
+      ]
+    }
+  },
+  "trace": [
+    {
+      "step": 1,
+      "via": "south",
+      "key": "Tamarack Reach|19, 12|Cold Creek",
+      "dead": false
+    },
+    {
+      "step": 2,
+      "via": "south",
+      "key": "Tamarack Reach|19, 13|Cold Creek",
+      "dead": false
+    },
+    {
+      "step": 3,
+      "via": "south",
+      "key": "Tamarack Reach|19, 14|Cold Creek",
+      "dead": false
+    },
+    {
+      "step": 4,
+      "via": "west",
+      "key": "Tamarack Reach|18, 14|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 5,
+      "via": "west",
+      "key": "Tamarack Reach|17, 14|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 6,
+      "via": "south",
+      "key": "Tamarack Reach|17, 15|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 7,
+      "via": "west",
+      "key": "Tamarack Reach|16, 15|Spruce Wood",
+      "dead": false
+    },
+    {
+      "step": 8,
+      "via": "south",
+      "key": "The King's Chase|23, 0|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 9,
+      "via": "south",
+      "key": "The King's Chase|23, 1|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 10,
+      "via": "south",
+      "key": "The King's Chase|23, 2|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 11,
+      "via": "south",
+      "key": "The King's Chase|23, 3|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 12,
+      "via": "south",
+      "key": "The King's Chase|23, 4|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 13,
+      "via": "south",
+      "key": "The King's Chase|23, 5|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 14,
+      "via": "south",
+      "key": "The King's Chase|23, 6|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 15,
+      "via": "south",
+      "key": "The King's Chase|23, 7|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 16,
+      "via": "south",
+      "key": "The King's Chase|23, 8|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 17,
+      "via": "south",
+      "key": "The King's Chase|23, 9|The Hart's Ford",
+      "dead": false
+    },
+    {
+      "step": 18,
+      "via": "south",
+      "key": "The King's Chase|23, 10|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 19,
+      "via": "south",
+      "key": "The King's Chase|23, 11|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 20,
+      "via": "south",
+      "key": "The King's Chase|23, 12|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 21,
+      "via": "south",
+      "key": "The King's Chase|23, 13|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 22,
+      "via": "south",
+      "key": "The King's Chase|23, 14|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 23,
+      "via": "south",
+      "key": "The King's Chase|23, 15|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 24,
+      "via": "south",
+      "key": "The King's Chase|23, 16|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 25,
+      "via": "south",
+      "key": "The King's Chase|23, 17|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 26,
+      "via": "south",
+      "key": "The King's Chase|23, 18|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 27,
+      "via": "south",
+      "key": "The King's Chase|23, 19|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 28,
+      "via": "south",
+      "key": "The King's Chase|23, 20|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 29,
+      "via": "south",
+      "key": "The King's Chase|23, 21|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 30,
+      "via": "south",
+      "key": "The King's Chase|23, 22|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 31,
+      "via": "south",
+      "key": "The King's Chase|23, 23|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 32,
+      "via": "south",
+      "key": "The King's Chase|23, 24|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 33,
+      "via": "south",
+      "key": "The King's Chase|23, 25|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 34,
+      "via": "south",
+      "key": "The King's Chase|23, 26|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 35,
+      "via": "south",
+      "key": "The King's Chase|23, 27|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 36,
+      "via": "south",
+      "key": "The King's Chase|23, 28|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 37,
+      "via": "south",
+      "key": "The King's Chase|23, 29|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 38,
+      "via": "south",
+      "key": "The King's Chase|23, 30|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 39,
+      "via": "south",
+      "key": "The King's Chase|23, 31|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 40,
+      "via": "south",
+      "key": "The King's Chase|23, 32|The King's Ride",
+      "dead": false
+    },
+    {
+      "step": 41,
+      "via": "south",
+      "key": "The King's Chase|23, 33|The Pit's Rim",
+      "dead": false
+    },
+    {
+      "step": 42,
+      "via": "south",
+      "key": "The King's Chase|23, 34|The Mother's Pit",
+      "dead": false
+    },
+    {
+      "step": 43,
+      "via": "south",
+      "key": null,
+      "dead": true
+    }
+  ],
+  "errors": [],
+  "endedAt": "2026-12-19T13:19:04.070Z",
+  "elapsedMs": 57682
+}

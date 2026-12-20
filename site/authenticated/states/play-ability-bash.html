@@ -1,0 +1,2393 @@
+<!DOCTYPE html>
+<!DOCTYPE html><html phx-r="" lang="en" data-theme="light" data-theme-source="system"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="fDQ2CjREaCYoVTsuYS9RZFBoIS0HEHA41rGKypZtPfue9c2P3ZQaLW7J">
+    <link rel="icon" href="/favicon-b973150a2c1888e8765163127335d40c.ico?vsn=d" sizes="48x48">
+    <link rel="icon" href="/images/favicon-8a54dd45355c459e0bdf55f1a217444c.svg?vsn=d" type="image/svg+xml">
+    <link rel="apple-touch-icon" href="/images/apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png?vsn=d">
+    <title phx-r="" data-default="Weirholt">Wayfareradte</title>
+    <link phx-track-static="" rel="stylesheet" href="/assets/css/app-0da2253e99492c69af8f837748c153f7.css?vsn=d">
+    <script defer="" phx-track-static="" type="text/javascript" src="/assets/js/app-818495310f94009ad8ac8df0756abe88.js?vsn=d">
+    </script>
+    <script>
+      (() => {
+        const systemTheme = () => matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+
+        const setTheme = (theme) => {
+          if (theme === "system") {
+            localStorage.removeItem("phx:theme");
+            document.documentElement.setAttribute("data-theme", systemTheme());
+            document.documentElement.setAttribute("data-theme-source", "system");
+          } else {
+            localStorage.setItem("phx:theme", theme);
+            document.documentElement.setAttribute("data-theme", theme);
+            document.documentElement.setAttribute("data-theme-source", "user");
+          }
+        };
+        if (!document.documentElement.hasAttribute("data-theme")) {
+          setTheme(localStorage.getItem("phx:theme") || "system");
+        }
+        window.addEventListener("storage", (e) => e.key === "phx:theme" && setTheme(e.newValue || "system"));
+        window.addEventListener("phx:set-theme", (e) => setTheme(e.target.dataset.phxTheme));
+
+        matchMedia("(prefers-color-scheme: dark)").addEventListener("change", (e) => {
+          if (document.documentElement.getAttribute("data-theme-source") === "system") {
+            document.documentElement.setAttribute("data-theme", systemTheme());
+          }
+        });
+      })();
+    </script>
+  </head>
+  <body data-phx-root-id="">
+    <div id="phx-GPJdbrYrI0zIvYvy" data-phx-main="" data-phx-session="SFMyNTY.g2gDaAJhBnQAAAAIdwJpZG0AAAAUcGh4LUdQSmRicllySTB6SXZZdnl3B3Nlc3Npb250AAAAAHcEdmlld3cWRWxpeGlyLlJwZ1dlYi5HYW1lTGl2ZXcKcGFyZW50X3BpZHcDbmlsdwZyb3V0ZXJ3FEVsaXhpci5ScGdXZWIuUm91dGVydwhyb290X3BpZHcDbmlsdwlyb290X3ZpZXd3FkVsaXhpci5ScGdXZWIuR2FtZUxpdmV3EWxpdmVfc2Vzc2lvbl9uYW1ldxpyZXF1aXJlX2F1dGhlbnRpY2F0ZWRfdXNlcm4GAGawbImiAWIAAVGA.Pk3mDRsnyeNru3JI1g0n_vDSW506pzsn2z1c2tiplSY" data-phx-static="SFMyNTY.g2gDaAJhBnQAAAADdwJpZG0AAAAUcGh4LUdQSmRicllySTB6SXZZdnl3BWZsYXNodAAAAAB3CmFzc2lnbl9uZXdsAAAAAXcNY3VycmVudF9zY29wZWpuBgBmsGyJogFiAAFRgA.mR8CRkD2_q3QgayXSx_iuFpHz7PJC64eojjqYduud3c" data-phx-root-id="phx-GPJdbrYrI0zIvYvy" class="phx-connected"><div phx-r="" class="h-dvh overflow-hidden bg-base-300 text-base-content">
+  
+  <div phx-r="" id="client" phx-hook="RpgWeb.GameLive.GameKeys" data-bindings="{&quot;Ctrl+Digit4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;Numpad9&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyT&quot;:[&quot;teleport_toggle&quot;,{}],&quot;Digit4&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;4&quot;}],&quot;KeyB&quot;:[&quot;toggle_shop&quot;,{}],&quot;KeyK&quot;:[&quot;cards_toggle&quot;,{}],&quot;Digit1&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;1&quot;}],&quot;Numpad2&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;Ctrl+Numpad1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;ArrowLeft&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Numpad5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Ctrl+Numpad4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;KeyR&quot;:[&quot;ranks_toggle&quot;,{}],&quot;Enter&quot;:[&quot;client:focus_chat&quot;,{}],&quot;PageDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Digit6&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;6&quot;}],&quot;Ctrl+KeyA&quot;:[&quot;attack_target&quot;,{}],&quot;KeyI&quot;:[&quot;toggle_inventory&quot;,{}],&quot;Ctrl+Digit5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Digit8&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;8&quot;}],&quot;Numpad4&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Digit1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;Digit3&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;3&quot;}],&quot;Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:1}],&quot;Numpad3&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;Ctrl+Digit3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Numpad6&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;Shift+Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:-1}],&quot;ArrowUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;KeyL&quot;:[&quot;toggle_level_up&quot;,{}],&quot;ArrowDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;KeyJ&quot;:[&quot;toggle_quests&quot;,{}],&quot;Digit2&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;2&quot;}],&quot;Digit7&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;7&quot;}],&quot;Ctrl+Digit2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;ArrowRight&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;PageUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyM&quot;:[&quot;meter_toggle&quot;,{}],&quot;Numpad5&quot;:[&quot;command&quot;,{&quot;command&quot;:&quot;/look&quot;}],&quot;Numpad8&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;Digit5&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;5&quot;}]}" data-capturing="false" data-keys-open="false" class="flex h-full flex-col gap-2 p-2 text-sm">
+    <header phx-r="" class="flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 rounded border border-base-content/10 bg-base-100 px-3 py-1.5">
+  <div class="flex items-center gap-2 min-w-0">
+    <svg phx-r="" id="game-logo" class="size-6 shrink-0 text-primary" viewBox="0 0 32 32" fill="none" role="img" aria-label="Weirholt" xmlns="http://www.w3.org/2000/svg" data-phx-id="m1-phx-GPJdbrYrI0zIvYvy">
+  <path fill="currentColor" d="M3 20.5C6.5 14.5 10.5 12 16 12s9.5 2.5 13 8.5Z"></path>
+  <path fill="currentColor" d="M11.5 4.5 15 13H8Z"></path>
+  <path fill="currentColor" d="M19.5 2 23.6 12.5h-8.2Z"></path>
+  <path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 23.5H29"></path>
+  <path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4.5 28.5q2.75-2.4 5.5 0t5.5 0t5.5 0t5.5 0"></path>
+</svg>
+    <span id="game-brand" class="font-semibold truncate max-lg:hidden">Weirholt</span>
+    <span class="truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content">
+      <span class="max-lg:hidden">·</span> Wayfareradte
+    </span>
+  </div>
+  <nav id="game-tools" aria-label="Windows" class="flex items-center gap-1 max-lg:order-last max-lg:grid max-lg:w-full max-lg:grid-cols-4 max-lg:hidden">
+    <button phx-r="" id="leaderboard-button" type="button" phx-click="ranks_toggle" title="The leaderboards: who stands where (R)" class="btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10" data-phx-id="m2-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-trophy-micro size-4" data-phx-id="m3-phx-GPJdbrYrI0zIvYvy"></span>
+  <span class="lg:max-xl:sr-only">Ranks</span>
+</button>
+    <button phx-r="" id="meter-button" type="button" phx-click="meter_toggle" aria-pressed="false" title="The damage meter: you and your group (M)" class="btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10" data-phx-id="m4-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-chart-bar-micro size-4" data-phx-id="m5-phx-GPJdbrYrI0zIvYvy"></span>
+  <span class="lg:max-xl:sr-only">Meter</span>
+</button>
+    <button phx-r="" id="teleport-button" type="button" phx-click="teleport_toggle" title="Teleport to a town you have unlocked (T)" class="btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10" data-phx-id="m6-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-map-pin-micro size-4" data-phx-id="m7-phx-GPJdbrYrI0zIvYvy"></span>
+  <span class="lg:max-xl:sr-only">Teleport</span>
+</button>
+    
+    <div id="game-tools-more" phx-click-away="[[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]" class="contents lg:relative lg:block">
+      <button id="more-tools-button" type="button" aria-haspopup="true" aria-controls="more-tools" phx-click="[[&quot;toggle_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;,&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]" class="btn btn-ghost btn-xs gap-1 border-base-content/10 transition duration-150 active:scale-95 max-lg:hidden" title="More windows">
+        <span phx-r="" class="hero-ellipsis-horizontal-micro size-4" data-phx-id="m8-phx-GPJdbrYrI0zIvYvy"></span>
+        <span class="lg:max-xl:sr-only">More</span>
+      </button>
+      <div id="more-tools" class="contents lg:absolute lg:right-0 lg:top-full lg:z-40 lg:mt-1 lg:hidden lg:w-44 lg:flex-col lg:gap-0.5 lg:rounded-lg lg:border lg:border-base-content/10 lg:bg-base-100 lg:p-1 lg:shadow-xl">
+        <button phx-r="" id="cards-button" type="button" phx-click="[[&quot;push&quot;,{&quot;event&quot;:&quot;cards_toggle&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]" title="Your collectible cards and their sets (K)" class="btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0" data-phx-id="m9-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-rectangle-stack-micro size-4" data-phx-id="m10-phx-GPJdbrYrI0zIvYvy"></span>
+  <span class="">Cards</span>
+</button>
+        <button phx-r="" id="storage-button" type="button" phx-click="[[&quot;push&quot;,{&quot;event&quot;:&quot;storage_toggle&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]" title="Your account and guild storage (use it in a town)" class="btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0" data-phx-id="m11-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-archive-box-micro size-4" data-phx-id="m12-phx-GPJdbrYrI0zIvYvy"></span>
+  <span class="">Storage</span>
+</button>
+        <button phx-r="" id="compound-button" type="button" phx-click="[[&quot;push&quot;,{&quot;event&quot;:&quot;compound_button&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]" title="Go out to your guild's land from a town, or see its map when you are there" class="btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0" data-phx-id="m13-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-flag-micro size-4" data-phx-id="m14-phx-GPJdbrYrI0zIvYvy"></span>
+  <span class="">Compound</span>
+</button>
+        <button phx-r="" id="hunt-button" type="button" phx-click="[[&quot;push&quot;,{&quot;event&quot;:&quot;hunt_toggle&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]" title="Hunt the creatures you have killed enough of" class="btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0" data-phx-id="m15-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-viewfinder-circle-micro size-4" data-phx-id="m16-phx-GPJdbrYrI0zIvYvy"></span>
+  <span class="">Hunt</span>
+</button>
+        <button phx-r="" id="autogather-button" type="button" phx-click="[[&quot;push&quot;,{&quot;event&quot;:&quot;autogather_toggle&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]" title="Gather the nodes whose cards you own, one after another" class="btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0" data-phx-id="m17-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-arrow-path-rounded-square-micro size-4" data-phx-id="m18-phx-GPJdbrYrI0zIvYvy"></span>
+  <span class="">Auto-gather</span>
+</button>
+        <button phx-r="" id="keybindings-button" type="button" phx-click="[[&quot;push&quot;,{&quot;event&quot;:&quot;open_keybindings&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]" title="Change your hotkeys" class="btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0" data-phx-id="m19-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-command-line-micro size-4" data-phx-id="m20-phx-GPJdbrYrI0zIvYvy"></span>
+  <span class="">Keys</span>
+</button>
+        <button phx-r="" id="display-button" type="button" phx-click="[[&quot;push&quot;,{&quot;event&quot;:&quot;display_open&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]" title="What the log shows, and the chat window" class="btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0" data-phx-id="m21-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-adjustments-horizontal-micro size-4" data-phx-id="m22-phx-GPJdbrYrI0zIvYvy"></span>
+  <span class="">Display</span>
+</button>
+      </div>
+    </div>
+  </nav>
+  <div class="flex items-center gap-2">
+    
+    <span id="latency" phx-hook="RpgWeb.GameLive.TopBar.Latency" phx-update="ignore" class="whitespace-nowrap rounded bg-base-300 px-2 py-0.5 font-mono text-xs text-error" title="Round trip time to the server">Latency: 507 ms</span>
+    
+    <a id="changelog-link" href="/changelog" target="_blank" rel="noopener" phx-click="[[&quot;hide&quot;,{&quot;to&quot;:&quot;#changelog-new-dot&quot;}]]" class="btn btn-ghost btn-xs relative gap-1" title="New updates since you last looked">
+      <span phx-r="" class="hero-newspaper-micro size-4" data-phx-id="m23-phx-GPJdbrYrI0zIvYvy"></span>
+      <span class="hidden sm:inline">Updates</span>
+      <span id="changelog-new-dot" class="absolute -right-0.5 -top-0.5 flex size-2.5">
+        <span class="absolute inline-flex size-full animate-ping rounded-full bg-primary opacity-60 motion-reduce:animate-none"></span>
+        <span class="relative inline-flex size-2.5 rounded-full bg-primary"></span>
+        <span class="sr-only">New</span>
+      </span>
+    </a>
+    
+    <a id="wiki-link" href="/wiki/items" target="_blank" rel="noopener" class="btn btn-ghost btn-xs gap-1" title="Wiki: every item in the game">
+      <span phx-r="" class="hero-book-open-micro size-4" data-phx-id="m24-phx-GPJdbrYrI0zIvYvy"></span>
+      <span class="hidden sm:inline">Wiki</span>
+    </a>
+    <a id="discord-link" href="https://discord.gg/NApxc8FHG" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-xs gap-1" title="Join the community on Discord">
+      
+      <svg id="discord-logo" class="size-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+        <path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"></path>
+      </svg>
+      <span class="hidden sm:inline">Discord</span>
+    </a>
+    <a phx-r="" href="/characters" data-phx-link="redirect" data-phx-link-state="push" class="btn btn-xs" data-phx-id="m25-phx-GPJdbrYrI0zIvYvy">Quit</a>
+  </div>
+</header>
+ 
+
+    <div phx-r="" class="pointer-events-none fixed inset-x-0 top-14 z-40 flex justify-center px-3 sm:justify-end sm:px-4">
+  <div id="welcome" role="status" phx-click="[[&quot;hide&quot;,{&quot;to&quot;:&quot;#welcome&quot;,&quot;transition&quot;:[[&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;],[&quot;opacity-0&quot;,&quot;-translate-y-2&quot;]]}],[&quot;push&quot;,{&quot;event&quot;:&quot;welcome_dismiss&quot;}]]" phx-mounted="[[&quot;transition&quot;,{&quot;time&quot;:500,&quot;transition&quot;:[[&quot;ease-out&quot;,&quot;duration-500&quot;],[&quot;opacity-0&quot;,&quot;-translate-y-3&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;]]}]]" phx-remove="[[&quot;hide&quot;,{&quot;transition&quot;:[[&quot;ease-in&quot;,&quot;duration-300&quot;],[&quot;opacity-100&quot;],[&quot;opacity-0&quot;,&quot;-translate-y-2&quot;]]}]]" class="group pointer-events-auto flex w-full max-w-sm cursor-pointer items-center gap-2 rounded-full border border-primary/30 bg-base-100/95 px-3 py-1.5 shadow-lg shadow-black/20 backdrop-blur transition hover:border-primary/60 sm:w-auto sm:min-w-72 sm:gap-4 sm:rounded-xl sm:px-5 sm:py-3 sm:shadow-xl sm:shadow-black/30 opacity-100 translate-y-0">
+    <svg data-phx-id="m26-phx-GPJdbrYrI0zIvYvy" phx-r="" id="welcome-logo" class="size-6 shrink-0 text-primary sm:size-12" viewBox="0 0 32 32" fill="none" role="img" aria-label="Weirholt" xmlns="http://www.w3.org/2000/svg">
+  <path fill="currentColor" d="M3 20.5C6.5 14.5 10.5 12 16 12s9.5 2.5 13 8.5Z"></path>
+  <path fill="currentColor" d="M11.5 4.5 15 13H8Z"></path>
+  <path fill="currentColor" d="M19.5 2 23.6 12.5h-8.2Z"></path>
+  <path stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M3 23.5H29"></path>
+  <path stroke="currentColor" stroke-width="2.2" stroke-linecap="round" d="M4.5 28.5q2.75-2.4 5.5 0t5.5 0t5.5 0t5.5 0"></path>
+</svg>
+    <div class="min-w-0 flex-1">
+      <p id="welcome-brand" class="hidden font-serif text-2xl leading-tight tracking-wide sm:block">
+        Weirholt
+      </p>
+      <p id="welcome-greeting" class="truncate text-sm">
+        Welcome, <span class="font-semibold">Wayfareradte</span>.
+      </p>
+      <p id="welcome-where" class="hidden truncate text-xs text-base-content/60 sm:block">
+        Hollowbrook · 1 adventurer online
+      </p>
+    </div>
+    <button id="welcome-dismiss" type="button" aria-label="Dismiss" phx-click="[[&quot;hide&quot;,{&quot;to&quot;:&quot;#welcome&quot;,&quot;transition&quot;:[[&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;],[&quot;opacity-0&quot;,&quot;-translate-y-2&quot;]]}],[&quot;push&quot;,{&quot;event&quot;:&quot;welcome_dismiss&quot;}]]" class="shrink-0 rounded p-0.5 sm:self-start text-base-content/40 transition-colors group-hover:text-base-content/80">
+      <span data-phx-id="m27-phx-GPJdbrYrI0zIvYvy" phx-r="" class="hero-x-mark-micro size-4"></span>
+    </button>
+  </div>
+</div>
+    
+    <div id="game-panels" data-mobile-tab="fight" class="flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto pt-2 max-lg:[&amp;&gt;div&gt;*]:shrink-0 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)_16rem] lg:gap-2 lg:overflow-hidden lg:pt-0">
+      
+      <div phx-r="" class="flex min-h-0 flex-col gap-3 pt-2 max-lg:contents lg:overflow-y-auto [&amp;&gt;*]:shrink-0" data-phx-id="m28-phx-GPJdbrYrI0zIvYvy">
+  <section phx-r="" class="relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 max-lg:order-first" data-phx-id="m29-phx-GPJdbrYrI0zIvYvy">
+  <h2 class="absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60">
+    Vitals: Wayfareradte
+  </h2>
+  
+    <div phx-r="" class="grid grid-cols-3 gap-2 lg:grid-cols-1 lg:gap-1.5">
+      <div phx-r="" id="hp-bar" class="flex items-center gap-2" data-phx-id="m30-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-heart-solid size-4 shrink-0 text-red-500" data-phx-id="m31-phx-GPJdbrYrI0zIvYvy"></span>
+  <div class="relative h-4 flex-1 overflow-hidden rounded-sm border border-black/40 bg-base-300">
+    <div class="h-full transition-[width] duration-300 bg-red-600" style="width: 100%">
+    </div>
+    
+    <span class="absolute inset-0 flex items-center justify-center text-[11px] font-semibold text-white [text-shadow:0_1px_1px_rgb(0_0_0)]">
+      58 / 58
+    </span>
+  </div>
+</div>
+      <div phx-r="" id="mp-bar" title="Rage" class="flex items-center gap-2" data-phx-id="m32-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-fire-solid size-4 shrink-0 text-orange-400" data-phx-id="m33-phx-GPJdbrYrI0zIvYvy"></span>
+  <div class="relative h-4 flex-1 overflow-hidden rounded-sm border border-black/40 bg-base-300">
+    <div class="h-full transition-[width] duration-300 bg-orange-700" style="width: 0%">
+    </div>
+    
+    <span class="absolute inset-0 flex items-center justify-center text-[11px] font-semibold text-white [text-shadow:0_1px_1px_rgb(0_0_0)]">
+      0 / 100
+    </span>
+  </div>
+</div>
+      <div phx-r="" id="xp-bar" class="flex items-center gap-2" data-phx-id="m34-phx-GPJdbrYrI0zIvYvy">
+  <span phx-r="" class="hero-star-solid size-4 shrink-0 text-amber-400" data-phx-id="m35-phx-GPJdbrYrI0zIvYvy"></span>
+  <div class="relative h-4 flex-1 overflow-hidden rounded-sm border border-black/40 bg-base-300">
+    <div class="h-full transition-[width] duration-300 bg-amber-500" style="width: 0%">
+    </div>
+    
+    <span class="absolute inset-0 flex items-center justify-center text-[11px] font-semibold text-white [text-shadow:0_1px_1px_rgb(0_0_0)]">
+      0.00%
+    </span>
+  </div>
+</div>
+    </div>
+  
+</section>
+
+  <section phx-r="" class="relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:hidden" data-phx-id="m36-phx-GPJdbrYrI0zIvYvy">
+  <h2 class="absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60">
+    Character
+  </h2>
+  
+    <div phx-r="" class="flex gap-0.5" data-phx-id="m37-phx-GPJdbrYrI0zIvYvy">
+  <button phx-click="stats_tab" phx-value-tab="main" class="btn btn-xs flex-1 px-1 btn-primary" aria-pressed="true">
+    Main
+  </button><button phx-click="stats_tab" phx-value-tab="guild" class="btn btn-xs flex-1 px-1 " aria-pressed="false">
+    Guild
+  </button><button phx-click="stats_tab" phx-value-tab="effects" class="btn btn-xs flex-1 px-1 " aria-pressed="false">
+    Effects
+  </button><button phx-click="stats_tab" phx-value-tab="group" class="btn btn-xs flex-1 px-1 " aria-pressed="false">
+    Group
+  </button>
+</div>
+    <div phx-r="" id="character-sheet" class="mt-2 rounded bg-black p-2 font-mono text-xs text-stone-200">
+      <div class="space-y-2">
+        <div>
+          <div class="font-bold text-white">Level 1</div>
+
+          <div id="class-name" class="text-stone-400">Warrior</div>
+        </div>
+
+        <dl class="grid grid-cols-[auto_1fr] gap-x-3">
+          <dt class="text-stone-400">Exp</dt>
+
+          <dd>0 (0.00%)</dd>
+
+          <dt class="text-stone-400">Next level</dt>
+
+          <dd>100</dd>
+        </dl>
+
+        <button id="stat-points-hint" phx-click="open_level_up" class="flex w-full items-center gap-1 rounded border border-amber-400/40 bg-amber-400/10 px-1.5 py-0.5 text-left text-amber-300 transition hover:bg-amber-400/20">
+          <span phx-r="" class="hero-sparkles-micro size-3" data-phx-id="m38-phx-GPJdbrYrI0zIvYvy"></span> 1 stat point to spend
+          <span class="ml-auto font-sans text-[10px] font-semibold uppercase tracking-wide">
+            Character
+          </span>
+        </button>
+
+        <dl id="attributes" class="grid grid-cols-[auto_1fr] gap-x-3">
+          
+            <dt class="text-stone-400">Strength</dt>
+
+            <dd>
+              <span class="">15</span>
+              
+            </dd>
+          
+            <dt class="text-stone-400">Constitution</dt>
+
+            <dd>
+              <span class="">14</span>
+              
+            </dd>
+          
+            <dt class="text-stone-400">Agility</dt>
+
+            <dd>
+              <span class="">11</span>
+              
+            </dd>
+          
+            <dt class="text-stone-400">Intelligence</dt>
+
+            <dd>
+              <span class="">6</span>
+              
+            </dd>
+          
+            <dt class="text-stone-400">Wisdom</dt>
+
+            <dd>
+              <span class="">7</span>
+              
+            </dd>
+          
+            <dt class="text-stone-400">Charisma</dt>
+
+            <dd>
+              <span class="">9</span>
+              
+            </dd>
+          
+        </dl>
+
+        <dl id="combat-stats" class="grid grid-cols-[auto_1fr] gap-x-3">
+          <dt class="text-stone-400">Damage</dt>
+
+          <dd>8 - 15</dd>
+
+          <dt class="text-stone-400">Armor</dt>
+
+          <dd>13</dd>
+
+          
+
+          <dt class="text-stone-400">Weapon</dt>
+
+          <dd id="weapon-name" class="truncate" title="Sword">
+            Rusty Longsword
+          </dd>
+
+          <dt class="text-stone-400">Atk Speed</dt>
+
+          <dd>4.3s</dd>
+
+          
+
+          <dt class="text-stone-400">Accuracy</dt>
+
+          <dd>72</dd>
+
+          <dt class="text-stone-400">Dodge</dt>
+
+          <dd>10%</dd>
+
+          <dt class="text-stone-400">Crit</dt>
+
+          <dd>5%</dd>
+
+          
+
+          
+
+          
+
+          
+
+          
+        </dl>
+
+        <dl class="grid grid-cols-[auto_1fr] gap-x-3">
+          <dt class="text-stone-400">Gold</dt>
+
+          <dd class="text-amber-300">0</dd>
+        </dl>
+      </div>
+
+      
+      
+
+      
+    </div>
+  
+</section>
+
+  <section phx-r="" class="relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 max-lg:hidden" data-phx-id="m39-phx-GPJdbrYrI0zIvYvy">
+  <h2 class="absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60">
+    Menu
+  </h2>
+  
+    <div phx-r="" id="menu-buttons" class="grid grid-cols-2 gap-1">
+      <button id="inventory-button" phx-click="open_inventory" class="btn btn-sm">
+        <span phx-r="" class="hero-briefcase-micro size-4" data-phx-id="m40-phx-GPJdbrYrI0zIvYvy"></span> Inventory
+      </button>
+
+      <button id="level-up-button" phx-click="open_level_up" class="btn btn-sm relative btn-accent" title="Your character sheet: level up, attributes, proficiencies and every skill, spell and passive">
+        <span phx-r="" class="hero-user-micro size-4" data-phx-id="m41-phx-GPJdbrYrI0zIvYvy"></span> Character
+        <span id="level-up-points-badge" class="absolute -top-1.5 -right-1.5 grid h-4 min-w-4 place-items-center rounded-full bg-amber-400 px-0.5 font-mono text-[10px] font-bold text-black">
+          2 <span class="sr-only">points to spend</span>
+        </span>
+      </button>
+
+      <button id="quests-button" phx-click="open_quests" class="btn btn-sm " title="Your quests, and what the people here ask of you">
+        <span phx-r="" class="hero-book-open-micro size-4" data-phx-id="m42-phx-GPJdbrYrI0zIvYvy"></span> Quests
+      </button>
+
+      <button id="examine-button" phx-click="examine_target" disabled="" class="btn btn-sm" title="Look at your target">
+        <span phx-r="" class="hero-magnifying-glass-micro size-4" data-phx-id="m43-phx-GPJdbrYrI0zIvYvy"></span> Examine
+      </button>
+    </div>
+  
+</section>
+</div> 
+      <div phx-r="" class="flex min-h-0 flex-col gap-2 pt-2 max-lg:contents">
+  
+  
+  
+  
+  
+  
+  <div id="spell-effects" role="region" aria-label="Your spell effects" class="flex shrink-0 items-center gap-1.5 overflow-x-auto rounded border border-base-content/10 bg-base-100 px-2 h-7 max-lg:hidden">
+    <span class="mx-auto text-xs uppercase tracking-[0.3em] text-base-content/30">
+      No spell effects
+    </span>
+    
+  </div>
+
+  
+
+  <section phx-r="" id="mobile-auto" aria-label="Auto-grind" class="overflow-hidden rounded-lg border bg-base-100 transition-colors duration-300 lg:hidden border-base-content/15" data-phx-id="m44-phx-GPJdbrYrI0zIvYvy">
+  <button id="mobile-auto-grind" type="button" phx-click="rotation_toggle_auto" aria-pressed="false" class="group flex h-14 w-full items-center gap-3 px-3 text-left transition duration-150 active:scale-[0.99] disabled:opacity-50 bg-base-200 active:bg-base-300">
+    <span class="grid size-9 shrink-0 place-items-center rounded-full transition-colors duration-300 bg-base-300 text-base-content/60">
+      <span phx-r="" class="hero-arrow-path size-5" data-phx-id="m45-phx-GPJdbrYrI0zIvYvy"></span>
+    </span>
+    <span class="min-w-0 flex-1">
+      <span class="block text-sm font-semibold leading-tight">Auto-grind</span>
+      <span id="mobile-auto-status" class="block truncate text-xs text-base-content/60">
+        Tap to fight on your own
+      </span>
+    </span>
+    <span id="mobile-auto-state" class="shrink-0 rounded-full px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wide transition-colors duration-300 bg-base-300 text-base-content/60">
+      off
+    </span>
+  </button>
+
+  <div phx-r="" id="mobile-auto-stance" role="radiogroup" aria-label="Auto-grind stance" class="grid grid-cols-2 gap-0.5 rounded border border-base-content/15 bg-base-200 p-0.5 mx-3 my-2" data-phx-id="m46-phx-GPJdbrYrI0zIvYvy">
+  <button id="mobile-auto-stance-aggressive" type="button" role="radio" aria-checked="true" phx-click="rotation_stance" phx-value-stance="aggressive" title="Aggressive: fight whatever is in the room" class="flex items-center justify-center gap-1 rounded-sm px-2 py-1 text-[11px] font-semibold transition duration-150 active:scale-[0.97] bg-error/20 text-error">
+    <span phx-r="" class="hero-fire-micro size-3.5" data-phx-id="m47-phx-GPJdbrYrI0zIvYvy"></span> Aggressive
+  </button><button id="mobile-auto-stance-defensive" type="button" role="radio" aria-checked="false" phx-click="rotation_stance" phx-value-stance="defensive" title="Defensive: only fight what attacks you" class="flex items-center justify-center gap-1 rounded-sm px-2 py-1 text-[11px] font-semibold transition duration-150 active:scale-[0.97] text-base-content/50 hover:bg-base-300 hover:text-base-content">
+    <span phx-r="" class="hero-shield-check-micro size-3.5" data-phx-id="m48-phx-GPJdbrYrI0zIvYvy"></span> Defensive
+  </button>
+</div>
+
+  <div class="h-0.5 bg-base-300" title="Global cooldown">
+    
+  </div>
+
+  <div id="mobile-target" class="px-3 pt-2 text-xs">
+    
+      <p class="flex items-center gap-1.5 text-base-content/60">
+        <span phx-r="" class="hero-eye-micro size-3.5 shrink-0" data-phx-id="m49-phx-GPJdbrYrI0zIvYvy"></span>
+        Nothing to fight in this room.
+      </p>
+    
+  </div>
+
+  <div class="flex items-center gap-1.5 px-3 pt-2">
+    <ol id="mobile-rotation" aria-label="Your rotation, most important first" class="flex min-w-0 flex-1 gap-1 overflow-x-auto [scrollbar-width:none]">
+      <li class="py-1.5 text-xs italic text-base-content/50">
+        No rotation: auto-grind only swings your weapon.
+      </li>
+      
+    </ol>
+    <button id="mobile-rotation-edit" type="button" phx-click="rotation_open" class="flex h-8 shrink-0 items-center gap-1 rounded border px-2.5 text-xs font-semibold transition active:scale-95 border-primary/50 bg-primary/15 text-primary">
+      <span phx-r="" class="hero-queue-list-micro size-4" data-phx-id="m50-phx-GPJdbrYrI0zIvYvy"></span>
+      Set up
+    </button>
+  </div>
+
+  <div id="mobile-exits" class="grid grid-cols-6 gap-1 p-3 pt-2" aria-label="Move">
+    <button id="mobile-move-north" type="button" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;dir&quot;:&quot;north&quot;},&quot;event&quot;:&quot;move&quot;}]]" aria-label="Move north" class="flex h-9 items-center justify-center gap-0.5 rounded border text-xs font-semibold transition duration-150 active:scale-95 border-primary/40 bg-primary/15 text-primary">
+      <span phx-r="" class="hero-arrow-up-micro size-3.5" data-phx-id="m51-phx-GPJdbrYrI0zIvYvy"></span>
+      N
+    </button><button id="mobile-move-south" type="button" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;dir&quot;:&quot;south&quot;},&quot;event&quot;:&quot;move&quot;}]]" aria-label="Move south" class="flex h-9 items-center justify-center gap-0.5 rounded border text-xs font-semibold transition duration-150 active:scale-95 border-primary/40 bg-primary/15 text-primary">
+      <span phx-r="" class="hero-arrow-down-micro size-3.5" data-phx-id="m52-phx-GPJdbrYrI0zIvYvy"></span>
+      S
+    </button><button id="mobile-move-west" type="button" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;dir&quot;:&quot;west&quot;},&quot;event&quot;:&quot;move&quot;}]]" aria-label="Move west" class="flex h-9 items-center justify-center gap-0.5 rounded border text-xs font-semibold transition duration-150 active:scale-95 border-primary/40 bg-primary/15 text-primary">
+      <span phx-r="" class="hero-arrow-left-micro size-3.5" data-phx-id="m53-phx-GPJdbrYrI0zIvYvy"></span>
+      W
+    </button><button id="mobile-move-east" type="button" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;dir&quot;:&quot;east&quot;},&quot;event&quot;:&quot;move&quot;}]]" aria-label="Move east" class="flex h-9 items-center justify-center gap-0.5 rounded border text-xs font-semibold transition duration-150 active:scale-95 border-primary/40 bg-primary/15 text-primary">
+      <span phx-r="" class="hero-arrow-right-micro size-3.5" data-phx-id="m54-phx-GPJdbrYrI0zIvYvy"></span>
+      E
+    </button><button id="mobile-move-up" type="button" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;dir&quot;:&quot;up&quot;},&quot;event&quot;:&quot;move&quot;}]]" disabled="" aria-label="Move up" class="flex h-9 items-center justify-center gap-0.5 rounded border text-xs font-semibold transition duration-150 active:scale-95 border-transparent bg-base-200 text-base-content/25">
+      <span phx-r="" class="hero-chevron-double-up-micro size-3.5" data-phx-id="m55-phx-GPJdbrYrI0zIvYvy"></span>
+      Up
+    </button><button id="mobile-move-down" type="button" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;dir&quot;:&quot;down&quot;},&quot;event&quot;:&quot;move&quot;}]]" disabled="" aria-label="Move down" class="flex h-9 items-center justify-center gap-0.5 rounded border text-xs font-semibold transition duration-150 active:scale-95 border-transparent bg-base-200 text-base-content/25">
+      <span phx-r="" class="hero-chevron-double-down-micro size-3.5" data-phx-id="m56-phx-GPJdbrYrI0zIvYvy"></span>
+      Down
+    </button>
+  </div>
+</section>
+
+  <section phx-r="" id="scene" aria-label="Where you are" class="shrink-0 rounded border border-base-content/15 bg-base-100 px-3 py-2 max-lg:hidden">
+  <div class="flex items-baseline justify-between gap-3">
+    <h2 id="scene-name" class="truncate font-semibold text-base-content">The Clear Well</h2>
+    <div id="scene-exits" class="flex shrink-0 flex-wrap justify-end gap-1">
+      
+      <button type="button" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;dir&quot;:&quot;north&quot;},&quot;event&quot;:&quot;move&quot;}]]" class="rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text-cyan-300 transition duration-150 hover:border-cyan-300/70 hover:bg-cyan-400/15 active:scale-95 disabled:opacity-50" title="Move north">
+        north
+      </button><button type="button" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;dir&quot;:&quot;south&quot;},&quot;event&quot;:&quot;move&quot;}]]" class="rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text-cyan-300 transition duration-150 hover:border-cyan-300/70 hover:bg-cyan-400/15 active:scale-95 disabled:opacity-50" title="Move south">
+        south
+      </button><button type="button" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;dir&quot;:&quot;east&quot;},&quot;event&quot;:&quot;move&quot;}]]" class="rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text-cyan-300 transition duration-150 hover:border-cyan-300/70 hover:bg-cyan-400/15 active:scale-95 disabled:opacity-50" title="Move east">
+        east
+      </button><button type="button" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;dir&quot;:&quot;west&quot;},&quot;event&quot;:&quot;move&quot;}]]" class="rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text-cyan-300 transition duration-150 hover:border-cyan-300/70 hover:bg-cyan-400/15 active:scale-95 disabled:opacity-50" title="Move west">
+        west
+      </button>
+    </div>
+  </div>
+  <p id="scene-description" class="mt-0.5 line-clamp-2 text-xs text-base-content/60" title="A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.">
+    A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.
+  </p>
+</section>
+  <div phx-r="" id="next-step" role="status" class="flex shrink-0 items-center gap-2 rounded border border-primary/25 bg-primary/5 px-3 py-1.5 text-xs ">
+  <span data-phx-id="m57-phx-GPJdbrYrI0zIvYvy" phx-r="" class="hero-flag-micro size-4 shrink-0 text-primary"></span>
+  <span class="font-semibold uppercase tracking-wide text-primary">Next</span>
+  <span id="next-step-text" class="line-clamp-2 min-w-0 flex-1 text-base-content/80 lg:line-clamp-1">
+    Marta has work for you: look for the ! on the map.
+  </span>
+  
+  <button id="next-step-quests" type="button" phx-click="toggle_quests" class="btn btn-ghost btn-xs shrink-0 border-base-content/10">
+    Quests
+  </button>
+</div>
+
+  <div class="flex min-h-0 flex-1 gap-2 max-lg:contents">
+    <div id="console" phx-update="stream" role="log" aria-label="Game log" class="flex min-h-0 min-w-0 flex-1 flex-col-reverse gap-0.5 overflow-y-auto rounded border border-base-content/10 bg-black p-3 font-mono text-[13px] leading-snug max-lg:min-h-40 "><p id="log-5056" class="whitespace-pre-wrap text-sky-300" data-phx-stream="1"><span data-phx-id="m108-phx-GPJdbrYrI0zIvYvy" phx-r="">Learned. 10 rage, instant, 10s cooldown. Rank 1/8.</span></p><p id="log-5055" class="text-stone-300" data-phx-stream="1"><span data-phx-id="m107-phx-GPJdbrYrI0zIvYvy" phx-r="">Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.</span></p><p id="log-5054" class="mt-2 font-bold text-white" data-phx-stream="1"><span data-phx-id="m106-phx-GPJdbrYrI0zIvYvy" phx-r="">Bash (skill)</span></p><p id="log-5053" class="text-stone-300 lg:hidden" data-phx-stream="1"><span data-phx-id="m105-phx-GPJdbrYrI0zIvYvy" phx-r="">A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.</span></p><p id="log-5052" class="mt-2 font-bold text-white" data-phx-stream="1"><span data-phx-id="m104-phx-GPJdbrYrI0zIvYvy" phx-r="">The Clear Well</span></p><p id="log-5051" class="whitespace-pre-wrap text-sky-300" data-phx-stream="1"><span data-phx-id="m60-phx-GPJdbrYrI0zIvYvy" phx-r="">Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).</span></p><p id="log-5050" class="font-semibold text-emerald-400" data-phx-stream="1"><span data-phx-id="m59-phx-GPJdbrYrI0zIvYvy" phx-r="">Adventurers online: 1.</span></p><p id="log-5049" class="font-semibold text-emerald-400" data-phx-stream="1"><span data-phx-id="m58-phx-GPJdbrYrI0zIvYvy" phx-r="">Welcome to Weirholt, Wayfareradte.</span></p></div>
+    <aside phx-r="" id="gains" aria-label="What you have gained this session" class="flex min-h-0 flex-col overflow-hidden rounded border border-base-content/10 bg-black/90 font-mono text-xs w-52 shrink-0 max-xl:hidden" data-phx-id="m61-phx-GPJdbrYrI0zIvYvy">
+  <div class="flex shrink-0 items-center justify-between border-b border-base-content/10 px-2 py-1.5">
+    <span class="font-sans text-[10px] font-semibold uppercase tracking-wider text-stone-400">
+      Gains this session
+    </span>
+    
+  </div>
+  <div class="min-h-0 flex-1 space-y-2 overflow-y-auto p-2 [scrollbar-width:thin]">
+    <p class="font-sans italic text-stone-500">
+      Loot, gold and experience add up here.
+    </p>
+    
+    
+    
+  </div>
+</aside>
+  </div>
+
+  <section phx-r="" id="action-bar" aria-label="Actions" class="relative shrink-0 space-y-1.5 overflow-hidden rounded border border-base-content/10 bg-base-100 p-1.5 max-lg:hidden" data-phx-id="m62-phx-GPJdbrYrI0zIvYvy">
+  <div id="gcd-bar" class="absolute inset-x-0 top-0 h-0.5 bg-base-300/60" title="Global cooldown: a moment's recovery after every skill or spell">
+    
+  </div>
+
+  <div class="flex flex-wrap items-stretch gap-1.5">
+    <button id="edit-hotbar" phx-click="open_hotbar" class="flex w-6 shrink-0 items-center justify-center rounded border border-base-content/10 text-base-content/40 transition hover:border-primary/50 hover:text-primary" title="Choose what's on the action bar" aria-label="Edit the action bar">
+      <span phx-r="" class="hero-pencil-square-micro size-3.5" data-phx-id="m63-phx-GPJdbrYrI0zIvYvy"></span>
+    </button>
+    <div id="hotbar" class="grid min-w-0 flex-1 grid-cols-4 gap-1 sm:flex-none sm:grid-cols-[repeat(8,minmax(0,5.5rem))]">
+      <button phx-r="" id="hotbar-1" phx-click="hotbar" phx-value-slot="1" title="Empty slot: click to choose" class="group relative flex h-10 min-w-0 flex-col items-center justify-center overflow-hidden rounded border px-0.5 text-[10px] font-semibold leading-tight transition duration-150 active:scale-95 border-dashed border-base-content/15 text-base-content/30 hover:border-primary/50 hover:text-base-content/60" data-phx-id="m64-phx-GPJdbrYrI0zIvYvy">
+  
+  <span class="absolute left-0.5 top-0 font-mono text-[9px] font-normal text-base-content/50">
+    1
+  </span>
+  
+    <span phx-r="" class="hero-plus-micro size-3.5" data-phx-id="m65-phx-GPJdbrYrI0zIvYvy"></span>
+  
+  
+</button>
+    </div>
+    <div class="grid w-20 shrink-0 gap-1">
+      <button id="attack-button" phx-click="attack_target" disabled="" class="btn btn-xs btn-error h-auto" title="Auto-attack your target">
+        <span phx-r="" class="hero-bolt-micro size-3.5" data-phx-id="m66-phx-GPJdbrYrI0zIvYvy"></span> Attack
+      </button>
+      <button id="stop-attack-button" phx-click="stop_attack" disabled="" class="btn btn-xs h-auto">
+        Stop
+      </button>
+    </div>
+    <div id="auto-controls" class="flex shrink-0 flex-col justify-center gap-1 sm:ml-auto [&amp;&gt;*]:!mt-0">
+      <div phx-r="" id="auto-stance" role="radiogroup" aria-label="Auto-grind stance" class="grid grid-cols-2 gap-0.5 rounded border border-base-content/15 bg-base-200 p-0.5 mt-1" data-phx-id="m67-phx-GPJdbrYrI0zIvYvy">
+  <button id="auto-stance-aggressive" type="button" role="radio" aria-checked="true" phx-click="rotation_stance" phx-value-stance="aggressive" title="Aggressive: fight whatever is in the room" class="flex items-center justify-center gap-1 rounded-sm px-2 py-1 text-[11px] font-semibold transition duration-150 active:scale-[0.97] bg-error/20 text-error">
+    <span phx-r="" class="hero-fire-micro size-3.5" data-phx-id="m68-phx-GPJdbrYrI0zIvYvy"></span> Aggressive
+  </button><button id="auto-stance-defensive" type="button" role="radio" aria-checked="false" phx-click="rotation_stance" phx-value-stance="defensive" title="Defensive: only fight what attacks you" class="flex items-center justify-center gap-1 rounded-sm px-2 py-1 text-[11px] font-semibold transition duration-150 active:scale-[0.97] text-base-content/50 hover:bg-base-300 hover:text-base-content">
+    <span phx-r="" class="hero-shield-check-micro size-3.5" data-phx-id="m69-phx-GPJdbrYrI0zIvYvy"></span> Defensive
+  </button>
+</div>
+<div phx-r="" class="mt-1 flex gap-1">
+  <button id="auto-grind-button" phx-click="rotation_toggle_auto" aria-pressed="false" class="group flex min-w-0 flex-1 items-center justify-center gap-1.5 rounded border px-2 py-1 text-xs font-semibold transition duration-150 active:scale-[0.98] border-base-content/15 bg-base-200 hover:border-error/50 hover:bg-error/10 hover:text-error" title="Fight for you and cast your rotation, until you turn it off">
+    <span phx-r="" class="hero-arrow-path size-4 transition group-hover:rotate-45" data-phx-id="m70-phx-GPJdbrYrI0zIvYvy"></span>
+    <span class="truncate">Auto-grind</span>
+    <span id="auto-grind-state" class="rounded px-1 font-mono text-[10px] uppercase leading-4 bg-base-300 text-base-content/60">
+      off
+    </span>
+  </button>
+  <button id="rotation-button" phx-click="rotation_open" class="flex items-center gap-1 rounded border border-base-content/15 bg-base-200 px-2 py-1 text-xs font-semibold transition duration-150 hover:border-primary/50 hover:bg-primary/10 hover:text-primary active:scale-[0.98]" title="Set what auto-grind casts, and when">
+    <span phx-r="" class="hero-queue-list-micro size-4" data-phx-id="m71-phx-GPJdbrYrI0zIvYvy"></span> Rotation
+    
+  </button>
+</div>
+    </div>
+  </div>
+
+  <div class="flex flex-wrap items-center gap-1.5">
+    <div class="contents">
+      
+      <ul id="ability-list" class="flex min-w-0 flex-1 flex-wrap gap-1 font-mono text-xs">
+        <li id="ability-points-hint-item">
+          <button id="ability-points-hint" phx-click="open_level_up" class="flex items-center gap-1 rounded border border-amber-400/40 bg-amber-400/10 px-1.5 py-0.5 font-sans text-amber-600 transition hover:bg-amber-400/20 dark:text-amber-300">
+            <span phx-r="" class="hero-sparkles-micro size-3" data-phx-id="m72-phx-GPJdbrYrI0zIvYvy"></span>
+            1 ability point to spend
+          </button>
+        </li>
+        
+        <li class="group flex items-stretch overflow-hidden rounded border border-base-content/10 bg-base-200/60">
+          <button id="ability-bash" phx-click="use_ability" phx-value-slug="bash" title="Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use." class="relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition hover:bg-primary/20 active:scale-[0.98] ">
+            
+            <span phx-r="" class="hero-bolt-micro relative size-3 shrink-0 text-base-content/40" data-phx-id="m73-phx-GPJdbrYrI0zIvYvy"></span>
+            <span class="sr-only">skill:</span>
+            <span class="relative whitespace-nowrap">Bash</span>
+            <span class="relative whitespace-nowrap text-[10px] text-base-content/50">
+              10 rage
+            </span>
+          </button>
+          <button id="ability-info-bash" phx-click="show_ability" phx-value-id="4" title="About Bash" class="shrink-0 border-l border-base-content/10 px-0.5 text-base-content/30 transition hover:bg-base-300 hover:text-base-content">
+            <span phx-r="" class="hero-information-circle-micro size-3.5" data-phx-id="m74-phx-GPJdbrYrI0zIvYvy"></span>
+          </button>
+        </li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+  <form phx-r="" phx-hook="RpgWeb.GameLive.Console.CommandForm" phx-submit="command" class="shrink-0 rounded border border-base-content/10 bg-base-100 p-2" id="command-form" data-phx-id="m75-phx-GPJdbrYrI0zIvYvy">
+  
+  
+  
+    <div phx-r="" class="mb-1 flex flex-wrap items-center justify-between gap-2 text-xs">
+      <label for="command-input" class="text-base-content/60 max-lg:sr-only">
+        Input (default channel: <span id="channel" class="text-base-content">say</span>)
+      </label>
+      <div class="flex flex-wrap items-center gap-1">
+        
+        <button id="display-button-console" type="button" phx-click="display_open" class="btn btn-ghost btn-xs btn-square" title="Display: what the log shows, and the chat window" aria-label="Display settings">
+          <span phx-r="" class="hero-adjustments-horizontal-micro size-4" data-phx-id="m76-phx-GPJdbrYrI0zIvYvy"></span>
+        </button>
+        <button phx-r="" type="button" phx-click="set_channel" phx-value-channel="say" class="btn btn-xs btn-primary" title="Send plain text to Say" data-phx-id="m77-phx-GPJdbrYrI0zIvYvy">
+  Say
+</button>
+        <button phx-r="" type="button" phx-click="set_channel" phx-value-channel="broadcast" class="btn btn-xs " title="Send plain text to BCast" data-phx-id="m78-phx-GPJdbrYrI0zIvYvy">
+  BCast
+</button>
+        <button phx-r="" type="button" phx-click="set_channel" phx-value-channel="group" disabled="" class="btn btn-xs " title="Join a group first" data-phx-id="m79-phx-GPJdbrYrI0zIvYvy">
+  Group
+</button>
+        <button phx-r="" type="button" phx-click="set_channel" phx-value-channel="guild" disabled="" class="btn btn-xs " title="Join a guild first" data-phx-id="m80-phx-GPJdbrYrI0zIvYvy">
+  Guild
+</button>
+      </div>
+    </div>
+    <input phx-r="" id="command-input" name="command" type="text" autocomplete="off" maxlength="300" placeholder="Say something, or /help for commands" class="input input-sm w-full font-mono max-lg:text-base">
+  
+</form>
+</div>
+ 
+      <div phx-r="" class="flex min-h-0 flex-col gap-3 pt-2 max-lg:contents lg:overflow-hidden" data-phx-id="m81-phx-GPJdbrYrI0zIvYvy">
+  <section phx-r="" class="relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:-order-1 max-lg:hidden" data-phx-id="m82-phx-GPJdbrYrI0zIvYvy">
+  <h2 class="absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60">
+    Game Map
+  </h2>
+  
+    <div phx-r="" class="space-y-1.5">
+      <div class="flex items-baseline justify-between gap-2 text-xs">
+        <span class="flex min-w-0 items-baseline gap-1.5">
+          <span id="zone-name" class="truncate font-semibold">Hollowbrook</span>
+          
+        </span>
+
+        <span id="coordinates" class="shrink-0 font-mono text-base-content/50">
+          6, 3
+        </span>
+      </div>
+
+       
+      
+
+      <div data-phx-id="m83-phx-GPJdbrYrI0zIvYvy" phx-r="" id="minimap" class="mx-auto grid w-fit gap-px rounded bg-black/80 p-1" style="grid-template-columns: repeat(11, 1rem);">
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-600" title="The Cooper's House">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-yellow-500" title="Marta's General Goods · A quest on offer">
+      
+      
+      
+      
+      
+      
+      
+      <span data-phx-id="m84-phx-GPJdbrYrI0zIvYvy" phx-r="" id="minimap-quest--3--3" data-quest="available" data-edge="false" class="pointer-events-none absolute inset-0 z-30 flex items-center justify-center text-[13px] font-black leading-none text-yellow-300 [text-shadow:0_0_2px_#000,0_0_2px_#000,0_1px_1px_#000] ">
+  !
+</span>
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-600" title="The Schoolroom">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-600" title="The Midwife's House">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-violet-500" title="Chapel of the Clear Well">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-600" title="The Sexton's House">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-yellow-500" title="Brannoc's Forge">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400 z-10 ring-2 ring-white" title="The Clear Well">
+      
+      
+      <span class="absolute inset-1 rounded-full bg-yellow-300 shadow"></span>
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="Town Square">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-600" title="The Baker's House">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-400" title="The Capped Drain">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700" title="Cobbled Street">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-600" title="The Weaver's House">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-yellow-500" title="The Curio Stall">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-600" title="The Tanner's House">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-amber-700 z-[5] ring-1 ring-cyan-300 transition hover:ring-2 hover:brightness-125" title="Cobbled Street · Leads south to The Fair Field">
+      <span id="minimap-zone-exit--1-3" data-zone-exit="south" class="pointer-events-none absolute inset-0 z-20">
+        <span class="absolute text-[7px] leading-none text-cyan-300 [text-shadow:0_0_2px_#000] -bottom-[3px] left-1/2 -translate-x-1/2">
+          ▼
+        </span>
+      </span>
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-600" title="The Alderman's House">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-600" title="The Merchant's House">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    <div class="relative size-4 rounded-[2px] bg-stone-600" title="The Old Registry">
+      
+      
+      
+      
+      
+      
+      
+      
+    </div>
+    
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+    
+    
+    
+    
+    
+    <div class="relative size-4" title="">
+      
+      
+    </div>
+  
+</div>
+      <div id="room-name" class="truncate text-center text-xs text-base-content/70">
+        The Clear Well
+      </div>
+
+      
+      <div phx-r="" id="movement" class="flex items-center justify-center gap-3 pt-1">
+  <div class="grid grid-cols-3 gap-0.5">
+    <span></span> <button data-phx-id="m85-phx-GPJdbrYrI0zIvYvy" phx-r="" phx-click="move" phx-value-dir="north" class="btn btn-square btn-sm btn-primary transition-opacity duration-150 " title="Move north" aria-label="Move north">
+  N
+</button>
+    <span></span> <button data-phx-id="m86-phx-GPJdbrYrI0zIvYvy" phx-r="" phx-click="move" phx-value-dir="west" class="btn btn-square btn-sm btn-primary transition-opacity duration-150 " title="Move west" aria-label="Move west">
+  W
+</button>
+    <button phx-click="command" phx-value-command="/look" class="btn btn-square btn-sm btn-ghost" title="Look" aria-label="Look around">
+      <span data-phx-id="m87-phx-GPJdbrYrI0zIvYvy" phx-r="" class="hero-eye size-4"></span>
+    </button>
+    <button data-phx-id="m88-phx-GPJdbrYrI0zIvYvy" phx-r="" phx-click="move" phx-value-dir="east" class="btn btn-square btn-sm btn-primary transition-opacity duration-150 " title="Move east" aria-label="Move east">
+  E
+</button> <span></span>
+    <button data-phx-id="m89-phx-GPJdbrYrI0zIvYvy" phx-r="" phx-click="move" phx-value-dir="south" class="btn btn-square btn-sm btn-primary transition-opacity duration-150 " title="Move south" aria-label="Move south">
+  S
+</button> <span></span>
+  </div>
+
+  <div class="flex flex-col items-center gap-0.5">
+    <button data-phx-id="m90-phx-GPJdbrYrI0zIvYvy" phx-r="" phx-click="move" phx-value-dir="up" disabled="" class="btn btn-square btn-sm btn-primary transition-opacity duration-150 " title="Move up" aria-label="Move up">
+  U
+</button>
+    <button data-phx-id="m91-phx-GPJdbrYrI0zIvYvy" phx-r="" phx-click="move" phx-value-dir="down" disabled="" class="btn btn-square btn-sm btn-primary transition-opacity duration-150 " title="Move down" aria-label="Move down">
+  D
+</button>
+  </div>
+</div>
+
+<div phx-r="" id="move-delay-bar" class="mx-auto h-1 w-28 overflow-hidden rounded-full bg-base-300" title="Ready to move">
+  
+</div>
+    </div>
+
+    <div phx-r="" id="current-target" class="mt-1 border-t border-base-content/10 pt-1 text-center text-xs text-base-content/60">
+      
+          No Target
+        
+    </div>
+  
+</section>
+
+  <section phx-r="" class="relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 flex min-h-28 flex-col lg:min-h-0 lg:flex-1 max-lg:hidden" data-phx-id="m92-phx-GPJdbrYrI0zIvYvy">
+  <h2 class="absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60">
+    Room Targets
+  </h2>
+  
+    <div phx-r="" id="room-targets" class="space-y-2 lg:-mr-1.5 lg:min-h-0 lg:flex-1 lg:overflow-y-auto lg:pr-1.5 lg:[scrollbar-width:thin]">
+      <p class="text-xs italic text-base-content/50">
+        Nobody else is here.
+      </p>
+
+      
+
+      
+      
+      
+      
+      
+      
+
+
+    </div>
+  
+</section>
+</div>
+    </div>
+
+    <nav phx-r="" id="mobile-nav" aria-label="Game sections" class="grid shrink-0 grid-cols-3 gap-1 rounded-lg border border-base-content/10 bg-base-100 p-1 lg:hidden" data-phx-id="m93-phx-GPJdbrYrI0zIvYvy">
+  <button id="mobile-tab-fight" type="button" phx-click="mobile_tab" phx-value-tab="fight" aria-pressed="true" class="relative flex h-11 flex-col items-center justify-center rounded-md text-[11px] font-semibold transition duration-150 active:scale-95 bg-primary/15 text-primary">
+    <span phx-r="" class="hero-bolt size-5" data-phx-id="m94-phx-GPJdbrYrI0zIvYvy"></span>
+    Fight
+    
+  </button><button id="mobile-tab-world" type="button" phx-click="mobile_tab" phx-value-tab="world" aria-pressed="false" class="relative flex h-11 flex-col items-center justify-center rounded-md text-[11px] font-semibold transition duration-150 active:scale-95 text-base-content/60">
+    <span phx-r="" class="hero-map size-5" data-phx-id="m95-phx-GPJdbrYrI0zIvYvy"></span>
+    World
+    
+  </button><button id="mobile-tab-hero" type="button" phx-click="mobile_tab" phx-value-tab="hero" aria-pressed="false" class="relative flex h-11 flex-col items-center justify-center rounded-md text-[11px] font-semibold transition duration-150 active:scale-95 text-base-content/60">
+    <span phx-r="" class="hero-user-circle size-5" data-phx-id="m96-phx-GPJdbrYrI0zIvYvy"></span>
+    Hero
+    <span id="mobile-tab-hero-badge" class="absolute right-[calc(50%-1.75rem)] top-0.5 grid h-4 min-w-4 place-items-center rounded-full bg-amber-400 px-1 font-mono text-[10px] font-bold text-black">
+      2
+    </span>
+  </button>
+</nav>
+  </div>
+
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+   
+  
+  
+  
+  
+  
+</div>
+<div phx-r="" id="flash-group" aria-live="polite" data-phx-id="m97-phx-GPJdbrYrI0zIvYvy">
+   
+  <div phx-r="" id="client-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden="" phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-client-error #client-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r="" class="hero-exclamation-circle size-5 shrink-0" data-phx-id="m98-phx-GPJdbrYrI0zIvYvy"></span>
+    <div>
+      <p class="font-semibold">We can't find the internet</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r="" class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin" data-phx-id="m99-phx-GPJdbrYrI0zIvYvy"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r="" class="hero-x-mark size-5 opacity-40 group-hover:opacity-70" data-phx-id="m100-phx-GPJdbrYrI0zIvYvy"></span>
+    </button>
+  </div>
+</div>
+
+  <div phx-r="" id="server-error" phx-click="[[&quot;push&quot;,{&quot;value&quot;:{&quot;key&quot;:&quot;error&quot;},&quot;event&quot;:&quot;lv:clear-flash&quot;}],[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}]]" role="alert" class="toast toast-top toast-end z-50" hidden="" phx-connected="[[&quot;hide&quot;,{&quot;time&quot;:200,&quot;to&quot;:&quot;#server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-in&quot;,&quot;duration-200&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;]]}],[&quot;set_attr&quot;,{&quot;attr&quot;:[&quot;hidden&quot;,&quot;&quot;]}]]" phx-disconnected="[[&quot;show&quot;,{&quot;time&quot;:300,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;,&quot;transition&quot;:[[&quot;transition-all&quot;,&quot;ease-out&quot;,&quot;duration-300&quot;],[&quot;opacity-0&quot;,&quot;translate-y-4&quot;,&quot;sm:translate-y-0&quot;,&quot;sm:scale-95&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;,&quot;sm:scale-100&quot;]]}],[&quot;remove_attr&quot;,{&quot;attr&quot;:&quot;hidden&quot;,&quot;to&quot;:&quot;.phx-server-error #server-error&quot;}]]">
+  <div class="alert w-80 sm:w-96 max-w-80 sm:max-w-96 text-wrap alert-error">
+    
+    <span phx-r="" class="hero-exclamation-circle size-5 shrink-0" data-phx-id="m101-phx-GPJdbrYrI0zIvYvy"></span>
+    <div>
+      <p class="font-semibold">Something went wrong!</p>
+      <p>
+    Attempting to reconnect
+    <span phx-r="" class="hero-arrow-path ml-1 size-3 motion-safe:animate-spin" data-phx-id="m102-phx-GPJdbrYrI0zIvYvy"></span>
+  </p>
+    </div>
+    <div class="flex-1"></div>
+    <button type="button" class="group self-start cursor-pointer" aria-label="close">
+      <span phx-r="" class="hero-x-mark size-5 opacity-40 group-hover:opacity-70" data-phx-id="m103-phx-GPJdbrYrI0zIvYvy"></span>
+    </button>
+  </div>
+</div>
+</div></div>
+  
+<canvas width="1440" height="15" style="position: fixed; padding: 0px; margin: 0px; right: 0px; left: 0px; top: 0px; z-index: 100001; display: none; opacity: 0.05;"></canvas></body></html>

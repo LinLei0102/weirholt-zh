@@ -1,0 +1,271 @@
+{
+  "capturedAt": "2026-12-19T12:19:50.348Z",
+  "artifact": {
+    "path": "userscript/weirholt-zh.user.js",
+    "bytes": 526389,
+    "sha256": "f3d490ab96d5e30a62ca79abec6dc0b2b1a49c62b9757bf8be5980ba0b8dc302"
+  },
+  "mode": "live authenticated /play/634 with built userscript; progress log rows injected into the live DOM because an actual Porcupine kill was not triggered",
+  "errors": [],
+  "actual": {
+    "runtime": "1.0.15",
+    "enabled": true,
+    "coord": "14, 10",
+    "scene": "云杉林",
+    "zone": "落叶松原",
+    "nativeNextText": null,
+    "nativeLogTail": [
+      "黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。",
+      "云杉林",
+      "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+      "当前在线冒险者：1 人。",
+      "欢迎来到维尔霍尔特，Wayfareradte。"
+    ],
+    "catalog": [
+      {
+        "id": "pines",
+        "raw": "The Girdled Pines: Slay Porcupine 2/5",
+        "expected": "环剥松林：击杀豪猪 2/5",
+        "actual": "环剥松林：击杀豪猪 2/5"
+      },
+      {
+        "id": "slay",
+        "raw": "The Pale Mother: Slay The Pale Mother 1/1!",
+        "expected": "苍白之母：击杀苍白之母 1/1！",
+        "actual": "苍白之母：击杀苍白之母 1/1！"
+      },
+      {
+        "id": "bring",
+        "raw": "The Trapper's Count: Bring Notched Stick 1/1",
+        "expected": "捕手的计数：带来刻痕木棍 1/1",
+        "actual": "捕手的计数：带来刻痕木棍 1/1"
+      },
+      {
+        "id": "bringdot",
+        "raw": "Quills and Pelts: Bring Porcupine Quill 3/5.",
+        "expected": "尖刺与毛皮：带来豪猪刺 3/5。",
+        "actual": "尖刺与毛皮：带来豪猪刺 3/5。"
+      },
+      {
+        "id": "talk",
+        "raw": "Ask It Nothing: Talk to The Oldest Press 1/1",
+        "expected": "别问它任何事：与最古老的柜子交谈 1/1",
+        "actual": "别问它任何事：与最古老的柜子交谈 1/1"
+      },
+      {
+        "id": "talkbang",
+        "raw": "Small Beer: Talk to Marta 1/1!",
+        "expected": "淡啤酒：与玛塔交谈 1/1！",
+        "actual": "淡啤酒：与玛塔交谈 1/1！"
+      },
+      {
+        "id": "collect",
+        "raw": "Collect Porcupine Quill 3/5",
+        "expected": "收集豪猪刺 3/5",
+        "actual": "收集豪猪刺 3/5"
+      },
+      {
+        "id": "gather",
+        "raw": "Gather Grouse Feather 2/3",
+        "expected": "采集松鸡羽毛 2/3",
+        "actual": "采集松鸡羽毛 2/3"
+      },
+      {
+        "id": "find",
+        "raw": "Find Notched Stick 1/1",
+        "expected": "寻找刻痕木棍 1/1",
+        "actual": "寻找刻痕木棍 1/1"
+      },
+      {
+        "id": "use",
+        "raw": "Use A Cup of Clear Water 1/1",
+        "expected": "使用一杯清水 1/1",
+        "actual": "使用一杯清水 1/1"
+      },
+      {
+        "id": "slayplain",
+        "raw": "Slay Porcupine 2/5",
+        "expected": "击杀豪猪 2/5",
+        "actual": "击杀豪猪 2/5"
+      }
+    ]
+  },
+  "injected": {
+    "texts": {
+      "pines": "环剥松林：击杀豪猪 2/5",
+      "slay": "苍白之母：击杀苍白之母 1/1！",
+      "bring": "捕手的计数：带来刻痕木棍 1/1",
+      "bringdot": "尖刺与毛皮：带来豪猪刺 3/5。",
+      "talk": "别问它任何事：与最古老的柜子交谈 1/1",
+      "talkbang": "淡啤酒：与玛塔交谈 1/1！",
+      "collect": "收集豪猪刺 3/5",
+      "gather": "采集松鸡羽毛 2/3",
+      "find": "寻找刻痕木棍 1/1",
+      "use": "使用一杯清水 1/1",
+      "slayplain": "击杀豪猪 2/5",
+      "_period": "尖刺与毛皮：带来豪猪刺 3/5。"
+    },
+    "classes": {
+      "pines": "text-amber-300 font-semibold",
+      "slay": "text-amber-300",
+      "bring": "text-emerald-300",
+      "bringdot": "text-emerald-300",
+      "talk": "text-sky-300",
+      "talkbang": "text-sky-300",
+      "collect": null,
+      "gather": null,
+      "find": null,
+      "use": null,
+      "slayplain": null,
+      "_period": null
+    },
+    "spans": {
+      "pines": 1,
+      "slay": 1,
+      "bring": 1,
+      "bringdot": 1,
+      "talk": 1,
+      "talkbang": 1,
+      "collect": 0,
+      "gather": 0,
+      "find": 0,
+      "use": 0,
+      "slayplain": 0,
+      "_period": 0
+    },
+    "children": {
+      "pines": 1,
+      "slay": 1,
+      "bring": 1,
+      "bringdot": 1,
+      "talk": 1,
+      "talkbang": 1,
+      "collect": 0,
+      "gather": 0,
+      "find": 0,
+      "use": 0,
+      "slayplain": 0,
+      "_period": 0
+    },
+    "caption": "v1.0.15 · live overlay verification · injected task-progress rows"
+  },
+  "restored": {
+    "texts": {
+      "pines": "The Girdled Pines: Slay Porcupine 2/5",
+      "slay": "The Pale Mother: Slay The Pale Mother 1/1!",
+      "bring": "The Trapper's Count: Bring Notched Stick 1/1",
+      "bringdot": "Quills and Pelts: Bring Porcupine Quill 3/5.",
+      "talk": "Ask It Nothing: Talk to The Oldest Press 1/1",
+      "talkbang": "Small Beer: Talk to Marta 1/1!",
+      "collect": "Collect Porcupine Quill 3/5",
+      "gather": "Gather Grouse Feather 2/3",
+      "find": "Find Notched Stick 1/1",
+      "use": "Use A Cup of Clear Water 1/1",
+      "slayplain": "Slay Porcupine 2/5",
+      "_period": "Quills and Pelts: Bring Porcupine Quill 3/5."
+    },
+    "classes": {
+      "pines": "text-amber-300 font-semibold",
+      "slay": "text-amber-300",
+      "bring": "text-emerald-300",
+      "bringdot": "text-emerald-300",
+      "talk": "text-sky-300",
+      "talkbang": "text-sky-300",
+      "collect": null,
+      "gather": null,
+      "find": null,
+      "use": null,
+      "slayplain": null,
+      "_period": null
+    },
+    "spans": {
+      "pines": 1,
+      "slay": 1,
+      "bring": 1,
+      "bringdot": 1,
+      "talk": 1,
+      "talkbang": 1,
+      "collect": 0,
+      "gather": 0,
+      "find": 0,
+      "use": 0,
+      "slayplain": 0,
+      "_period": 0
+    },
+    "children": {
+      "pines": 1,
+      "slay": 1,
+      "bring": 1,
+      "bringdot": 1,
+      "talk": 1,
+      "talkbang": 1,
+      "collect": 0,
+      "gather": 0,
+      "find": 0,
+      "use": 0,
+      "slayplain": 0,
+      "_period": 0
+    },
+    "caption": "v1.0.15 · live overlay verification · injected task-progress rows"
+  },
+  "relocalized": {
+    "texts": {
+      "pines": "环剥松林：击杀豪猪 2/5",
+      "slay": "苍白之母：击杀苍白之母 1/1！",
+      "bring": "捕手的计数：带来刻痕木棍 1/1",
+      "bringdot": "尖刺与毛皮：带来豪猪刺 3/5。",
+      "talk": "别问它任何事：与最古老的柜子交谈 1/1",
+      "talkbang": "淡啤酒：与玛塔交谈 1/1！",
+      "collect": "收集豪猪刺 3/5",
+      "gather": "采集松鸡羽毛 2/3",
+      "find": "寻找刻痕木棍 1/1",
+      "use": "使用一杯清水 1/1",
+      "slayplain": "击杀豪猪 2/5",
+      "_period": "尖刺与毛皮：带来豪猪刺 3/5。"
+    },
+    "classes": {
+      "pines": "text-amber-300 font-semibold",
+      "slay": "text-amber-300",
+      "bring": "text-emerald-300",
+      "bringdot": "text-emerald-300",
+      "talk": "text-sky-300",
+      "talkbang": "text-sky-300",
+      "collect": null,
+      "gather": null,
+      "find": null,
+      "use": null,
+      "slayplain": null,
+      "_period": null
+    },
+    "spans": {
+      "pines": 1,
+      "slay": 1,
+      "bring": 1,
+      "bringdot": 1,
+      "talk": 1,
+      "talkbang": 1,
+      "collect": 0,
+      "gather": 0,
+      "find": 0,
+      "use": 0,
+      "slayplain": 0,
+      "_period": 0
+    },
+    "children": {
+      "pines": 1,
+      "slay": 1,
+      "bring": 1,
+      "bringdot": 1,
+      "talk": 1,
+      "talkbang": 1,
+      "collect": 0,
+      "gather": 0,
+      "find": 0,
+      "use": 0,
+      "slayplain": 0,
+      "_period": 0
+    },
+    "caption": "v1.0.15 · live overlay verification · injected task-progress rows"
+  },
+  "ok": true
+}

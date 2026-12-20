@@ -1,0 +1,2047 @@
+{
+  "capturedAt": "2026-12-19T10:58:59.647Z",
+  "characterId": "634",
+  "errors": [],
+  "steps": 150,
+  "regions": {
+    "Snowfield": {
+      "firstStep": 0,
+      "seen": 146
+    },
+    "Spruce Wood": {
+      "firstStep": 0,
+      "seen": 151
+    },
+    "Jack Pine Ridge": {
+      "firstStep": 0,
+      "seen": 126
+    },
+    "Cold Creek": {
+      "firstStep": 0,
+      "seen": 151
+    },
+    "Cart Trail": {
+      "firstStep": 0,
+      "seen": 116
+    },
+    "Log Bridge": {
+      "firstStep": 0,
+      "seen": 67
+    },
+    "Edge of the Reach": {
+      "firstStep": 0,
+      "seen": 40
+    },
+    "Copper Vein (further this way)": {
+      "firstStep": 18,
+      "seen": 26
+    },
+    "Frosted Clearing": {
+      "firstStep": 67,
+      "seen": 39
+    },
+    "Trapper's Cabin": {
+      "firstStep": 123,
+      "seen": 27
+    },
+    "Tamarack Muskeg": {
+      "firstStep": 123,
+      "seen": 27
+    },
+    "Beaver Pond": {
+      "firstStep": 136,
+      "seen": 11
+    },
+    "The Burnt Stand": {
+      "firstStep": 149,
+      "seen": 2
+    }
+  },
+  "rooms": [
+    "Tamarack Reach · 1 adventurer online",
+    "Spruce Wood",
+    "Black spruce, close and dark, hung with old man's beard.",
+    "A Spruce Grouse is here.",
+    "Tamarack Reach",
+    "Spruce Grouse",
+    "Spruce Tree",
+    "The Spruce Grouse wanders off to the west.",
+    "Jack Pine Ridge",
+    "The Spruce Grouse wanders off to the east.",
+    "Frosted Clearing"
+  ],
+  "trace": [
+    {
+      "step": 1,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 2,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 3,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 4,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 5,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 6,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 7,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 8,
+      "via": "Move east",
+      "bases": [
+        "Spruce Wood",
+        "Cold Creek",
+        "Log Bridge",
+        "Cart Trail",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 9,
+      "via": "Move south",
+      "bases": [
+        "Spruce Wood",
+        "Cold Creek",
+        "Log Bridge",
+        "Cart Trail",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 10,
+      "via": "Move north",
+      "bases": [
+        "Spruce Wood",
+        "Cold Creek",
+        "Log Bridge",
+        "Cart Trail",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 11,
+      "via": "Move south",
+      "bases": [
+        "Spruce Wood",
+        "Cold Creek",
+        "Log Bridge",
+        "Cart Trail",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 12,
+      "via": "Move north",
+      "bases": [
+        "Spruce Wood",
+        "Cold Creek",
+        "Log Bridge",
+        "Cart Trail",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 13,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 14,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 15,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 16,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 17,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 18,
+      "via": "Move north",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 19,
+      "via": "Move west",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 20,
+      "via": "Move north",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 21,
+      "via": "Move west",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 22,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 23,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 24,
+      "via": "Move east",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 25,
+      "via": "Move west",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 26,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 27,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 28,
+      "via": "Move east",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 29,
+      "via": "Move north",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 30,
+      "via": "Move south",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 31,
+      "via": "Move west",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 32,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 33,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 34,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 35,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 36,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 37,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 38,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 39,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 40,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 41,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 42,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 43,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 44,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 45,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 46,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 47,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 48,
+      "via": "Move east",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 49,
+      "via": "Move south",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 50,
+      "via": "Move north",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Spruce Wood",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 51,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 52,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 53,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 54,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 55,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 56,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 57,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 58,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 59,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 60,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 61,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 62,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 63,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 64,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 65,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 66,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 67,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 68,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 69,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 70,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 71,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 72,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 73,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 74,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 75,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 76,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 77,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 78,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 79,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 80,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 81,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 82,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 83,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 84,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 85,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 86,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 87,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 88,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail",
+        "Log Bridge",
+        "Edge of the Reach"
+      ],
+      "dead": false
+    },
+    {
+      "step": 89,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 90,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 91,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 92,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 93,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 94,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 95,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 96,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 97,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 98,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 99,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 100,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 101,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 102,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 103,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 104,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 105,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 106,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 107,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 108,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 109,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 110,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 111,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 112,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 113,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 114,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 115,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 116,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 117,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 118,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Spruce Wood",
+        "Jack Pine Ridge",
+        "Cold Creek",
+        "Cart Trail"
+      ],
+      "dead": false
+    },
+    {
+      "step": 119,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 120,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 121,
+      "via": "Move west",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek"
+      ],
+      "dead": false
+    },
+    {
+      "step": 122,
+      "via": "Move south",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 123,
+      "via": "Move west",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 124,
+      "via": "Move east",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Cart Trail",
+        "Cold Creek",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 125,
+      "via": "Move west",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 126,
+      "via": "Move north",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg"
+      ],
+      "dead": false
+    },
+    {
+      "step": 127,
+      "via": "Move west",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg"
+      ],
+      "dead": false
+    },
+    {
+      "step": 128,
+      "via": "Move south",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 129,
+      "via": "Move west",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 130,
+      "via": "Move east",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 131,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 132,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 133,
+      "via": "Move north",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 134,
+      "via": "Move east",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 135,
+      "via": "Move south",
+      "bases": [
+        "Copper Vein (further this way)",
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 136,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 137,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 138,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Tamarack Muskeg",
+        "Cold Creek",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 139,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Tamarack Muskeg",
+        "Cold Creek",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 140,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Tamarack Muskeg",
+        "Cold Creek",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 141,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Tamarack Muskeg",
+        "Cold Creek",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 142,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Tamarack Muskeg",
+        "Cold Creek",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 143,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Tamarack Muskeg",
+        "Cold Creek",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 144,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Tamarack Muskeg",
+        "Cold Creek",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 145,
+      "via": "Move north",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 146,
+      "via": "Move south",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Beaver Pond",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 147,
+      "via": "Move east",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 148,
+      "via": "Move west",
+      "bases": [
+        "Snowfield",
+        "Jack Pine Ridge",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge"
+      ],
+      "dead": false
+    },
+    {
+      "step": 149,
+      "via": "Move south",
+      "bases": [
+        "Jack Pine Ridge",
+        "Snowfield",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge",
+        "The Burnt Stand"
+      ],
+      "dead": false
+    },
+    {
+      "step": 150,
+      "via": "Move west",
+      "bases": [
+        "Jack Pine Ridge",
+        "Snowfield",
+        "Spruce Wood",
+        "Frosted Clearing",
+        "Trapper's Cabin",
+        "Cart Trail",
+        "Cold Creek",
+        "Tamarack Muskeg",
+        "Log Bridge",
+        "The Burnt Stand"
+      ],
+      "dead": false
+    }
+  ]
+}

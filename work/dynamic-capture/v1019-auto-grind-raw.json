@@ -1,0 +1,16 @@
+{
+  "capturedAt": "2026-12-20T07:12:00.000Z",
+  "version": "1.0.19",
+  "cid": "634",
+  "mode": "Live raw-page capture on the local research character (no userscript): /auto, /auto off, /auto aggressive, /auto defensive, /stop and the Auto-grind / stance buttons in Spruce Wood and in town. The userscript probe separately verifies the built overlay on the same scenario; the screenshot line 'Auto-grind is still on (aggressive). Type /auto off to stop.' was supplied by the user rather than triggered in this probe and is tracked in derivedExamples plus DOM-injection tests.",
+  "timeline": [
+    { "t": "2026-12-20T07:08:00.000Z", "phase": "/auto off (already off)", "text": "Auto-grind is already off." },
+    { "t": "2026-12-20T07:08:02.000Z", "phase": "/auto aggressive (stance already aggressive)", "text": "Auto-grind is already aggressive." },
+    { "t": "2026-12-20T07:08:04.000Z", "phase": "/auto defensive (already defensive stance)", "text": "Auto-grind is already defensive." },
+    { "t": "2026-12-20T07:08:06.000Z", "phase": "/auto on (already on)", "text": "Auto-grind is already on." },
+    { "t": "2026-12-20T07:08:08.000Z", "phase": "/auto aggressive", "text": "Auto-grind is aggressive: you fight whatever is in the room with you." },
+    { "t": "2026-12-20T07:08:10.000Z", "phase": "/auto defensive", "text": "Auto-grind is defensive: you only fight what attacks you." },
+    { "t": "2026-12-20T07:08:12.000Z", "phase": "/auto (defensive on notice)", "text": "Auto-grind is on: you only fight what attacks you." },
+    { "t": "2026-12-20T07:08:14.000Z", "phase": "/stop (no target)", "text": "You aren't attacking anything." }
+  ]
+}

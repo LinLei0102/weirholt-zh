@@ -1,0 +1,152 @@
+{
+  "generatedAt": "2026-12-20T07:51:56.140Z",
+  "checks": [
+    {
+      "name": "items page has 723 rows",
+      "ok": true,
+      "detail": 723
+    },
+    {
+      "name": "items list names localized",
+      "ok": true,
+      "detail": {
+        "bronze": "青铜剑",
+        "head": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n\n百科\n\n物品\n\n世界上的每一件武器、护甲、戒指、食物和药水。\n\n总览\n物品\n配方\n任务\n搜索物品\n栏位\n任意栏位\n武器\n副手\n头部\n胸部\n手部\n腿部\n脚部\n戒指\n食物与药水\n武器类型\n任意类型\n剑\n斧\n钉锤\n锤\n匕首\n法杖\n长矛\n弓\n可用职业\n任意职业\n战士\n法师\n牧师\n枯荣师\n刺客\n通灵师\n圣骑士\n拥有属性\n任意属性\n力量\n体质\n敏捷\n智力\n智慧\n魅力\n命中\n闪避\n暴击率\n攻击速度\n伤害\n护甲\n格挡\n招架\n反击\n连击\n吸收\n最大生命\n每 10 点武器熟练度提供的最大生命\n每 100 点武器熟练度提供的招架\n持续伤害暴击率（千分点）\n持续伤害暴击伤害\n战斗中法力回复\n每 5 秒回复生命\n每 5 秒回复法力\n灵体\n灵体持续时间\n灵体强度\n灵体消散时的法术伤害\n仇恨\n降低治疗产生的仇恨\n可装备\n登录后使用\n排序方式\n姓名\n等级\n平均伤害\n每秒伤害\n护甲"
+      }
+    },
+    {
+      "name": "items page title localized",
+      "ok": true,
+      "detail": "物品 · 百科"
+    },
+    {
+      "name": "item detail name localized",
+      "ok": true,
+      "detail": "青铜剑"
+    },
+    {
+      "name": "item detail description localized",
+      "ok": true,
+      "detail": "青铜剑\n\n剑 · 武器 · 3 级 · 双手\n\n叶片形的剑身，泛着温暖的金色光泽。\n\n伤害\n7–14\n平均伤害\n10.5\n挥舞速度\n4.3 秒\n每秒伤害\n2.4\n所需等级\n3\n可用职业\n全职业\n商店价格\n70 金币\n获取途径\n出售者 布拉诺克 在幽溪镇\n70 金币\n制作于 铁砧 （锻造）\n10 级"
+    },
+    {
+      "name": "quests page has 149 cards",
+      "ok": true,
+      "detail": 149
+    },
+    {
+      "name": "all quest titles localized",
+      "ok": true,
+      "detail": {
+        "untranslated": []
+      }
+    },
+    {
+      "name": "quest description localized",
+      "ok": true,
+      "detail": {
+        "hasFirst": true,
+        "head": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n\n百科\n\n任务\n\n谁请你做什么、去哪里找、报酬几何。\n\n总览\n物品\n配方\n任务\n搜索任务\n\n登录 后即可查看你的角色完成过哪些任务。\n\n共 149 个任务。\n\n空食橱\n\n来自 玛塔 · 幽溪镇：玛塔杂货铺\n\n1 级\n\n玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。\n\n需求\n\n带来生肉\n×6\n\n报酬\n\n60 经验\n15 金币\n面包 ×2\n\n收获帮手\n\n来自 玛塔 · 幽溪镇：玛塔杂货铺\n\n1 级\n\n玛塔的表亲认得落叶松原里每一种根茎和鳞茎，可空着肚子是绝不肯干活的。带些肉来下锅，再带些羽毛来铺床，玛塔的货架上便又会摆上根茎和青菜了。\n\n需求\n\n带来生肉\n×4\n带来松鸡羽毛\n×4\n\n报酬\n\n50 经验\n15 金币\n\n尖刺与毛皮\n\n来自 布拉诺克 · 幽溪镇：布拉诺克铁匠铺\n\n2 级\n\n布拉诺克想用豪猪刺做铆钉冲子，还要用狐狸皮给一副护手做衬里。这两种生灵都栖在落叶松原的松岭上。\n\n需求\n\n带来豪猪刺\n×5\n带来狐皮\n×3\n\n报酬\n\n120 经验\n25 金币\n豪猪刺护腕\n\n拦溪成坝\n\n来自 哈尔瓦德修士 "
+      }
+    },
+    {
+      "name": "quests page title localized",
+      "ok": true,
+      "detail": "任务 · 百科"
+    },
+    {
+      "name": "recipes page has 81 recipe rows",
+      "ok": true,
+      "detail": 81
+    },
+    {
+      "name": "recipes stations and rows localized",
+      "ok": true,
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n\n百科\n\n配方\n\n各制作台能制造什么，以及需要哪些材料。\n\n总览\n物品\n配方\n任务\n熔炉\n铁砧\n锯木坑\n工作台\n窑炉\n石匠台\n制革架\n织机\n炼金台\n灶台\n熔炉\n配方\t需求\t消耗\t产出\n铜锭\t冶炼 1\t1 煤，2 铜矿石\t1 铜锭\n青铜锭\t冶炼 5\t1 煤，1 铜矿石，1 锡矿石\t1 青铜锭\n铁锭\t冶炼 15\t2 煤，2 铁矿石\t1 铁锭\n钢锭\t冶炼 25\t2 煤，1 铁锭\t1 钢锭\n铁砧\n配方\t需求\t消耗\t产出\n钉子\t锻造 1 · 锤\t1 铜锭\t5 钉子\n铆钉\t锻造 5 · 锤\t1 青铜锭\t5 铆钉\n青铜匕首\t锻造 6 · 锤\t1 青铜锭，1 握柄\t1 青铜匕首\n青铜斧\t锻造 8 · 锤\t3 青铜锭，1 柄\t1 青铜斧\n青铜凿\t锻造 8 · 锤\t3 青铜锭，1 柄\t1 青铜凿\n青铜锤\t锻造 8 · 锤\t3 青铜锭，1 柄\t1 青铜锤\n青铜刀\t锻造 8 · 锤\t3 青铜锭，1 柄\t1 青铜刀\n青铜针\t锻造 8 · 锤\t3 青铜锭，1 柄\t1 青铜针\n青铜杵\t锻造 8 · 锤\t3 青铜锭，1 柄\t1 青铜杵\n青铜镐\t锻造 8 · 锤\t3 青铜锭，1 柄\t1 青铜镐\n青铜锯\t锻造 8 · 锤\t3 青铜锭，1 柄\t1 青铜锯\n青铜铲\t锻造 8 · 锤\t3 青铜锭，1 柄\t1 青铜铲\n青铜镰\t锻造 8 · 锤\t3 青铜锭，1 柄\t1 青铜镰\n青铜剑\t锻造 10 · 锤\t3 青铜锭，1 握柄，2 铆钉\t1 青铜剑\n合页\t锻造 10 · 锤\t2 青铜锭，2 铆钉\t1 合页\n青铜头盔\t锻造 12 · 锤\t3 青铜锭，2 铆钉，1 皮带\t1 青铜头盔\n青铜"
+    },
+    {
+      "name": "changelog has 138 articles",
+      "ok": true,
+      "detail": 138
+    },
+    {
+      "name": "all changelog titles localized",
+      "ok": true,
+      "detail": {
+        "untranslated": []
+      }
+    },
+    {
+      "name": "all changelog bodies localized",
+      "ok": true,
+      "detail": {
+        "untranslatedIdx": []
+      }
+    },
+    {
+      "name": "all changelog dates localized",
+      "ok": true,
+      "detail": [
+        "2026年12月17日",
+        "2026年12月16日",
+        "2026年12月15日"
+      ]
+    },
+    {
+      "name": "first changelog entry matches pack",
+      "ok": true,
+      "detail": {
+        "title": "加入我们的 Discord 社区",
+        "body": "游戏顶栏现在新增了通往社区服务器的 Discord 链接，就在“更新”与“百科”旁边。它会在新标签页中打开，因此你的角色仍会留在这个世界里。"
+      }
+    },
+    {
+      "name": "changelog pack hits recorded",
+      "ok": true,
+      "detail": {
+        "enabled": true,
+        "dictionaryEntries": 4333,
+        "patternRules": 72,
+        "textHits": 158,
+        "attributeHits": 4,
+        "scans": 2,
+        "changelogHits": 138,
+        "textTracked": 158,
+        "attrTracked": 4
+      }
+    },
+    {
+      "name": "changelog toggle off restores original English",
+      "ok": true,
+      "detail": {
+        "title": "Join us on Discord",
+        "date": "17 Dec 2026",
+        "body": "The top bar of the game now has a Discord link to the community server, next to Updates and Wiki. It"
+      }
+    },
+    {
+      "name": "changelog toggle on re-applies Chinese",
+      "ok": true,
+      "detail": {
+        "title": "加入我们的 Discord 社区",
+        "body": "游戏顶栏现在新增了通往社区服务器的 Discord 链接，就在“更新”与“百科”旁边。它会在新标签页中打开，因此你的角色仍会留在这个世界里。",
+        "hits": 276
+      }
+    },
+    {
+      "name": "filtered changelog view localized",
+      "ok": true,
+      "detail": {
+        "count": 88,
+        "untranslated": []
+      }
+    }
+  ],
+  "errors": [],
+  "ok": true,
+  "summary": {
+    "checks": 20,
+    "failed": 0,
+    "errors": 0
+  }
+}

@@ -1,0 +1,2889 @@
+[
+  {
+    "id": "quest-empty-larder",
+    "slug": "empty-larder",
+    "name": "Empty Larder",
+    "giver": "Marta",
+    "place": "Hollowbrook: Marta's General Goods",
+    "level": "Level 1",
+    "description": "Marta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat.",
+    "asks": [
+      "Bring Raw Meat ×6"
+    ],
+    "rewards": [
+      "60 XP",
+      "15 gold",
+      "2 Bread"
+    ],
+    "rawText": "Empty Larder From Marta · Hollowbrook: Marta's General Goods Level 1 Marta has flour and nothing to put in a pie. Hares and grouse are thick in the spruce just outside the West Gate. Bring her meat. Asks Bring Raw Meat ×6 Pays 60 XP 15 gold 2 Bread",
+    "extraText": "Asks Bring Raw Meat ×6 Pays 60 XP 15 gold 2 Bread"
+  },
+  {
+    "id": "quest-hands-for-the-harvest",
+    "slug": "hands-for-the-harvest",
+    "name": "Hands for the Harvest",
+    "giver": "Marta",
+    "place": "Hollowbrook: Marta's General Goods",
+    "level": "Level 1",
+    "description": "Marta's cousin knows every root and bulb in the Reach and will not work on an empty stomach. Bring meat for the pot and feathers for a bed, and there will be roots and greens on Marta's shelves again.",
+    "asks": [
+      "Bring Raw Meat ×4",
+      "Bring Grouse Feather ×4"
+    ],
+    "rewards": [
+      "50 XP",
+      "15 gold"
+    ],
+    "rawText": "Hands for the Harvest From Marta · Hollowbrook: Marta's General Goods Level 1 Marta's cousin knows every root and bulb in the Reach and will not work on an empty stomach. Bring meat for the pot and feathers for a bed, and there will be roots and greens on Marta's shelves again. Asks Bring Raw Meat ×4 Bring Grouse Feather ×4 Pays 50 XP 15 gold",
+    "extraText": "Asks Bring Raw Meat ×4 Bring Grouse Feather ×4 Pays 50 XP 15 gold"
+  },
+  {
+    "id": "quest-quills-and-pelts",
+    "slug": "quills-and-pelts",
+    "name": "Quills and Pelts",
+    "giver": "Brannoc",
+    "place": "Hollowbrook: Brannoc's Forge",
+    "level": "Level 2",
+    "description": "Brannoc wants porcupine quills for rivet punches and fox pelts to line a pair of gauntlets. Both live on the pine ridges of Tamarack Reach.",
+    "asks": [
+      "Bring Porcupine Quill ×5",
+      "Bring Fox Pelt ×3"
+    ],
+    "rewards": [
+      "120 XP",
+      "25 gold",
+      "Quilled Bracers"
+    ],
+    "rawText": "Quills and Pelts From Brannoc · Hollowbrook: Brannoc's Forge Level 2 Brannoc wants porcupine quills for rivet punches and fox pelts to line a pair of gauntlets. Both live on the pine ridges of Tamarack Reach. Asks Bring Porcupine Quill ×5 Bring Fox Pelt ×3 Pays 120 XP 25 gold Quilled Bracers",
+    "extraText": "Asks Bring Porcupine Quill ×5 Bring Fox Pelt ×3 Pays 120 XP 25 gold Quilled Bracers"
+  },
+  {
+    "id": "quest-the-dammed-creek",
+    "slug": "the-dammed-creek",
+    "name": "The Dammed Creek",
+    "giver": "Brother Halvard",
+    "place": "Hollowbrook: Chapel of the Clear Well",
+    "level": "Level 2",
+    "description": "Beavers have dammed the creek above the town and the pools below it have gone still and empty. An angler who fished them all their life has nothing to do. Break the beavers' hold.",
+    "asks": [
+      "Slay Beaver ×5"
+    ],
+    "rewards": [
+      "90 XP",
+      "20 gold",
+      "Reed Band"
+    ],
+    "rawText": "The Dammed Creek From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 2 Beavers have dammed the creek above the town and the pools below it have gone still and empty. An angler who fished them all their life has nothing to do. Break the beavers' hold. Asks Slay Beaver ×5 Pays 90 XP 20 gold Reed Band",
+    "extraText": "Asks Slay Beaver ×5 Pays 90 XP 20 gold Reed Band"
+  },
+  {
+    "id": "quest-the-girdled-pines",
+    "slug": "the-girdled-pines",
+    "name": "The Girdled Pines",
+    "giver": "Old Ysolde",
+    "place": "Hollowbrook: The Curio Stall",
+    "level": "Level 2",
+    "description": "Porcupines are stripping the bark off the good pines and a woodcutter Ysolde knows has given up on the stand. Clear them out and the stand will be worth cutting again.",
+    "asks": [
+      "Slay Porcupine ×5"
+    ],
+    "rewards": [
+      "90 XP",
+      "20 gold"
+    ],
+    "rawText": "The Girdled Pines From Old Ysolde · Hollowbrook: The Curio Stall Level 2 Porcupines are stripping the bark off the good pines and a woodcutter Ysolde knows has given up on the stand. Clear them out and the stand will be worth cutting again. Asks Slay Porcupine ×5 Pays 90 XP 20 gold",
+    "extraText": "Asks Slay Porcupine ×5 Pays 90 XP 20 gold"
+  },
+  {
+    "id": "quest-the-trappers-count",
+    "slug": "the-trappers-count",
+    "name": "The Trapper's Count",
+    "giver": "Old Ysolde",
+    "place": "Hollowbrook: The Curio Stall",
+    "level": "Level 3",
+    "description": "A trapper kept a cabin out in the Reach and a tally stick by its door. Wolves have the run of the place now, and Ysolde says a wolverine has made off with the stick. Thin the wolves and bring her the stick.",
+    "asks": [
+      "Slay Timber Wolf ×6",
+      "Bring Notched Stick"
+    ],
+    "rewards": [
+      "200 XP",
+      "40 gold",
+      "Trapper's Knot"
+    ],
+    "rawText": "The Trapper's Count From Old Ysolde · Hollowbrook: The Curio Stall Level 3 A trapper kept a cabin out in the Reach and a tally stick by its door. Wolves have the run of the place now, and Ysolde says a wolverine has made off with the stick. Thin the wolves and bring her the stick. Asks Slay Timber Wolf ×6 Bring Notched Stick Pays 200 XP 40 gold Trapper's Knot",
+    "extraText": "Asks Slay Timber Wolf ×6 Bring Notched Stick Pays 200 XP 40 gold Trapper's Knot"
+  },
+  {
+    "id": "quest-a-pick-for-hire",
+    "slug": "a-pick-for-hire",
+    "name": "A Pick for Hire",
+    "giver": "Brannoc",
+    "place": "Hollowbrook: Brannoc's Forge",
+    "level": "Level 4",
+    "description": "Brannoc's ore came from a miner who worked the tunnels of Rimefall Hollow until the Hoarfrost crew and their hounds moved in. Thin the hounds and bring tokens off the crew, and the miner can get back to work.",
+    "asks": [
+      "Slay Sled Hound ×4",
+      "Bring Hoarfrost Token ×3"
+    ],
+    "rewards": [
+      "200 XP",
+      "45 gold",
+      "Miner's Mittens"
+    ],
+    "rawText": "A Pick for Hire From Brannoc · Hollowbrook: Brannoc's Forge Level 4 Brannoc's ore came from a miner who worked the tunnels of Rimefall Hollow until the Hoarfrost crew and their hounds moved in. Thin the hounds and bring tokens off the crew, and the miner can get back to work. Asks Slay Sled Hound ×4 Bring Hoarfrost Token ×3 Pays 200 XP 45 gold Miner's Mittens",
+    "extraText": "Asks Slay Sled Hound ×4 Bring Hoarfrost Token ×3 Pays 200 XP 45 gold Miner's Mittens"
+  },
+  {
+    "id": "quest-upstream",
+    "slug": "upstream",
+    "name": "Upstream",
+    "giver": "Brother Halvard",
+    "place": "Hollowbrook: Chapel of the Clear Well",
+    "level": "Level 4",
+    "description": "The creek that feeds this town comes down from the ice. There are people living on it now. A well is only as clean as what is upstream of it. Go and see.",
+    "asks": [
+      "Slay Hoarfrost Cutpurse ×5",
+      "Slay Hoarfrost Lookout ×3"
+    ],
+    "rewards": [
+      "350 XP",
+      "80 gold",
+      "3 Healing Potion"
+    ],
+    "rawText": "Upstream From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 4 The creek that feeds this town comes down from the ice. There are people living on it now. A well is only as clean as what is upstream of it. Go and see. Asks Slay Hoarfrost Cutpurse ×5 Slay Hoarfrost Lookout ×3 Pays 350 XP 80 gold 3 Healing Potion",
+    "extraText": "Asks Slay Hoarfrost Cutpurse ×5 Slay Hoarfrost Lookout ×3 Pays 350 XP 80 gold 3 Healing Potion"
+  },
+  {
+    "id": "quest-clean-to-the-source",
+    "slug": "clean-to-the-source",
+    "name": "Clean to the Source",
+    "giver": "Brother Halvard",
+    "place": "Hollowbrook: Chapel of the Clear Well",
+    "level": "Level 5",
+    "description": "There is a spring under that ice, behind a door the thieves keep shut, and someone sits beside it drinking. See that she drinks no more.",
+    "asks": [
+      "Slay Captain Ysane Coldhand"
+    ],
+    "rewards": [
+      "700 XP",
+      "150 gold",
+      "Keeper's Ring"
+    ],
+    "rawText": "Clean to the Source From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 5 There is a spring under that ice, behind a door the thieves keep shut, and someone sits beside it drinking. See that she drinks no more. Asks Slay Captain Ysane Coldhand Pays 700 XP 150 gold Keeper's Ring After Upstream",
+    "extraText": "Asks Slay Captain Ysane Coldhand Pays 700 XP 150 gold Keeper's Ring After Upstream"
+  },
+  {
+    "id": "quest-nobody-asked",
+    "slug": "nobody-asked",
+    "name": "Nobody's Asked for It",
+    "giver": "Old Ysolde",
+    "place": "Hollowbrook: The Curio Stall",
+    "level": "Level 7",
+    "description": "That gang under the ice has a whole town's silver down on their lower floor: plate, spoons, candlesticks. It'll only tarnish in the damp, dear, and nobody's come asking after it. Bring me twenty-five pieces off them and I'll see it's kept somewhere dry.",
+    "asks": [
+      "Bring Stolen Silver ×25"
+    ],
+    "rewards": [
+      "800 XP",
+      "180 gold"
+    ],
+    "rawText": "Nobody's Asked for It From Old Ysolde · Hollowbrook: The Curio Stall Level 7 That gang under the ice has a whole town's silver down on their lower floor: plate, spoons, candlesticks. It'll only tarnish in the damp, dear, and nobody's come asking after it. Bring me twenty-five pieces off them and I'll see it's kept somewhere dry. Asks Bring Stolen Silver ×25 Pays 800 XP 180 gold",
+    "extraText": "Asks Bring Stolen Silver ×25 Pays 800 XP 180 gold"
+  },
+  {
+    "id": "quest-the-captains-cup",
+    "slug": "the-captains-cup",
+    "name": "The Captain's Cup",
+    "giver": "Brother Halvard",
+    "place": "Hollowbrook: Chapel of the Clear Well",
+    "level": "Level 8",
+    "description": "You came by it, then. I can hear it on your belt. May I?",
+    "asks": [
+      "Bring Ysane's Cup"
+    ],
+    "rewards": [
+      "600 XP",
+      "200 gold"
+    ],
+    "rawText": "The Captain's Cup From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 8 You came by it, then. I can hear it on your belt. May I? Asks Bring Ysane's Cup Pays 600 XP 200 gold After Clean to the Source",
+    "extraText": "Asks Bring Ysane's Cup Pays 600 XP 200 gold After Clean to the Source"
+  },
+  {
+    "id": "quest-round-the-wall",
+    "slug": "round-the-wall",
+    "name": "Round the Wall",
+    "giver": "Brother Halvard",
+    "place": "Hollowbrook: Chapel of the Clear Well",
+    "level": "Level 9",
+    "description": "The creek leaves this town by the east and becomes a river, and my brothers are down it. They are owed word. The gate stays as it is, but there is a path by the water, round the wall. Nobody has walked it since the leaves turned and it has gone back to the animals. Make it fit to walk.",
+    "asks": [
+      "Slay Coyote ×8",
+      "Slay Badger ×4"
+    ],
+    "rewards": [
+      "900 XP",
+      "180 gold",
+      "3 Healing Potion"
+    ],
+    "rawText": "Round the Wall From Brother Halvard · Hollowbrook: Chapel of the Clear Well Level 9 The creek leaves this town by the east and becomes a river, and my brothers are down it. They are owed word. The gate stays as it is, but there is a path by the water, round the wall. Nobody has walked it since the leaves turned and it has gone back to the animals. Make it fit to walk. Asks Slay Coyote ×8 Slay Badger ×4 Pays 900 XP 180 gold 3 Healing Potion After Clean to the Source",
+    "extraText": "Asks Slay Coyote ×8 Slay Badger ×4 Pays 900 XP 180 gold 3 Healing Potion After Clean to the Source"
+  },
+  {
+    "id": "quest-keep-the-road",
+    "slug": "keep-the-road",
+    "name": "Keep the Road",
+    "giver": "Hob",
+    "place": "The Low Road: Sallow Ferry",
+    "level": "Level 10",
+    "description": "A road wants walking or it stops being one. Thin whatever's on it between here and the ninth stone and I'll call the crossing paid.",
+    "asks": [
+      "Slay Coyote ×6",
+      "Slay Cougar ×4"
+    ],
+    "rewards": [
+      "400 XP",
+      "100 gold"
+    ],
+    "rawText": "Keep the Road From Hob · The Low Road: Sallow Ferry Level 10 Repeatable A road wants walking or it stops being one. Thin whatever's on it between here and the ninth stone and I'll call the crossing paid. Asks Slay Coyote ×6 Slay Cougar ×4 Pays 400 XP 100 gold",
+    "extraText": "Asks Slay Coyote ×6 Slay Cougar ×4 Pays 400 XP 100 gold"
+  },
+  {
+    "id": "quest-word-downstream",
+    "slug": "word-downstream",
+    "name": "Word Downstream",
+    "giver": "Brother Halvard",
+    "place": "Hollowbrook: Chapel of the Clear Well",
+    "level": "Level 10",
+    "description": "My brothers went down to Sallowford, where the river slows. It is too wide there to wade. There is a ferry, and a ferryman who works it; speak to him first and he will see you over. Then find Brother Wystan and tell him the spring is seen to. Tell him what has already gone down the river is his to see to. He will know how much that is. He always does.",
+    "asks": [
+      "Talk to Hob"
+    ],
+    "rewards": [
+      "800 XP",
+      "150 gold",
+      "Waystone Ring"
+    ],
+    "rawText": "Word Downstream From Brother Halvard · Hollowbrook: Chapel of the Clear Well · hand in to Brother Wystan (Sallowford: The Keepers' House) Level 10 My brothers went down to Sallowford, where the river slows. It is too wide there to wade. There is a ferry, and a ferryman who works it; speak to him first and he will see you over. Then find Brother Wystan and tell him the spring is seen to. Tell him what has already gone down the river is his to see to. He will know how much that is. He always does. Asks Talk to Hob Pays 800 XP 150 gold Waystone Ring After Round the Wall",
+    "extraText": "Asks Talk to Hob Pays 800 XP 150 gold Waystone Ring After Round the Wall"
+  },
+  {
+    "id": "quest-worse-deeper",
+    "slug": "worse-deeper",
+    "name": "Worse Deeper",
+    "giver": "Brannoc",
+    "place": "Hollowbrook: Brannoc's Forge",
+    "level": "Level 10",
+    "description": "My miner's back down the Hollow and won't go below the tin level. Says the old shaft's broken through into something and there are things coming up out of it, white ones, no eyes. I don't pay for stories. Go and look, and thin whatever it is.",
+    "asks": [
+      "Slay Pale Cave Cricket ×8",
+      "Slay Blind Salamander ×5"
+    ],
+    "rewards": [
+      "900 XP",
+      "180 gold"
+    ],
+    "rawText": "Worse Deeper From Brannoc · Hollowbrook: Brannoc's Forge Level 10 My miner's back down the Hollow and won't go below the tin level. Says the old shaft's broken through into something and there are things coming up out of it, white ones, no eyes. I don't pay for stories. Go and look, and thin whatever it is. Asks Slay Pale Cave Cricket ×8 Slay Blind Salamander ×5 Pays 900 XP 180 gold After A Pick for Hire",
+    "extraText": "Asks Slay Pale Cave Cricket ×8 Slay Blind Salamander ×5 Pays 900 XP 180 gold After A Pick for Hire"
+  },
+  {
+    "id": "quest-dressed-stone",
+    "slug": "dressed-stone",
+    "name": "Dressed Stone",
+    "giver": "Brannoc",
+    "place": "Hollowbrook: Brannoc's Forge",
+    "level": "Level 11",
+    "description": "Fitted stone, under a tin mine. Nobody lines a drain that deep. There'll be something sitting in it; there always is. Bring me a piece of whatever the old masons used for cramps. I want to know what they had that I haven't.",
+    "asks": [
+      "Slay Culvert Warden",
+      "Bring Grey Iron Cramp ×3"
+    ],
+    "rewards": [
+      "1100 XP",
+      "220 gold",
+      "Grey Iron Hatchet"
+    ],
+    "rawText": "Dressed Stone From Brannoc · Hollowbrook: Brannoc's Forge Level 11 Fitted stone, under a tin mine. Nobody lines a drain that deep. There'll be something sitting in it; there always is. Bring me a piece of whatever the old masons used for cramps. I want to know what they had that I haven't. Asks Slay Culvert Warden Bring Grey Iron Cramp ×3 Pays 1100 XP 220 gold Grey Iron Hatchet After Worse Deeper",
+    "extraText": "Asks Slay Culvert Warden Bring Grey Iron Cramp ×3 Pays 1100 XP 220 gold Grey Iron Hatchet After Worse Deeper"
+  },
+  {
+    "id": "quest-toll-in-silver",
+    "slug": "toll-in-silver",
+    "name": "Toll in Silver",
+    "giver": "Hob",
+    "place": "The Low Road: Sallow Ferry",
+    "level": "Level 11",
+    "description": "There's a crew in the toll house, came down off the ice a fortnight back with sacks that clinked. They take from anyone on the low road, which is nobody, so now they take from me. Move them on. All of them. There's more than you'd think.",
+    "asks": [
+      "Slay Hoarfrost Deserter ×20"
+    ],
+    "rewards": [
+      "1100 XP",
+      "250 gold",
+      "Fenman's Boots"
+    ],
+    "rawText": "Toll in Silver From Hob · The Low Road: Sallow Ferry Level 11 There's a crew in the toll house, came down off the ice a fortnight back with sacks that clinked. They take from anyone on the low road, which is nobody, so now they take from me. Move them on. All of them. There's more than you'd think. Asks Slay Hoarfrost Deserter ×20 Pays 1100 XP 250 gold Fenman's Boots After Word Downstream",
+    "extraText": "Asks Slay Hoarfrost Deserter ×20 Pays 1100 XP 250 gold Fenman's Boots After Word Downstream"
+  },
+  {
+    "id": "quest-small-beer",
+    "slug": "small-beer",
+    "name": "Small Beer",
+    "giver": "Dunstan Pell",
+    "place": "Sallowford: The Withy Inn",
+    "level": "Level 12",
+    "description": "Marta's sent down a cask of small beer every market week for twenty years, and not one since the leaves turned. Go and ask her what I've done.",
+    "asks": [
+      "Talk to Marta"
+    ],
+    "rewards": [
+      "700 XP",
+      "100 gold",
+      "3 Pumpkin Pie"
+    ],
+    "rawText": "Small Beer From Dunstan Pell · Sallowford: The Withy Inn Level 12 Marta's sent down a cask of small beer every market week for twenty years, and not one since the leaves turned. Go and ask her what I've done. Asks Talk to Marta Pays 700 XP 100 gold 3 Pumpkin Pie",
+    "extraText": "Asks Talk to Marta Pays 700 XP 100 gold 3 Pumpkin Pie"
+  },
+  {
+    "id": "quest-the-count",
+    "slug": "the-count",
+    "name": "The Count",
+    "giver": "Brother Wystan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 12",
+    "description": "Every house in Sallowford draws from one of five wells, and I must know which house draws from which. People will tell a stranger what they won't tell a man holding a ledger. Ask at the mill, the inn, the eel stall and the registry. I have the other eighty-seven.",
+    "asks": [
+      "Talk to Hesper Nall",
+      "Talk to Dunstan Pell",
+      "Talk to Maud Brack",
+      "Talk to Registrar Odalys"
+    ],
+    "rewards": [
+      "1000 XP",
+      "200 gold",
+      "Clerk's Gloves"
+    ],
+    "rawText": "The Count From Brother Wystan · Sallowford: The Keepers' House Level 12 Every house in Sallowford draws from one of five wells, and I must know which house draws from which. People will tell a stranger what they won't tell a man holding a ledger. Ask at the mill, the inn, the eel stall and the registry. I have the other eighty-seven. Asks Talk to Hesper Nall Talk to Dunstan Pell Talk to Maud Brack Talk to Registrar Odalys Pays 1000 XP 200 gold Clerk's Gloves After Toll in Silver",
+    "extraText": "Asks Talk to Hesper Nall Talk to Dunstan Pell Talk to Maud Brack Talk to Registrar Odalys Pays 1000 XP 200 gold Clerk's Gloves After Toll in Silver"
+  },
+  {
+    "id": "quest-the-rolls",
+    "slug": "the-rolls",
+    "name": "The Rolls",
+    "giver": "Registrar Odalys",
+    "place": "Sallowford: The Registry",
+    "level": "Level 12",
+    "description": "I came down the road with the rolls on one mule and my seal-press on another. The second mule went no further than the toll house. I cannot swear a company without the seal. The man who has it is called Harl, and he is owed three weeks' wages by somebody.",
+    "asks": [
+      "Bring Registry Seal"
+    ],
+    "rewards": [
+      "1000 XP",
+      "250 gold"
+    ],
+    "rawText": "The Rolls From Registrar Odalys · Sallowford: The Registry Level 12 I came down the road with the rolls on one mule and my seal-press on another. The second mule went no further than the toll house. I cannot swear a company without the seal. The man who has it is called Harl, and he is owed three weeks' wages by somebody. Asks Bring Registry Seal Pays 1000 XP 250 gold",
+    "extraText": "Asks Bring Registry Seal Pays 1000 XP 250 gold"
+  },
+  {
+    "id": "quest-what-the-fen-drinks",
+    "slug": "what-the-fen-drinks",
+    "name": "What the Fen Drinks",
+    "giver": "Brother Tolan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 13",
+    "description": "A limed well is clean till the fen comes back into it, and this fortnight the fen comes back by evening. Something's wrong in the withy beds. The otters have stopped minding people. Bring me their pelts and let me look.",
+    "asks": [
+      "Slay Quiet Otter ×6",
+      "Bring Rimed Pelt ×4"
+    ],
+    "rewards": [
+      "1300 XP",
+      "260 gold",
+      "3 Greater Healing Potion"
+    ],
+    "rawText": "What the Fen Drinks From Brother Tolan · Sallowford: The Keepers' House Level 13 A limed well is clean till the fen comes back into it, and this fortnight the fen comes back by evening. Something's wrong in the withy beds. The otters have stopped minding people. Bring me their pelts and let me look. Asks Slay Quiet Otter ×6 Bring Rimed Pelt ×4 Pays 1300 XP 260 gold 3 Greater Healing Potion After The Count",
+    "extraText": "Asks Slay Quiet Otter ×6 Bring Rimed Pelt ×4 Pays 1300 XP 260 gold 3 Greater Healing Potion After The Count"
+  },
+  {
+    "id": "quest-how-far-down",
+    "slug": "how-far-down",
+    "name": "How Far Down",
+    "giver": "Brother Wystan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 14",
+    "description": "If it is in the otters it is in the fen, and the fen is long. I want its far edge. Go down toward the weir and tell me where the animals start behaving like animals again.",
+    "asks": [
+      "Slay Still Heron ×5",
+      "Slay Quiet Stag ×3"
+    ],
+    "rewards": [
+      "1400 XP",
+      "280 gold",
+      "Withy Cap",
+      "Sounding Rod"
+    ],
+    "rawText": "How Far Down From Brother Wystan · Sallowford: The Keepers' House Level 14 If it is in the otters it is in the fen, and the fen is long. I want its far edge. Go down toward the weir and tell me where the animals start behaving like animals again. Asks Slay Still Heron ×5 Slay Quiet Stag ×3 Pays 1400 XP 280 gold Withy Cap Sounding Rod After What the Fen Drinks",
+    "extraText": "Asks Slay Still Heron ×5 Slay Quiet Stag ×3 Pays 1400 XP 280 gold Withy Cap Sounding Rod After What the Fen Drinks"
+  },
+  {
+    "id": "quest-the-morning-bushel",
+    "slug": "the-morning-bushel",
+    "name": "The Morning Bushel",
+    "giver": "Brother Tolan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 14",
+    "description": "Five wells, a bushel each, every morning, and by evening the fen's back in them. Bring me what's wearing frost out there and I'll know where to put tomorrow's lime.",
+    "asks": [
+      "Bring Rimed Pelt ×6"
+    ],
+    "rewards": [
+      "500 XP",
+      "120 gold"
+    ],
+    "rawText": "The Morning Bushel From Brother Tolan · Sallowford: The Keepers' House Level 14 Repeatable Five wells, a bushel each, every morning, and by evening the fen's back in them. Bring me what's wearing frost out there and I'll know where to put tomorrow's lime. Asks Bring Rimed Pelt ×6 Pays 500 XP 120 gold After What the Fen Drinks",
+    "extraText": "Asks Bring Rimed Pelt ×6 Pays 500 XP 120 gold After What the Fen Drinks"
+  },
+  {
+    "id": "quest-supper-kept",
+    "slug": "supper-kept",
+    "name": "Supper Kept",
+    "giver": "Maud Brack",
+    "place": "Sallowford: Market Cross",
+    "level": "Level 15",
+    "description": "Aldric came down from the traps three weeks back, slow, and wouldn't eat. He wasn't ill. He'd just gone quiet. Then one night he got up and walked back out to the race. Find him. Tell him his supper's kept.",
+    "asks": [
+      "Bring Brack's Eel Spear"
+    ],
+    "rewards": [
+      "1500 XP",
+      "300 gold",
+      "Brack's Eel Spear"
+    ],
+    "rawText": "Supper Kept From Maud Brack · Sallowford: Market Cross Level 15 Aldric came down from the traps three weeks back, slow, and wouldn't eat. He wasn't ill. He'd just gone quiet. Then one night he got up and walked back out to the race. Find him. Tell him his supper's kept. Asks Bring Brack's Eel Spear Pays 1500 XP 300 gold Brack's Eel Spear After How Far Down",
+    "extraText": "Asks Bring Brack's Eel Spear Pays 1500 XP 300 gold Brack's Eel Spear After How Far Down"
+  },
+  {
+    "id": "quest-older-than-the-mill",
+    "slug": "older-than-the-mill",
+    "name": "Older Than the Mill",
+    "giver": "Hesper Nall",
+    "place": "Sallowford: The Mill",
+    "level": "Level 16",
+    "description": "The race isn't mine. It was here before the mill. Something's slowing it up in the hills, and I sent two men to clear it the week before last. There are people standing in it up there now, and they aren't mine either. I want my water.",
+    "asks": [
+      "Slay Quiet Mill-Hand ×8",
+      "Slay Race Pike ×4"
+    ],
+    "rewards": [
+      "1600 XP",
+      "320 gold",
+      "Fen Leggings"
+    ],
+    "rawText": "Older Than the Mill From Hesper Nall · Sallowford: The Mill Level 16 The race isn't mine. It was here before the mill. Something's slowing it up in the hills, and I sent two men to clear it the week before last. There are people standing in it up there now, and they aren't mine either. I want my water. Asks Slay Quiet Mill-Hand ×8 Slay Race Pike ×4 Pays 1600 XP 320 gold Fen Leggings After Supper Kept",
+    "extraText": "Asks Slay Quiet Mill-Hand ×8 Slay Race Pike ×4 Pays 1600 XP 320 gold Fen Leggings After Supper Kept"
+  },
+  {
+    "id": "quest-the-ring-on-the-arch",
+    "slug": "the-ring-on-the-arch",
+    "name": "The Ring on the Arch",
+    "giver": "Brother Wystan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 16",
+    "description": "There is a works at the head of that race. It is ours, and very old. Brother Osric went up to see to it the day we came and has not sent word. He is a careful man and slow to write. Go and see.",
+    "asks": [
+      "Slay Quiet Eel-Catcher ×6",
+      "Bring Osric's Lantern"
+    ],
+    "rewards": [
+      "1600 XP",
+      "320 gold",
+      "3 Greater Healing Potion"
+    ],
+    "rawText": "The Ring on the Arch From Brother Wystan · Sallowford: The Keepers' House Level 16 There is a works at the head of that race. It is ours, and very old. Brother Osric went up to see to it the day we came and has not sent word. He is a careful man and slow to write. Go and see. Asks Slay Quiet Eel-Catcher ×6 Bring Osric's Lantern Pays 1600 XP 320 gold 3 Greater Healing Potion After Older Than the Mill",
+    "extraText": "Asks Slay Quiet Eel-Catcher ×6 Bring Osric's Lantern Pays 1600 XP 320 gold 3 Greater Healing Potion After Older Than the Mill"
+  },
+  {
+    "id": "quest-seen-to",
+    "slug": "seen-to",
+    "name": "Seen To",
+    "giver": "Brother Wystan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 17",
+    "description": "Osric kept the Lower Works for thirty years and in thirty years never drank from it. If he is sitting by the sluice, he has drunk. See that he drinks no more. And bring me his ledger. He will have kept it. I should like to know the morning.",
+    "asks": [
+      "Slay Brother Osric",
+      "Bring Osric's Ledger"
+    ],
+    "rewards": [
+      "2400 XP",
+      "500 gold",
+      "Keeper's Seal"
+    ],
+    "rawText": "Seen To From Brother Wystan · Sallowford: The Keepers' House Level 17 Osric kept the Lower Works for thirty years and in thirty years never drank from it. If he is sitting by the sluice, he has drunk. See that he drinks no more. And bring me his ledger. He will have kept it. I should like to know the morning. Asks Slay Brother Osric Bring Osric's Ledger Pays 2400 XP 500 gold Keeper's Seal After The Ring on the Arch",
+    "extraText": "Asks Slay Brother Osric Bring Osric's Ledger Pays 2400 XP 500 gold Keeper's Seal After The Ring on the Arch"
+  },
+  {
+    "id": "quest-left-behind",
+    "slug": "left-behind",
+    "name": "Left Behind",
+    "giver": "Corwen Hale",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 18",
+    "description": "Corwen Hale had forty wyrms and four men, and the pens are open. The young ones the King never branded are loose in the Hartwood, eating his deer. Put them down before they find out the rides lead north.",
+    "asks": [
+      "Slay Feral Wyrmling ×8"
+    ],
+    "rewards": [
+      "1800 XP",
+      "120 gold",
+      "Wyrmkeeper's Gauntlets"
+    ],
+    "rawText": "Left Behind From Corwen Hale · The King's Chase: The Wardens' Lodge Level 18 Corwen Hale had forty wyrms and four men, and the pens are open. The young ones the King never branded are loose in the Hartwood, eating his deer. Put them down before they find out the rides lead north. Asks Slay Feral Wyrmling ×8 Pays 1800 XP 120 gold Wyrmkeeper's Gauntlets",
+    "extraText": "Asks Slay Feral Wyrmling ×8 Pays 1800 XP 120 gold Wyrmkeeper's Gauntlets"
+  },
+  {
+    "id": "quest-the-kings-larder",
+    "slug": "the-kings-larder",
+    "name": "The King's Larder",
+    "giver": "Tamsin Reed",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 18",
+    "description": "The lodge eats what the Chase gives, and the Chase gives hinds. Tamsin wants eight haunches of venison. If a boar gets in your way, that's the King's boar and the King's dinner as well.",
+    "asks": [
+      "Bring Venison ×8",
+      "Slay Chase Boar ×4"
+    ],
+    "rewards": [
+      "1800 XP",
+      "140 gold",
+      "Verderer's Boots"
+    ],
+    "rawText": "The King's Larder From Tamsin Reed · The King's Chase: The Wardens' Lodge Level 18 The lodge eats what the Chase gives, and the Chase gives hinds. Tamsin wants eight haunches of venison. If a boar gets in your way, that's the King's boar and the King's dinner as well. Asks Bring Venison ×8 Slay Chase Boar ×4 Pays 1800 XP 140 gold Verderer's Boots",
+    "extraText": "Asks Bring Venison ×8 Slay Chase Boar ×4 Pays 1800 XP 140 gold Verderer's Boots"
+  },
+  {
+    "id": "quest-three-dates",
+    "slug": "three-dates",
+    "name": "Three Dates",
+    "giver": "Brother Wystan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 18",
+    "description": "Osric has the water at the Works clear, and writes so, until a morning I can put a number to. Halvard wrote to us that he barred his gate the day the first of his people went quiet. I should like a third number from someone who is not a Keeper. Ask the ferryman when the top road shut. Ask the innkeeper when his carter was turned back. Ask the registrar which night she left.",
+    "asks": [
+      "Talk to Hob",
+      "Talk to Dunstan Pell",
+      "Talk to Registrar Odalys"
+    ],
+    "rewards": [
+      "1500 XP",
+      "300 gold"
+    ],
+    "rawText": "Three Dates From Brother Wystan · Sallowford: The Keepers' House Level 18 Osric has the water at the Works clear, and writes so, until a morning I can put a number to. Halvard wrote to us that he barred his gate the day the first of his people went quiet. I should like a third number from someone who is not a Keeper. Ask the ferryman when the top road shut. Ask the innkeeper when his carter was turned back. Ask the registrar which night she left. Asks Talk to Hob Talk to Dunstan Pell Talk to Registrar Odalys Pays 1500 XP 300 gold After Seen To",
+    "extraText": "Asks Talk to Hob Talk to Dunstan Pell Talk to Registrar Odalys Pays 1500 XP 300 gold After Seen To"
+  },
+  {
+    "id": "quest-seen-from-below",
+    "slug": "seen-from-below",
+    "name": "Seen From Below",
+    "giver": "Brother Tolan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 19",
+    "description": "I've limed that well. I've drunk from it. I looked down it and thought, that's the cleanest water I ever saw. Go and find out what I was looking at. Then go up and tell him you've seen it. I want him to know somebody has.",
+    "asks": [
+      "Slay The Guest in the Well"
+    ],
+    "rewards": [
+      "4000 XP",
+      "1000 gold",
+      "A New Tin Cup"
+    ],
+    "rawText": "Seen From Below From Brother Tolan · Sallowford: The Keepers' House · hand in to Brother Halvard (Hollowbrook: Chapel of the Clear Well) Level 19 I've limed that well. I've drunk from it. I looked down it and thought, that's the cleanest water I ever saw. Go and find out what I was looking at. Then go up and tell him you've seen it. I want him to know somebody has. Asks Slay The Guest in the Well Pays 4000 XP 1000 gold A New Tin Cup After Three Works",
+    "extraText": "Asks Slay The Guest in the Well Pays 4000 XP 1000 gold A New Tin Cup After Three Works"
+  },
+  {
+    "id": "quest-snares-on-the-rides",
+    "slug": "snares-on-the-rides",
+    "name": "Snares on the Rides",
+    "giver": "Tamsin Reed",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 19",
+    "description": "Somebody has been setting wire on every ride south of the water. Bring Tamsin the wire, and give the men who set it a reason to go home.",
+    "asks": [
+      "Slay Poacher ×6",
+      "Bring Poacher's Snare ×6"
+    ],
+    "rewards": [
+      "2200 XP",
+      "160 gold",
+      "3 Greater Healing Potion"
+    ],
+    "rawText": "Snares on the Rides From Tamsin Reed · The King's Chase: The Wardens' Lodge Level 19 Somebody has been setting wire on every ride south of the water. Bring Tamsin the wire, and give the men who set it a reason to go home. Asks Slay Poacher ×6 Bring Poacher's Snare ×6 Pays 2200 XP 160 gold 3 Greater Healing Potion",
+    "extraText": "Asks Slay Poacher ×6 Bring Poacher's Snare ×6 Pays 2200 XP 160 gold 3 Greater Healing Potion"
+  },
+  {
+    "id": "quest-three-works",
+    "slug": "three-works",
+    "name": "Three Works",
+    "giver": "Brother Wystan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 19",
+    "description": "There are three works on that water. You have seen to the top one and the bottom one. The third is under his feet, and it is the only one of the three we were never shown. Tolan has walked more culverts than I have. Ask him how a person gets under a well without going down it.",
+    "asks": [
+      "Talk to Brother Tolan"
+    ],
+    "rewards": [
+      "800 XP",
+      "5 Greater Healing Potion"
+    ],
+    "rawText": "Three Works From Brother Wystan · Sallowford: The Keepers' House · hand in to Brother Tolan (Sallowford: The Keepers' House) Level 19 There are three works on that water. You have seen to the top one and the bottom one. The third is under his feet, and it is the only one of the three we were never shown. Tolan has walked more culverts than I have. Ask him how a person gets under a well without going down it. Asks Talk to Brother Tolan Pays 800 XP 5 Greater Healing Potion After Three Dates",
+    "extraText": "Asks Talk to Brother Tolan Pays 800 XP 5 Greater Healing Potion After Three Dates"
+  },
+  {
+    "id": "quest-keep-the-rides",
+    "slug": "keep-the-rides",
+    "name": "Keep the Rides",
+    "giver": "Tamsin Reed",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 20",
+    "description": "The rides want walking every day or the Chase forgets whose it is. Thin the wolves in the coppice and whoever is setting wire there, and Tamsin will call it a day's keeping.",
+    "asks": [
+      "Slay Coppice Wolf ×6",
+      "Slay Poacher ×4"
+    ],
+    "rewards": [
+      "1500 XP",
+      "150 gold"
+    ],
+    "rawText": "Keep the Rides From Tamsin Reed · The King's Chase: The Wardens' Lodge Level 20 Repeatable The rides want walking every day or the Chase forgets whose it is. Thin the wolves in the coppice and whoever is setting wire there, and Tamsin will call it a day's keeping. Asks Slay Coppice Wolf ×6 Slay Poacher ×4 Pays 1500 XP 150 gold",
+    "extraText": "Asks Slay Coppice Wolf ×6 Slay Poacher ×4 Pays 1500 XP 150 gold"
+  },
+  {
+    "id": "quest-old-ninetines",
+    "slug": "old-ninetines",
+    "name": "Old Ninetines",
+    "giver": "Tamsin Reed",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 20",
+    "description": "Eleven autumns the King has ridden after the great hart on the Hart's Lawn, and eleven autumns come home without him. If His Majesty isn't coming this year, Tamsin will not have the poachers take him. Bring her his antlers.",
+    "asks": [
+      "Bring Ninetines' Antlers"
+    ],
+    "rewards": [
+      "2600 XP",
+      "200 gold",
+      "Hart's Horn Ring"
+    ],
+    "rawText": "Old Ninetines From Tamsin Reed · The King's Chase: The Wardens' Lodge Level 20 Eleven autumns the King has ridden after the great hart on the Hart's Lawn, and eleven autumns come home without him. If His Majesty isn't coming this year, Tamsin will not have the poachers take him. Bring her his antlers. Asks Bring Ninetines' Antlers Pays 2600 XP 200 gold Hart's Horn Ring",
+    "extraText": "Asks Bring Ninetines' Antlers Pays 2600 XP 200 gold Hart's Horn Ring"
+  },
+  {
+    "id": "quest-the-collars",
+    "slug": "the-collars",
+    "name": "The Collars",
+    "giver": "Corwen Hale",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 20",
+    "description": "The branded wyrms went into the coppice after scents. A wyrm with the King's mark doesn't stop until it finds what it was set on, and there is nobody left at the lodge to call one off. Corwen wants their collars back.",
+    "asks": [
+      "Slay Strayed Wyrm ×6",
+      "Bring Wyrm Collar ×5"
+    ],
+    "rewards": [
+      "2600 XP",
+      "180 gold",
+      "Kennelman's Jerkin"
+    ],
+    "rawText": "The Collars From Corwen Hale · The King's Chase: The Wardens' Lodge Level 20 The branded wyrms went into the coppice after scents. A wyrm with the King's mark doesn't stop until it finds what it was set on, and there is nobody left at the lodge to call one off. Corwen wants their collars back. Asks Slay Strayed Wyrm ×6 Bring Wyrm Collar ×5 Pays 2600 XP 180 gold Kennelman's Jerkin After Left Behind",
+    "extraText": "Asks Slay Strayed Wyrm ×6 Bring Wyrm Collar ×5 Pays 2600 XP 180 gold Kennelman's Jerkin After Left Behind"
+  },
+  {
+    "id": "quest-twelve-carts",
+    "slug": "twelve-carts",
+    "name": "Twelve Carts",
+    "giver": "Brother Wystan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 20",
+    "description": "I have an order standing at the wheelwright's. Twelve, deep beds, paid in advance. I should like you to be the one to tell him. You have earned a pleasant errand.",
+    "asks": [
+      "Talk to Joss Arden"
+    ],
+    "rewards": [
+      "1500 XP",
+      "400 gold"
+    ],
+    "rawText": "Twelve Carts From Brother Wystan · Sallowford: The Keepers' House Level 20 I have an order standing at the wheelwright's. Twelve, deep beds, paid in advance. I should like you to be the one to tell him. You have earned a pleasant errand. Asks Talk to Joss Arden Pays 1500 XP 400 gold After Seen From Below",
+    "extraText": "Asks Talk to Joss Arden Pays 1500 XP 400 gold After Seen From Below"
+  },
+  {
+    "id": "quest-black-wat",
+    "slug": "black-wat",
+    "name": "Black Wat",
+    "giver": "Tamsin Reed",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 22",
+    "description": "The man who runs the snares wears a verderer's coat and a verderer's badge, and the verderer they belong to went north with the train. Tamsin wants the badge back. The poachers' camp is in the coppice, west of the ride.",
+    "asks": [
+      "Bring Verderer's Badge"
+    ],
+    "rewards": [
+      "3200 XP",
+      "260 gold",
+      "Greenwood Jerkin"
+    ],
+    "rawText": "Black Wat From Tamsin Reed · The King's Chase: The Wardens' Lodge Level 22 The man who runs the snares wears a verderer's coat and a verderer's badge, and the verderer they belong to went north with the train. Tamsin wants the badge back. The poachers' camp is in the coppice, west of the ride. Asks Bring Verderer's Badge Pays 3200 XP 260 gold Greenwood Jerkin After Snares on the Rides",
+    "extraText": "Asks Bring Verderer's Badge Pays 3200 XP 260 gold Greenwood Jerkin After Snares on the Rides"
+  },
+  {
+    "id": "quest-swallow-holes",
+    "slug": "swallow-holes",
+    "name": "Swallow Holes",
+    "giver": "Corwen Hale",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 22",
+    "description": "Grey wyrms are what the pale ones are before anybody breeds them, and they have come up out of the sinks since the train left. The young ones follow them down the holes. Corwen wants the holes emptied.",
+    "asks": [
+      "Slay Grey Wyrm ×6",
+      "Slay Swallow-Hole Wyrm ×6"
+    ],
+    "rewards": [
+      "3400 XP",
+      "260 gold",
+      "Sinkstone Maul"
+    ],
+    "rawText": "Swallow Holes From Corwen Hale · The King's Chase: The Wardens' Lodge Level 22 Grey wyrms are what the pale ones are before anybody breeds them, and they have come up out of the sinks since the train left. The young ones follow them down the holes. Corwen wants the holes emptied. Asks Slay Grey Wyrm ×6 Slay Swallow-Hole Wyrm ×6 Pays 3400 XP 260 gold Sinkstone Maul After The Collars",
+    "extraText": "Asks Slay Grey Wyrm ×6 Slay Swallow-Hole Wyrm ×6 Pays 3400 XP 260 gold Sinkstone Maul After The Collars"
+  },
+  {
+    "id": "quest-the-brood",
+    "slug": "the-brood",
+    "name": "The Brood",
+    "giver": "Corwen Hale",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 24",
+    "description": "She is laying again, and with nobody at the rim to take the eggs, they are hatching. Corwen wants the brood thinned before it fills the Scar: the hatchlings, the guardians on the clutches and the drakes.",
+    "asks": [
+      "Slay Brood Hatchling ×10",
+      "Slay Brood Guardian ×6",
+      "Slay Brood Drake ×6"
+    ],
+    "rewards": [
+      "4200 XP",
+      "320 gold",
+      "Brood-Shell Shield"
+    ],
+    "rawText": "The Brood From Corwen Hale · The King's Chase: The Wardens' Lodge Level 24 She is laying again, and with nobody at the rim to take the eggs, they are hatching. Corwen wants the brood thinned before it fills the Scar: the hatchlings, the guardians on the clutches and the drakes. Asks Slay Brood Hatchling ×10 Slay Brood Guardian ×6 Slay Brood Drake ×6 Pays 4200 XP 320 gold Brood-Shell Shield After Swallow Holes",
+    "extraText": "Asks Slay Brood Hatchling ×10 Slay Brood Guardian ×6 Slay Brood Drake ×6 Pays 4200 XP 320 gold Brood-Shell Shield After Swallow Holes"
+  },
+  {
+    "id": "quest-the-first-brand",
+    "slug": "the-first-brand",
+    "name": "The First Brand",
+    "giver": "Corwen Hale",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 24",
+    "description": "Past the sinks is the stone where the Crown has branded every wyrm it ever owned. The first of them lies by it now and won't let anyone near the irons. Corwen wants the iron back. It has the King's sigil on it.",
+    "asks": [
+      "Bring The King's Iron"
+    ],
+    "rewards": [
+      "4000 XP",
+      "320 gold",
+      "Brandscale Greaves"
+    ],
+    "rawText": "The First Brand From Corwen Hale · The King's Chase: The Wardens' Lodge Level 24 Past the sinks is the stone where the Crown has branded every wyrm it ever owned. The first of them lies by it now and won't let anyone near the irons. Corwen wants the iron back. It has the King's sigil on it. Asks Bring The King's Iron Pays 4000 XP 320 gold Brandscale Greaves After Swallow Holes",
+    "extraText": "Asks Bring The King's Iron Pays 4000 XP 320 gold Brandscale Greaves After Swallow Holes"
+  },
+  {
+    "id": "quest-a-letter-up-the-hill",
+    "slug": "a-letter-up-the-hill",
+    "name": "A Letter Up the Hill",
+    "giver": "A Letter",
+    "place": "The Bracken Fells: The Drowned Shepherd's Hut",
+    "level": "Level 25",
+    "description": "A letter on the table of a hut in a hollow, weighted with a stone, for Morwen at Hagg End. The water has been up and down the hollow many times since it was written. Take it to her.",
+    "asks": [
+      "Talk to Morwen Hagg"
+    ],
+    "rewards": [
+      "4000 XP",
+      "200 gold",
+      "The Shepherd's Crook"
+    ],
+    "rawText": "A Letter Up the Hill From A Letter · The Bracken Fells: The Drowned Shepherd's Hut · hand in to Morwen Hagg (Hagg End: Morwen's Smithy) Level 25 A letter on the table of a hut in a hollow, weighted with a stone, for Morwen at Hagg End. The water has been up and down the hollow many times since it was written. Take it to her. Asks Talk to Morwen Hagg Pays 4000 XP 200 gold The Shepherd's Crook",
+    "extraText": "Asks Talk to Morwen Hagg Pays 4000 XP 200 gold The Shepherd's Crook"
+  },
+  {
+    "id": "quest-keep-the-drove",
+    "slug": "keep-the-drove",
+    "name": "Keep the Drove",
+    "giver": "Ivo Hagg",
+    "place": "Hagg End: The Hagg Inn",
+    "level": "Level 25",
+    "description": "The foxes and the crows are back on the Shieling. Same as yesterday. Same as tomorrow, I expect.",
+    "asks": [
+      "Slay Fell Fox ×6",
+      "Slay Hooded Crows ×6"
+    ],
+    "rewards": [
+      "2500 XP",
+      "200 gold"
+    ],
+    "rawText": "Keep the Drove From Ivo Hagg · Hagg End: The Hagg Inn Level 25 Repeatable The foxes and the crows are back on the Shieling. Same as yesterday. Same as tomorrow, I expect. Asks Slay Fell Fox ×6 Slay Hooded Crows ×6 Pays 2500 XP 200 gold After The Drove",
+    "extraText": "Asks Slay Fell Fox ×6 Slay Hooded Crows ×6 Pays 2500 XP 200 gold After The Drove"
+  },
+  {
+    "id": "quest-the-drove",
+    "slug": "the-drove",
+    "name": "The Drove",
+    "giver": "Ivo Hagg",
+    "place": "Hagg End: The Hagg Inn",
+    "level": "Level 25",
+    "description": "The drove should have come through at the back end. It didn't. The Shieling is full of sheep that won't be driven and foxes that have found that out. Clear them off either side of the road, sheep and foxes both, and I'll send word down the valley that the road's open.",
+    "asks": [
+      "Slay Quiet Ewe ×8",
+      "Slay Fell Fox ×6"
+    ],
+    "rewards": [
+      "4500 XP",
+      "350 gold",
+      "Drover's Jerkin"
+    ],
+    "rawText": "The Drove From Ivo Hagg · Hagg End: The Hagg Inn Level 25 The drove should have come through at the back end. It didn't. The Shieling is full of sheep that won't be driven and foxes that have found that out. Clear them off either side of the road, sheep and foxes both, and I'll send word down the valley that the road's open. Asks Slay Quiet Ewe ×8 Slay Fell Fox ×6 Pays 4500 XP 350 gold Drover's Jerkin After Where It Comes From",
+    "extraText": "Asks Slay Quiet Ewe ×8 Slay Fell Fox ×6 Pays 4500 XP 350 gold Drover's Jerkin After Where It Comes From"
+  },
+  {
+    "id": "quest-the-pale-mother",
+    "slug": "the-pale-mother",
+    "name": "The Pale Mother",
+    "giver": "Corwen Hale",
+    "place": "The King's Chase: The Wardens' Lodge",
+    "level": "Level 25",
+    "description": "She has always been in the pit. The keepers fed her and took her young and put the King's mark on them, and she let them, because there were always forty of them at the rim with irons. There are four now. Corwen says it will take twenty, and it will want all twenty.",
+    "asks": [
+      "Slay The Pale Mother"
+    ],
+    "rewards": [
+      "6000 XP",
+      "600 gold",
+      "Wyrmmaster's Ring"
+    ],
+    "rawText": "The Pale Mother From Corwen Hale · The King's Chase: The Wardens' Lodge Level 25 She has always been in the pit. The keepers fed her and took her young and put the King's mark on them, and she let them, because there were always forty of them at the rim with irons. There are four now. Corwen says it will take twenty, and it will want all twenty. Asks Slay The Pale Mother Pays 6000 XP 600 gold Wyrmmaster's Ring After The First Brand, The Brood",
+    "extraText": "Asks Slay The Pale Mother Pays 6000 XP 600 gold Wyrmmaster's Ring After The First Brand, The Brood"
+  },
+  {
+    "id": "quest-wet-fleece",
+    "slug": "wet-fleece",
+    "name": "Wet Fleece",
+    "giver": "Dafydd Lew",
+    "place": "Hagg End: The Pen",
+    "level": "Level 25",
+    "description": "They stand in the Washfold and they'll not come out, not for the dog, not for me. They're not eating. They're stood in water and not drinking. I can't watch it. Do it quick, and bring the mutton down for Ivo; it shouldn't go to waste.",
+    "asks": [
+      "Slay Quiet Ewe ×10",
+      "Bring Raw Meat ×6"
+    ],
+    "rewards": [
+      "4000 XP",
+      "300 gold",
+      "Shearer's Gloves"
+    ],
+    "rawText": "Wet Fleece From Dafydd Lew · Hagg End: The Pen Level 25 They stand in the Washfold and they'll not come out, not for the dog, not for me. They're not eating. They're stood in water and not drinking. I can't watch it. Do it quick, and bring the mutton down for Ivo; it shouldn't go to waste. Asks Slay Quiet Ewe ×10 Bring Raw Meat ×6 Pays 4000 XP 300 gold Shearer's Gloves",
+    "extraText": "Asks Slay Quiet Ewe ×10 Bring Raw Meat ×6 Pays 4000 XP 300 gold Shearer's Gloves"
+  },
+  {
+    "id": "quest-where-it-comes-from",
+    "slug": "where-it-comes-from",
+    "name": "Where It Comes From",
+    "giver": "Brother Tolan",
+    "place": "Sallowford: The Keepers' House",
+    "level": "Level 25",
+    "description": "The race is running higher than I've ever seen it, and clearer, and I've limed nothing up there. Water doesn't come from nowhere. There's a leat feeds it from the east, along the hill from the head of the race. Follow it up and find out who keeps it. Somebody must. Ask at the first place with a roof on it.",
+    "asks": [
+      "Talk to Ivo Hagg"
+    ],
+    "rewards": [
+      "3500 XP",
+      "300 gold",
+      "3 Greater Healing Potion"
+    ],
+    "rawText": "Where It Comes From From Brother Tolan · Sallowford: The Keepers' House · hand in to Ivo Hagg (Hagg End: The Hagg Inn) Level 25 The race is running higher than I've ever seen it, and clearer, and I've limed nothing up there. Water doesn't come from nowhere. There's a leat feeds it from the east, along the hill from the head of the race. Follow it up and find out who keeps it. Somebody must. Ask at the first place with a roof on it. Asks Talk to Ivo Hagg Pays 3500 XP 300 gold 3 Greater Healing Potion",
+    "extraText": "Asks Talk to Ivo Hagg Pays 3500 XP 300 gold 3 Greater Healing Potion"
+  },
+  {
+    "id": "quest-nobody-lifts-the-sluice",
+    "slug": "nobody-lifts-the-sluice",
+    "name": "Nobody Lifts the Sluice",
+    "giver": "Ivo Hagg",
+    "place": "Hagg End: The Hagg Inn",
+    "level": "Level 26",
+    "description": "The leat-keepers kept a bothy up in the leats, east of here, and a sluice-house on every channel. When the water ran short in summer they'd turn some of it to the fields. They've not turned a drop since spring. Go and see who's minding the sluices, and look in at the bothy while you're there.",
+    "asks": [
+      "Slay Quiet Leat-Keeper ×6",
+      "Talk to The Duty Roster"
+    ],
+    "rewards": [
+      "5000 XP",
+      "400 gold",
+      "Leat-Keeper's Boots"
+    ],
+    "rawText": "Nobody Lifts the Sluice From Ivo Hagg · Hagg End: The Hagg Inn Level 26 The leat-keepers kept a bothy up in the leats, east of here, and a sluice-house on every channel. When the water ran short in summer they'd turn some of it to the fields. They've not turned a drop since spring. Go and see who's minding the sluices, and look in at the bothy while you're there. Asks Slay Quiet Leat-Keeper ×6 Talk to The Duty Roster Pays 5000 XP 400 gold Leat-Keeper's Boots After The Drove",
+    "extraText": "Asks Slay Quiet Leat-Keeper ×6 Talk to The Duty Roster Pays 5000 XP 400 gold Leat-Keeper's Boots After The Drove"
+  },
+  {
+    "id": "quest-the-washfold-ram",
+    "slug": "the-washfold-ram",
+    "name": "The Washfold Ram",
+    "giver": "Dafydd Lew",
+    "place": "Hagg End: The Pen",
+    "level": "Level 26",
+    "description": "The old ram stands at the head of the dip trough, and the ewes go back to him as fast as you clear them. He's had the run of these fells nine years. He'll not know me now. See to him.",
+    "asks": [
+      "Slay The Washfold Ram"
+    ],
+    "rewards": [
+      "5000 XP",
+      "350 gold",
+      "Ram's Horn Helm"
+    ],
+    "rawText": "The Washfold Ram From Dafydd Lew · Hagg End: The Pen Level 26 The old ram stands at the head of the dip trough, and the ewes go back to him as fast as you clear them. He's had the run of these fells nine years. He'll not know me now. See to him. Asks Slay The Washfold Ram Pays 5000 XP 350 gold Ram's Horn Helm After Wet Fleece",
+    "extraText": "Asks Slay The Washfold Ram Pays 5000 XP 350 gold Ram's Horn Helm After Wet Fleece"
+  },
+  {
+    "id": "quest-the-kestrel",
+    "slug": "the-kestrel",
+    "name": "The Kestrel",
+    "giver": "Ivo Hagg",
+    "place": "Hagg End: The Hagg Inn",
+    "level": "Level 27",
+    "description": "There's a kestrel hunts off the top of the aqueduct, the big one over the gorge. Twice the size of any kestrel I ever saw. It takes the hens out of the yard and goes back up there to eat them. You'll have to climb for it.",
+    "asks": [
+      "Slay The Kestrel of the Leats"
+    ],
+    "rewards": [
+      "5500 XP",
+      "400 gold",
+      "Kestrel's Eye"
+    ],
+    "rawText": "The Kestrel From Ivo Hagg · Hagg End: The Hagg Inn Level 27 There's a kestrel hunts off the top of the aqueduct, the big one over the gorge. Twice the size of any kestrel I ever saw. It takes the hens out of the yard and goes back up there to eat them. You'll have to climb for it. Asks Slay The Kestrel of the Leats Pays 5500 XP 400 gold Kestrel's Eye After The Drove",
+    "extraText": "Asks Slay The Kestrel of the Leats Pays 5500 XP 400 gold Kestrel's Eye After The Drove"
+  },
+  {
+    "id": "quest-the-leat-banks",
+    "slug": "the-leat-banks",
+    "name": "The Leat Banks",
+    "giver": "Dafydd Lew",
+    "place": "Hagg End: The Pen",
+    "level": "Level 27",
+    "description": "Voles are into the leat banks and the stoats are after the voles. A bank gives way, the water goes down the hill instead of along it, and I've a bog where I had grazing. Not that anybody's grazing. Thin them anyway. It's what we do.",
+    "asks": [
+      "Slay Water Voles ×8",
+      "Slay Stoat ×6"
+    ],
+    "rewards": [
+      "5000 XP",
+      "350 gold",
+      "3 Greater Healing Potion"
+    ],
+    "rawText": "The Leat Banks From Dafydd Lew · Hagg End: The Pen Level 27 Voles are into the leat banks and the stoats are after the voles. A bank gives way, the water goes down the hill instead of along it, and I've a bog where I had grazing. Not that anybody's grazing. Thin them anyway. It's what we do. Asks Slay Water Voles ×8 Slay Stoat ×6 Pays 5000 XP 350 gold 3 Greater Healing Potion After Wet Fleece",
+    "extraText": "Asks Slay Water Voles ×8 Slay Stoat ×6 Pays 5000 XP 350 gold 3 Greater Healing Potion After Wet Fleece"
+  },
+  {
+    "id": "quest-hospital-corners",
+    "slug": "hospital-corners",
+    "name": "Hospital Corners",
+    "giver": "The Duty Roster",
+    "place": "The Bracken Fells: The Leat-Keepers' Bothy",
+    "level": "Level 28",
+    "description": "The bothy's duty roster: every leat-keeper of the fells, his leat and his days. Against every name, the same three words in the same ink. Ivo Hagg at the inn will know the names. Take it down to him.",
+    "asks": [
+      "Talk to Ivo Hagg"
+    ],
+    "rewards": [
+      "5500 XP",
+      "400 gold",
+      "Leat-Keeper's Roster"
+    ],
+    "rawText": "Hospital Corners From The Duty Roster · The Bracken Fells: The Leat-Keepers' Bothy · hand in to Ivo Hagg (Hagg End: The Hagg Inn) Level 28 The bothy's duty roster: every leat-keeper of the fells, his leat and his days. Against every name, the same three words in the same ink. Ivo Hagg at the inn will know the names. Take it down to him. Asks Talk to Ivo Hagg Pays 5500 XP 400 gold Leat-Keeper's Roster After Nobody Lifts the Sluice",
+    "extraText": "Asks Talk to Ivo Hagg Pays 5500 XP 400 gold Leat-Keeper's Roster After Nobody Lifts the Sluice"
+  },
+  {
+    "id": "quest-keep-the-fold",
+    "slug": "keep-the-fold",
+    "name": "Keep the Fold",
+    "giver": "Goodwife Annis",
+    "place": "Clowder Fold: The Fold Well",
+    "level": "Level 29",
+    "description": "The hounds are back at the hens, and the crows with them. We're very well here.",
+    "asks": [
+      "Slay Barrow Hound ×6",
+      "Slay Moor Wight-Crow ×6"
+    ],
+    "rewards": [
+      "3000 XP",
+      "250 gold"
+    ],
+    "rawText": "Keep the Fold From Goodwife Annis · Clowder Fold: The Fold Well Level 29 Repeatable The hounds are back at the hens, and the crows with them. We're very well here. Asks Slay Barrow Hound ×6 Slay Moor Wight-Crow ×6 Pays 3000 XP 250 gold After Very Well Here",
+    "extraText": "Asks Slay Barrow Hound ×6 Slay Moor Wight-Crow ×6 Pays 3000 XP 250 gold After Very Well Here"
+  },
+  {
+    "id": "quest-very-well-here",
+    "slug": "very-well-here",
+    "name": "Very Well Here",
+    "giver": "Goodwife Annis",
+    "place": "Clowder Fold: The Fold Well",
+    "level": "Level 29",
+    "description": "You'll want water after that climb. There's a cup on the well. While you're here: the hounds have been at the hens again, and the crows at whatever the hounds leave. We'd be grateful. We're very well here, otherwise.",
+    "asks": [
+      "Slay Barrow Hound ×6",
+      "Slay Moor Wight-Crow ×8"
+    ],
+    "rewards": [
+      "6000 XP",
+      "450 gold",
+      "Bracken Ring"
+    ],
+    "rawText": "Very Well Here From Goodwife Annis · Clowder Fold: The Fold Well Level 29 You'll want water after that climb. There's a cup on the well. While you're here: the hounds have been at the hens again, and the crows at whatever the hounds leave. We'd be grateful. We're very well here, otherwise. Asks Slay Barrow Hound ×6 Slay Moor Wight-Crow ×8 Pays 6000 XP 450 gold Bracken Ring After Hospital Corners",
+    "extraText": "Asks Slay Barrow Hound ×6 Slay Moor Wight-Crow ×8 Pays 6000 XP 450 gold Bracken Ring After Hospital Corners"
+  },
+  {
+    "id": "quest-rows",
+    "slug": "rows",
+    "name": "Rows",
+    "giver": "Goodwife Annis",
+    "place": "Clowder Fold: The Fold Well",
+    "level": "Level 30",
+    "description": "The brothers come up from the valley in the spring to see to the cairns on the moor. They count them. They're late this year. Would you count them for us? It's only rows.",
+    "asks": [
+      "Talk to The Cairns"
+    ],
+    "rewards": [
+      "6500 XP",
+      "450 gold",
+      "4 Greater Healing Potion"
+    ],
+    "rawText": "Rows From Goodwife Annis · Clowder Fold: The Fold Well Level 30 The brothers come up from the valley in the spring to see to the cairns on the moor. They count them. They're late this year. Would you count them for us? It's only rows. Asks Talk to The Cairns Pays 6500 XP 450 gold 4 Greater Healing Potion After Very Well Here",
+    "extraText": "Asks Talk to The Cairns Pays 6500 XP 450 gold 4 Greater Healing Potion After Very Well Here"
+  },
+  {
+    "id": "quest-upside-down",
+    "slug": "upside-down",
+    "name": "Upside Down",
+    "giver": "An Iron-Bound Chest",
+    "place": "The Bracken Fells: The Barrow Chamber",
+    "level": "Level 30",
+    "description": "A tally stick notched in fives, in an iron-bound chest under the last cairn of the last row. Most of the notches are old. The last ones are cut by a different hand. Brother Wystan in Sallowford counts things. He will want to read it.",
+    "asks": [
+      "Talk to Brother Wystan"
+    ],
+    "rewards": [
+      "6000 XP",
+      "400 gold",
+      "The Tanner's Tally"
+    ],
+    "rawText": "Upside Down From An Iron-Bound Chest · The Bracken Fells: The Barrow Chamber · hand in to Brother Wystan (Sallowford: The Keepers' House) Level 30 A tally stick notched in fives, in an iron-bound chest under the last cairn of the last row. Most of the notches are old. The last ones are cut by a different hand. Brother Wystan in Sallowford counts things. He will want to read it. Asks Talk to Brother Wystan Pays 6000 XP 400 gold The Tanner's Tally",
+    "extraText": "Asks Talk to Brother Wystan Pays 6000 XP 400 gold The Tanner's Tally"
+  },
+  {
+    "id": "quest-bats-in-the-swallets",
+    "slug": "bats-in-the-swallets",
+    "name": "Bats in the Swallets",
+    "giver": "Goodman Garth",
+    "place": "Clowder Fold: Garth's House",
+    "level": "Level 31",
+    "description": "Bats come up out of the swallow holes at dusk, more every night, and the eels come up the leats in the dark after them. You'll want water after that. We're very well here.",
+    "asks": [
+      "Slay Swallow-Hole Bats ×8",
+      "Slay Blind Eel ×6"
+    ],
+    "rewards": [
+      "6500 XP",
+      "450 gold",
+      "3 Greater Healing Potion",
+      "3 Mana Potion"
+    ],
+    "rawText": "Bats in the Swallets From Goodman Garth · Clowder Fold: Garth's House Level 31 Bats come up out of the swallow holes at dusk, more every night, and the eels come up the leats in the dark after them. You'll want water after that. We're very well here. Asks Slay Swallow-Hole Bats ×8 Slay Blind Eel ×6 Pays 6500 XP 450 gold 3 Greater Healing Potion 3 Mana Potion",
+    "extraText": "Asks Slay Swallow-Hole Bats ×8 Slay Blind Eel ×6 Pays 6500 XP 450 gold 3 Greater Healing Potion 3 Mana Potion"
+  },
+  {
+    "id": "quest-thrown-outward",
+    "slug": "thrown-outward",
+    "name": "Thrown Outward",
+    "giver": "Goodwife Annis",
+    "place": "Clowder Fold: The Fold Well",
+    "level": "Level 31",
+    "description": "There are barrows on the moor older than anybody. Some of them are open now. We don't go out after dark. Something walks the heather at night, going east, and it doesn't stop for the wall. Would you see to it? We're very well here.",
+    "asks": [
+      "Slay Barrow-Walker ×8",
+      "Slay The First Out"
+    ],
+    "rewards": [
+      "7000 XP",
+      "500 gold",
+      "Howe Ring"
+    ],
+    "rawText": "Thrown Outward From Goodwife Annis · Clowder Fold: The Fold Well Level 31 There are barrows on the moor older than anybody. Some of them are open now. We don't go out after dark. Something walks the heather at night, going east, and it doesn't stop for the wall. Would you see to it? We're very well here. Asks Slay Barrow-Walker ×8 Slay The First Out Pays 7000 XP 500 gold Howe Ring After Rows",
+    "extraText": "Asks Slay Barrow-Walker ×8 Slay The First Out Pays 7000 XP 500 gold Howe Ring After Rows"
+  },
+  {
+    "id": "quest-grey-iron",
+    "slug": "grey-iron",
+    "name": "Grey Iron",
+    "giver": "Morwen Hagg",
+    "place": "Hagg End: Morwen's Smithy",
+    "level": "Level 32",
+    "description": "The leat-keepers used to bring me grey iron cramps to straighten. I never made one. I can't, and nobody in the valley can either. It's harder than steel and it doesn't rust. They came from somewhere in the Scar, where the leat goes into the ground. Find the forge and bring me cramps from it.",
+    "asks": [
+      "Slay The Founder",
+      "Bring Grey Iron Cramp ×4"
+    ],
+    "rewards": [
+      "7500 XP",
+      "550 gold",
+      "Grey Iron Mace"
+    ],
+    "rawText": "Grey Iron From Morwen Hagg · Hagg End: Morwen's Smithy Level 32 The leat-keepers used to bring me grey iron cramps to straighten. I never made one. I can't, and nobody in the valley can either. It's harder than steel and it doesn't rust. They came from somewhere in the Scar, where the leat goes into the ground. Find the forge and bring me cramps from it. Asks Slay The Founder Bring Grey Iron Cramp ×4 Pays 7500 XP 550 gold Grey Iron Mace After Thrown Outward",
+    "extraText": "Asks Slay The Founder Bring Grey Iron Cramp ×4 Pays 7500 XP 550 gold Grey Iron Mace After Thrown Outward"
+  },
+  {
+    "id": "quest-the-bed-of-the-ossuary-leat",
+    "slug": "the-bed-of-the-ossuary-leat",
+    "name": "The Bed of the Ossuary Leat",
+    "giver": "Morwen Hagg",
+    "place": "Hagg End: Morwen's Smithy",
+    "level": "Level 32",
+    "description": "There's a side channel in the Scar caves. The keepers' lad found it once, behind the falls, and came down here white as a sheet. He said its bed was laid with something. Bring me some of what it's laid with. I want to see it for myself.",
+    "asks": [
+      "Slay The Bed-Raker",
+      "Bring Pouch of the Leat Bed"
+    ],
+    "rewards": [
+      "7500 XP",
+      "550 gold",
+      "Raker's Gloves"
+    ],
+    "rawText": "The Bed of the Ossuary Leat From Morwen Hagg · Hagg End: Morwen's Smithy Level 32 There's a side channel in the Scar caves. The keepers' lad found it once, behind the falls, and came down here white as a sheet. He said its bed was laid with something. Bring me some of what it's laid with. I want to see it for myself. Asks Slay The Bed-Raker Bring Pouch of the Leat Bed Pays 7500 XP 550 gold Raker's Gloves After Grey Iron",
+    "extraText": "Asks Slay The Bed-Raker Bring Pouch of the Leat Bed Pays 7500 XP 550 gold Raker's Gloves After Grey Iron"
+  },
+  {
+    "id": "quest-scree-wolves",
+    "slug": "scree-wolves",
+    "name": "Scree Wolves",
+    "giver": "Goodman Garth",
+    "place": "Clowder Fold: Garth's House",
+    "level": "Level 33",
+    "description": "Wolves come down off the scree at the corrie and take whatever is out. The pike in the tarn take the ducks. We're very well here. Would you see to them?",
+    "asks": [
+      "Slay Scree Wolf ×8",
+      "Slay Ice-Tarn Pike ×4"
+    ],
+    "rewards": [
+      "8000 XP",
+      "600 gold",
+      "Scree-Hide Hood"
+    ],
+    "rawText": "Scree Wolves From Goodman Garth · Clowder Fold: Garth's House Level 33 Wolves come down off the scree at the corrie and take whatever is out. The pike in the tarn take the ducks. We're very well here. Would you see to them? Asks Slay Scree Wolf ×8 Slay Ice-Tarn Pike ×4 Pays 8000 XP 600 gold Scree-Hide Hood After Bats in the Swallets",
+    "extraText": "Asks Slay Scree Wolf ×8 Slay Ice-Tarn Pike ×4 Pays 8000 XP 600 gold Scree-Hide Hood After Bats in the Swallets"
+  },
+  {
+    "id": "quest-the-carts-go-up",
+    "slug": "the-carts-go-up",
+    "name": "The Carts Go Up",
+    "giver": "Twelve Carts",
+    "place": "The Bracken Fells: The Cart Stand",
+    "level": "Level 33",
+    "description": "Twelve carts at the foot of the pass, the Sallowford wheelwright's mark on every tailboard, the beds swept clean. Their carters stand by them, waiting to go up. Whoever bought them keeps a ledger. Find the cart-master, then go down to Sallowford and tell Joss Arden where his carts have got to.",
+    "asks": [
+      "Slay Quiet Carter ×6",
+      "Slay The Cart-Master"
+    ],
+    "rewards": [
+      "8500 XP",
+      "700 gold",
+      "Carter's Coat"
+    ],
+    "rawText": "The Carts Go Up From Twelve Carts · The Bracken Fells: The Cart Stand · hand in to Joss Arden (Sallowford: The Wheelwright's Yard) Level 33 Twelve carts at the foot of the pass, the Sallowford wheelwright's mark on every tailboard, the beds swept clean. Their carters stand by them, waiting to go up. Whoever bought them keeps a ledger. Find the cart-master, then go down to Sallowford and tell Joss Arden where his carts have got to. Asks Slay Quiet Carter ×6 Slay The Cart-Master Pays 8500 XP 700 gold Carter's Coat After Grey Iron",
+    "extraText": "Asks Slay Quiet Carter ×6 Slay The Cart-Master Pays 8500 XP 700 gold Carter's Coat After Grey Iron"
+  },
+  {
+    "id": "quest-the-lower-turns",
+    "slug": "the-lower-turns",
+    "name": "The Lower Turns",
+    "giver": "Ida Garrow",
+    "place": "The High Coll: The Foot of the Coll",
+    "level": "Level 35",
+    "description": "Ida Garrow carries the hospice's stores up the Coll twice a week, with a mule called Bess. This week the rams are down on the road, and the keepers in the shelter huts, who used to come out with a lamp, come out with the poker instead. Bess won't go past the first bend. Clear the turns.",
+    "asks": [
+      "Slay Snow Ram ×8",
+      "Slay Shelter-Keeper ×4"
+    ],
+    "rewards": [
+      "9000 XP",
+      "500 gold",
+      "Carrier's Boots"
+    ],
+    "rawText": "The Lower Turns From Ida Garrow · The High Coll: The Foot of the Coll Level 35 Ida Garrow carries the hospice's stores up the Coll twice a week, with a mule called Bess. This week the rams are down on the road, and the keepers in the shelter huts, who used to come out with a lamp, come out with the poker instead. Bess won't go past the first bend. Clear the turns. Asks Slay Snow Ram ×8 Slay Shelter-Keeper ×4 Pays 9000 XP 500 gold Carrier's Boots After The Carts Go Up",
+    "extraText": "Asks Slay Snow Ram ×8 Slay Shelter-Keeper ×4 Pays 9000 XP 500 gold Carrier's Boots After The Carts Go Up"
+  },
+  {
+    "id": "quest-shelter-stores",
+    "slug": "shelter-stores",
+    "name": "Shelter Stores",
+    "giver": "Brother Aidan",
+    "place": "The High Coll: The Warming Room",
+    "level": "Level 36",
+    "description": "Every hut on the Coll is kept stocked and swept, for carters caught by the weather, and the huts on the turns are running short. Bring Aidan meat and pelts from the snow rams below. He'll salt the one and send the other down for bedding.",
+    "asks": [
+      "Bring Raw Meat ×10",
+      "Bring Rimed Pelt ×5"
+    ],
+    "rewards": [
+      "4000 XP",
+      "300 gold",
+      "3 Greater Healing Potion"
+    ],
+    "rawText": "Shelter Stores From Brother Aidan · The High Coll: The Warming Room Level 36 Repeatable Every hut on the Coll is kept stocked and swept, for carters caught by the weather, and the huts on the turns are running short. Bring Aidan meat and pelts from the snow rams below. He'll salt the one and send the other down for bedding. Asks Bring Raw Meat ×10 Bring Rimed Pelt ×5 Pays 4000 XP 300 gold 3 Greater Healing Potion",
+    "extraText": "Asks Bring Raw Meat ×10 Bring Rimed Pelt ×5 Pays 4000 XP 300 gold 3 Greater Healing Potion"
+  },
+  {
+    "id": "quest-the-gallery",
+    "slug": "the-gallery",
+    "name": "The Gallery",
+    "giver": "Ida Garrow",
+    "place": "The High Coll: The Foot of the Coll",
+    "level": "Level 36",
+    "description": "Above the turns the road goes in under a stone roof, for the snow, and something lies up on the roof beams in the dark. Ida won't take Bess through it. Clear the gallery, then go on up to the hospice and tell Brother Aidan that the stores are coming.",
+    "asks": [
+      "Slay Gallery Lurker ×8"
+    ],
+    "rewards": [
+      "10000 XP",
+      "560 gold",
+      "Gallery Lantern"
+    ],
+    "rawText": "The Gallery From Ida Garrow · The High Coll: The Foot of the Coll · hand in to Brother Aidan (The High Coll: The Warming Room) Level 36 Above the turns the road goes in under a stone roof, for the snow, and something lies up on the roof beams in the dark. Ida won't take Bess through it. Clear the gallery, then go on up to the hospice and tell Brother Aidan that the stores are coming. Asks Slay Gallery Lurker ×8 Pays 10000 XP 560 gold Gallery Lantern After The Lower Turns",
+    "extraText": "Asks Slay Gallery Lurker ×8 Pays 10000 XP 560 gold Gallery Lantern After The Lower Turns"
+  },
+  {
+    "id": "quest-the-frozen-carters",
+    "slug": "the-frozen-carters",
+    "name": "The Frozen Carters",
+    "giver": "Brother Aidan",
+    "place": "The High Coll: The Warming Room",
+    "level": "Level 37",
+    "description": "Below the hospice the road climbs beside the Ice Falls, and a line of carts was caught there by the weather. The drivers are still sitting up on the boxes. They don't like to be moved, Aidan says, and he would not ask anyone to go down there who hadn't come up through the gallery. Clear the road, and the man on the first cart first of all.",
+    "asks": [
+      "Slay Frozen Carter ×8",
+      "Slay The Lead Carter"
+    ],
+    "rewards": [
+      "11000 XP",
+      "620 gold",
+      "Icefall Greaves"
+    ],
+    "rawText": "The Frozen Carters From Brother Aidan · The High Coll: The Warming Room Level 37 Below the hospice the road climbs beside the Ice Falls, and a line of carts was caught there by the weather. The drivers are still sitting up on the boxes. They don't like to be moved, Aidan says, and he would not ask anyone to go down there who hadn't come up through the gallery. Clear the road, and the man on the first cart first of all. Asks Slay Frozen Carter ×8 Slay The Lead Carter Pays 11000 XP 620 gold Icefall Greaves After The Gallery",
+    "extraText": "Asks Slay Frozen Carter ×8 Slay The Lead Carter Pays 11000 XP 620 gold Icefall Greaves After The Gallery"
+  },
+  {
+    "id": "quest-the-knife-ridge",
+    "slug": "the-knife-ridge",
+    "name": "The Knife Ridge",
+    "giver": "Brother Aidan",
+    "place": "The High Coll: The Warming Room",
+    "level": "Level 38",
+    "description": "Above the hospice the road runs out along the Knife Ridge, with the order's ring-stones beside it every hundred paces. The men who keep the stones upright have stopped coming down for their bread, and they turn back anyone who goes up. The eagles have begun taking travellers off the ridge. Aidan wants the road kept open, whoever is on it.",
+    "asks": [
+      "Slay Ridge Eagle ×8",
+      "Slay Stone-Setter ×6"
+    ],
+    "rewards": [
+      "12500 XP",
+      "700 gold",
+      "Knife Ridge Band"
+    ],
+    "rawText": "The Knife Ridge From Brother Aidan · The High Coll: The Warming Room Level 38 Above the hospice the road runs out along the Knife Ridge, with the order's ring-stones beside it every hundred paces. The men who keep the stones upright have stopped coming down for their bread, and they turn back anyone who goes up. The eagles have begun taking travellers off the ridge. Aidan wants the road kept open, whoever is on it. Asks Slay Ridge Eagle ×8 Slay Stone-Setter ×6 Pays 12500 XP 700 gold Knife Ridge Band After The Frozen Carters",
+    "extraText": "Asks Slay Ridge Eagle ×8 Slay Stone-Setter ×6 Pays 12500 XP 700 gold Knife Ridge Band After The Frozen Carters"
+  },
+  {
+    "id": "quest-a-cup-of-clear-water",
+    "slug": "a-cup-of-clear-water",
+    "name": "A Cup of Clear Water",
+    "giver": "Prior Malachy",
+    "place": "Tarnholm: The Prior's Room",
+    "level": "Level 39",
+    "description": "You have something of mine, I think. A cup, from the bottom of a well a long way from here. Would you give it to me? You needn't. Nobody needs to do anything. I only ask.",
+    "asks": [
+      "Bring A Cup of Clear Water"
+    ],
+    "rewards": [
+      "6000 XP",
+      "1000 gold"
+    ],
+    "rawText": "A Cup of Clear Water From Prior Malachy · Tarnholm: The Prior's Room Level 39 You have something of mine, I think. A cup, from the bottom of a well a long way from here. Would you give it to me? You needn't. Nobody needs to do anything. I only ask. Asks Bring A Cup of Clear Water Pays 6000 XP 1000 gold",
+    "extraText": "Asks Bring A Cup of Clear Water Pays 6000 XP 1000 gold"
+  },
+  {
+    "id": "quest-deep-beds",
+    "slug": "deep-beds",
+    "name": "Deep Beds",
+    "giver": "Gethin Marl",
+    "place": "Tarnholm: The Cart Sheds",
+    "level": "Level 39",
+    "description": "Twelve new carts came up from Sallowford in the spring, good deep beds, a wheelwright's mark on every shaft. Fine work. Go down and tell the man they got here, all twelve. A maker likes to know.",
+    "asks": [
+      "Talk to Joss Arden"
+    ],
+    "rewards": [
+      "6000 XP",
+      "400 gold"
+    ],
+    "rawText": "Deep Beds From Gethin Marl · Tarnholm: The Cart Sheds · hand in to Joss Arden (Sallowford: The Wheelwright's Yard) Level 39 Twelve new carts came up from Sallowford in the spring, good deep beds, a wheelwright's mark on every shaft. Fine work. Go down and tell the man they got here, all twelve. A maker likes to know. Asks Talk to Joss Arden Pays 6000 XP 400 gold",
+    "extraText": "Asks Talk to Joss Arden Pays 6000 XP 400 gold"
+  },
+  {
+    "id": "quest-over-the-top",
+    "slug": "over-the-top",
+    "name": "Over the Top",
+    "giver": "Brother Aidan",
+    "place": "The High Coll: The Warming Room",
+    "level": "Level 39",
+    "description": "At the top of the pass is the Tarn Gate, and below it Tarnholm on its lake. Aidan has written a line to Brother Piran, the porter, to expect you. The wardens on the gate road will let you by, he says. If they don't, go through them, and their captain in the tower, and give Piran the letter.",
+    "asks": [
+      "Slay Tarn Gate Warden ×6",
+      "Slay The Captain of the Gate"
+    ],
+    "rewards": [
+      "15000 XP",
+      "900 gold",
+      "Climber's Helm"
+    ],
+    "rawText": "Over the Top From Brother Aidan · The High Coll: The Warming Room · hand in to Brother Piran (The High Coll: The Tarn Gate) Level 39 At the top of the pass is the Tarn Gate, and below it Tarnholm on its lake. Aidan has written a line to Brother Piran, the porter, to expect you. The wardens on the gate road will let you by, he says. If they don't, go through them, and their captain in the tower, and give Piran the letter. Asks Slay Tarn Gate Warden ×6 Slay The Captain of the Gate Pays 15000 XP 900 gold Climber's Helm After The Knife Ridge",
+    "extraText": "Asks Slay Tarn Gate Warden ×6 Slay The Captain of the Gate Pays 15000 XP 900 gold Climber's Helm After The Knife Ridge"
+  },
+  {
+    "id": "quest-the-lantern-round",
+    "slug": "the-lantern-round",
+    "name": "The Lantern Round",
+    "giver": "Nell Rook",
+    "place": "Tarnholm: The Bell Tower",
+    "level": "Level 39",
+    "description": "Every lantern in Tarnholm is lit, day and night, and somebody has to ask after the oil. Go round the ferryman, the Coles and the reeve, and ask whether they're short.",
+    "asks": [
+      "Talk to Abner Teague",
+      "Talk to Mags Cole",
+      "Talk to Gethin Marl"
+    ],
+    "rewards": [
+      "3000 XP",
+      "150 gold"
+    ],
+    "rawText": "The Lantern Round From Nell Rook · Tarnholm: The Bell Tower Level 39 Repeatable Every lantern in Tarnholm is lit, day and night, and somebody has to ask after the oil. Go round the ferryman, the Coles and the reeve, and ask whether they're short. Asks Talk to Abner Teague Talk to Mags Cole Talk to Gethin Marl Pays 3000 XP 150 gold",
+    "extraText": "Asks Talk to Abner Teague Talk to Mags Cole Talk to Gethin Marl Pays 3000 XP 150 gold"
+  },
+  {
+    "id": "quest-the-morning-catch",
+    "slug": "the-morning-catch",
+    "name": "The Morning Catch",
+    "giver": "Mags Cole",
+    "place": "Tarnholm: The Coles' House",
+    "level": "Level 39",
+    "description": "The Lantern takes my first char every morning, smoked, and Jory pays on the day. Carry a basket up to him, would you, and mind you don't stop to paddle.",
+    "asks": [
+      "Talk to Jory Wheal"
+    ],
+    "rewards": [
+      "2000 XP",
+      "120 gold",
+      "2 Smoked Tarn Char"
+    ],
+    "rawText": "The Morning Catch From Mags Cole · Tarnholm: The Coles' House · hand in to Jory Wheal (Tarnholm: The Lantern) Level 39 Repeatable The Lantern takes my first char every morning, smoked, and Jory pays on the day. Carry a basket up to him, would you, and mind you don't stop to paddle. Asks Talk to Jory Wheal Pays 2000 XP 120 gold 2 Smoked Tarn Char",
+    "extraText": "Asks Talk to Jory Wheal Pays 2000 XP 120 gold 2 Smoked Tarn Char"
+  },
+  {
+    "id": "quest-the-registry-of-waters",
+    "slug": "the-registry-of-waters",
+    "name": "The Registry of Waters",
+    "giver": "Mother Elspeth",
+    "place": "Tarnholm: The Registry of Waters",
+    "level": "Level 39",
+    "description": "Hollowbrook's roll came up the water with most of its names struck through and nothing in the margin. The Registry does not strike a name without a reason in the margin. There is a registrar in Sallowford who keeps the town's own rolls, and keeps them current. Go down and ask her for every name, and I will finish ours.",
+    "asks": [
+      "Talk to Registrar Odalys"
+    ],
+    "rewards": [
+      "20000 XP",
+      "1500 gold",
+      "5 Superior Healing Potion"
+    ],
+    "rawText": "The Registry of Waters From Mother Elspeth · Tarnholm: The Registry of Waters Level 39 Hollowbrook's roll came up the water with most of its names struck through and nothing in the margin. The Registry does not strike a name without a reason in the margin. There is a registrar in Sallowford who keeps the town's own rolls, and keeps them current. Go down and ask her for every name, and I will finish ours. Asks Talk to Registrar Odalys Pays 20000 XP 1500 gold 5 Superior Healing Potion After Over the Top",
+    "extraText": "Asks Talk to Registrar Odalys Pays 20000 XP 1500 gold 5 Superior Healing Potion After Over the Top"
+  },
+  {
+    "id": "quest-the-same-answer",
+    "slug": "the-same-answer",
+    "name": "The Same Answer",
+    "giver": "Agnes Thorne",
+    "place": "Tarnholm: The Schoolroom",
+    "level": "Level 39",
+    "description": "Every slate in my room has the same answer on it, and it's the right one. Twenty-six children. Take a slate down to the brother at the Hall who likes sums, and ask him if he's ever seen the like.",
+    "asks": [
+      "Talk to Brother Wystan"
+    ],
+    "rewards": [
+      "6000 XP",
+      "400 gold"
+    ],
+    "rawText": "The Same Answer From Agnes Thorne · Tarnholm: The Schoolroom · hand in to Brother Wystan (Tarnholm: The Keepers' Hall) Level 39 Every slate in my room has the same answer on it, and it's the right one. Twenty-six children. Take a slate down to the brother at the Hall who likes sums, and ask him if he's ever seen the like. Asks Talk to Brother Wystan Pays 6000 XP 400 gold",
+    "extraText": "Asks Talk to Brother Wystan Pays 6000 XP 400 gold"
+  },
+  {
+    "id": "quest-an-empty-cell",
+    "slug": "an-empty-cell",
+    "name": "An Empty Cell",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 40",
+    "description": "I went up to the Fount this morning to count the brothers who sat down. There is a brother sitting in every cell but one. The Sub-Prior's cell is swept and empty, and the Long Rest's book is gone from its shelf: the book with the names. He was not in the Fount when you went up. Where does a man go from here without being seen? Down. The Conduit leaves the lake at the Gauging House, below the boathouse, and the brother there writes down everything that goes down it. Ask Brother Gamel.",
+    "asks": [
+      "Talk to Brother Gamel"
+    ],
+    "rewards": [
+      "24000 XP",
+      "2000 gold",
+      "3 Superior Healing Potion"
+    ],
+    "rawText": "An Empty Cell From Brother Wystan · Tarnholm: The Keepers' Hall · hand in to Brother Gamel (The Conduit Hills: The Gauging House) Level 40 I went up to the Fount this morning to count the brothers who sat down. There is a brother sitting in every cell but one. The Sub-Prior's cell is swept and empty, and the Long Rest's book is gone from its shelf: the book with the names. He was not in the Fount when you went up. Where does a man go from here without being seen? Down. The Conduit leaves the lake at the Gauging House, below the boathouse, and the brother there writes down everything that goes down it. Ask Brother Gamel. Asks Talk to Brother Gamel Pays 24000 XP 2000 gold 3 Superior Healing Potion After Still Quiet",
+    "extraText": "Asks Talk to Brother Gamel Pays 24000 XP 2000 gold 3 Superior Healing Potion After Still Quiet"
+  },
+  {
+    "id": "quest-asked",
+    "slug": "asked",
+    "name": "Asked",
+    "giver": "Prior Malachy",
+    "place": "Tarnholm: The Prior's Room",
+    "level": "Level 40",
+    "description": "Would you go down to the lake for me? Only down to the water. There is nothing to carry and nothing to bring back. Thank you. That is all.",
+    "asks": [
+      "Talk to Abner Teague"
+    ],
+    "rewards": [
+      "15000 XP"
+    ],
+    "rawText": "Asked From Prior Malachy · Tarnholm: The Prior's Room · hand in to Abner Teague (Tarnholm: The Ferry Landing) Level 40 Would you go down to the lake for me? Only down to the water. There is nothing to carry and nothing to bring back. Thank you. That is all. Asks Talk to Abner Teague Pays 15000 XP After The Registry of Waters",
+    "extraText": "Asks Talk to Abner Teague Pays 15000 XP After The Registry of Waters"
+  },
+  {
+    "id": "quest-four-hundred-and-nine",
+    "slug": "four-hundred-and-nine",
+    "name": "Four Hundred and Nine",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 40",
+    "description": "You stood in the lake for an hour this morning and could not tell me why. Nobody has ever been unable to tell me why. So I am counting. Four hundred and nine wells, one spring. I want three more numbers. Ask Mother Elspeth how many Tarnholm names she has struck from the Registry. Ask the bell-ringer how many she has rung for. Ask the reeve how many carts come up the Coll, and how many go back down.",
+    "asks": [
+      "Talk to Mother Elspeth",
+      "Talk to Nell Rook",
+      "Talk to Gethin Marl"
+    ],
+    "rewards": [
+      "22000 XP",
+      "2000 gold",
+      "A Keeper's Second Seal"
+    ],
+    "rawText": "Four Hundred and Nine From Brother Wystan · Tarnholm: The Keepers' Hall Level 40 You stood in the lake for an hour this morning and could not tell me why. Nobody has ever been unable to tell me why. So I am counting. Four hundred and nine wells, one spring. I want three more numbers. Ask Mother Elspeth how many Tarnholm names she has struck from the Registry. Ask the bell-ringer how many she has rung for. Ask the reeve how many carts come up the Coll, and how many go back down. Asks Talk to Mother Elspeth Talk to Nell Rook Talk to Gethin Marl Pays 22000 XP 2000 gold A Keeper's Second Seal After Asked",
+    "extraText": "Asks Talk to Mother Elspeth Talk to Nell Rook Talk to Gethin Marl Pays 22000 XP 2000 gold A Keeper's Second Seal After Asked"
+  },
+  {
+    "id": "quest-out-of-time",
+    "slug": "out-of-time",
+    "name": "Out of Time",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 40",
+    "description": "The choir still sings at the Fount, and the brothers of the Quiet still come down Chapter Street with their ledgers and their kind faces. I have counted them. There are fewer than there were. I should like there to be fewer still.",
+    "asks": [
+      "Slay Brother of the Choir ×6",
+      "Slay Brother of the Quiet ×6"
+    ],
+    "rewards": [
+      "9000 XP",
+      "400 gold"
+    ],
+    "rawText": "Out of Time From Brother Wystan · Tarnholm: The Keepers' Hall Level 40 Repeatable The choir still sings at the Fount, and the brothers of the Quiet still come down Chapter Street with their ledgers and their kind faces. I have counted them. There are fewer than there were. I should like there to be fewer still. Asks Slay Brother of the Choir ×6 Slay Brother of the Quiet ×6 Pays 9000 XP 400 gold After The Head of the Water",
+    "extraText": "Asks Slay Brother of the Choir ×6 Slay Brother of the Quiet ×6 Pays 9000 XP 400 gold After The Head of the Water"
+  },
+  {
+    "id": "quest-sit-them-down",
+    "slug": "sit-them-down",
+    "name": "Sit Them Down",
+    "giver": "Mother Elspeth",
+    "place": "Tarnholm: The Registry of Waters",
+    "level": "Level 40",
+    "description": "The rows in the Long Rest sat down, but the Fount still has brothers in it who were asked, and they stand the rested up again. Go up and sit them down. I can't strike a name through while it's standing.",
+    "asks": [
+      "Slay One of the Rested ×10",
+      "Slay Rested From the Barrows ×5"
+    ],
+    "rewards": [
+      "9000 XP",
+      "400 gold"
+    ],
+    "rawText": "Sit Them Down From Mother Elspeth · Tarnholm: The Registry of Waters Level 40 Repeatable The rows in the Long Rest sat down, but the Fount still has brothers in it who were asked, and they stand the rested up again. Go up and sit them down. I can't strike a name through while it's standing. Asks Slay One of the Rested ×10 Slay Rested From the Barrows ×5 Pays 9000 XP 400 gold After The Head of the Water",
+    "extraText": "Asks Slay One of the Rested ×10 Slay Rested From the Barrows ×5 Pays 9000 XP 400 gold After The Head of the Water"
+  },
+  {
+    "id": "quest-still-quiet",
+    "slug": "still-quiet",
+    "name": "Still Quiet",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 40",
+    "description": "The outer order has made me Prior. I have been given a great many keys. I should prefer a column. Here is the column I have. The Prior is gone and the rows in the Long Rest sat down. Clowder Fold, on the moor below the Coll, still answers slowly. The headwoman wrote to me this week. It took her nine lines to say she was well, and she said it four times. Go down and ask her how she is, and count how long she takes to answer.",
+    "asks": [
+      "Talk to Goodwife Annis"
+    ],
+    "rewards": [
+      "24000 XP",
+      "2000 gold",
+      "3 Superior Healing Potion"
+    ],
+    "rawText": "Still Quiet From Brother Wystan · Tarnholm: The Keepers' Hall Level 40 The outer order has made me Prior. I have been given a great many keys. I should prefer a column. Here is the column I have. The Prior is gone and the rows in the Long Rest sat down. Clowder Fold, on the moor below the Coll, still answers slowly. The headwoman wrote to me this week. It took her nine lines to say she was well, and she said it four times. Go down and ask her how she is, and count how long she takes to answer. Asks Talk to Goodwife Annis Pays 24000 XP 2000 gold 3 Superior Healing Potion After The Head of the Water",
+    "extraText": "Asks Talk to Goodwife Annis Pays 24000 XP 2000 gold 3 Superior Healing Potion After The Head of the Water"
+  },
+  {
+    "id": "quest-the-gatekeepers-key",
+    "slug": "the-gatekeepers-key",
+    "name": "The Gatekeeper's Key",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 40",
+    "description": "The order makes every lock and every key to one pattern, so a brother can open any works on the water. You carried a key up out of the dark under Hollowbrook. I should like to try it in the Porter's door at the top of the Stair.",
+    "asks": [
+      "Bring The Gatekeeper's Key"
+    ],
+    "rewards": [
+      "6000 XP",
+      "800 gold"
+    ],
+    "rawText": "The Gatekeeper's Key From Brother Wystan · Tarnholm: The Keepers' Hall Level 40 The order makes every lock and every key to one pattern, so a brother can open any works on the water. You carried a key up out of the dark under Hollowbrook. I should like to try it in the Porter's door at the top of the Stair. Asks Bring The Gatekeeper's Key Pays 6000 XP 800 gold After Four Hundred and Nine",
+    "extraText": "Asks Bring The Gatekeeper's Key Pays 6000 XP 800 gold After Four Hundred and Nine"
+  },
+  {
+    "id": "quest-the-head-of-the-water",
+    "slug": "the-head-of-the-water",
+    "name": "The Head of the Water",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 40",
+    "description": "He asked you once, and you went. He will ask again, and you will go again, and so would I. Go up the Stair with four others, not alone, and see to it that he asks nobody anything ever again. I cannot put it more plainly than that. I have tried.",
+    "asks": [
+      "Slay Prior Malachy"
+    ],
+    "rewards": [
+      "45000 XP",
+      "4000 gold",
+      "5 Superior Healing Potion"
+    ],
+    "rawText": "The Head of the Water From Brother Wystan · Tarnholm: The Keepers' Hall Level 40 He asked you once, and you went. He will ask again, and you will go again, and so would I. Go up the Stair with four others, not alone, and see to it that he asks nobody anything ever again. I cannot put it more plainly than that. I have tried. Asks Slay Prior Malachy Pays 45000 XP 4000 gold 5 Superior Healing Potion After Four Hundred and Nine",
+    "extraText": "Asks Slay Prior Malachy Pays 45000 XP 4000 gold 5 Superior Healing Potion After Four Hundred and Nine"
+  },
+  {
+    "id": "quest-ask-it-nothing",
+    "slug": "ask-it-nothing",
+    "name": "Ask It Nothing",
+    "giver": "Mother Elspeth",
+    "place": "Tarnholm: The Registry of Waters",
+    "level": "Level 41",
+    "description": "The Sub-Prior took the Long Rest's book. I have been along every shelf to see what else he took, and he took nothing else. But he opened the oldest press, the founders' press, which has not been opened in my time or in my predecessor's. He read what is in it and put it back. I have not read it. It is not mine to read. Take it to the Prior. He reads everything.",
+    "asks": [
+      "Talk to The Oldest Press"
+    ],
+    "rewards": [
+      "26000 XP",
+      "2200 gold",
+      "The Founders' Charter"
+    ],
+    "rawText": "Ask It Nothing From Mother Elspeth · Tarnholm: The Registry of Waters · hand in to Brother Wystan (Tarnholm: The Keepers' Hall) Level 41 The Sub-Prior took the Long Rest's book. I have been along every shelf to see what else he took, and he took nothing else. But he opened the oldest press, the founders' press, which has not been opened in my time or in my predecessor's. He read what is in it and put it back. I have not read it. It is not mine to read. Take it to the Prior. He reads everything. Asks Talk to The Oldest Press Pays 26000 XP 2200 gold The Founders' Charter After An Empty Cell",
+    "extraText": "Asks Talk to The Oldest Press Pays 26000 XP 2200 gold The Founders' Charter After An Empty Cell"
+  },
+  {
+    "id": "quest-the-gaugers-ledger",
+    "slug": "the-gaugers-ledger",
+    "name": "The Gauger's Ledger",
+    "giver": "Brother Gamel",
+    "place": "The Conduit Hills: The Gauging House",
+    "level": "Level 41",
+    "description": "The ledger should be on the desk. Three hundred years of measures, every day, in the Gaugers' hands. Brother Hale has it. He is at the weir under the house, in the channel. He measures there. He does not come up. Bring the ledger back to the desk. Then I will write the measures in. Four hundred.",
+    "asks": [
+      "Slay The Gauger",
+      "Bring The Gauger's Ledger"
+    ],
+    "rewards": [
+      "14000 XP",
+      "1200 gold",
+      "3 Greater Mana Potion"
+    ],
+    "rawText": "The Gauger's Ledger From Brother Gamel · The Conduit Hills: The Gauging House Level 41 The ledger should be on the desk. Three hundred years of measures, every day, in the Gaugers' hands. Brother Hale has it. He is at the weir under the house, in the channel. He measures there. He does not come up. Bring the ledger back to the desk. Then I will write the measures in. Four hundred. Asks Slay The Gauger Bring The Gauger's Ledger Pays 14000 XP 1200 gold 3 Greater Mana Potion After An Empty Cell",
+    "extraText": "Asks Slay The Gauger Bring The Gauger's Ledger Pays 14000 XP 1200 gold 3 Greater Mana Potion After An Empty Cell"
+  },
+  {
+    "id": "quest-forty-horses",
+    "slug": "forty-horses",
+    "name": "Forty Horses",
+    "giver": "Meg Gauntry",
+    "place": "The Conduit Hills: The Gauntry Inn",
+    "level": "Level 42",
+    "description": "Forty horses, fed and shod and groomed, for the King's post, and not a letter in six months. Somebody has to keep them. Bram's meant to, and Bram sits by the tap. Ask him to take the bay mare out, would you; he might, for you. And there's men in Hanger Wood with three of my horses and a fellow they call Captain. I want my horses back and those men off my road.",
+    "asks": [
+      "Talk to Ostler Bram",
+      "Slay Highwayman ×6",
+      "Slay The Highwayman Captain"
+    ],
+    "rewards": [
+      "32000 XP",
+      "2600 gold",
+      "A Post-Horn"
+    ],
+    "rawText": "Forty Horses From Meg Gauntry · The Conduit Hills: The Gauntry Inn Level 42 Forty horses, fed and shod and groomed, for the King's post, and not a letter in six months. Somebody has to keep them. Bram's meant to, and Bram sits by the tap. Ask him to take the bay mare out, would you; he might, for you. And there's men in Hanger Wood with three of my horses and a fellow they call Captain. I want my horses back and those men off my road. Asks Talk to Ostler Bram Slay Highwayman ×6 Slay The Highwayman Captain Pays 32000 XP 2600 gold A Post-Horn After The Long Tunnel",
+    "extraText": "Asks Talk to Ostler Bram Slay Highwayman ×6 Slay The Highwayman Captain Pays 32000 XP 2600 gold A Post-Horn After The Long Tunnel"
+  },
+  {
+    "id": "quest-fresh-horses",
+    "slug": "fresh-horses",
+    "name": "Fresh Horses",
+    "giver": "Meg Gauntry",
+    "place": "The Conduit Hills: The Gauntry Inn",
+    "level": "Level 42",
+    "description": "The post-boy takes four fresh horses down the road to the next stage every morning, in case. In case the King sends. There's wolves on the downs that have learned the hour. Thin them out before he goes.",
+    "asks": [
+      "Slay Post-Road Wolf ×8"
+    ],
+    "rewards": [
+      "8000 XP",
+      "400 gold",
+      "2 Gauntry Mutton Pie"
+    ],
+    "rawText": "Fresh Horses From Meg Gauntry · The Conduit Hills: The Gauntry Inn Level 42 Repeatable The post-boy takes four fresh horses down the road to the next stage every morning, in case. In case the King sends. There's wolves on the downs that have learned the hour. Thin them out before he goes. Asks Slay Post-Road Wolf ×8 Pays 8000 XP 400 gold 2 Gauntry Mutton Pie",
+    "extraText": "Asks Slay Post-Road Wolf ×8 Pays 8000 XP 400 gold 2 Gauntry Mutton Pie"
+  },
+  {
+    "id": "quest-the-long-tunnel",
+    "slug": "the-long-tunnel",
+    "name": "The Long Tunnel",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 42",
+    "description": "He went down the Conduit with the book, toward the King's city, and Brother Hale went down after him and has not come up. I cannot follow. Somebody has to count, and I am the only senior brother who was never asked. You can. Go down a manhole and follow the channel west. In the Cuttings it goes into the Long Tunnel, a mile under a hill, and comes out above the posting inn at Gauntry. The channel was always empty. Gamel says it is not empty now. Ask at the inn whether a brother came through.",
+    "asks": [
+      "Slay Tunnel Lurker ×6",
+      "Slay The Thing in the Long Tunnel"
+    ],
+    "rewards": [
+      "30000 XP",
+      "2500 gold",
+      "5 Superior Healing Potion"
+    ],
+    "rawText": "The Long Tunnel From Brother Wystan · Tarnholm: The Keepers' Hall · hand in to Meg Gauntry (The Conduit Hills: The Gauntry Inn) Level 42 He went down the Conduit with the book, toward the King's city, and Brother Hale went down after him and has not come up. I cannot follow. Somebody has to count, and I am the only senior brother who was never asked. You can. Go down a manhole and follow the channel west. In the Cuttings it goes into the Long Tunnel, a mile under a hill, and comes out above the posting inn at Gauntry. The channel was always empty. Gamel says it is not empty now. Ask at the inn whether a brother came through. Asks Slay Tunnel Lurker ×6 Slay The Thing in the Long Tunnel Pays 30000 XP 2500 gold 5 Superior Healing Potion After Ask It Nothing",
+    "extraText": "Asks Slay Tunnel Lurker ×6 Slay The Thing in the Long Tunnel Pays 30000 XP 2500 gold 5 Superior Healing Potion After Ask It Nothing"
+  },
+  {
+    "id": "quest-settling",
+    "slug": "settling",
+    "name": "Settling",
+    "giver": "Meg Gauntry",
+    "place": "The Conduit Hills: The Gauntry Inn",
+    "level": "Level 43",
+    "description": "The tap at Gauntry comes from the Settling Ponds, down the hill. The order lets the water stand there to clear before it goes on to the King. The pond-keepers used to come up here of a Saturday for their ale, and they've not been since the spring. I don't drink the tap; I brew. But Bram does, and the hamlets do. Go down and see what's in the ponds.",
+    "asks": [
+      "Slay Clear Thing ×8",
+      "Slay The Settled"
+    ],
+    "rewards": [
+      "36000 XP",
+      "3000 gold",
+      "5 Superior Healing Potion",
+      "3 Greater Mana Potion"
+    ],
+    "rawText": "Settling From Meg Gauntry · The Conduit Hills: The Gauntry Inn Level 43 The tap at Gauntry comes from the Settling Ponds, down the hill. The order lets the water stand there to clear before it goes on to the King. The pond-keepers used to come up here of a Saturday for their ale, and they've not been since the spring. I don't drink the tap; I brew. But Bram does, and the hamlets do. Go down and see what's in the ponds. Asks Slay Clear Thing ×8 Slay The Settled Pays 36000 XP 3000 gold 5 Superior Healing Potion 3 Greater Mana Potion After Forty Horses",
+    "extraText": "Asks Slay Clear Thing ×8 Slay The Settled Pays 36000 XP 3000 gold 5 Superior Healing Potion 3 Greater Mana Potion After Forty Horses"
+  },
+  {
+    "id": "quest-ducks",
+    "slug": "ducks",
+    "name": "Ducks",
+    "giver": "Sabine Coyle",
+    "place": "The Sallow Levels: The Lock Office",
+    "level": "Level 44",
+    "description": "You came down the Conduit road? Then there's a letter for you. Came on the barge, sealed with a plain ring, to whoever comes down the Conduit asking. I read it. It's from a Prior Wystan, up at Tarnholm, and it's all numbers. Every hamlet on the posting road that draws from the Conduit's taps: quiet. The inn at Gauntry, that keeps a rain butt: well. He's counted as far as the weir and he's nobody to count below it. So count for him. Start with my brother Piers, on the tap side. He'll be on his step. Then go up to old Hob at the Weir Lock. Then come and tell me what I already know.",
+    "asks": [
+      "Talk to Piers Coyle",
+      "Talk to Hob Tench"
+    ],
+    "rewards": [
+      "26000 XP",
+      "2200 gold",
+      "Lock-Keeper's Ring"
+    ],
+    "rawText": "Ducks From Sabine Coyle · The Sallow Levels: The Lock Office Level 44 You came down the Conduit road? Then there's a letter for you. Came on the barge, sealed with a plain ring, to whoever comes down the Conduit asking. I read it. It's from a Prior Wystan, up at Tarnholm, and it's all numbers. Every hamlet on the posting road that draws from the Conduit's taps: quiet. The inn at Gauntry, that keeps a rain butt: well. He's counted as far as the weir and he's nobody to count below it. So count for him. Start with my brother Piers, on the tap side. He'll be on his step. Then go up to old Hob at the Weir Lock. Then come and tell me what I already know. Asks Talk to Piers Coyle Talk to Hob Tench Pays 26000 XP 2200 gold Lock-Keeper's Ring After Settling",
+    "extraText": "Asks Talk to Piers Coyle Talk to Hob Tench Pays 26000 XP 2200 gold Lock-Keeper's Ring After Settling"
+  },
+  {
+    "id": "quest-eel-rent",
+    "slug": "eel-rent",
+    "name": "Eel Rent",
+    "giver": "Sabine Coyle",
+    "place": "The Sallow Levels: The Lock Office",
+    "level": "Level 44",
+    "description": "The lock's rent is paid in eels, same as in my grandmother's day: eight good eels at the turn of the month, from the traps above. The traps have been robbed. Otters, fat ones, with no fear in them. Clear some off the reach below the weir and bring me the rent, and I'll put you down as paid up.",
+    "asks": [
+      "Slay River Otter ×6",
+      "Bring Sallow Eel ×8"
+    ],
+    "rewards": [
+      "10000 XP",
+      "700 gold",
+      "3 Ebbing Eel Pie",
+      "2 Superior Healing Potion"
+    ],
+    "rawText": "Eel Rent From Sabine Coyle · The Sallow Levels: The Lock Office Level 44 The lock's rent is paid in eels, same as in my grandmother's day: eight good eels at the turn of the month, from the traps above. The traps have been robbed. Otters, fat ones, with no fear in them. Clear some off the reach below the weir and bring me the rent, and I'll put you down as paid up. Asks Slay River Otter ×6 Bring Sallow Eel ×8 Pays 10000 XP 700 gold 3 Ebbing Eel Pie 2 Superior Healing Potion",
+    "extraText": "Asks Slay River Otter ×6 Bring Sallow Eel ×8 Pays 10000 XP 700 gold 3 Ebbing Eel Pie 2 Superior Healing Potion"
+  },
+  {
+    "id": "quest-the-long-arches",
+    "slug": "the-long-arches",
+    "name": "The Long Arches",
+    "giver": "Sabine Coyle",
+    "place": "The Sallow Levels: The Lock Office",
+    "level": "Level 45",
+    "description": "Nobody walks the top of the arches. It's the King's Water, and there's a warden up there to see nobody does. A month back, the night of the big tide, I saw a lantern go along the top from the east, slow, right over the river and on west to the far stair. I told the warden. He said he was very well. Go up the stair on the east side and see where that lantern went. If the warden stops you, don't let him.",
+    "asks": [
+      "Slay The Arch-Warden",
+      "Talk to A Lantern"
+    ],
+    "rewards": [
+      "30000 XP",
+      "2500 gold",
+      "Arch-Walker's Boots"
+    ],
+    "rawText": "The Long Arches From Sabine Coyle · The Sallow Levels: The Lock Office Level 45 Nobody walks the top of the arches. It's the King's Water, and there's a warden up there to see nobody does. A month back, the night of the big tide, I saw a lantern go along the top from the east, slow, right over the river and on west to the far stair. I told the warden. He said he was very well. Go up the stair on the east side and see where that lantern went. If the warden stops you, don't let him. Asks Slay The Arch-Warden Talk to A Lantern Pays 30000 XP 2500 gold Arch-Walker's Boots After Ducks",
+    "extraText": "Asks Slay The Arch-Warden Talk to A Lantern Pays 30000 XP 2500 gold Arch-Walker's Boots After Ducks"
+  },
+  {
+    "id": "quest-contraband",
+    "slug": "contraband",
+    "name": "Contraband",
+    "giver": "Nan Greve",
+    "place": "The Sallow Levels: Nan Greve's Boat",
+    "level": "Level 46",
+    "description": "The excisemen took a whole run off us at the turn of the tide, sixty casks, and they're sat on it in that hulk in the Fleets like hens. King's men. They fill a barrel at the tap by the arches and drink out of it all day, and they've gone slow and pleasant on it, the way the tap folk do, but they're still King's men and they'll still not give it back. Bring me six casks. I'll not ask how.",
+    "asks": [
+      "Bring A Cask of Seized Brandy ×6"
+    ],
+    "rewards": [
+      "12000 XP",
+      "900 gold",
+      "Free Trader's Ring"
+    ],
+    "rawText": "Contraband From Nan Greve · The Sallow Levels: Nan Greve's Boat Level 46 The excisemen took a whole run off us at the turn of the tide, sixty casks, and they're sat on it in that hulk in the Fleets like hens. King's men. They fill a barrel at the tap by the arches and drink out of it all day, and they've gone slow and pleasant on it, the way the tap folk do, but they're still King's men and they'll still not give it back. Bring me six casks. I'll not ask how. Asks Bring A Cask of Seized Brandy ×6 Pays 12000 XP 900 gold Free Trader's Ring",
+    "extraText": "Asks Bring A Cask of Seized Brandy ×6 Pays 12000 XP 900 gold Free Trader's Ring"
+  },
+  {
+    "id": "quest-the-fleets",
+    "slug": "the-fleets",
+    "name": "The Fleets",
+    "giver": "Sabine Coyle",
+    "place": "The Sallow Levels: The Lock Office",
+    "level": "Level 46",
+    "description": "If he went to the city on the King's Road, he went in by the Water Gate, where the Conduit goes under the wall. The brothers have the only key. The only other folk who go in that way without asking are the free traders, down in the Fleets where the river turns salt. They'll not talk while their Queen's watching. Bet Scarrow, she calls herself Queen of the Fleets, and she keeps them like a kingdom. Nan Greve will talk, if Bet can't see her. Nan sells off a boat by the King's Road. Make it so Bet can't see.",
+    "asks": [
+      "Slay Smuggler ×8",
+      "Slay The Smuggler Queen"
+    ],
+    "rewards": [
+      "34000 XP",
+      "2800 gold",
+      "Tide Ring"
+    ],
+    "rawText": "The Fleets From Sabine Coyle · The Sallow Levels: The Lock Office · hand in to Nan Greve (The Sallow Levels: Nan Greve's Boat) Level 46 If he went to the city on the King's Road, he went in by the Water Gate, where the Conduit goes under the wall. The brothers have the only key. The only other folk who go in that way without asking are the free traders, down in the Fleets where the river turns salt. They'll not talk while their Queen's watching. Bet Scarrow, she calls herself Queen of the Fleets, and she keeps them like a kingdom. Nan Greve will talk, if Bet can't see her. Nan sells off a boat by the King's Road. Make it so Bet can't see. Asks Slay Smuggler ×8 Slay The Smuggler Queen Pays 34000 XP 2800 gold Tide Ring After The Long Arches",
+    "extraText": "Asks Slay Smuggler ×8 Slay The Smuggler Queen Pays 34000 XP 2800 gold Tide Ring After The Long Arches"
+  },
+  {
+    "id": "quest-a-royal-table",
+    "slug": "a-royal-table",
+    "name": "A Royal Table",
+    "giver": "King Gyrth",
+    "place": "Crownhythe: The Throne Room",
+    "level": "Level 47",
+    "description": "We are home, and the court has given Us soup. Every night, soup, and the Chancellor says it is what the kitchen thought best. We did not come home for soup. Venison. And heron, for the look of the thing.",
+    "asks": [
+      "Bring Venison ×6",
+      "Bring Heron Plume ×4"
+    ],
+    "rewards": [
+      "8000 XP",
+      "900 gold"
+    ],
+    "rawText": "A Royal Table From King Gyrth · Crownhythe: The Throne Room Level 47 We are home, and the court has given Us soup. Every night, soup, and the Chancellor says it is what the kitchen thought best. We did not come home for soup. Venison. And heron, for the look of the thing. Asks Bring Venison ×6 Bring Heron Plume ×4 Pays 8000 XP 900 gold",
+    "extraText": "Asks Bring Venison ×6 Bring Heron Plume ×4 Pays 8000 XP 900 gold"
+  },
+  {
+    "id": "quest-kind-answers",
+    "slug": "kind-answers",
+    "name": "Kind Answers",
+    "giver": "Brother Cuthbert",
+    "place": "Crownhythe: The Keepers' House",
+    "level": "Level 47",
+    "description": "Prior Wystan's letter came down the road ahead of you. He asks me to help you see the Chancellor. I can't think why you'd need help. Lord Aubrey sees everyone. He is the kindest man at court, and the most patient, and he answers every question put to him. Go up to the palace and ask him whatever it is you want to ask.",
+    "asks": [
+      "Talk to Aubrey Fane"
+    ],
+    "rewards": [
+      "26000 XP",
+      "2200 gold",
+      "5 Royal Healing Draught"
+    ],
+    "rawText": "Kind Answers From Brother Cuthbert · Crownhythe: The Keepers' House · hand in to Aubrey Fane (Crownhythe: The Chancellery) Level 47 Prior Wystan's letter came down the road ahead of you. He asks me to help you see the Chancellor. I can't think why you'd need help. Lord Aubrey sees everyone. He is the kindest man at court, and the most patient, and he answers every question put to him. Go up to the palace and ask him whatever it is you want to ask. Asks Talk to Aubrey Fane Pays 26000 XP 2200 gold 5 Royal Healing Draught After The Water Gate",
+    "extraText": "Asks Talk to Aubrey Fane Pays 26000 XP 2200 gold 5 Royal Healing Draught After The Water Gate"
+  },
+  {
+    "id": "quest-the-hythe-catch",
+    "slug": "the-hythe-catch",
+    "name": "The Hythe Catch",
+    "giver": "Bet Cobble",
+    "place": "Crownhythe: The Sea Wall",
+    "level": "Level 47",
+    "description": "Oysters for the palace, the same as every day, and the same as every day they'll come back. Hawise takes them anyway. Run them up for me, would you? My knees don't like Hythe Street.",
+    "asks": [
+      "Talk to Hawise"
+    ],
+    "rewards": [
+      "8000 XP",
+      "600 gold",
+      "3 Hythe Oysters"
+    ],
+    "rawText": "The Hythe Catch From Bet Cobble · Crownhythe: The Sea Wall · hand in to Hawise (Crownhythe: The Palace Kitchen) Level 47 Repeatable Oysters for the palace, the same as every day, and the same as every day they'll come back. Hawise takes them anyway. Run them up for me, would you? My knees don't like Hythe Street. Asks Talk to Hawise Pays 8000 XP 600 gold 3 Hythe Oysters",
+    "extraText": "Asks Talk to Hawise Pays 8000 XP 600 gold 3 Hythe Oysters"
+  },
+  {
+    "id": "quest-the-queens-gardens",
+    "slug": "the-queens-gardens",
+    "name": "The Queen's Gardens",
+    "giver": "Jude Garland",
+    "place": "The King's Approach: The Queen's Gate",
+    "level": "Level 47",
+    "description": "I was boy to the under-gardener here, when there'd been a Queen within living memory. There's been none since, only the King, and he never comes. Master Tobias stayed on as head gardener. He drinks from the Queen's Fountain every morning, the way she had it piped, and he clips. He clips day and night now, and the yews have grown out of the shapes he's clipping, and some of them walk. Clear the walks, and see to Master Tobias. And if you find your way to the middle of the maze, you'll have done what nobody has in my time. She had a seat there, they say.",
+    "asks": [
+      "Slay Garden Wight ×8",
+      "Slay The Gardener",
+      "Talk to A Stone Seat"
+    ],
+    "rewards": [
+      "16000 XP",
+      "1200 gold",
+      "The Queen's Pruning Knife"
+    ],
+    "rawText": "The Queen's Gardens From Jude Garland · The King's Approach: The Queen's Gate Level 47 I was boy to the under-gardener here, when there'd been a Queen within living memory. There's been none since, only the King, and he never comes. Master Tobias stayed on as head gardener. He drinks from the Queen's Fountain every morning, the way she had it piped, and he clips. He clips day and night now, and the yews have grown out of the shapes he's clipping, and some of them walk. Clear the walks, and see to Master Tobias. And if you find your way to the middle of the maze, you'll have done what nobody has in my time. She had a seat there, they say. Asks Slay Garden Wight ×8 Slay The Gardener Talk to A Stone Seat Pays 16000 XP 1200 gold The Queen's Pruning Knife",
+    "extraText": "Asks Slay Garden Wight ×8 Slay The Gardener Talk to A Stone Seat Pays 16000 XP 1200 gold The Queen's Pruning Knife"
+  },
+  {
+    "id": "quest-the-water-gate",
+    "slug": "the-water-gate",
+    "name": "The Water Gate",
+    "giver": "Nan Greve",
+    "place": "The Sallow Levels: Nan Greve's Boat",
+    "level": "Level 47",
+    "description": "Up the King's Road, past the Toll Bridge, the Conduit comes down to the city wall on its arches and goes in at the Water Gate. There's guards on it now, palace guards, standing very still, and there never used to be. You'll not get in under the grille but on a Thursday, and not then without Bet. But go and look at it. If your grey brother went in that way he left something. Everybody does.",
+    "asks": [
+      "Slay Palace Guard ×8",
+      "Talk to The Water Gate"
+    ],
+    "rewards": [
+      "38000 XP",
+      "3000 gold",
+      "The Water Gate Key"
+    ],
+    "rawText": "The Water Gate From Nan Greve · The Sallow Levels: Nan Greve's Boat · hand in to The Water Gate (The King's Approach: The Water Gate) Level 47 Up the King's Road, past the Toll Bridge, the Conduit comes down to the city wall on its arches and goes in at the Water Gate. There's guards on it now, palace guards, standing very still, and there never used to be. You'll not get in under the grille but on a Thursday, and not then without Bet. But go and look at it. If your grey brother went in that way he left something. Everybody does. Asks Slay Palace Guard ×8 Talk to The Water Gate Pays 38000 XP 3000 gold The Water Gate Key After The Fleets",
+    "extraText": "Asks Slay Palace Guard ×8 Talk to The Water Gate Pays 38000 XP 3000 gold The Water Gate Key After The Fleets"
+  },
+  {
+    "id": "quest-the-water-book",
+    "slug": "the-water-book",
+    "name": "The Water-Book",
+    "giver": "Brother Cuthbert",
+    "place": "Crownhythe: The Keepers' House",
+    "level": "Level 47",
+    "description": "Every day the house sends the water-book round, and the harbourmaster, the market reeve and the palace cook each sign for what their fountains gave. My legs aren't what they were. Would you take it round?",
+    "asks": [
+      "Talk to Joan Pettibone",
+      "Talk to Simeon Tull",
+      "Talk to Hawise"
+    ],
+    "rewards": [
+      "9000 XP",
+      "700 gold",
+      "2 Royal Healing Draught"
+    ],
+    "rawText": "The Water-Book From Brother Cuthbert · Crownhythe: The Keepers' House Level 47 Repeatable Every day the house sends the water-book round, and the harbourmaster, the market reeve and the palace cook each sign for what their fountains gave. My legs aren't what they were. Would you take it round? Asks Talk to Joan Pettibone Talk to Simeon Tull Talk to Hawise Pays 9000 XP 700 gold 2 Royal Healing Draught",
+    "extraText": "Asks Talk to Joan Pettibone Talk to Simeon Tull Talk to Hawise Pays 9000 XP 700 gold 2 Royal Healing Draught"
+  },
+  {
+    "id": "quest-below-stairs",
+    "slug": "below-stairs",
+    "name": "Below Stairs",
+    "giver": "Dame Rosamund Vell",
+    "place": "Crownhythe: The Steward's Room",
+    "level": "Level 48",
+    "description": "There are still things standing in the old cistern among the pillars, clear as the water. The household knows they're there and won't say so. Every night a few of them come up as far as the cellars. Go down and see them back.",
+    "asks": [
+      "Slay A Clear Thing ×8",
+      "Slay Brother Below ×4"
+    ],
+    "rewards": [
+      "15000 XP",
+      "1200 gold",
+      "3 Royal Healing Draught"
+    ],
+    "rawText": "Below Stairs From Dame Rosamund Vell · Crownhythe: The Steward's Room Level 48 Repeatable There are still things standing in the old cistern among the pillars, clear as the water. The household knows they're there and won't say so. Every night a few of them come up as far as the cellars. Go down and see them back. Asks Slay A Clear Thing ×8 Slay Brother Below ×4 Pays 15000 XP 1200 gold 3 Royal Healing Draught After The Undercroft",
+    "extraText": "Asks Slay A Clear Thing ×8 Slay Brother Below ×4 Pays 15000 XP 1200 gold 3 Royal Healing Draught After The Undercroft"
+  },
+  {
+    "id": "quest-letters-never-sent",
+    "slug": "letters-never-sent",
+    "name": "Letters Never Sent",
+    "giver": "Dame Rosamund Vell",
+    "place": "Crownhythe: The Steward's Room",
+    "level": "Level 48",
+    "description": "Fifty-two letters, one a week for a year, to His Majesty. Every one went to the Chancellery to go out with the King's post. Every one came back to me unopened, with a kind note saying the King was not to be troubled. He came home in the spring and they keep his door for him, and nobody goes in but the Chancellor. Take them in. I'll not have them come back again.",
+    "asks": [
+      "Talk to King Gyrth"
+    ],
+    "rewards": [
+      "28000 XP",
+      "2400 gold",
+      "5 Royal Mana Draught"
+    ],
+    "rawText": "Letters Never Sent From Dame Rosamund Vell · Crownhythe: The Steward's Room · hand in to King Gyrth (Crownhythe: The Throne Room) Level 48 Fifty-two letters, one a week for a year, to His Majesty. Every one went to the Chancellery to go out with the King's post. Every one came back to me unopened, with a kind note saying the King was not to be troubled. He came home in the spring and they keep his door for him, and nobody goes in but the Chancellor. Take them in. I'll not have them come back again. Asks Talk to King Gyrth Pays 28000 XP 2400 gold 5 Royal Mana Draught After Kind Answers",
+    "extraText": "Asks Talk to King Gyrth Pays 28000 XP 2400 gold 5 Royal Mana Draught After Kind Answers"
+  },
+  {
+    "id": "quest-the-undercroft",
+    "slug": "the-undercroft",
+    "name": "The Undercroft",
+    "giver": "Dame Rosamund Vell",
+    "place": "Crownhythe: The Steward's Room",
+    "level": "Level 48",
+    "description": "The Sub-Prior's habit is on the peg in his office, and his ink is dry. The household goes down the Undercroft Stair at night, a few at a time, and comes up in the morning and does not know it has been anywhere. There's nothing down there but the cellars and the old cistern the Conduit fills. Take people you trust. Go down, and see to whatever is at the bottom.",
+    "asks": [
+      "Slay The Sub-Prior"
+    ],
+    "rewards": [
+      "40000 XP",
+      "3500 gold",
+      "5 Royal Healing Draught"
+    ],
+    "rawText": "The Undercroft From Dame Rosamund Vell · Crownhythe: The Steward's Room Level 48 The Sub-Prior's habit is on the peg in his office, and his ink is dry. The household goes down the Undercroft Stair at night, a few at a time, and comes up in the morning and does not know it has been anywhere. There's nothing down there but the cellars and the old cistern the Conduit fills. Take people you trust. Go down, and see to whatever is at the bottom. Asks Slay The Sub-Prior Pays 40000 XP 3500 gold 5 Royal Healing Draught After Letters Never Sent",
+    "extraText": "Asks Slay The Sub-Prior Pays 40000 XP 3500 gold 5 Royal Healing Draught After Letters Never Sent"
+  },
+  {
+    "id": "quest-asked-again",
+    "slug": "asked-again",
+    "name": "Asked Again",
+    "giver": "Brother Cuthbert",
+    "place": "Crownhythe: The Keepers' House",
+    "level": "Level 50",
+    "description": "Something is still down there under the palace. Every fountain in the city is a little higher this morning, and the water is very clear. You should go down again, all of you. And then go to the King's Fountain. I don't know why I said that. I'd like you to go to the Fountain, after. Please.",
+    "asks": [
+      "Slay The Last of the Water",
+      "Talk to The King's Fountain"
+    ],
+    "rewards": [
+      "50000 XP",
+      "4000 gold",
+      "The King's Favour"
+    ],
+    "rawText": "Asked Again From Brother Cuthbert · Crownhythe: The Keepers' House · hand in to Brother Wystan (Tarnholm: The Keepers' Hall) Level 50 Something is still down there under the palace. Every fountain in the city is a little higher this morning, and the water is very clear. You should go down again, all of you. And then go to the King's Fountain. I don't know why I said that. I'd like you to go to the Fountain, after. Please. Asks Slay The Last of the Water Talk to The King's Fountain Pays 50000 XP 4000 gold The King's Favour After The Undercroft",
+    "extraText": "Asks Slay The Last of the Water Talk to The King's Fountain Pays 50000 XP 4000 gold The King's Favour After The Undercroft"
+  },
+  {
+    "id": "quest-at-once",
+    "slug": "at-once",
+    "name": "At Once",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 50",
+    "description": "Clowder Fold was where I started counting: a headwoman who answered a little slowly, and nobody could say why. Go up the fells and ask her something. Anything at all. And count, if you would, how long she takes.",
+    "asks": [
+      "Talk to Goodwife Annis"
+    ],
+    "rewards": [
+      "12000 XP",
+      "800 gold"
+    ],
+    "rawText": "At Once From Brother Wystan · Tarnholm: The Keepers' Hall · hand in to Goodwife Annis (Clowder Fold: The Fold Well) Level 50 Clowder Fold was where I started counting: a headwoman who answered a little slowly, and nobody could say why. Go up the fells and ask her something. Anything at all. And count, if you would, how long she takes. Asks Talk to Goodwife Annis Pays 12000 XP 800 gold After Turned Over",
+    "extraText": "Asks Talk to Goodwife Annis Pays 12000 XP 800 gold After Turned Over"
+  },
+  {
+    "id": "quest-full-hands",
+    "slug": "full-hands",
+    "name": "Full Hands",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 50",
+    "description": "Sallowford again: Hesper Nall, miller, and two men who went up to clear her race and stood in it. Odalys has them on her list and so have I. Go and see the mill.",
+    "asks": [
+      "Talk to Hesper Nall"
+    ],
+    "rewards": [
+      "12000 XP",
+      "800 gold"
+    ],
+    "rawText": "Full Hands From Brother Wystan · Tarnholm: The Keepers' Hall · hand in to Hesper Nall (Sallowford: The Mill) Level 50 Sallowford again: Hesper Nall, miller, and two men who went up to clear her race and stood in it. Odalys has them on her list and so have I. Go and see the mill. Asks Talk to Hesper Nall Pays 12000 XP 800 gold After Turned Over",
+    "extraText": "Asks Talk to Hesper Nall Pays 12000 XP 800 gold After Turned Over"
+  },
+  {
+    "id": "quest-home",
+    "slug": "home",
+    "name": "Home",
+    "giver": "King Gyrth",
+    "place": "Crownhythe: The Throne Room",
+    "level": "Level 50",
+    "description": "The fountains are dry and the city drinks the river, and grumbles, and We have never heard a sweeter sound. We are holding court. Tell the Lord Chancellor that his King will see him. Then tell Our Steward she was right. Do it in that order. She will enjoy the wait.",
+    "asks": [
+      "Talk to Aubrey Fane",
+      "Talk to Dame Rosamund Vell"
+    ],
+    "rewards": [
+      "35000 XP",
+      "5000 gold"
+    ],
+    "rawText": "Home From King Gyrth · Crownhythe: The Throne Room Level 50 The fountains are dry and the city drinks the river, and grumbles, and We have never heard a sweeter sound. We are holding court. Tell the Lord Chancellor that his King will see him. Then tell Our Steward she was right. Do it in that order. She will enjoy the wait. Asks Talk to Aubrey Fane Talk to Dame Rosamund Vell Pays 35000 XP 5000 gold After Shut the Conduit",
+    "extraText": "Asks Talk to Aubrey Fane Talk to Dame Rosamund Vell Pays 35000 XP 5000 gold After Shut the Conduit"
+  },
+  {
+    "id": "quest-masterless",
+    "slug": "masterless",
+    "name": "Masterless",
+    "giver": "Tom Mallory",
+    "place": "The Fallow March: A Burnt Farmstead",
+    "level": "Level 50",
+    "description": "The dogs. Every farm had two or three, and every farmer let them off the chain when he ran, so they'd not be taken. Now they've gone wild, all of them in a week, and they're running the cattle that's left. Mine are in among them. Don't look at me like that. I can't do it. You can.",
+    "asks": [
+      "Slay Masterless Dog ×8"
+    ],
+    "rewards": [
+      "18000 XP",
+      "1200 gold",
+      "2 Superior Healing Potion"
+    ],
+    "rawText": "Masterless From Tom Mallory · The Fallow March: A Burnt Farmstead Level 50 The dogs. Every farm had two or three, and every farmer let them off the chain when he ran, so they'd not be taken. Now they've gone wild, all of them in a week, and they're running the cattle that's left. Mine are in among them. Don't look at me like that. I can't do it. You can. Asks Slay Masterless Dog ×8 Pays 18000 XP 1200 gold 2 Superior Healing Potion After Wait by the Cart",
+    "extraText": "Asks Slay Masterless Dog ×8 Pays 18000 XP 1200 gold 2 Superior Healing Potion After Wait by the Cart"
+  },
+  {
+    "id": "quest-sent-for",
+    "slug": "sent-for",
+    "name": "Sent For",
+    "giver": "King Gyrth",
+    "place": "Crownhythe: The Throne Room",
+    "level": "Level 50",
+    "description": "We left a Master of Wyrms in Our Chase, and four men, and the brood, and We have just remembered him. It is not like Us to forget a good servant. It has been a very strange year. Go to the Wardens' Lodge. Tell Corwen Hale his King sends for him.",
+    "asks": [
+      "Talk to Corwen Hale"
+    ],
+    "rewards": [
+      "12000 XP",
+      "1000 gold"
+    ],
+    "rawText": "Sent For From King Gyrth · Crownhythe: The Throne Room · hand in to Corwen Hale (The King's Chase: The Wardens' Lodge) Level 50 We left a Master of Wyrms in Our Chase, and four men, and the brood, and We have just remembered him. It is not like Us to forget a good servant. It has been a very strange year. Go to the Wardens' Lodge. Tell Corwen Hale his King sends for him. Asks Talk to Corwen Hale Pays 12000 XP 1000 gold After Home",
+    "extraText": "Asks Talk to Corwen Hale Pays 12000 XP 1000 gold After Home"
+  },
+  {
+    "id": "quest-shut-the-conduit",
+    "slug": "shut-the-conduit",
+    "name": "Shut the Conduit",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 50",
+    "description": "The Conduit is to be shut at its head, and the grille let down, and the channel left dry. The order has kept it three hundred years and is proud of it. I shall be proud of it dry. Brother Gamel at the Gauging House has the key and the winch. Take him my seal and stand with him while he does it. He may need reminding.",
+    "asks": [
+      "Talk to Brother Gamel"
+    ],
+    "rewards": [
+      "40000 XP",
+      "3500 gold",
+      "5 Royal Healing Draught"
+    ],
+    "rawText": "Shut the Conduit From Brother Wystan · Tarnholm: The Keepers' Hall · hand in to Brother Gamel (The Conduit Hills: The Gauging House) Level 50 The Conduit is to be shut at its head, and the grille let down, and the channel left dry. The order has kept it three hundred years and is proud of it. I shall be proud of it dry. Brother Gamel at the Gauging House has the key and the winch. Take him my seal and stand with him while he does it. He may need reminding. Asks Talk to Brother Gamel Pays 40000 XP 3500 gold 5 Royal Healing Draught After Asked Again",
+    "extraText": "Asks Talk to Brother Gamel Pays 40000 XP 3500 gold 5 Royal Healing Draught After Asked Again"
+  },
+  {
+    "id": "quest-something-for-the-pot",
+    "slug": "something-for-the-pot",
+    "name": "Something for the Pot",
+    "giver": "Ada Ferrier",
+    "place": "Haysend Muster: The Refugees' Corner",
+    "level": "Level 50",
+    "description": "The cooks feed four hundred and us besides, and the pots are mostly onion. If you've meat, any meat, I'll see it goes in. The children will know who brought it.",
+    "asks": [
+      "Bring Raw Meat ×10"
+    ],
+    "rewards": [
+      "12000 XP",
+      "900 gold",
+      "3 Muster Stew"
+    ],
+    "rawText": "Something for the Pot From Ada Ferrier · Haysend Muster: The Refugees' Corner Level 50 Repeatable The cooks feed four hundred and us besides, and the pots are mostly onion. If you've meat, any meat, I'll see it goes in. The children will know who brought it. Asks Bring Raw Meat ×10 Pays 12000 XP 900 gold 3 Muster Stew",
+    "extraText": "Asks Bring Raw Meat ×10 Pays 12000 XP 900 gold 3 Muster Stew"
+  },
+  {
+    "id": "quest-supper-eaten",
+    "slug": "supper-eaten",
+    "name": "Supper Eaten",
+    "giver": "Brother Wystan",
+    "place": "Tarnholm: The Keepers' Hall",
+    "level": "Level 50",
+    "description": "Registrar Odalys sent me her names, every one, and I am going down the list. Sallowford first. Maud Brack, eel-wife; her husband Aldric. Go and see her. I should like to know, and I should like it written in by someone who was there.",
+    "asks": [
+      "Talk to Maud Brack"
+    ],
+    "rewards": [
+      "12000 XP",
+      "800 gold"
+    ],
+    "rawText": "Supper Eaten From Brother Wystan · Tarnholm: The Keepers' Hall · hand in to Maud Brack (Sallowford: Market Cross) Level 50 Registrar Odalys sent me her names, every one, and I am going down the list. Sallowford first. Maud Brack, eel-wife; her husband Aldric. Go and see her. I should like to know, and I should like it written in by someone who was there. Asks Talk to Maud Brack Pays 12000 XP 800 gold After Turned Over",
+    "extraText": "Asks Talk to Maud Brack Pays 12000 XP 800 gold After Turned Over"
+  },
+  {
+    "id": "quest-the-wrong-way",
+    "slug": "the-wrong-way",
+    "name": "The Wrong Way",
+    "giver": "Marshal Edda Tenley",
+    "place": "Haysend Muster: The Marshal's Tent",
+    "level": "Level 50",
+    "description": "Their riders are out ahead of the host, on the East Road, picking off carts. They lie up in the elm copses and come out at a gallop when they hear wheels. A cart can't outrun a horse. Neither can you, so don't try: stand. Their captain has made a camp of the toll-house. Clear the road as far as Haysend, and bring me her plume, or her horse, or her.",
+    "asks": [
+      "Slay Ashmark Outrider ×8",
+      "Slay The Outrider Captain"
+    ],
+    "rewards": [
+      "32000 XP",
+      "2500 gold",
+      "3 Superior Healing Potion"
+    ],
+    "rawText": "The Wrong Way From Marshal Edda Tenley · Haysend Muster: The Marshal's Tent Level 50 Their riders are out ahead of the host, on the East Road, picking off carts. They lie up in the elm copses and come out at a gallop when they hear wheels. A cart can't outrun a horse. Neither can you, so don't try: stand. Their captain has made a camp of the toll-house. Clear the road as far as Haysend, and bring me her plume, or her horse, or her. Asks Slay Ashmark Outrider ×8 Slay The Outrider Captain Pays 32000 XP 2500 gold 3 Superior Healing Potion After Unanswered",
+    "extraText": "Asks Slay Ashmark Outrider ×8 Slay The Outrider Captain Pays 32000 XP 2500 gold 3 Superior Healing Potion After Unanswered"
+  },
+  {
+    "id": "quest-turned-over",
+    "slug": "turned-over",
+    "name": "Turned Over",
+    "giver": "Brother Cuthbert",
+    "place": "Crownhythe: The Keepers' House",
+    "level": "Level 50",
+    "description": "We're taking the cups down. All of them, every fountain. The Prior's orders, and I'm glad of them, though I couldn't tell you why. He asks one more thing of you, and he says you'll know it. There is a well in Hollowbrook with a tin cup on a chain. Go and turn it over.",
+    "asks": [
+      "Talk to Brother Halvard"
+    ],
+    "rewards": [
+      "30000 XP",
+      "2000 gold",
+      "The Upturned Cup"
+    ],
+    "rawText": "Turned Over From Brother Cuthbert · Crownhythe: The Keepers' House · hand in to Brother Halvard (Hollowbrook: Chapel of the Clear Well) Level 50 We're taking the cups down. All of them, every fountain. The Prior's orders, and I'm glad of them, though I couldn't tell you why. He asks one more thing of you, and he says you'll know it. There is a well in Hollowbrook with a tin cup on a chain. Go and turn it over. Asks Talk to Brother Halvard Pays 30000 XP 2000 gold The Upturned Cup After Home",
+    "extraText": "Asks Talk to Brother Halvard Pays 30000 XP 2000 gold The Upturned Cup After Home"
+  },
+  {
+    "id": "quest-unanswered",
+    "slug": "unanswered",
+    "name": "Unanswered",
+    "giver": "Dame Rosamund Vell",
+    "place": "Crownhythe: The Steward's Room",
+    "level": "Level 50",
+    "description": "There is a cart in the courtyard with eleven children in it, and none of them is mine to feed. They came in by the Ox Gate this morning, from the Fallow March, and there are more behind them. A host is on the East Road. Not bandits: a host, with banners. The King has sent his guard to Haysend, under Marshal Tenley, and he has sent his pavilion after them, and he will follow it, he says, presently. Go out by the Ox Gate and find the Marshal. Tell her what you saw on the way.",
+    "asks": [
+      "Talk to Marshal Edda Tenley"
+    ],
+    "rewards": [
+      "30000 XP",
+      "2500 gold",
+      "5 Field Dressing"
+    ],
+    "rawText": "Unanswered From Dame Rosamund Vell · Crownhythe: The Steward's Room · hand in to Marshal Edda Tenley (Haysend Muster: The Marshal's Tent) Level 50 There is a cart in the courtyard with eleven children in it, and none of them is mine to feed. They came in by the Ox Gate this morning, from the Fallow March, and there are more behind them. A host is on the East Road. Not bandits: a host, with banners. The King has sent his guard to Haysend, under Marshal Tenley, and he has sent his pavilion after them, and he will follow it, he says, presently. Go out by the Ox Gate and find the Marshal. Tell her what you saw on the way. Asks Talk to Marshal Edda Tenley Pays 30000 XP 2500 gold 5 Field Dressing After Home",
+    "extraText": "Asks Talk to Marshal Edda Tenley Pays 30000 XP 2500 gold 5 Field Dressing After Home"
+  },
+  {
+    "id": "quest-wait-by-the-cart",
+    "slug": "wait-by-the-cart",
+    "name": "Wait by the Cart",
+    "giver": "Ivy Mallory",
+    "place": "The Fallow March: The Refugee Halt",
+    "level": "Level 50",
+    "description": "Da went back for the other cart. Yesterday. He said to wait by this one. Can you go and tell him I'm waiting? It's Mallory's Farm. You go down the road till the fields are black, and it's the one that was ours.",
+    "asks": [
+      "Talk to Tom Mallory"
+    ],
+    "rewards": [
+      "18000 XP",
+      "1200 gold",
+      "3 Muster Stew"
+    ],
+    "rawText": "Wait by the Cart From Ivy Mallory · The Fallow March: The Refugee Halt Level 50 Da went back for the other cart. Yesterday. He said to wait by this one. Can you go and tell him I'm waiting? It's Mallory's Farm. You go down the road till the fields are black, and it's the one that was ours. Asks Talk to Tom Mallory Pays 18000 XP 1200 gold 3 Muster Stew",
+    "extraText": "Asks Talk to Tom Mallory Pays 18000 XP 1200 gold 3 Muster Stew"
+  },
+  {
+    "id": "quest-mustered",
+    "slug": "mustered",
+    "name": "Mustered",
+    "giver": "Marshal Edda Tenley",
+    "place": "Haysend Muster: The Marshal's Tent",
+    "level": "Level 51",
+    "description": "I can't give you a rank. Only the King can, and he's in Crownhythe, choosing what to wear. Go back and kneel, and ask him for a commission. He'll give you one. He gives them to everyone. Then come back here to the Muster, and you'll be one of us, and the quartermaster will charge you less, or say he does.",
+    "asks": [
+      "Talk to King Gyrth"
+    ],
+    "rewards": [
+      "32000 XP",
+      "2500 gold",
+      "The King's Commission"
+    ],
+    "rawText": "Mustered From Marshal Edda Tenley · Haysend Muster: The Marshal's Tent Level 51 I can't give you a rank. Only the King can, and he's in Crownhythe, choosing what to wear. Go back and kneel, and ask him for a commission. He'll give you one. He gives them to everyone. Then come back here to the Muster, and you'll be one of us, and the quartermaster will charge you less, or say he does. Asks Talk to King Gyrth Pays 32000 XP 2500 gold The King's Commission After The Wrong Way",
+    "extraText": "Asks Talk to King Gyrth Pays 32000 XP 2500 gold The King's Commission After The Wrong Way"
+  },
+  {
+    "id": "quest-road-patrol",
+    "slug": "road-patrol",
+    "name": "Road Patrol",
+    "giver": "Marshal Edda Tenley",
+    "place": "Haysend Muster: The Marshal's Tent",
+    "level": "Level 51",
+    "description": "Their scouts are back in the hedges, notching every cart on a stick. Walk the East Road and turn them out. Again. I'll ask again tomorrow.",
+    "asks": [
+      "Slay Ashmark Scout ×10"
+    ],
+    "rewards": [
+      "14000 XP",
+      "1200 gold"
+    ],
+    "rawText": "Road Patrol From Marshal Edda Tenley · Haysend Muster: The Marshal's Tent Level 51 Repeatable Their scouts are back in the hedges, notching every cart on a stick. Walk the East Road and turn them out. Again. I'll ask again tomorrow. Asks Slay Ashmark Scout ×10 Pays 14000 XP 1200 gold After Mustered",
+    "extraText": "Asks Slay Ashmark Scout ×10 Pays 14000 XP 1200 gold After Mustered"
+  },
+  {
+    "id": "quest-foragers",
+    "slug": "foragers",
+    "name": "Foragers",
+    "giver": "Marshal Edda Tenley",
+    "place": "Haysend Muster: The Marshal's Tent",
+    "level": "Level 52",
+    "description": "East of Haysend the host is stripping the farms. Not burning for the joy of it: they take everything, and burn the rest so we can't have it. Their foragers go out in carts from camps in the stubble, a dozen men and a list. Every cart that goes back east feeds a company for a week. Stop the carts.",
+    "asks": [
+      "Slay Ashmark Forager ×10"
+    ],
+    "rewards": [
+      "34000 XP",
+      "3000 gold",
+      "5 Muster Stew"
+    ],
+    "rawText": "Foragers From Marshal Edda Tenley · Haysend Muster: The Marshal's Tent Level 52 East of Haysend the host is stripping the farms. Not burning for the joy of it: they take everything, and burn the rest so we can't have it. Their foragers go out in carts from camps in the stubble, a dozen men and a list. Every cart that goes back east feeds a company for a week. Stop the carts. Asks Slay Ashmark Forager ×10 Pays 34000 XP 3000 gold 5 Muster Stew After Mustered",
+    "extraText": "Asks Slay Ashmark Forager ×10 Pays 34000 XP 3000 gold 5 Muster Stew After Mustered"
+  },
+  {
+    "id": "quest-grey-coats",
+    "slug": "grey-coats",
+    "name": "Grey Coats",
+    "giver": "Lissa Rowe",
+    "place": "Haysend Muster: The Surgeon's Tent",
+    "level": "Level 53",
+    "description": "Every man the Marshal sends back east, they've stitched up twice. They have surgeons out there, grey coats with satchels, walking from fire to fire. They go where the fighting is and stand behind it, and the men you've laid down get up again. I'd give my right hand for one of those satchels. Stop five of them. Bring me a satchel if you can, and I'll not ask how.",
+    "asks": [
+      "Slay Grey Mender ×5"
+    ],
+    "rewards": [
+      "36000 XP",
+      "3000 gold",
+      "3 Surgeon's Cordial"
+    ],
+    "rawText": "Grey Coats From Lissa Rowe · Haysend Muster: The Surgeon's Tent Level 53 Every man the Marshal sends back east, they've stitched up twice. They have surgeons out there, grey coats with satchels, walking from fire to fire. They go where the fighting is and stand behind it, and the men you've laid down get up again. I'd give my right hand for one of those satchels. Stop five of them. Bring me a satchel if you can, and I'll not ask how. Asks Slay Grey Mender ×5 Pays 36000 XP 3000 gold 3 Surgeon's Cordial After Foragers",
+    "extraText": "Asks Slay Grey Mender ×5 Pays 36000 XP 3000 gold 3 Surgeon's Cordial After Foragers"
+  },
+  {
+    "id": "quest-one-left-behind",
+    "slug": "one-left-behind",
+    "name": "One Left Behind",
+    "giver": "Lissa Rowe",
+    "place": "Haysend Muster: The Surgeon's Tent",
+    "level": "Level 53",
+    "description": "A forager came in with a tale of a grey coat lying in one of the burnt farms, too hurt to be moved, and her own people gone on without her. One of their surgeons. I don't care whose she is. Take her a dressing and see if she'll live. If she will, tell me what she says.",
+    "asks": [
+      "Talk to Corra Venning"
+    ],
+    "rewards": [
+      "30000 XP",
+      "2000 gold",
+      "5 Field Dressing"
+    ],
+    "rawText": "One Left Behind From Lissa Rowe · Haysend Muster: The Surgeon's Tent Level 53 A forager came in with a tale of a grey coat lying in one of the burnt farms, too hurt to be moved, and her own people gone on without her. One of their surgeons. I don't care whose she is. Take her a dressing and see if she'll live. If she will, tell me what she says. Asks Talk to Corra Venning Pays 30000 XP 2000 gold 5 Field Dressing After Foragers",
+    "extraText": "Asks Talk to Corra Venning Pays 30000 XP 2000 gold 5 Field Dressing After Foragers"
+  },
+  {
+    "id": "quest-the-tithe-barn",
+    "slug": "the-tithe-barn",
+    "name": "The Tithe Barn",
+    "giver": "Marshal Edda Tenley",
+    "place": "Haysend Muster: The Marshal's Tent",
+    "level": "Level 54",
+    "description": "All the carts go to one place: the old tithe barn in the middle of the burnt farms. The Forage-Master sits there with a book, and counts. Every sack in the March is in that book, and against every sack, a company. He's no soldier. He's worse: he's organised. Go and close his book.",
+    "asks": [
+      "Slay The Forage-Master"
+    ],
+    "rewards": [
+      "40000 XP",
+      "3500 gold",
+      "3 Superior Healing Potion"
+    ],
+    "rawText": "The Tithe Barn From Marshal Edda Tenley · Haysend Muster: The Marshal's Tent Level 54 All the carts go to one place: the old tithe barn in the middle of the burnt farms. The Forage-Master sits there with a book, and counts. Every sack in the March is in that book, and against every sack, a company. He's no soldier. He's worse: he's organised. Go and close his book. Asks Slay The Forage-Master Pays 40000 XP 3500 gold 3 Superior Healing Potion After Foragers",
+    "extraText": "Asks Slay The Forage-Master Pays 40000 XP 3500 gold 3 Superior Healing Potion After Foragers"
+  },
+  {
+    "id": "quest-the-mill",
+    "slug": "the-mill",
+    "name": "The Mill",
+    "giver": "Marshal Edda Tenley",
+    "place": "Haysend Muster: The Marshal's Tent",
+    "level": "Level 55",
+    "description": "Wickham Mill is grinding the March's wheat for them, and they've made a fort of it. A shieldwall on the bridge over the race, and their fire-throwers, the Kindlers, on the knap and the mill roof: they drop burning stones on anyone in the meadows from four fields off. When the warning comes, move. Don't stand and look at it. There's a ford below the mill tail, and the cows know it, and so, I'd guess, do they. Take the bridge or go round, quiet their Kindlers, and bring down the sergeant who holds the place.",
+    "asks": [
+      "Slay Shieldwall Markman ×3",
+      "Slay Kindler ×3",
+      "Slay Sergeant Ulric Hask"
+    ],
+    "rewards": [
+      "50000 XP",
+      "4000 gold",
+      "A Marshal's Baton"
+    ],
+    "rawText": "The Mill From Marshal Edda Tenley · Haysend Muster: The Marshal's Tent Level 55 Wickham Mill is grinding the March's wheat for them, and they've made a fort of it. A shieldwall on the bridge over the race, and their fire-throwers, the Kindlers, on the knap and the mill roof: they drop burning stones on anyone in the meadows from four fields off. When the warning comes, move. Don't stand and look at it. There's a ford below the mill tail, and the cows know it, and so, I'd guess, do they. Take the bridge or go round, quiet their Kindlers, and bring down the sergeant who holds the place. Asks Slay Shieldwall Markman ×3 Slay Kindler ×3 Slay Sergeant Ulric Hask Pays 50000 XP 4000 gold A Marshal's Baton After The Tithe Barn",
+    "extraText": "Asks Slay Shieldwall Markman ×3 Slay Kindler ×3 Slay Sergeant Ulric Hask Pays 50000 XP 4000 gold A Marshal's Baton After The Tithe Barn"
+  },
+  {
+    "id": "quest-four-ways-over",
+    "slug": "four-ways-over",
+    "name": "Four Ways Over",
+    "giver": "Marshal Edda Tenley",
+    "place": "Haysend Muster: The Marshal's Tent",
+    "level": "Level 56",
+    "description": "The host has gone back over the Brede and dug in on the far bank, and the Brede is a river you don't swim. Captain Breck has the forward camp on the Brede Road. He'll tell you there are four ways over, because I told him. I want to know them from somebody who has walked them. The ferryman at Fennick's Hythe had a boy. If the boy's still there, find him, and then go to Breck.",
+    "asks": [
+      "Talk to Oswy Fennick"
+    ],
+    "rewards": [
+      "52000 XP",
+      "4000 gold",
+      "5 Field Dressing"
+    ],
+    "rawText": "Four Ways Over From Marshal Edda Tenley · Haysend Muster: The Marshal's Tent · hand in to Captain Odo Breck (The Brede Crossings: Breck's Camp) Level 56 The host has gone back over the Brede and dug in on the far bank, and the Brede is a river you don't swim. Captain Breck has the forward camp on the Brede Road. He'll tell you there are four ways over, because I told him. I want to know them from somebody who has walked them. The ferryman at Fennick's Hythe had a boy. If the boy's still there, find him, and then go to Breck. Asks Talk to Oswy Fennick Pays 52000 XP 4000 gold 5 Field Dressing After The Mill",
+    "extraText": "Asks Talk to Oswy Fennick Pays 52000 XP 4000 gold 5 Field Dressing After The Mill"
+  },
+  {
+    "id": "quest-going-home",
+    "slug": "going-home",
+    "name": "Going Home",
+    "giver": "Ebbe Strand",
+    "place": "The Brede Crossings: The Osier Beds",
+    "level": "Level 56",
+    "description": "Your Captain Breck: is he a fair man? Would he let a man through the lines, if he wasn't wearing grey any more and only wanted to go home? I can't ask him. He'd see my face and know. Ask him for me. Please. My mother's waiting. She doesn't know she's waiting, but she is.",
+    "asks": [
+      "Talk to Captain Odo Breck"
+    ],
+    "rewards": [
+      "30000 XP",
+      "2500 gold",
+      "2 Superior Healing Potion"
+    ],
+    "rawText": "Going Home From Ebbe Strand · The Brede Crossings: The Osier Beds Level 56 Your Captain Breck: is he a fair man? Would he let a man through the lines, if he wasn't wearing grey any more and only wanted to go home? I can't ask him. He'd see my face and know. Ask him for me. Please. My mother's waiting. She doesn't know she's waiting, but she is. Asks Talk to Captain Odo Breck Pays 30000 XP 2500 gold 2 Superior Healing Potion After Four Ways Over",
+    "extraText": "Asks Talk to Captain Odo Breck Pays 30000 XP 2500 gold 2 Superior Healing Potion After Four Ways Over"
+  },
+  {
+    "id": "quest-the-ox-ford",
+    "slug": "the-ox-ford",
+    "name": "The Ox Ford",
+    "giver": "Captain Odo Breck",
+    "place": "The Brede Crossings: Breck's Camp",
+    "level": "Level 56",
+    "description": "They're driving the March's oxen over at the ford, and a wall of markmen stands in the water to see them across. Behind the wall, on the far bank, their Menders: every man you put down in the river, they'll have up again. Take the Menders first if you can reach them. You can't reach them. So be quick. Break the wall in the ford, and then go after the Menders, and the oxen stop.",
+    "asks": [
+      "Slay Shieldwall in the Ford ×3",
+      "Slay Mender of the Line ×3"
+    ],
+    "rewards": [
+      "54000 XP",
+      "4000 gold",
+      "3 Superior Healing Potion"
+    ],
+    "rawText": "The Ox Ford From Captain Odo Breck · The Brede Crossings: Breck's Camp Level 56 They're driving the March's oxen over at the ford, and a wall of markmen stands in the water to see them across. Behind the wall, on the far bank, their Menders: every man you put down in the river, they'll have up again. Take the Menders first if you can reach them. You can't reach them. So be quick. Break the wall in the ford, and then go after the Menders, and the oxen stop. Asks Slay Shieldwall in the Ford ×3 Slay Mender of the Line ×3 Pays 54000 XP 4000 gold 3 Superior Healing Potion After Four Ways Over",
+    "extraText": "Asks Slay Shieldwall in the Ford ×3 Slay Mender of the Line ×3 Pays 54000 XP 4000 gold 3 Superior Healing Potion After Four Ways Over"
+  },
+  {
+    "id": "quest-gallows-knoll",
+    "slug": "gallows-knoll",
+    "name": "Gallows Knoll",
+    "giver": "Captain Odo Breck",
+    "place": "The Brede Crossings: Breck's Camp",
+    "level": "Level 58",
+    "description": "The bridge is the road to Saltreve, so it's the one that matters. There's a barricade on the middle arch, and on Gallows Knoll above the far end, their Kindlers. Anyone who walks up to that barricade gets a stone on his head from the knoll. I've lost nine men that way and the bridge hasn't noticed. So don't go up the bridge. Go over the ford, now it's ours, and come down on the knoll from behind. Quiet the battery. Then take the barricade from the side they don't watch, and bring down the Warden who holds it.",
+    "asks": [
+      "Slay Battery Kindler ×4",
+      "Slay Markman at the Barricade ×3",
+      "Slay The Bridge-Warden"
+    ],
+    "rewards": [
+      "60000 XP",
+      "4500 gold",
+      "Captain's Spyglass"
+    ],
+    "rawText": "Gallows Knoll From Captain Odo Breck · The Brede Crossings: Breck's Camp Level 58 The bridge is the road to Saltreve, so it's the one that matters. There's a barricade on the middle arch, and on Gallows Knoll above the far end, their Kindlers. Anyone who walks up to that barricade gets a stone on his head from the knoll. I've lost nine men that way and the bridge hasn't noticed. So don't go up the bridge. Go over the ford, now it's ours, and come down on the knoll from behind. Quiet the battery. Then take the barricade from the side they don't watch, and bring down the Warden who holds it. Asks Slay Battery Kindler ×4 Slay Markman at the Barricade ×3 Slay The Bridge-Warden Pays 60000 XP 4500 gold Captain's Spyglass After The Ox Ford",
+    "extraText": "Asks Slay Battery Kindler ×4 Slay Markman at the Barricade ×3 Slay The Bridge-Warden Pays 60000 XP 4500 gold Captain's Spyglass After The Ox Ford"
+  },
+  {
+    "id": "quest-riderless",
+    "slug": "riderless",
+    "name": "Riderless",
+    "giver": "Captain Odo Breck",
+    "place": "The Brede Crossings: Breck's Camp",
+    "level": "Level 58",
+    "description": "Every horse in the meads with a King's saddle on it had a man on it once. They've gone wild, and they've been kicking my pickets to pieces at night. I'd rather catch them. I can't catch them. Bring back some meat for the pots instead and don't tell the troopers where it came from.",
+    "asks": [
+      "Slay Riderless Horse ×6"
+    ],
+    "rewards": [
+      "20000 XP",
+      "1500 gold",
+      "5 Muster Stew"
+    ],
+    "rawText": "Riderless From Captain Odo Breck · The Brede Crossings: Breck's Camp Level 58 Repeatable Every horse in the meads with a King's saddle on it had a man on it once. They've gone wild, and they've been kicking my pickets to pieces at night. I'd rather catch them. I can't catch them. Bring back some meat for the pots instead and don't tell the troopers where it came from. Asks Slay Riderless Horse ×6 Pays 20000 XP 1500 gold 5 Muster Stew After Four Ways Over",
+    "extraText": "Asks Slay Riderless Horse ×6 Pays 20000 XP 1500 gold 5 Muster Stew After Four Ways Over"
+  },
+  {
+    "id": "quest-reeds",
+    "slug": "reeds",
+    "name": "Reeds",
+    "giver": "Captain Odo Breck",
+    "place": "The Brede Crossings: Breck's Camp",
+    "level": "Level 59",
+    "description": "The bridge is ours, and the host knows it, and they're bringing men round through the Eel Fen to come at us from the side. The weirs are the only way over down there, and their riders wait in the reeds by them, with their hands on their ponies' noses. When you hear the horn, they're coming. Don't run: you can't outrun a fen pony. Stand, and make them sorry.",
+    "asks": [
+      "Slay Ashmark Reed-Rider ×8"
+    ],
+    "rewards": [
+      "62000 XP",
+      "4500 gold",
+      "3 Superior Healing Potion"
+    ],
+    "rawText": "Reeds From Captain Odo Breck · The Brede Crossings: Breck's Camp Level 59 The bridge is ours, and the host knows it, and they're bringing men round through the Eel Fen to come at us from the side. The weirs are the only way over down there, and their riders wait in the reeds by them, with their hands on their ponies' noses. When you hear the horn, they're coming. Don't run: you can't outrun a fen pony. Stand, and make them sorry. Asks Slay Ashmark Reed-Rider ×8 Pays 62000 XP 4500 gold 3 Superior Healing Potion After Gallows Knoll",
+    "extraText": "Asks Slay Ashmark Reed-Rider ×8 Pays 62000 XP 4500 gold 3 Superior Healing Potion After Gallows Knoll"
+  },
+  {
+    "id": "quest-the-eel-traps",
+    "slug": "the-eel-traps",
+    "name": "The Eel Traps",
+    "giver": "Oswy Fennick",
+    "place": "The Brede Crossings: Fennick's Hythe",
+    "level": "Level 59",
+    "description": "Nobody's emptied the traps since the host came, so the eels have had a month of it, and they're as long as the ferry now. They'll eat the traps next. Go in the fen and see to some of them. I'll tell Da when he comes back.",
+    "asks": [
+      "Slay Brede Eel ×8"
+    ],
+    "rewards": [
+      "18000 XP",
+      "1500 gold"
+    ],
+    "rawText": "The Eel Traps From Oswy Fennick · The Brede Crossings: Fennick's Hythe Level 59 Repeatable Nobody's emptied the traps since the host came, so the eels have had a month of it, and they're as long as the ferry now. They'll eat the traps next. Go in the fen and see to some of them. I'll tell Da when he comes back. Asks Slay Brede Eel ×8 Pays 18000 XP 1500 gold",
+    "extraText": "Asks Slay Brede Eel ×8 Pays 18000 XP 1500 gold"
+  },
+  {
+    "id": "quest-the-ferry",
+    "slug": "the-ferry",
+    "name": "The Ferry",
+    "giver": "Captain Odo Breck",
+    "place": "The Brede Crossings: Breck's Camp",
+    "level": "Level 61",
+    "description": "One crossing left, and it's theirs: Fennick's Ferry, south past the fen. Everything they eat comes over on it, and everything they've taken from the March goes back. Their Ferry Captain sits on the landing with a seal and stamps every cart. Cut the ferry. Clear the landing, and bring me the seal. With the ferry gone they can't hold this bank, and the road to Saltreve is open.",
+    "asks": [
+      "Slay Ferry Guard ×6",
+      "Slay The Ferry Captain"
+    ],
+    "rewards": [
+      "70000 XP",
+      "5000 gold",
+      "Riverline Commendation"
+    ],
+    "rawText": "The Ferry From Captain Odo Breck · The Brede Crossings: Breck's Camp Level 61 One crossing left, and it's theirs: Fennick's Ferry, south past the fen. Everything they eat comes over on it, and everything they've taken from the March goes back. Their Ferry Captain sits on the landing with a seal and stamps every cart. Cut the ferry. Clear the landing, and bring me the seal. With the ferry gone they can't hold this bank, and the road to Saltreve is open. Asks Slay Ferry Guard ×6 Slay The Ferry Captain Pays 70000 XP 5000 gold Riverline Commendation After Reeds",
+    "extraText": "Asks Slay Ferry Guard ×6 Slay The Ferry Captain Pays 70000 XP 5000 gold Riverline Commendation After Reeds"
+  },
+  {
+    "id": "quest-a-ballad-of-victories",
+    "slug": "a-ballad-of-victories",
+    "name": "A Ballad of Victories",
+    "giver": "Captain Ines Harrow",
+    "place": "Saltreve: The Citadel",
+    "level": "Level 62",
+    "description": "There's a balladeer in the town, came in before the gates shut, writing a song about the King's great victories. Forty verses. The King hasn't been within sixty miles. The town hears it every night in the market, and every night it gets longer, and every night somebody throws a turnip, and we can't spare turnips. Go and tell him, kindly, that the watch would like him to stop.",
+    "asks": [
+      "Talk to Orrin Lark"
+    ],
+    "rewards": [
+      "40000 XP",
+      "3000 gold",
+      "3 Siege Bread"
+    ],
+    "rawText": "A Ballad of Victories From Captain Ines Harrow · Saltreve: The Citadel · hand in to Orrin Lark (Saltreve: Saltreve) Level 62 There's a balladeer in the town, came in before the gates shut, writing a song about the King's great victories. Forty verses. The King hasn't been within sixty miles. The town hears it every night in the market, and every night it gets longer, and every night somebody throws a turnip, and we can't spare turnips. Go and tell him, kindly, that the watch would like him to stop. Asks Talk to Orrin Lark Pays 40000 XP 3000 gold 3 Siege Bread After Postern",
+    "extraText": "Asks Talk to Orrin Lark Pays 40000 XP 3000 gold 3 Siege Bread After Postern"
+  },
+  {
+    "id": "quest-postern",
+    "slug": "postern",
+    "name": "Postern",
+    "giver": "Captain Odo Breck",
+    "place": "The Brede Crossings: Breck's Camp",
+    "level": "Level 62",
+    "description": "Saltreve's been shut in since midsummer, and nobody's been in or out but the odd pigeon. The Marshal wants to know if it can hold, and what it needs, and the only way to know is to ask. There's a postern on the north side, at the end of the host's own trench. Get to it, knock three times and then twice, and ask for Captain Harrow. Don't get caught in the trench: the wall of it's a man's width, and they know it.",
+    "asks": [
+      "Talk to Captain Ines Harrow"
+    ],
+    "rewards": [
+      "76000 XP",
+      "5000 gold",
+      "The Postern Key"
+    ],
+    "rawText": "Postern From Captain Odo Breck · The Brede Crossings: Breck's Camp · hand in to Captain Ines Harrow (Saltreve: The Citadel) Level 62 Saltreve's been shut in since midsummer, and nobody's been in or out but the odd pigeon. The Marshal wants to know if it can hold, and what it needs, and the only way to know is to ask. There's a postern on the north side, at the end of the host's own trench. Get to it, knock three times and then twice, and ask for Captain Harrow. Don't get caught in the trench: the wall of it's a man's width, and they know it. Asks Talk to Captain Ines Harrow Pays 76000 XP 5000 gold The Postern Key After The Ferry",
+    "extraText": "Asks Talk to Captain Ines Harrow Pays 76000 XP 5000 gold The Postern Key After The Ferry"
+  },
+  {
+    "id": "quest-short-rations",
+    "slug": "short-rations",
+    "name": "Short Rations",
+    "giver": "Sister Bride Calloway",
+    "place": "Saltreve: The Salt Guild Hospital",
+    "level": "Level 62",
+    "description": "There are forty in the hospital and broth for twenty. If you go out by the postern, and you will, and you come across meat, any meat, bring it back to me. I'll not ask what it was.",
+    "asks": [
+      "Bring Raw Meat ×12"
+    ],
+    "rewards": [
+      "26000 XP",
+      "2000 gold",
+      "2 Siege Bread"
+    ],
+    "rawText": "Short Rations From Sister Bride Calloway · Saltreve: The Salt Guild Hospital Level 62 Repeatable There are forty in the hospital and broth for twenty. If you go out by the postern, and you will, and you come across meat, any meat, bring it back to me. I'll not ask what it was. Asks Bring Raw Meat ×12 Pays 26000 XP 2000 gold 2 Siege Bread",
+    "extraText": "Asks Bring Raw Meat ×12 Pays 26000 XP 2000 gold 2 Siege Bread"
+  },
+  {
+    "id": "quest-the-hounds",
+    "slug": "the-hounds",
+    "name": "The Hounds",
+    "giver": "Captain Ines Harrow",
+    "place": "Saltreve: The Citadel",
+    "level": "Level 63",
+    "description": "Their hounds go out at night round the walls, and anyone who goes out by the postern after dark doesn't come back the same. Thin them out.",
+    "asks": [
+      "Slay Siege Hound ×10"
+    ],
+    "rewards": [
+      "28000 XP",
+      "2000 gold"
+    ],
+    "rawText": "The Hounds From Captain Ines Harrow · Saltreve: The Citadel Level 63 Repeatable Their hounds go out at night round the walls, and anyone who goes out by the postern after dark doesn't come back the same. Thin them out. Asks Slay Siege Hound ×10 Pays 28000 XP 2000 gold After Postern",
+    "extraText": "Asks Slay Siege Hound ×10 Pays 28000 XP 2000 gold After Postern"
+  },
+  {
+    "id": "quest-under-the-wall",
+    "slug": "under-the-wall",
+    "name": "Under the Wall",
+    "giver": "Captain Ines Harrow",
+    "place": "Saltreve: The Citadel",
+    "level": "Level 63",
+    "description": "Put your ear to the cellar floor in the salt exchange and you'll hear it: digging. They've a sap running under the north wall, and when it's long enough they'll fill it with brushwood and fire it, and the wall will sit down into the hole. Their sappers work the trenches day and night, and their captain runs the sap from the south-west corner. Stop the digging.",
+    "asks": [
+      "Slay Ashmark Sapper ×8",
+      "Slay The Sap-Captain"
+    ],
+    "rewards": [
+      "82000 XP",
+      "5500 gold",
+      "5 Siege Bread"
+    ],
+    "rawText": "Under the Wall From Captain Ines Harrow · Saltreve: The Citadel Level 63 Put your ear to the cellar floor in the salt exchange and you'll hear it: digging. They've a sap running under the north wall, and when it's long enough they'll fill it with brushwood and fire it, and the wall will sit down into the hole. Their sappers work the trenches day and night, and their captain runs the sap from the south-west corner. Stop the digging. Asks Slay Ashmark Sapper ×8 Slay The Sap-Captain Pays 82000 XP 5500 gold 5 Siege Bread After Postern",
+    "extraText": "Asks Slay Ashmark Sapper ×8 Slay The Sap-Captain Pays 82000 XP 5500 gold 5 Siege Bread After Postern"
+  },
+  {
+    "id": "quest-copse-hill",
+    "slug": "copse-hill",
+    "name": "Copse Hill",
+    "giver": "Captain Ines Harrow",
+    "place": "Saltreve: The Citadel",
+    "level": "Level 65",
+    "description": "You've seen the stones come over. Every few minutes, day and night, from the battery on Copse Hill: on the lines, on the walls, into the market. They've a woman up there with a book, and she knows every street in Saltreve by its number. Go out by the postern, round by the south lines, and up the hill. Put the fires out, and close the book.",
+    "asks": [
+      "Slay Kindler of the Great Battery ×4",
+      "Slay The Battery-Master"
+    ],
+    "rewards": [
+      "92000 XP",
+      "6000 gold",
+      "4 Superior Healing Potion"
+    ],
+    "rawText": "Copse Hill From Captain Ines Harrow · Saltreve: The Citadel Level 65 You've seen the stones come over. Every few minutes, day and night, from the battery on Copse Hill: on the lines, on the walls, into the market. They've a woman up there with a book, and she knows every street in Saltreve by its number. Go out by the postern, round by the south lines, and up the hill. Put the fires out, and close the book. Asks Slay Kindler of the Great Battery ×4 Slay The Battery-Master Pays 92000 XP 6000 gold 4 Superior Healing Potion After Under the Wall",
+    "extraText": "Asks Slay Kindler of the Great Battery ×4 Slay The Battery-Master Pays 92000 XP 6000 gold 4 Superior Healing Potion After Under the Wall"
+  },
+  {
+    "id": "quest-sortie",
+    "slug": "sortie",
+    "name": "Sortie",
+    "giver": "Captain Ines Harrow",
+    "place": "Saltreve: The Citadel",
+    "level": "Level 67",
+    "description": "The Marshal's army is on the Saltreve road, every man she could find, and the Marshal at the front of it. When it comes up behind their lines, the watch goes out of the East Gate at the same moment, and we break them between us. Their Siege-Marshal sits in his pavilion east of the walls, moving clay towers about. He has thought of everything. Be the thing he hasn't thought of.",
+    "asks": [
+      "Slay Ashmark Veteran ×8",
+      "Slay The Siege-Marshal"
+    ],
+    "rewards": [
+      "105000 XP",
+      "7000 gold",
+      "The Freedom of Saltreve"
+    ],
+    "rawText": "Sortie From Captain Ines Harrow · Saltreve: The Citadel Level 67 The Marshal's army is on the Saltreve road, every man she could find, and the Marshal at the front of it. When it comes up behind their lines, the watch goes out of the East Gate at the same moment, and we break them between us. Their Siege-Marshal sits in his pavilion east of the walls, moving clay towers about. He has thought of everything. Be the thing he hasn't thought of. Asks Slay Ashmark Veteran ×8 Slay The Siege-Marshal Pays 105000 XP 7000 gold The Freedom of Saltreve After Copse Hill",
+    "extraText": "Asks Slay Ashmark Veteran ×8 Slay The Siege-Marshal Pays 105000 XP 7000 gold The Freedom of Saltreve After Copse Hill"
+  },
+  {
+    "id": "quest-blankets",
+    "slug": "blankets",
+    "name": "Blankets",
+    "giver": "Hamo Dace",
+    "place": "The Ashen Gap: The Gap Road",
+    "level": "Level 68",
+    "description": "It's cold on the mountain at night and the vanguard came up dressed for a summer on the Brede. The wolves in the burnt woods have good coats. Bring me some.",
+    "asks": [
+      "Bring Wolf Pelt ×8"
+    ],
+    "rewards": [
+      "30000 XP",
+      "2200 gold",
+      "Hill Spirit"
+    ],
+    "rawText": "Blankets From Hamo Dace · The Ashen Gap: The Gap Road Level 68 Repeatable It's cold on the mountain at night and the vanguard came up dressed for a summer on the Brede. The wolves in the burnt woods have good coats. Bring me some. Asks Bring Wolf Pelt ×8 Pays 30000 XP 2200 gold Hill Spirit After Hairpins",
+    "extraText": "Asks Bring Wolf Pelt ×8 Pays 30000 XP 2200 gold Hill Spirit After Hairpins"
+  },
+  {
+    "id": "quest-hairpins",
+    "slug": "hairpins",
+    "name": "Hairpins",
+    "giver": "Hamo Dace",
+    "place": "The Ashen Gap: The Gap Road",
+    "level": "Level 68",
+    "description": "Four turns, and a fort on each. We can't go round them with an army: we've carts, and carts go up the road or not at all. But one person can go round, by the goat paths, and come at a fort from above. Take the first two. Their captain's in the Lower Fort: a young one, with a new cloak. He'll have a speech ready.",
+    "asks": [
+      "Slay Guard of the Fort ×6",
+      "Slay The Captain of the Lower Fort"
+    ],
+    "rewards": [
+      "112000 XP",
+      "7500 gold",
+      "3 Hill Spirit"
+    ],
+    "rawText": "Hairpins From Hamo Dace · The Ashen Gap: The Gap Road Level 68 Four turns, and a fort on each. We can't go round them with an army: we've carts, and carts go up the road or not at all. But one person can go round, by the goat paths, and come at a fort from above. Take the first two. Their captain's in the Lower Fort: a young one, with a new cloak. He'll have a speech ready. Asks Slay Guard of the Fort ×6 Slay The Captain of the Lower Fort Pays 112000 XP 7500 gold 3 Hill Spirit After Sortie",
+    "extraText": "Asks Slay Guard of the Fort ×6 Slay The Captain of the Lower Fort Pays 112000 XP 7500 gold 3 Hill Spirit After Sortie"
+  },
+  {
+    "id": "quest-the-heights",
+    "slug": "the-heights",
+    "name": "The Heights",
+    "giver": "Hamo Dace",
+    "place": "The Ashen Gap: The Gap Road",
+    "level": "Level 70",
+    "description": "Every time a cart goes up the road, the stones come down on it, and the arrows. They're on the Heights: the ledges over the road, where the goat paths go, and behind every fort. You've been up there. Go up again, and clear them off.",
+    "asks": [
+      "Slay Kindler of the Heights ×6",
+      "Slay Archer of the Heights ×6"
+    ],
+    "rewards": [
+      "122000 XP",
+      "8000 gold",
+      "The Heights Pin"
+    ],
+    "rawText": "The Heights From Hamo Dace · The Ashen Gap: The Gap Road Level 70 Every time a cart goes up the road, the stones come down on it, and the arrows. They're on the Heights: the ledges over the road, where the goat paths go, and behind every fort. You've been up there. Go up again, and clear them off. Asks Slay Kindler of the Heights ×6 Slay Archer of the Heights ×6 Pays 122000 XP 8000 gold The Heights Pin After Hairpins",
+    "extraText": "Asks Slay Kindler of the Heights ×6 Slay Archer of the Heights ×6 Pays 122000 XP 8000 gold The Heights Pin After Hairpins"
+  },
+  {
+    "id": "quest-the-gap-fort",
+    "slug": "the-gap-fort",
+    "name": "The Gap Fort",
+    "giver": "Hamo Dace",
+    "place": "The Ashen Gap: The Gap Road",
+    "level": "Level 73",
+    "description": "Two more turns, and the fort at the top. The old toll fort: the drovers paid there for a thousand years, and the Margrave's cousin holds it now, with an axe as big as a door. When it falls, the Ashmark is open. When it falls, it's their country we're in, not ours.",
+    "asks": [
+      "Slay Guard of the Upper Forts ×6",
+      "Slay The Gap Commander"
+    ],
+    "rewards": [
+      "135000 XP",
+      "9000 gold",
+      "The Gap Banner"
+    ],
+    "rawText": "The Gap Fort From Hamo Dace · The Ashen Gap: The Gap Road Level 73 Two more turns, and the fort at the top. The old toll fort: the drovers paid there for a thousand years, and the Margrave's cousin holds it now, with an axe as big as a door. When it falls, the Ashmark is open. When it falls, it's their country we're in, not ours. Asks Slay Guard of the Upper Forts ×6 Slay The Gap Commander Pays 135000 XP 9000 gold The Gap Banner After The Heights",
+    "extraText": "Asks Slay Guard of the Upper Forts ×6 Slay The Gap Commander Pays 135000 XP 9000 gold The Gap Banner After The Heights"
+  },
+  {
+    "id": "quest-hungry-wolves",
+    "slug": "hungry-wolves",
+    "name": "Hungry Wolves",
+    "giver": "Reeve Aldous Penrick",
+    "place": "Coldharbour: The Reeve's House",
+    "level": "Level 74",
+    "description": "The wolves come right down to the village now, at night, and stand on the green looking at the children's windows. There's nothing for them on the downs. There's nothing for anyone on the downs. Drive them off.",
+    "asks": [
+      "Slay Hungry Wolf ×10"
+    ],
+    "rewards": [
+      "34000 XP",
+      "2500 gold",
+      "2 Ashmark Oatcake"
+    ],
+    "rawText": "Hungry Wolves From Reeve Aldous Penrick · Coldharbour: The Reeve's House Level 74 Repeatable The wolves come right down to the village now, at night, and stand on the green looking at the children's windows. There's nothing for them on the downs. There's nothing for anyone on the downs. Drive them off. Asks Slay Hungry Wolf ×10 Pays 34000 XP 2500 gold 2 Ashmark Oatcake After Thin Fields",
+    "extraText": "Asks Slay Hungry Wolf ×10 Pays 34000 XP 2500 gold 2 Ashmark Oatcake After Thin Fields"
+  },
+  {
+    "id": "quest-thin-fields",
+    "slug": "thin-fields",
+    "name": "Thin Fields",
+    "giver": "Hamo Dace",
+    "place": "The Ashen Gap: The Gap Road",
+    "level": "Level 74",
+    "description": "Over the top and down the other side. The vanguard's gone ahead to a village called Coldharbour, up a lane off the road with a white rag on the corner. Their reeve came up the road to meet us under that rag, an old man on his own, wanting whoever was in charge. Captain Wenlock says that's you, as far as he's concerned. Mind the road down: their reserves are on it. Old men and boys, they say. They'll still fight.",
+    "asks": [
+      "Slay Reserve of the Ashmark ×6",
+      "Talk to Reeve Aldous Penrick"
+    ],
+    "rewards": [
+      "140000 XP",
+      "9500 gold",
+      "The Reeve's Token"
+    ],
+    "rawText": "Thin Fields From Hamo Dace · The Ashen Gap: The Gap Road · hand in to Reeve Aldous Penrick (Coldharbour: The Reeve's House) Level 74 Over the top and down the other side. The vanguard's gone ahead to a village called Coldharbour, up a lane off the road with a white rag on the corner. Their reeve came up the road to meet us under that rag, an old man on his own, wanting whoever was in charge. Captain Wenlock says that's you, as far as he's concerned. Mind the road down: their reserves are on it. Old men and boys, they say. They'll still fight. Asks Slay Reserve of the Ashmark ×6 Talk to Reeve Aldous Penrick Pays 140000 XP 9500 gold The Reeve's Token After The Gap Fort",
+    "extraText": "Asks Slay Reserve of the Ashmark ×6 Talk to Reeve Aldous Penrick Pays 140000 XP 9500 gold The Reeve's Token After The Gap Fort"
+  },
+  {
+    "id": "quest-the-standard",
+    "slug": "the-standard",
+    "name": "The Standard",
+    "giver": "Captain Agathe Wenlock",
+    "place": "Coldharbour: The Vanguard's Tent",
+    "level": "Level 75",
+    "description": "Their reserve's out in the Thin Fields, round the granaries: old men and boys and a one-armed captain with a banner, waiting for us to come by so they can fall on the carts. I'll not fight children if I can help it, and nor will you. But the banners keep them standing. Bring down the standard-bearers, and the old captain who holds them together, and the rest will go home to their mothers.",
+    "asks": [
+      "Slay Standard-Bearer of the Reserve ×5",
+      "Slay The Reserve Captain"
+    ],
+    "rewards": [
+      "148000 XP",
+      "10000 gold",
+      "5 Vanguard Ration"
+    ],
+    "rawText": "The Standard From Captain Agathe Wenlock · Coldharbour: The Vanguard's Tent Level 75 Their reserve's out in the Thin Fields, round the granaries: old men and boys and a one-armed captain with a banner, waiting for us to come by so they can fall on the carts. I'll not fight children if I can help it, and nor will you. But the banners keep them standing. Bring down the standard-bearers, and the old captain who holds them together, and the rest will go home to their mothers. Asks Slay Standard-Bearer of the Reserve ×5 Slay The Reserve Captain Pays 148000 XP 10000 gold 5 Vanguard Ration After Thin Fields",
+    "extraText": "Asks Slay Standard-Bearer of the Reserve ×5 Slay The Reserve Captain Pays 148000 XP 10000 gold 5 Vanguard Ration After Thin Fields"
+  },
+  {
+    "id": "quest-the-hospice",
+    "slug": "the-hospice",
+    "name": "The Hospice",
+    "giver": "Reeve Aldous Penrick",
+    "place": "Coldharbour: The Reeve's House",
+    "level": "Level 76",
+    "description": "There's a hospice down the lane south of the road, past the fields. The Menders keep it. Every soldier the host sends home hurt goes there, carried over the Gap on a door. Your captain's quartermaster has been to look at it; he wants their stores. They have no stores. They have broth for twenty and forty in the beds. If you go down there, go with something in your hands. The wolves have meat on them, what there is.",
+    "asks": [
+      "Bring Raw Meat ×10"
+    ],
+    "rewards": [
+      "155000 XP",
+      "10500 gold",
+      "The Mender's Lamp"
+    ],
+    "rawText": "The Hospice From Reeve Aldous Penrick · Coldharbour: The Reeve's House · hand in to Mother Isolde (The Menders' Hospice: The Hospice Yard) Level 76 There's a hospice down the lane south of the road, past the fields. The Menders keep it. Every soldier the host sends home hurt goes there, carried over the Gap on a door. Your captain's quartermaster has been to look at it; he wants their stores. They have no stores. They have broth for twenty and forty in the beds. If you go down there, go with something in your hands. The wolves have meat on them, what there is. Asks Bring Raw Meat ×10 Pays 155000 XP 10500 gold The Mender's Lamp After The Standard",
+    "extraText": "Asks Bring Raw Meat ×10 Pays 155000 XP 10500 gold The Mender's Lamp After The Standard"
+  },
+  {
+    "id": "quest-thin-broth",
+    "slug": "thin-broth",
+    "name": "Thin Broth",
+    "giver": "Mother Isolde",
+    "place": "The Menders' Hospice: The Hospice Yard",
+    "level": "Level 76",
+    "description": "The pot's empty again. It's always empty again. Whatever you can bring.",
+    "asks": [
+      "Bring Raw Meat ×12"
+    ],
+    "rewards": [
+      "34000 XP",
+      "2500 gold",
+      "2 Downs Cordial"
+    ],
+    "rawText": "Thin Broth From Mother Isolde · The Menders' Hospice: The Hospice Yard Level 76 Repeatable The pot's empty again. It's always empty again. Whatever you can bring. Asks Bring Raw Meat ×12 Pays 34000 XP 2500 gold 2 Downs Cordial After The Hospice",
+    "extraText": "Asks Bring Raw Meat ×12 Pays 34000 XP 2500 gold 2 Downs Cordial After The Hospice"
+  },
+  {
+    "id": "quest-the-ashwater",
+    "slug": "the-ashwater",
+    "name": "The Ashwater",
+    "giver": "Captain Agathe Wenlock",
+    "place": "Coldharbour: The Vanguard's Tent",
+    "level": "Level 77",
+    "description": "The road crosses the Ashwater on the Ash Bridge, and the Margrave's household holds it: a wall of carts at the near end, and on the far end his champion, who's never lost a fight in his life. Past the bridge is the heath, and past the heath his camp. There's a ford downstream, if you want to be clever about it. Break the wall, and bring down the champion.",
+    "asks": [
+      "Slay Household at the Bridge ×6",
+      "Slay The Margrave's Champion"
+    ],
+    "rewards": [
+      "162000 XP",
+      "11000 gold",
+      "The Ashwater Ring"
+    ],
+    "rawText": "The Ashwater From Captain Agathe Wenlock · Coldharbour: The Vanguard's Tent Level 77 The road crosses the Ashwater on the Ash Bridge, and the Margrave's household holds it: a wall of carts at the near end, and on the far end his champion, who's never lost a fight in his life. Past the bridge is the heath, and past the heath his camp. There's a ford downstream, if you want to be clever about it. Break the wall, and bring down the champion. Asks Slay Household at the Bridge ×6 Slay The Margrave's Champion Pays 162000 XP 11000 gold The Ashwater Ring After The Hospice",
+    "extraText": "Asks Slay Household at the Bridge ×6 Slay The Margrave's Champion Pays 162000 XP 11000 gold The Ashwater Ring After The Hospice"
+  },
+  {
+    "id": "quest-the-margraves-camp",
+    "slug": "the-margraves-camp",
+    "name": "The Margrave's Camp",
+    "giver": "Captain Agathe Wenlock",
+    "place": "Coldharbour: The Vanguard's Tent",
+    "level": "Level 78",
+    "description": "His camp's at the end of the road: a palisade, a shieldwall in the gate, riders in the horse lines, a school of Kindlers with an engine the size of a barn, a chapel of Menders, and in the middle the Margrave and his household. Every trick his army has, all in one place. It'll take ten of you, and the best ten we have. Go in. Beat him. Bring him to the table.",
+    "asks": [
+      "Slay The Margrave of the Ashmark"
+    ],
+    "rewards": [
+      "175000 XP",
+      "14000 gold",
+      "The Star of the Vanguard"
+    ],
+    "rawText": "The Margrave's Camp From Captain Agathe Wenlock · Coldharbour: The Vanguard's Tent Level 78 His camp's at the end of the road: a palisade, a shieldwall in the gate, riders in the horse lines, a school of Kindlers with an engine the size of a barn, a chapel of Menders, and in the middle the Margrave and his household. Every trick his army has, all in one place. It'll take ten of you, and the best ten we have. Go in. Beat him. Bring him to the table. Asks Slay The Margrave of the Ashmark Pays 175000 XP 14000 gold The Star of the Vanguard After The Ashwater",
+    "extraText": "Asks Slay The Margrave of the Ashmark Pays 175000 XP 14000 gold The Star of the Vanguard After The Ashwater"
+  },
+  {
+    "id": "quest-terms",
+    "slug": "terms",
+    "name": "Terms",
+    "giver": "Captain Agathe Wenlock",
+    "place": "Coldharbour: The Vanguard's Tent",
+    "level": "Level 79",
+    "description": "The terms are signed. He goes home to his seat, his household goes home to theirs, and the Ashmark pays the King nothing, because it has nothing. That was the Marshal's idea, and the Margrave's face when he read it was a thing I'll keep. The other half of it is grain, and that isn't hers to give. Take the terms home to Crownhythe, to Dame Rosamund. She'll know what to do with them. She'll know who to write to.",
+    "asks": [
+      "Talk to Dame Rosamund Vell"
+    ],
+    "rewards": [
+      "190000 XP",
+      "16000 gold",
+      "A Letter of Answer"
+    ],
+    "rawText": "Terms From Captain Agathe Wenlock · Coldharbour: The Vanguard's Tent · hand in to Dame Rosamund Vell (Crownhythe: The Steward's Room) Level 79 The terms are signed. He goes home to his seat, his household goes home to theirs, and the Ashmark pays the King nothing, because it has nothing. That was the Marshal's idea, and the Margrave's face when he read it was a thing I'll keep. The other half of it is grain, and that isn't hers to give. Take the terms home to Crownhythe, to Dame Rosamund. She'll know what to do with them. She'll know who to write to. Asks Talk to Dame Rosamund Vell Pays 190000 XP 16000 gold A Letter of Answer After The Margrave's Camp",
+    "extraText": "Asks Talk to Dame Rosamund Vell Pays 190000 XP 16000 gold A Letter of Answer After The Margrave's Camp"
+  }
+]

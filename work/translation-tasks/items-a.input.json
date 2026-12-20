@@ -1,0 +1,3531 @@
+{
+  "task": "items-a",
+  "goal": "Simplified Chinese (zh-CN) localization for Weirholt, a browser MMORPG.",
+  "style": "Natural, literary yet concise game Chinese. Faithful to meaning; no omissions, no summaries. Consistent terminology per docs/glossary.md and existing locales/zh-CN.json.",
+  "output": "Write only valid UTF-8 JSON to the assigned output file. Do not edit any shared project files.",
+  "instructions": [
+    "For every input item, translate name, subtitle and description into Simplified Chinese.",
+    "Keep numbers, percentages, signs and stat values exact; preserve game terms from docs/glossary.md.",
+    "subtitle format example: \"Sword · weapon · level 3 · two-handed\" -> \"剑 · 武器 · 3 级 · 双手\". Keep middle-dot separators.",
+    "If description is empty, output empty string.",
+    "Do not translate the slug.",
+    "Output JSON shape: {\"items\":{\"<slug>\":{\"name\":\"...\",\"subtitle\":\"...\",\"description\":\"...\"}}}",
+    "Return only the JSON file content written to your assigned path; reply with a short summary and any uncertain terms."
+  ],
+  "items": [
+    {
+      "slug": "ebbing-tide-tables",
+      "name": "A Book of Tide Tables",
+      "subtitle": "Off hand · level 45",
+      "description": "Every tide at the river mouth for twenty years ahead, worked out by somebody patient.",
+      "stats": {
+        "Required level": "45",
+        "Usable by": "Mage, Priest, Dikles, Spiritmancer",
+        "Shop price": "3100 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 3100 gold"
+      ]
+    },
+    {
+      "slug": "waybill-book",
+      "name": "A Book of Waybills",
+      "subtitle": "Off hand · level 41",
+      "description": "Every horse out and every horse back, for thirty years. The last six months are blank.",
+      "stats": {
+        "Required level": "41",
+        "Usable by": "Mage, Priest, Dikles, Spiritmancer",
+        "Shop price": "2800 gold"
+      },
+      "sources": [
+        "Sold by Cass Hobb in The Conduit Hills 2800 gold"
+      ]
+    },
+    {
+      "slug": "sallow-seized-brandy",
+      "name": "A Cask of Seized Brandy",
+      "subtitle": "Food & potions · level 1",
+      "description": "A little cask of French brandy with the excise mark burned into the end. It warms the hand that holds it.",
+      "stats": {
+        "Restores health": "150",
+        "Restores mana": "80",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "220 gold"
+      },
+      "sources": [
+        "Dropped by Smuggler (level 46) 6%",
+        "Dropped by Exciseman (level 47) 50%",
+        "Dropped by The Smuggler Queen (level 47) 100% · ×2–3",
+        "Sold by Nan Greve in The Sallow Levels 220 gold"
+      ]
+    },
+    {
+      "slug": "chapter-daybook",
+      "name": "A Chapter Daybook",
+      "subtitle": "Off hand · level 37",
+      "description": "A clerk's book, ruled, half full. The hand is very even.",
+      "stats": {
+        "Required level": "37",
+        "Usable by": "Mage, Priest, Dikles, Spiritmancer",
+        "Shop price": "2300 gold"
+      },
+      "sources": [
+        "Sold by Hild Garrow in Tarnholm 2300 gold"
+      ]
+    },
+    {
+      "slug": "face-in-the-glass",
+      "name": "A Face in the Glass",
+      "subtitle": "Ring · level 50",
+      "description": "A ring of clear glass. If you look into it for long enough you see someone you know, and then you stop looking.",
+      "stats": {
+        "Required level": "50",
+        "Usable by": "All classes",
+        "Shop price": "5000 gold"
+      },
+      "sources": [
+        "Dropped by The Last of the Water (level 50) 20%"
+      ]
+    },
+    {
+      "slug": "crown-guild-ledger",
+      "name": "A Guild Ledger",
+      "subtitle": "Off hand · level 48",
+      "description": "Bound in red, clasped in brass, ruled in three colours. Every page balances.",
+      "stats": {
+        "Required level": "48",
+        "Usable by": "Mage, Priest, Dikles, Spiritmancer",
+        "Shop price": "3700 gold"
+      },
+      "sources": [
+        "Sold by Jasper Quill in Crownhythe 3700 gold"
+      ]
+    },
+    {
+      "slug": "keepers-second-seal",
+      "name": "A Keeper's Second Seal",
+      "subtitle": "Ring · level 40",
+      "description": "Grey iron, a plain ring set in a plain ring. Wystan's. He says he has no more use for a seal.",
+      "stats": {
+        "Required level": "40",
+        "Usable by": "All classes",
+        "Shop price": "2400 gold"
+      },
+      "sources": [
+        "Reward for Four Hundred and Nine from Brother Wystan level 40+"
+      ]
+    },
+    {
+      "slug": "letter-of-answer",
+      "name": "A Letter of Answer",
+      "subtitle": "Off hand · level 80",
+      "description": "A copy of Dame Rosamund's letter to the Ashmark, signed and sealed: grain, at the King's charge, every autumn until the Ashmark's harvests are good again. She has kept the copy for you, because she thought you would want it.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "80",
+        "Usable by": "All classes",
+        "Shop price": "11140 gold"
+      },
+      "sources": [
+        "Reward for Terms from Captain Agathe Wenlock level 79+"
+      ]
+    },
+    {
+      "slug": "marshals-baton",
+      "name": "A Marshal's Baton",
+      "subtitle": "Off hand · level 55",
+      "description": "A short staff of black wood capped with brass at both ends. Marshal Tenley has three. She says this is the one she doesn't throw.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "55",
+        "Usable by": "All classes",
+        "Shop price": "5200 gold"
+      },
+      "sources": [
+        "Reward for The Mill from Marshal Edda Tenley level 55+"
+      ]
+    },
+    {
+      "slug": "menders-satchel",
+      "name": "A Mender's Satchel",
+      "subtitle": "Off hand · level 53",
+      "description": "Grey canvas: needles, gut, linen, a little bottle of spirit and a little book of names. The names are crossed out, one by one, or ticked.",
+      "stats": {
+        "Required level": "53",
+        "Usable by": "Mage, Priest, Dikles, Spiritmancer",
+        "Shop price": "4700 gold"
+      },
+      "sources": [
+        "Dropped by Grey Mender (level 53) 1.5%"
+      ]
+    },
+    {
+      "slug": "new-tin-cup",
+      "name": "A New Tin Cup",
+      "subtitle": "Off hand · level 20",
+      "description": "He took it off the chain and gave it to you. He has another.",
+      "stats": {
+        "Armor": "2",
+        "Required level": "20",
+        "Usable by": "All classes",
+        "Shop price": "600 gold"
+      },
+      "sources": [
+        "Reward for Seen From Below from Brother Tolan level 19+"
+      ]
+    },
+    {
+      "slug": "post-horn",
+      "name": "A Post-Horn",
+      "subtitle": "Off hand · level 42",
+      "description": "A long brass horn, dented. Blown coming in, so the inn had a horse saddled.",
+      "stats": {
+        "Armor": "3",
+        "Required level": "42",
+        "Usable by": "All classes",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Reward for Forty Horses from Meg Gauntry level 42+"
+      ]
+    },
+    {
+      "slug": "stolen-signet",
+      "name": "A Stolen Signet",
+      "subtitle": "Ring · level 43",
+      "description": "Gold, with somebody else's arms on it. Nobody has come asking.",
+      "stats": {
+        "Required level": "43",
+        "Usable by": "All classes",
+        "Shop price": "3200 gold"
+      },
+      "sources": [
+        "Dropped by The Highwayman Captain (level 43) 25%"
+      ]
+    },
+    {
+      "slug": "acolyte-vestments",
+      "name": "Acolyte's Mail",
+      "subtitle": "Chest · level 1",
+      "description": "A short mail shirt under a pale tabard stitched with prayers.",
+      "stats": {
+        "Armor": "5",
+        "Required level": "1",
+        "Usable by": "Priest",
+        "Shop price": "30 gold"
+      },
+      "sources": [
+        "Sold by Old Ysolde in Hollowbrook 30 gold",
+        "Starting gear for Priest"
+      ]
+    },
+    {
+      "slug": "aegis-of-dawn",
+      "name": "Aegis of Dawn",
+      "subtitle": "Off hand · level 15",
+      "description": "Polished until it throws the light back in your enemy's eyes.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "15",
+        "Usable by": "Paladin",
+        "Shop price": "700 gold"
+      },
+      "sources": [
+        "Sold by Ansel Reeve in Sallowford 700 gold",
+        "Sold by Brannoc in Hollowbrook 700 gold"
+      ]
+    },
+    {
+      "slug": "ashmark-signet",
+      "name": "An Ashmark Signet",
+      "subtitle": "Ring · level 51",
+      "description": "Silver, with an ash tree cut in the bezel, and round it in small letters a family's name that means nothing here.",
+      "stats": {
+        "Required level": "51",
+        "Usable by": "All classes",
+        "Shop price": "4500 gold"
+      },
+      "sources": [
+        "Dropped by The Outrider Captain (level 51) 25%"
+      ]
+    },
+    {
+      "slug": "ancestor-staff",
+      "name": "Ancestor Staff",
+      "subtitle": "Staff · weapon · level 10",
+      "description": "Carved with the names of everyone who carried it before you.",
+      "stats": {
+        "Damage": "3–8",
+        "Average damage": "5.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "1.4",
+        "Required level": "10",
+        "Usable by": "All classes",
+        "Shop price": "420 gold"
+      },
+      "sources": [
+        "Sold by Old Ysolde in Hollowbrook 420 gold"
+      ]
+    },
+    {
+      "slug": "apprentice-staff",
+      "name": "Apprentice Staff",
+      "subtitle": "Staff · weapon · level 1",
+      "description": "A plain ash staff that hums faintly with stored power.",
+      "stats": {
+        "Damage": "1–4",
+        "Average damage": "2.5",
+        "Swing speed": "4.0s",
+        "Damage per second": "0.6",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "15 gold"
+      },
+      "sources": [
+        "Sold by Old Ysolde in Hollowbrook 15 gold",
+        "Starting gear for Mage"
+      ]
+    },
+    {
+      "slug": "sallow-arch-walkers-boots",
+      "name": "Arch-Walker's Boots",
+      "subtitle": "Feet · level 45",
+      "description": "Soft-soled boots with rope sewn under the instep, for the top of a wall.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "45",
+        "Usable by": "All classes",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Reward for The Long Arches from Sabine Coyle level 45+"
+      ]
+    },
+    {
+      "slug": "sallow-arch-walkers-greaves",
+      "name": "Arch-Walker's Greaves",
+      "subtitle": "Legs · level 46",
+      "description": "Iron greaves with a rope-soled boot, for a narrow wall in a high wind.",
+      "stats": {
+        "Armor": "18",
+        "Required level": "46",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "3600 gold"
+      },
+      "sources": [
+        "Dropped by The Arch-Warden (level 46) 25%"
+      ]
+    },
+    {
+      "slug": "ashmark-oatcake",
+      "name": "Ashmark Oatcake",
+      "subtitle": "Food & potions · level 1",
+      "description": "A hard flat oatcake of the Ashmark, mostly bran. The children of Coldharbour sell them to the vanguard, and eat the money.",
+      "stats": {
+        "Restores health": "620",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "800 gold"
+      },
+      "sources": [
+        "Sold by Hewel Brannock in Coldharbour 800 gold",
+        "Reward for Hungry Wolves from Reeve Aldous Penrick level 74+ · ×2"
+      ]
+    },
+    {
+      "slug": "ashwood-staff",
+      "name": "Ashwood Staff",
+      "subtitle": "Staff · weapon · level 70",
+      "description": "A staff cut from a burnt tree on the lower slopes, black outside and pale in. It is lighter than it looks.",
+      "stats": {
+        "Damage": "31–51",
+        "Average damage": "41.0",
+        "Swing speed": "3.9s",
+        "Damage per second": "10.5",
+        "Required level": "70",
+        "Usable by": "All classes",
+        "Shop price": "8540 gold"
+      },
+      "sources": [
+        "Dropped by Kindler of the Heights (level 70) 1%",
+        "Sold by Old Cobb in Saltreve 8540 gold"
+      ]
+    },
+    {
+      "slug": "baked-potato",
+      "name": "Baked Potato",
+      "subtitle": "Food & potions · level 1",
+      "description": "Crisp skin, fluffy inside.",
+      "stats": {
+        "Restores health": "12",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "4 gold"
+      },
+      "sources": [
+        "Sold by Marta in Hollowbrook 4 gold"
+      ]
+    },
+    {
+      "slug": "bandit-cutlass",
+      "name": "Bandit Cutlass",
+      "subtitle": "Sword · weapon · level 4",
+      "description": "A curved, notched blade. Its last owner won't miss it.",
+      "stats": {
+        "Damage": "3–7",
+        "Average damage": "5.0",
+        "Swing speed": "2.9s",
+        "Damage per second": "1.7",
+        "Required level": "4",
+        "Usable by": "All classes",
+        "Shop price": "90 gold"
+      },
+      "sources": [
+        "Dropped by Bandit (level 4) 4%",
+        "Dropped by Hired Sellsword (level 6) 4%"
+      ]
+    },
+    {
+      "slug": "ebbing-quant-staff",
+      "name": "Bargeman's Quant",
+      "subtitle": "Staff · weapon · level 46",
+      "description": "An ash punting pole cut down to a staff, iron-shod at the foot. It has felt the bottom of every reach on the river.",
+      "stats": {
+        "Damage": "21–34",
+        "Average damage": "27.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "7.1",
+        "Required level": "46",
+        "Usable by": "All classes",
+        "Shop price": "3500 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 3500 gold"
+      ]
+    },
+    {
+      "slug": "barricade-helm",
+      "name": "Barricade Helm",
+      "subtitle": "Head · level 59",
+      "description": "The Bridge-Warden's helm, with the black tree of the Ashmark beaten into the brow and a dent beside it where the bridge stones have had a turn.",
+      "stats": {
+        "Armor": "19",
+        "Required level": "59",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "6500 gold"
+      },
+      "sources": [
+        "Dropped by The Bridge-Warden (level 59) 25%"
+      ]
+    },
+    {
+      "slug": "barrow-iron-blade",
+      "name": "Barrow-Iron Blade",
+      "subtitle": "Sword · weapon · level 31 · two-handed",
+      "description": "A long sword from the long barrows, black with age and still sharp.",
+      "stats": {
+        "Damage": "34–51",
+        "Average damage": "42.5",
+        "Swing speed": "4.3s",
+        "Damage per second": "9.9",
+        "Required level": "31",
+        "Usable by": "All classes",
+        "Shop price": "3100 gold"
+      },
+      "sources": [
+        "Dropped by The First Out (level 31) 25%"
+      ]
+    },
+    {
+      "slug": "crown-bastion-shield",
+      "name": "Bastion Shield",
+      "subtitle": "Off hand · level 49",
+      "description": "Steel over oak, the city's crown painted on the face, and under it the sea.",
+      "stats": {
+        "Armor": "26",
+        "Required level": "49",
+        "Usable by": "Paladin",
+        "Shop price": "4000 gold"
+      },
+      "sources": [
+        "Sold by Hester Dunmore in Crownhythe 4000 gold"
+      ]
+    },
+    {
+      "slug": "battery-staff",
+      "name": "Battery Kindler's Staff",
+      "subtitle": "Staff · weapon · level 59",
+      "description": "A long staff with an iron cresset at the end, black with soot. It is warm all the way down, and stays warm.",
+      "stats": {
+        "Damage": "27–44",
+        "Average damage": "35.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "9.1",
+        "Required level": "59",
+        "Usable by": "All classes",
+        "Shop price": "6300 gold"
+      },
+      "sources": [
+        "Dropped by Battery Kindler (level 58) 1.5%",
+        "Dropped by Kindler of the Line (level 61) 1%"
+      ]
+    },
+    {
+      "slug": "bear-tooth-ring",
+      "name": "Bear Tooth Ring",
+      "subtitle": "Ring · level 12",
+      "description": "A grizzly's eyetooth, longer than your thumb, lashed to a ring of rawhide.",
+      "stats": {
+        "Required level": "12",
+        "Usable by": "All classes",
+        "Shop price": "480 gold"
+      },
+      "sources": [
+        "Dropped by Grizzly (level 12) 4%"
+      ]
+    },
+    {
+      "slug": "crown-bearded-axe",
+      "name": "Bearded Axe of the Hythe",
+      "subtitle": "Axe · weapon · level 48",
+      "description": "A ship's axe, for cutting away a mast in a blow. The beard is long enough to hook a rope.",
+      "stats": {
+        "Damage": "31–46",
+        "Average damage": "38.5",
+        "Swing speed": "3.4s",
+        "Damage per second": "11.3",
+        "Required level": "48",
+        "Usable by": "All classes",
+        "Shop price": "3900 gold"
+      },
+      "sources": [
+        "Sold by Osgar Venn in Crownhythe 3900 gold"
+      ]
+    },
+    {
+      "slug": "bearhide-vest",
+      "name": "Bearhide Vest",
+      "subtitle": "Chest · level 5",
+      "description": "Thick, shaggy and warm. It still smells of bear.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "5",
+        "Usable by": "All classes",
+        "Shop price": "110 gold"
+      },
+      "sources": [
+        "Dropped by Black Bear (level 4) 5%",
+        "Dropped by Brown Bear (level 6) 5%"
+      ]
+    },
+    {
+      "slug": "bellfounders-hammer",
+      "name": "Bellfounder's Hammer",
+      "subtitle": "Hammer · weapon · level 38",
+      "description": "Made for tuning bells. It rings a little when it lands, a clean note.",
+      "stats": {
+        "Damage": "24–36",
+        "Average damage": "30.0",
+        "Swing speed": "3.6s",
+        "Damage per second": "8.3",
+        "Required level": "38",
+        "Usable by": "All classes",
+        "Shop price": "2500 gold"
+      },
+      "sources": [
+        "Sold by Hild Garrow in Tarnholm 2500 gold"
+      ]
+    },
+    {
+      "slug": "birch-focus",
+      "name": "Birch Focus",
+      "subtitle": "Off hand · level 6",
+      "description": "A carved birch wand with a sapphire set in its tip.",
+      "stats": {
+        "Required level": "6",
+        "Usable by": "Mage, Priest, Dikles",
+        "Shop price": "150 gold"
+      },
+      "sources": [
+        "Sold by Old Ysolde in Hollowbrook 150 gold"
+      ]
+    },
+    {
+      "slug": "black-wats-coat",
+      "name": "Black Wat's Coat",
+      "subtitle": "Chest · level 22",
+      "description": "A verderer's coat, let out at the seams by a poor tailor for a broader man.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "22",
+        "Usable by": "All classes",
+        "Shop price": "1100 gold"
+      },
+      "sources": [
+        "Dropped by Black Wat (level 22) 25%"
+      ]
+    },
+    {
+      "slug": "crown-boarding-pike",
+      "name": "Boarding Pike",
+      "subtitle": "Spear · weapon · level 49",
+      "description": "Ash, eight feet, with a hook under the point. Every ship out of the Hythe carries a rack of them.",
+      "stats": {
+        "Damage": "26–40",
+        "Average damage": "33.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "9.7",
+        "Required level": "49",
+        "Usable by": "All classes",
+        "Shop price": "4000 gold"
+      },
+      "sources": [
+        "Sold by Osgar Venn in Crownhythe 4000 gold"
+      ]
+    },
+    {
+      "slug": "boatmans-gloves",
+      "name": "Boatman's Gloves",
+      "subtitle": "Hands · level 58",
+      "description": "Close gloves with a rough palm for a wet rope.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "5500 gold"
+      },
+      "sources": [
+        "Dropped by Riderless Horse (level 58) 1.2%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5500 gold"
+      ]
+    },
+    {
+      "slug": "boatmans-hood",
+      "name": "Boatman's Hood",
+      "subtitle": "Head · level 58",
+      "description": "A boatman's hood of waxed cloth, stiff as a board, that turns rain and some of a blade.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "5600 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Reed-Rider (level 59) 1.2%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5600 gold"
+      ]
+    },
+    {
+      "slug": "bone-breakers-ring",
+      "name": "Bone-Breaker's Ring",
+      "subtitle": "Ring · level 38",
+      "description": "A ring of yellow bone, split once and grown together again.",
+      "stats": {
+        "Required level": "38",
+        "Usable by": "All classes",
+        "Shop price": "3200 gold"
+      },
+      "sources": [
+        "Dropped by The Lammergeier (level 38) 25%"
+      ]
+    },
+    {
+      "slug": "bracks-eel-spear",
+      "name": "Brack's Eel Spear",
+      "subtitle": "Spear · weapon · level 15",
+      "description": "Three barbed tines on an ash haft, worn pale where one man's hand held it for twenty years.",
+      "stats": {
+        "Damage": "10–16",
+        "Average damage": "13.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "3.8",
+        "Required level": "15",
+        "Usable by": "All classes",
+        "Shop price": "560 gold"
+      },
+      "sources": [
+        "Reward for Supper Kept from Maud Brack level 15+"
+      ]
+    },
+    {
+      "slug": "bracken-ring",
+      "name": "Bracken Ring",
+      "subtitle": "Ring · level 29",
+      "description": "Copper, worked into a curl like a young bracken frond.",
+      "stats": {
+        "Required level": "29",
+        "Usable by": "All classes",
+        "Shop price": "1800 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 1800 gold",
+        "Reward for Very Well Here from Goodwife Annis level 29+"
+      ]
+    },
+    {
+      "slug": "brandscale-greaves",
+      "name": "Brandscale Greaves",
+      "subtitle": "Legs · level 25",
+      "description": "Scales from the First Brand's flank, each one marked with part of a sigil.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "25",
+        "Usable by": "All classes",
+        "Shop price": "1400 gold"
+      },
+      "sources": [
+        "Dropped by The First Brand (level 25) 25%",
+        "Reward for The First Brand from Corwen Hale level 24+"
+      ]
+    },
+    {
+      "slug": "bread",
+      "name": "Bread",
+      "subtitle": "Food & potions · level 1",
+      "description": "A round loaf, still warm.",
+      "stats": {
+        "Restores health": "30",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "10 gold"
+      },
+      "sources": [
+        "Dropped by Bandit (level 4) 20% · ×1–2",
+        "Dropped by Hoarfrost Cutpurse (level 5) 20% · ×1–2",
+        "Dropped by Shelter-Keeper (level 36) 30% · ×1–2",
+        "Sold by Brother Aidan in The High Coll 10 gold",
+        "Sold by Dunstan Pell in Sallowford 10 gold",
+        "Sold by Goodman Hew in Clowder Fold 10 gold",
+        "Sold by Goodwife Orla in The King's Chase 10 gold",
+        "Sold by Ivo Hagg in Hagg End 10 gold",
+        "Sold by Jory Wheal in Tarnholm 10 gold",
+        "Sold by Kit Mallow in The Sallow Levels 10 gold",
+        "Sold by Linnet Shaw in Tarnholm 10 gold",
+        "Sold by Marta in Hollowbrook 10 gold",
+        "Sold by Meg Gauntry in The Conduit Hills 10 gold",
+        "Sold by Nan Hollis in Crownhythe 10 gold",
+        "Sold by Ned Ashby in Crownhythe 10 gold",
+        "Reward for Empty Larder from Marta level 1+ · ×2"
+      ]
+    },
+    {
+      "slug": "brede-longbow",
+      "name": "Brede Longbow",
+      "subtitle": "Bow · weapon · level 59 · two-handed",
+      "description": "A yew bow kept in a waxed bag against the damp, with a spare string under the hat, as a river bowman keeps it.",
+      "stats": {
+        "Damage": "49–75",
+        "Average damage": "62.0",
+        "Swing speed": "3.8s",
+        "Damage per second": "16.3",
+        "Required level": "59",
+        "Usable by": "All classes",
+        "Shop price": "6100 gold"
+      },
+      "sources": [
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6100 gold"
+      ]
+    },
+    {
+      "slug": "bridge-axe",
+      "name": "Bridge Axe",
+      "subtitle": "Axe · weapon · level 58",
+      "description": "A carpenter's axe for cutting planks off a bridge in a hurry, ground to an edge for cutting other things.",
+      "stats": {
+        "Damage": "39–58",
+        "Average damage": "48.5",
+        "Swing speed": "3.4s",
+        "Damage per second": "14.3",
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "6000 gold"
+      },
+      "sources": [
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6000 gold"
+      ]
+    },
+    {
+      "slug": "bridge-toll-ring",
+      "name": "Bridge Toll Ring",
+      "subtitle": "Ring · level 59",
+      "description": "A ring cut from a toll token, the King's head on one side and a bridge on the other. The Warden wore it for luck.",
+      "stats": {
+        "Required level": "59",
+        "Usable by": "All classes",
+        "Shop price": "6500 gold"
+      },
+      "sources": [
+        "Dropped by The Bridge-Warden (level 59) 25%"
+      ]
+    },
+    {
+      "slug": "bronze-axe",
+      "name": "Bronze Axe",
+      "subtitle": "Tool · axe · level 1",
+      "description": "A felling axe with a bronze head, hung on a pine haft.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 8"
+      ]
+    },
+    {
+      "slug": "bronze-chisel",
+      "name": "Bronze Chisel",
+      "subtitle": "Tool · chisel · level 1",
+      "description": "A bronze chisel with a hardened edge. It rings when it strikes true.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 8"
+      ]
+    },
+    {
+      "slug": "bronze-dagger",
+      "name": "Bronze Dagger",
+      "subtitle": "Dagger · weapon · level 1",
+      "description": "Short, quick and easy to hide. Anyone can use one.",
+      "stats": {
+        "Damage": "2–4",
+        "Average damage": "3.0",
+        "Swing speed": "2.6s",
+        "Damage per second": "1.2",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "30 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 30 gold",
+        "Crafted at a Anvil (Smithing) level 6"
+      ]
+    },
+    {
+      "slug": "bronze-gauntlets",
+      "name": "Bronze Gauntlets",
+      "subtitle": "Hands · level 4",
+      "description": "Bronze plates riveted to boar-hide gloves.",
+      "stats": {
+        "Armor": "2",
+        "Required level": "4",
+        "Usable by": "Warrior, Priest",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 60 gold",
+        "Crafted at a Anvil (Smithing) level 14"
+      ]
+    },
+    {
+      "slug": "bronze-hammer",
+      "name": "Bronze Hammer",
+      "subtitle": "Tool · hammer · level 1",
+      "description": "A bronze smith's hammer, heavier in the face than it looks.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 8"
+      ]
+    },
+    {
+      "slug": "bronze-helm",
+      "name": "Bronze Helm",
+      "subtitle": "Head · level 2",
+      "description": "A simple open-faced helm, hammered from bronze.",
+      "stats": {
+        "Armor": "2",
+        "Required level": "2",
+        "Usable by": "All classes",
+        "Shop price": "45 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 45 gold",
+        "Crafted at a Anvil (Smithing) level 12"
+      ]
+    },
+    {
+      "slug": "bronze-knife",
+      "name": "Bronze Knife",
+      "subtitle": "Tool · knife · level 1",
+      "description": "A bronze skinning knife, thin and curved, that holds its edge.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 8"
+      ]
+    },
+    {
+      "slug": "bronze-needle",
+      "name": "Bronze Needle",
+      "subtitle": "Tool · needle · level 1",
+      "description": "A bronze needle and awl in a case, for stitching hide and linen.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 8"
+      ]
+    },
+    {
+      "slug": "bronze-pestle",
+      "name": "Bronze Pestle",
+      "subtitle": "Tool · pestle · level 1",
+      "description": "A bronze-shod pestle and a heavy mortar that never chips.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 8"
+      ]
+    },
+    {
+      "slug": "bronze-pickaxe",
+      "name": "Bronze Pickaxe",
+      "subtitle": "Tool · pickaxe · level 1",
+      "description": "A bronze pick with a long point, for ore that won't come easily.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 8"
+      ]
+    },
+    {
+      "slug": "bronze-saw",
+      "name": "Bronze Saw",
+      "subtitle": "Tool · saw · level 1",
+      "description": "A bronze saw blade in a hazel frame. It bites on the push.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 8"
+      ]
+    },
+    {
+      "slug": "bronze-shovel",
+      "name": "Bronze Shovel",
+      "subtitle": "Tool · shovel · level 1",
+      "description": "A bronze blade on a pine shaft. It cuts frozen ground.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 8"
+      ]
+    },
+    {
+      "slug": "bronze-sickle",
+      "name": "Bronze Sickle",
+      "subtitle": "Tool · sickle · level 1",
+      "description": "A bronze sickle with a fine serrated edge. Stems part at a touch.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 8"
+      ]
+    },
+    {
+      "slug": "bronze-sword",
+      "name": "Bronze Sword",
+      "subtitle": "Sword · weapon · level 3 · two-handed",
+      "description": "A leaf-shaped blade with a warm golden sheen.",
+      "stats": {
+        "Damage": "7–14",
+        "Average damage": "10.5",
+        "Swing speed": "4.3s",
+        "Damage per second": "2.4",
+        "Required level": "3",
+        "Usable by": "All classes",
+        "Shop price": "70 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 70 gold",
+        "Crafted at a Anvil (Smithing) level 10"
+      ]
+    },
+    {
+      "slug": "bronze-warhammer",
+      "name": "Bronze Warhammer",
+      "subtitle": "Hammer · weapon · level 4",
+      "description": "A square bronze head on an ash haft. Subtle it is not.",
+      "stats": {
+        "Damage": "4–8",
+        "Average damage": "6.0",
+        "Swing speed": "3.7s",
+        "Damage per second": "1.6",
+        "Required level": "4",
+        "Usable by": "All classes",
+        "Shop price": "85 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 85 gold"
+      ]
+    },
+    {
+      "slug": "brood-shell-shield",
+      "name": "Brood-Shell Shield",
+      "subtitle": "Off hand · level 24",
+      "description": "A piece of eggshell as thick as a finger, rimmed with iron. Something hatched out of it.",
+      "stats": {
+        "Armor": "13",
+        "Required level": "24",
+        "Usable by": "Paladin",
+        "Shop price": "1300 gold"
+      },
+      "sources": [
+        "Dropped by Brood Guardian (level 24) 1.5%",
+        "Reward for The Brood from Corwen Hale level 24+"
+      ]
+    },
+    {
+      "slug": "broodfang",
+      "name": "Broodfang",
+      "subtitle": "Sword · weapon · level 25 · two-handed",
+      "description": "A fang the length of a sword, given a hilt. It was not easy to get out.",
+      "stats": {
+        "Damage": "25–38",
+        "Average damage": "31.5",
+        "Swing speed": "4.3s",
+        "Damage per second": "7.3",
+        "Required level": "25",
+        "Usable by": "All classes",
+        "Shop price": "2100 gold"
+      },
+      "sources": [
+        "Dropped by The Pale Mother (level 27) 10%"
+      ]
+    },
+    {
+      "slug": "buff-coat",
+      "name": "Buff Coat",
+      "subtitle": "Chest · level 53",
+      "description": "A long coat of buff leather that will turn a cut. It smells of the tannery still. Mab says that wears off. It does not.",
+      "stats": {
+        "Armor": "18",
+        "Required level": "53",
+        "Usable by": "All classes",
+        "Shop price": "4800 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Lancer (level 55) 1.2%",
+        "Sold by Mab Sutton in Haysend Muster 4800 gold"
+      ]
+    },
+    {
+      "slug": "buff-leather-boots",
+      "name": "Buff Leather Boots",
+      "subtitle": "Feet · level 51",
+      "description": "Thigh-high riding boots, turned down at the knee for walking. A long walk, by the look of the heels.",
+      "stats": {
+        "Armor": "9",
+        "Required level": "51",
+        "Usable by": "All classes",
+        "Shop price": "3700 gold"
+      },
+      "sources": [
+        "Dropped by Masterless Dog (level 50) 1.2%",
+        "Sold by Mab Sutton in Haysend Muster 3700 gold"
+      ]
+    },
+    {
+      "slug": "buff-leather-breeches",
+      "name": "Buff Leather Breeches",
+      "subtitle": "Legs · level 52",
+      "description": "Stiff as a board the first week and good for ten years after.",
+      "stats": {
+        "Armor": "13",
+        "Required level": "52",
+        "Usable by": "All classes",
+        "Shop price": "4200 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Forager (level 52) 1.2%",
+        "Sold by Mab Sutton in Haysend Muster 4200 gold"
+      ]
+    },
+    {
+      "slug": "buff-leather-cap",
+      "name": "Buff Leather Cap",
+      "subtitle": "Head · level 51",
+      "description": "Thick ox-hide, oiled yellow, with a steel bar sewn in over the brow.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "51",
+        "Usable by": "All classes",
+        "Shop price": "3800 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Outrider (level 50) 1.2%",
+        "Sold by Mab Sutton in Haysend Muster 3800 gold"
+      ]
+    },
+    {
+      "slug": "buff-leather-gloves",
+      "name": "Buff Leather Gloves",
+      "subtitle": "Hands · level 51",
+      "description": "Gauntleted to the elbow, with a slit at the palm for a better grip.",
+      "stats": {
+        "Armor": "9",
+        "Required level": "51",
+        "Usable by": "All classes",
+        "Shop price": "3700 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Scout (level 51) 1.2%",
+        "Sold by Mab Sutton in Haysend Muster 3700 gold"
+      ]
+    },
+    {
+      "slug": "bull-moose-femur",
+      "name": "Bull Moose Femur",
+      "subtitle": "Hammer · weapon · level 5",
+      "description": "A thighbone as long as your arm and nearly as hard as iron. The knuckle end does the work.",
+      "stats": {
+        "Damage": "5–9",
+        "Average damage": "7.0",
+        "Swing speed": "3.7s",
+        "Damage per second": "1.9",
+        "Required level": "5",
+        "Usable by": "All classes",
+        "Shop price": "110 gold"
+      },
+      "sources": [
+        "Dropped by Bull Moose (level 4) 8%"
+      ]
+    },
+    {
+      "slug": "cabbage-stew",
+      "name": "Cabbage Stew",
+      "subtitle": "Food & potions · level 1",
+      "description": "A thick stew that sticks to your ribs.",
+      "stats": {
+        "Restores health": "45",
+        "Restores mana": "30",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "30 gold"
+      },
+      "sources": [
+        "Sold by Brother Aidan in The High Coll 30 gold",
+        "Sold by Dunstan Pell in Sallowford 30 gold",
+        "Sold by Goodman Hew in Clowder Fold 30 gold",
+        "Sold by Goodwife Orla in The King's Chase 30 gold",
+        "Sold by Ivo Hagg in Hagg End 30 gold"
+      ]
+    },
+    {
+      "slug": "cairn-ring",
+      "name": "Cairn Ring",
+      "subtitle": "Ring · level 70",
+      "description": "A ring of rough iron, of the kind drovers leave on a cairn at the top of the pass for luck on the way down.",
+      "stats": {
+        "Required level": "70",
+        "Usable by": "All classes",
+        "Shop price": "8540 gold"
+      },
+      "sources": [
+        "Dropped by Guard of the Gap Fort (level 73) 0.8%",
+        "Sold by Old Cobb in Saltreve 8540 gold"
+      ]
+    },
+    {
+      "slug": "captains-rime-coat",
+      "name": "Captain's Rime Coat",
+      "subtitle": "Chest · level 8",
+      "description": "A long coat of wolf fur over mail. Frost has grown into the rings and will not melt.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "8",
+        "Usable by": "All classes",
+        "Shop price": "240 gold"
+      },
+      "sources": [
+        "Dropped by Captain Ysane Coldhand (level 8) 35%"
+      ]
+    },
+    {
+      "slug": "captains-spyglass",
+      "name": "Captain's Spyglass",
+      "subtitle": "Off hand · level 58",
+      "description": "Odo Breck's own glass, brass and leather, with the lens cracked across. He says it was cracked when he got it. He says he can see better through a crack.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "6000 gold"
+      },
+      "sources": [
+        "Reward for Gallows Knoll from Captain Odo Breck level 58+"
+      ]
+    },
+    {
+      "slug": "carriers-boots",
+      "name": "Carrier's Boots",
+      "subtitle": "Feet · level 35",
+      "description": "Ida Garrow's spare pair. They have walked up the Coll more times than anyone.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "35",
+        "Usable by": "All classes",
+        "Shop price": "2300 gold"
+      },
+      "sources": [
+        "Reward for The Lower Turns from Ida Garrow level 35+"
+      ]
+    },
+    {
+      "slug": "cart-road-greaves",
+      "name": "Cart Road Greaves",
+      "subtitle": "Legs · level 35",
+      "description": "Iron plates over leather, scuffed along the shin by a tailboard.",
+      "stats": {
+        "Armor": "14",
+        "Required level": "35",
+        "Usable by": "All classes",
+        "Shop price": "3200 gold"
+      },
+      "sources": [
+        "Dropped by The Cart-Master (level 35) 25%"
+      ]
+    },
+    {
+      "slug": "carters-coat",
+      "name": "Carter's Coat",
+      "subtitle": "Chest · level 34",
+      "description": "A long coat of greased wool to the ankle, for sitting on a cart in the snow.",
+      "stats": {
+        "Armor": "15",
+        "Required level": "34",
+        "Usable by": "All classes",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Dropped by Quiet Carter (level 35) 1.5%",
+        "Reward for The Carts Go Up from Twelve Carts level 33+"
+      ]
+    },
+    {
+      "slug": "carters-goad",
+      "name": "Carter's Goad",
+      "subtitle": "Spear · weapon · level 35",
+      "description": "A long ash goad with an iron point. There is no horse to use it on.",
+      "stats": {
+        "Damage": "26–40",
+        "Average damage": "33.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "9.7",
+        "Required level": "35",
+        "Usable by": "All classes",
+        "Shop price": "3500 gold"
+      },
+      "sources": [
+        "Dropped by The Cart-Master (level 35) 25%",
+        "Dropped by The Lead Carter (level 38) 25%"
+      ]
+    },
+    {
+      "slug": "carters-reins",
+      "name": "Carter's Reins",
+      "subtitle": "Hands · level 19",
+      "description": "Wet cord wound round the hands. Whatever it led has gone back to being water.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "19",
+        "Usable by": "All classes",
+        "Shop price": "640 gold"
+      },
+      "sources": [
+        "Dropped by Likeness of a Carter (level 19) 30%"
+      ]
+    },
+    {
+      "slug": "chainmail-shirt",
+      "name": "Chainmail Shirt",
+      "subtitle": "Chest · level 1",
+      "description": "Heavy, noisy and very reassuring.",
+      "stats": {
+        "Armor": "5",
+        "Required level": "1",
+        "Usable by": "Warrior, Priest",
+        "Shop price": "40 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 40 gold",
+        "Crafted at a Anvil (Smithing) level 25",
+        "Starting gear for Warrior"
+      ]
+    },
+    {
+      "slug": "chandlers-cap",
+      "name": "Chandler's Cap",
+      "subtitle": "Head · level 63",
+      "description": "A felt cap from the chandlers' row, where they make the candles the town now can't spare.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "63",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "7000 gold"
+      },
+      "sources": [
+        "Dropped by Kindler of the Great Battery (level 65) 1.2%",
+        "Sold by Armourer Galt in Saltreve 7000 gold"
+      ]
+    },
+    {
+      "slug": "chandlers-gown",
+      "name": "Chandler's Gown",
+      "subtitle": "Chest · level 65",
+      "description": "A long gown of good wool, smelling of tallow, with deep pockets for wicks.",
+      "stats": {
+        "Armor": "13",
+        "Required level": "65",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "7440 gold"
+      },
+      "sources": [
+        "Dropped by Kindler of the Camp (level 67) 1%",
+        "Sold by Armourer Galt in Saltreve 7440 gold"
+      ]
+    },
+    {
+      "slug": "chandlers-leggings",
+      "name": "Chandler's Leggings",
+      "subtitle": "Legs · level 64",
+      "description": "Wool leggings, darned at the knee more than once.",
+      "stats": {
+        "Armor": "9",
+        "Required level": "64",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "7220 gold"
+      },
+      "sources": [
+        "Sold by Armourer Galt in Saltreve 7220 gold"
+      ]
+    },
+    {
+      "slug": "chandlers-mitts",
+      "name": "Chandler's Mitts",
+      "subtitle": "Hands · level 63",
+      "description": "Wool mitts with waxed palms.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "63",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "7000 gold"
+      },
+      "sources": [
+        "Dropped by Mender of the Siege (level 64) 1.2%",
+        "Sold by Armourer Galt in Saltreve 7000 gold"
+      ]
+    },
+    {
+      "slug": "chandlers-shoes",
+      "name": "Chandler's Shoes",
+      "subtitle": "Feet · level 63",
+      "description": "Soft shoes for a shop floor, now worn on the walls.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "63",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "7000 gold"
+      },
+      "sources": [
+        "Dropped by Carrion Kite (level 62) 1.2%",
+        "Sold by Armourer Galt in Saltreve 7000 gold"
+      ]
+    },
+    {
+      "slug": "chaplains-cassock",
+      "name": "Chaplain's Cassock",
+      "subtitle": "Chest · level 53",
+      "description": "A long black cassock with a pocket in the skirt for a book, and the book in it.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "53",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "4800 gold"
+      },
+      "sources": [
+        "Sold by Mab Sutton in Haysend Muster 4800 gold"
+      ]
+    },
+    {
+      "slug": "chaplains-hood",
+      "name": "Chaplain's Hood",
+      "subtitle": "Head · level 51",
+      "description": "Grey wool with a deep cowl, for praying in the rain.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "51",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "3800 gold"
+      },
+      "sources": [
+        "Dropped by Kindler (level 55) 1.2%",
+        "Sold by Mab Sutton in Haysend Muster 3800 gold"
+      ]
+    },
+    {
+      "slug": "chaplains-leggings",
+      "name": "Chaplain's Leggings",
+      "subtitle": "Legs · level 52",
+      "description": "Close-knit wool, darned at both knees from kneeling.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "52",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "4200 gold"
+      },
+      "sources": [
+        "Sold by Mab Sutton in Haysend Muster 4200 gold"
+      ]
+    },
+    {
+      "slug": "chaplains-mitts",
+      "name": "Chaplain's Mitts",
+      "subtitle": "Hands · level 51",
+      "description": "Fingerless wool, for turning pages over a cold grave.",
+      "stats": {
+        "Armor": "5",
+        "Required level": "51",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "3700 gold"
+      },
+      "sources": [
+        "Dropped by Grey Mender (level 53) 1.2%",
+        "Sold by Mab Sutton in Haysend Muster 3700 gold"
+      ]
+    },
+    {
+      "slug": "chaplains-ring",
+      "name": "Chaplain's Ring",
+      "subtitle": "Ring · level 52",
+      "description": "Plain silver, worn thin on one side by a thumb.",
+      "stats": {
+        "Required level": "52",
+        "Usable by": "All classes",
+        "Shop price": "4200 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Pikeman (level 56) 0.8%",
+        "Sold by Mab Sutton in Haysend Muster 4200 gold"
+      ]
+    },
+    {
+      "slug": "chaplains-shoes",
+      "name": "Chaplain's Shoes",
+      "subtitle": "Feet · level 51",
+      "description": "Plain black shoes with thick soles, for standing about in wet churchyards.",
+      "stats": {
+        "Armor": "5",
+        "Required level": "51",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "3700 gold"
+      },
+      "sources": [
+        "Dropped by Mill Rat (level 54) 1.2%",
+        "Sold by Mab Sutton in Haysend Muster 3700 gold"
+      ]
+    },
+    {
+      "slug": "chaplains-staff",
+      "name": "Chaplain's Staff",
+      "subtitle": "Staff · weapon · level 52",
+      "description": "Ash, with a cross-piece for hanging a lantern from. The host's chaplain walks the lines with it at night.",
+      "stats": {
+        "Damage": "22–36",
+        "Average damage": "29.0",
+        "Swing speed": "3.9s",
+        "Damage per second": "7.4",
+        "Required level": "52",
+        "Usable by": "All classes",
+        "Shop price": "4500 gold"
+      },
+      "sources": [
+        "Sold by Quartermaster Dunn in Haysend Muster 4500 gold"
+      ]
+    },
+    {
+      "slug": "choir-ring",
+      "name": "Choir Ring",
+      "subtitle": "Ring · level 40",
+      "description": "Twelve of them were made alike. This is one.",
+      "stats": {
+        "Required level": "40",
+        "Usable by": "All classes",
+        "Shop price": "2800 gold"
+      },
+      "sources": [
+        "Dropped by The Cantor (level 40) 30%"
+      ]
+    },
+    {
+      "slug": "cistern-plate",
+      "name": "Cistern Plate",
+      "subtitle": "Chest · level 50",
+      "description": "Old steel that lay three hundred years under the King's Water. There is no rust on it at all.",
+      "stats": {
+        "Armor": "29",
+        "Required level": "50",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "5200 gold"
+      },
+      "sources": [
+        "Dropped by The Last of the Water (level 50) 20%"
+      ]
+    },
+    {
+      "slug": "clerks-gloves",
+      "name": "Clerk's Gloves",
+      "subtitle": "Hands · level 12",
+      "description": "Fingerless, for turning pages. The ink never quite comes out of the tips.",
+      "stats": {
+        "Armor": "2",
+        "Required level": "12",
+        "Usable by": "All classes",
+        "Shop price": "260 gold"
+      },
+      "sources": [
+        "Reward for The Count from Brother Wystan level 12+"
+      ]
+    },
+    {
+      "slug": "climbers-helm",
+      "name": "Climber's Helm",
+      "subtitle": "Head · level 38",
+      "description": "A close iron cap lined with fleece, dented on top where the gallery roof is low.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "38",
+        "Usable by": "All classes",
+        "Shop price": "3100 gold"
+      },
+      "sources": [
+        "Reward for Over the Top from Brother Aidan level 39+"
+      ]
+    },
+    {
+      "slug": "cloudy-chest-agility-tincture",
+      "name": "Cloudy Chest Agility Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-armor-tincture",
+      "name": "Cloudy Chest Armor Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-charisma-tincture",
+      "name": "Cloudy Chest Charisma Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-constitution-tincture",
+      "name": "Cloudy Chest Constitution Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-crit-tincture",
+      "name": "Cloudy Chest Crit Chance Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-dodge-tincture",
+      "name": "Cloudy Chest Dodge Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-hp5-tincture",
+      "name": "Cloudy Chest Health Every 5 Seconds Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-intelligence-tincture",
+      "name": "Cloudy Chest Intelligence Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-mp5-tincture",
+      "name": "Cloudy Chest Mana Every 5 Seconds Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-max-hp-tincture",
+      "name": "Cloudy Chest Max Health Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-strength-tincture",
+      "name": "Cloudy Chest Strength Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-chest-wisdom-tincture",
+      "name": "Cloudy Chest Wisdom Tincture",
+      "subtitle": "Tincture · chest · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-feet-agility-tincture",
+      "name": "Cloudy Feet Agility Tincture",
+      "subtitle": "Tincture · feet · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-feet-armor-tincture",
+      "name": "Cloudy Feet Armor Tincture",
+      "subtitle": "Tincture · feet · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-feet-attack-speed-tincture",
+      "name": "Cloudy Feet Attack Speed Tincture",
+      "subtitle": "Tincture · feet · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-feet-charisma-tincture",
+      "name": "Cloudy Feet Charisma Tincture",
+      "subtitle": "Tincture · feet · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-feet-constitution-tincture",
+      "name": "Cloudy Feet Constitution Tincture",
+      "subtitle": "Tincture · feet · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-feet-dodge-tincture",
+      "name": "Cloudy Feet Dodge Tincture",
+      "subtitle": "Tincture · feet · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-feet-intelligence-tincture",
+      "name": "Cloudy Feet Intelligence Tincture",
+      "subtitle": "Tincture · feet · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-feet-strength-tincture",
+      "name": "Cloudy Feet Strength Tincture",
+      "subtitle": "Tincture · feet · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-feet-wisdom-tincture",
+      "name": "Cloudy Feet Wisdom Tincture",
+      "subtitle": "Tincture · feet · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-accuracy-tincture",
+      "name": "Cloudy Hands Accuracy Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-agility-tincture",
+      "name": "Cloudy Hands Agility Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-armor-tincture",
+      "name": "Cloudy Hands Armor Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-attack-speed-tincture",
+      "name": "Cloudy Hands Attack Speed Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-charisma-tincture",
+      "name": "Cloudy Hands Charisma Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-constitution-tincture",
+      "name": "Cloudy Hands Constitution Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-crit-tincture",
+      "name": "Cloudy Hands Crit Chance Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-dodge-tincture",
+      "name": "Cloudy Hands Dodge Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-hp5-tincture",
+      "name": "Cloudy Hands Health Every 5 Seconds Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-intelligence-tincture",
+      "name": "Cloudy Hands Intelligence Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-mp5-tincture",
+      "name": "Cloudy Hands Mana Every 5 Seconds Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-strength-tincture",
+      "name": "Cloudy Hands Strength Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-hands-wisdom-tincture",
+      "name": "Cloudy Hands Wisdom Tincture",
+      "subtitle": "Tincture · hands · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-accuracy-tincture",
+      "name": "Cloudy Head Accuracy Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-agility-tincture",
+      "name": "Cloudy Head Agility Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-armor-tincture",
+      "name": "Cloudy Head Armor Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-charisma-tincture",
+      "name": "Cloudy Head Charisma Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-constitution-tincture",
+      "name": "Cloudy Head Constitution Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-crit-tincture",
+      "name": "Cloudy Head Crit Chance Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-dodge-tincture",
+      "name": "Cloudy Head Dodge Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-intelligence-tincture",
+      "name": "Cloudy Head Intelligence Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-max-hp-tincture",
+      "name": "Cloudy Head Max Health Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-strength-tincture",
+      "name": "Cloudy Head Strength Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-head-wisdom-tincture",
+      "name": "Cloudy Head Wisdom Tincture",
+      "subtitle": "Tincture · head · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-legs-agility-tincture",
+      "name": "Cloudy Legs Agility Tincture",
+      "subtitle": "Tincture · legs · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-legs-armor-tincture",
+      "name": "Cloudy Legs Armor Tincture",
+      "subtitle": "Tincture · legs · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-legs-charisma-tincture",
+      "name": "Cloudy Legs Charisma Tincture",
+      "subtitle": "Tincture · legs · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-legs-constitution-tincture",
+      "name": "Cloudy Legs Constitution Tincture",
+      "subtitle": "Tincture · legs · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-legs-dodge-tincture",
+      "name": "Cloudy Legs Dodge Tincture",
+      "subtitle": "Tincture · legs · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-legs-intelligence-tincture",
+      "name": "Cloudy Legs Intelligence Tincture",
+      "subtitle": "Tincture · legs · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-legs-strength-tincture",
+      "name": "Cloudy Legs Strength Tincture",
+      "subtitle": "Tincture · legs · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-legs-wisdom-tincture",
+      "name": "Cloudy Legs Wisdom Tincture",
+      "subtitle": "Tincture · legs · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-weapon-damage-tincture",
+      "name": "Cloudy Main-hand Weapon Damage Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into the weapon you hold, it may better it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-weapon-speed-tincture",
+      "name": "Cloudy Main-hand Weapon Speed Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into the weapon you hold, it may better it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-agility-tincture",
+      "name": "Cloudy Off-hand Agility Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-armor-tincture",
+      "name": "Cloudy Off-hand Armor Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-block-tincture",
+      "name": "Cloudy Off-hand Block Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-charisma-tincture",
+      "name": "Cloudy Off-hand Charisma Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-constitution-tincture",
+      "name": "Cloudy Off-hand Constitution Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-crit-tincture",
+      "name": "Cloudy Off-hand Crit Chance Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-intelligence-tincture",
+      "name": "Cloudy Off-hand Intelligence Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-max-hp-tincture",
+      "name": "Cloudy Off-hand Max Health Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-spirit-duration-tincture",
+      "name": "Cloudy Off-hand Spirit Time Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-strength-tincture",
+      "name": "Cloudy Off-hand Strength Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-weapon-damage-tincture",
+      "name": "Cloudy Off-hand Weapon Damage Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into the weapon you hold, it may better it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-weapon-speed-tincture",
+      "name": "Cloudy Off-hand Weapon Speed Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into the weapon you hold, it may better it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-offhand-wisdom-tincture",
+      "name": "Cloudy Off-hand Wisdom Tincture",
+      "subtitle": "Tincture · offhand · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-accuracy-tincture",
+      "name": "Cloudy Ring Accuracy Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-agility-tincture",
+      "name": "Cloudy Ring Agility Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-charisma-tincture",
+      "name": "Cloudy Ring Charisma Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-constitution-tincture",
+      "name": "Cloudy Ring Constitution Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-crit-tincture",
+      "name": "Cloudy Ring Crit Chance Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-damage-tincture",
+      "name": "Cloudy Ring Damage Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-dodge-tincture",
+      "name": "Cloudy Ring Dodge Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-hp5-tincture",
+      "name": "Cloudy Ring Health Every 5 Seconds Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-intelligence-tincture",
+      "name": "Cloudy Ring Intelligence Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-mp5-tincture",
+      "name": "Cloudy Ring Mana Every 5 Seconds Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-max-hp-tincture",
+      "name": "Cloudy Ring Max Health Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-strength-tincture",
+      "name": "Cloudy Ring Strength Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-ring-wisdom-tincture",
+      "name": "Cloudy Ring Wisdom Tincture",
+      "subtitle": "Tincture · ring · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-accuracy-tincture",
+      "name": "Cloudy Weapon Accuracy Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-agility-tincture",
+      "name": "Cloudy Weapon Agility Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-attack-speed-tincture",
+      "name": "Cloudy Weapon Attack Speed Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-charisma-tincture",
+      "name": "Cloudy Weapon Charisma Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-constitution-tincture",
+      "name": "Cloudy Weapon Constitution Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-crit-tincture",
+      "name": "Cloudy Weapon Crit Chance Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-damage-tincture",
+      "name": "Cloudy Weapon Damage Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-intelligence-tincture",
+      "name": "Cloudy Weapon Intelligence Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-max-hp-tincture",
+      "name": "Cloudy Weapon Max Health Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-strength-tincture",
+      "name": "Cloudy Weapon Strength Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "cloudy-weapon-wisdom-tincture",
+      "name": "Cloudy Weapon Wisdom Tincture",
+      "subtitle": "Tincture · weapon · level 1",
+      "description": "A stoppered phial, faintly cloudy. Worked into what you wear, it may sharpen it or spoil it a little. Nobody can say which beforehand.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "coach-guards-mace",
+      "name": "Coach-Guard's Mace",
+      "subtitle": "Mace · weapon · level 42",
+      "description": "Iron-headed, with a strap to hang it from the box seat. The strap is new.",
+      "stats": {
+        "Damage": "26–39",
+        "Average damage": "32.5",
+        "Swing speed": "3.7s",
+        "Damage per second": "8.8",
+        "Required level": "42",
+        "Usable by": "All classes",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Sold by Cass Hobb in The Conduit Hills 3000 gold"
+      ]
+    },
+    {
+      "slug": "coilhide-gloves",
+      "name": "Coilhide Gloves",
+      "subtitle": "Hands · level 25",
+      "description": "Soft white hide from the inside of a coil, where the brand never reached.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "25",
+        "Usable by": "All classes",
+        "Shop price": "1800 gold"
+      },
+      "sources": [
+        "Dropped by The Pale Mother (level 27) 10%"
+      ]
+    },
+    {
+      "slug": "coldhands-ice-axe",
+      "name": "Coldhand's Ice Axe",
+      "subtitle": "Axe · weapon · level 8",
+      "description": "A climber's axe with a long pick. The haft is rimed where her hand held it.",
+      "stats": {
+        "Damage": "7–12",
+        "Average damage": "9.5",
+        "Swing speed": "3.6s",
+        "Damage per second": "2.6",
+        "Required level": "8",
+        "Usable by": "All classes",
+        "Shop price": "220 gold"
+      },
+      "sources": [
+        "Dropped by Captain Ysane Coldhand (level 8) 35%"
+      ]
+    },
+    {
+      "slug": "coll-leggings",
+      "name": "Coll Leggings",
+      "subtitle": "Legs · level 36",
+      "description": "Waxed leather over wool, laced from ankle to hip against the snow.",
+      "stats": {
+        "Armor": "12",
+        "Required level": "36",
+        "Usable by": "All classes",
+        "Shop price": "2500 gold"
+      },
+      "sources": [
+        "Dropped by Ridge Eagle (level 38) 1.5%",
+        "Sold by Brother Aidan in The High Coll 2500 gold"
+      ]
+    },
+    {
+      "slug": "coll-walking-staff",
+      "name": "Coll Walking Staff",
+      "subtitle": "Staff · weapon · level 35",
+      "description": "Ash, shod with iron at the foot, and notched at the top for every crossing.",
+      "stats": {
+        "Damage": "11–20",
+        "Average damage": "15.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "4.0",
+        "Required level": "35",
+        "Usable by": "All classes",
+        "Shop price": "2600 gold"
+      },
+      "sources": [
+        "Sold by Brother Aidan in The High Coll 2600 gold"
+      ]
+    },
+    {
+      "slug": "sallow-coping-maul",
+      "name": "Coping Maul",
+      "subtitle": "Hammer · weapon · level 46",
+      "description": "A mason's maul for setting coping stones, with the Conduit's mark on the head.",
+      "stats": {
+        "Damage": "33–50",
+        "Average damage": "41.5",
+        "Swing speed": "3.6s",
+        "Damage per second": "11.5",
+        "Required level": "46",
+        "Usable by": "All classes",
+        "Shop price": "3700 gold"
+      },
+      "sources": [
+        "Dropped by The Arch-Warden (level 46) 25%"
+      ]
+    },
+    {
+      "slug": "corrie-staff",
+      "name": "Corrie Staff",
+      "subtitle": "Staff · weapon · level 35",
+      "description": "Pale wood from a tree that grew alone above the tarn. It is always cold to hold.",
+      "stats": {
+        "Damage": "14–23",
+        "Average damage": "18.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "4.7",
+        "Required level": "35",
+        "Usable by": "All classes",
+        "Shop price": "3400 gold"
+      },
+      "sources": [
+        "Dropped by The Cart-Master (level 35) 25%",
+        "Dropped by The Eyrie Hen (level 35) 30%"
+      ]
+    },
+    {
+      "slug": "crown-poniard",
+      "name": "Court Poniard",
+      "subtitle": "Dagger · weapon · level 48",
+      "description": "Thin as a letter-opener and about as showy. Courtiers wear them for the look of the thing.",
+      "stats": {
+        "Damage": "23–34",
+        "Average damage": "28.5",
+        "Swing speed": "2.1s",
+        "Damage per second": "13.6",
+        "Required level": "48",
+        "Usable by": "All classes",
+        "Shop price": "3700 gold"
+      },
+      "sources": [
+        "Sold by Osgar Venn in Crownhythe 3700 gold"
+      ]
+    },
+    {
+      "slug": "crab-cakes",
+      "name": "Crab Cakes",
+      "subtitle": "Food & potions · level 1",
+      "description": "Crab meat bound with breadcrumbs and fried.",
+      "stats": {
+        "Restores health": "70",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "50 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "crenel-mace",
+      "name": "Crenel Mace",
+      "subtitle": "Mace · weapon · level 64",
+      "description": "A mace with a hooked spike for pulling ladders off the wall. The watch has a great many of them now.",
+      "stats": {
+        "Damage": "41–62",
+        "Average damage": "51.5",
+        "Swing speed": "3.7s",
+        "Damage per second": "13.9",
+        "Required level": "64",
+        "Usable by": "All classes",
+        "Shop price": "7220 gold"
+      },
+      "sources": [
+        "Sold by Armourer Galt in Saltreve 7220 gold"
+      ]
+    },
+    {
+      "slug": "crown-arming-sword",
+      "name": "Crown Arming Sword",
+      "subtitle": "Sword · weapon · level 48",
+      "description": "A plain cross-hilted sword of the kind the King's guard wears and never draws.",
+      "stats": {
+        "Damage": "27–40",
+        "Average damage": "33.5",
+        "Swing speed": "3.0s",
+        "Damage per second": "11.2",
+        "Required level": "48",
+        "Usable by": "All classes",
+        "Shop price": "3800 gold"
+      },
+      "sources": [
+        "Sold by Osgar Venn in Crownhythe 3800 gold"
+      ]
+    },
+    {
+      "slug": "crown-greatsword",
+      "name": "Crownhythe Greatsword",
+      "subtitle": "Sword · weapon · level 49 · two-handed",
+      "description": "Proved at the Guildhall: struck, bent over the horn and struck again. The Company's crown is stamped at the ricasso.",
+      "stats": {
+        "Damage": "49–73",
+        "Average damage": "61.0",
+        "Swing speed": "4.3s",
+        "Damage per second": "14.2",
+        "Required level": "49",
+        "Usable by": "All classes",
+        "Shop price": "4200 gold"
+      },
+      "sources": [
+        "Sold by Osgar Venn in Crownhythe 4200 gold"
+      ]
+    },
+    {
+      "slug": "crown-steel-cuirass",
+      "name": "Crownsteel Cuirass",
+      "subtitle": "Chest · level 50",
+      "description": "Breast and back, blued and polished. It is made to be seen from the far end of a hall.",
+      "stats": {
+        "Armor": "27",
+        "Required level": "50",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "4400 gold"
+      },
+      "sources": [
+        "Sold by Hester Dunmore in Crownhythe 4400 gold"
+      ]
+    },
+    {
+      "slug": "crown-steel-gauntlets",
+      "name": "Crownsteel Gauntlets",
+      "subtitle": "Hands · level 48",
+      "description": "Fingered steel on a doeskin glove. They close round a hilt as easily as a hand.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "48",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "3400 gold"
+      },
+      "sources": [
+        "Sold by Hester Dunmore in Crownhythe 3400 gold"
+      ]
+    },
+    {
+      "slug": "crown-steel-greaves",
+      "name": "Crownsteel Greaves",
+      "subtitle": "Legs · level 49",
+      "description": "Plate from the thigh to the ankle, articulated at the knee. Hester Dunmore fits them herself.",
+      "stats": {
+        "Armor": "19",
+        "Required level": "49",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "3800 gold"
+      },
+      "sources": [
+        "Sold by Hester Dunmore in Crownhythe 3800 gold"
+      ]
+    },
+    {
+      "slug": "crown-steel-helm",
+      "name": "Crownsteel Helm",
+      "subtitle": "Head · level 48",
+      "description": "A close helm with a brass crown on the brow. The visor is hinged and oiled.",
+      "stats": {
+        "Armor": "14",
+        "Required level": "48",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "3500 gold"
+      },
+      "sources": [
+        "Sold by Hester Dunmore in Crownhythe 3500 gold"
+      ]
+    },
+    {
+      "slug": "crown-steel-sabatons",
+      "name": "Crownsteel Sabatons",
+      "subtitle": "Feet · level 48",
+      "description": "Laminated steel over the foot. They ring on the palace flags.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "48",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "3400 gold"
+      },
+      "sources": [
+        "Sold by Hester Dunmore in Crownhythe 3400 gold"
+      ]
+    },
+    {
+      "slug": "dawnbreaker",
+      "name": "Dawnbreaker",
+      "subtitle": "Hammer · weapon · level 16",
+      "description": "It rings like a bell when it lands. Everyone nearby knows what just happened.",
+      "stats": {
+        "Damage": "10–16",
+        "Average damage": "13.0",
+        "Swing speed": "3.6s",
+        "Damage per second": "3.6",
+        "Required level": "16",
+        "Usable by": "All classes",
+        "Shop price": "820 gold"
+      },
+      "sources": [
+        "Sold by Ansel Reeve in Sallowford 820 gold",
+        "Sold by Brannoc in Hollowbrook 820 gold"
+      ]
+    },
+    {
+      "slug": "diggers-shovel",
+      "name": "Digger's Shovel",
+      "subtitle": "Tool · shovel · level 1",
+      "description": "A flat-bladed shovel. The grip is worn smooth.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "1 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 1 gold"
+      ]
+    },
+    {
+      "slug": "downs-cordial",
+      "name": "Downs Cordial",
+      "subtitle": "Food & potions · level 1",
+      "description": "A cordial of wild thyme off the downs, sharp and sweet. The Menders make it for the wounded.",
+      "stats": {
+        "Restores mana": "300",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "900 gold"
+      },
+      "sources": [
+        "Dropped by Kindler of the School (level 79) 30%",
+        "Dropped by Mender of the Chapel (level 79) 30% · ×1–2",
+        "Dropped by Novice of the School (level 79) 20%",
+        "Dropped by The Great Engine (level 79) 100% · ×3–4",
+        "Dropped by The Kindler-Abbess (level 80) 100% · ×3–4",
+        "Sold by Hewel Brannock in Coldharbour 900 gold",
+        "Reward for Thin Broth from Mother Isolde level 76+ · ×2"
+      ]
+    },
+    {
+      "slug": "downs-ring",
+      "name": "Downs Ring",
+      "subtitle": "Ring · level 76",
+      "description": "A ring of grey Ashmark stone, smooth as an egg, bought from a child at Coldharbour for a loaf.",
+      "stats": {
+        "Required level": "76",
+        "Usable by": "All classes",
+        "Shop price": "9860 gold"
+      },
+      "sources": [
+        "Dropped by Standard-Bearer of the Reserve (level 76) 0.8%",
+        "Sold by Hewel Brannock in Coldharbour 9860 gold"
+      ]
+    },
+    {
+      "slug": "downs-worsted-gown",
+      "name": "Downs Worsted Gown",
+      "subtitle": "Chest · level 43",
+      "description": "A long brown gown with deep pockets, the kind a clerk of the post wears.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "43",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "3200 gold"
+      },
+      "sources": [
+        "Sold by Jem Lockyer in The Conduit Hills 3200 gold"
+      ]
+    },
+    {
+      "slug": "downs-worsted-hood",
+      "name": "Downs Worsted Hood",
+      "subtitle": "Head · level 41",
+      "description": "Thick wool from downland sheep, dyed the brown of the bracken.",
+      "stats": {
+        "Armor": "5",
+        "Required level": "41",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2400 gold"
+      },
+      "sources": [
+        "Sold by Jem Lockyer in The Conduit Hills 2400 gold"
+      ]
+    },
+    {
+      "slug": "downs-worsted-leggings",
+      "name": "Downs Worsted Leggings",
+      "subtitle": "Legs · level 42",
+      "description": "Close-knit and warm, with a darn at one knee in a different brown.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "42",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2500 gold"
+      },
+      "sources": [
+        "Sold by Jem Lockyer in The Conduit Hills 2500 gold"
+      ]
+    },
+    {
+      "slug": "downs-worsted-mitts",
+      "name": "Downs Worsted Mitts",
+      "subtitle": "Hands · level 41",
+      "description": "Fingerless, for sorting letters in a cold room.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "41",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2200 gold"
+      },
+      "sources": [
+        "Dropped by Quiet Conduit-Keeper (level 40) 1.2%",
+        "Sold by Jem Lockyer in The Conduit Hills 2200 gold"
+      ]
+    },
+    {
+      "slug": "downs-worsted-slippers",
+      "name": "Downs Worsted Slippers",
+      "subtitle": "Feet · level 41",
+      "description": "Felted wool soles. For an inn's back stairs at night.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "41",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2200 gold"
+      },
+      "sources": [
+        "Dropped by Pond Heron (level 43) 1.2%",
+        "Sold by Jem Lockyer in The Conduit Hills 2200 gold"
+      ]
+    },
+    {
+      "slug": "drakehorn-helm",
+      "name": "Drakehorn Helm",
+      "subtitle": "Head · level 25",
+      "description": "A helm with a ridge of white horn down the crown, where the drake grew it.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "25",
+        "Usable by": "All classes",
+        "Shop price": "1350 gold"
+      },
+      "sources": [
+        "Dropped by Brood Drake (level 25) 2%"
+      ]
+    },
+    {
+      "slug": "drove-boots",
+      "name": "Drove Boots",
+      "subtitle": "Feet · level 26",
+      "description": "Nailed boots for the fell. They have been a long way and will go further.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "26",
+        "Usable by": "All classes",
+        "Shop price": "1300 gold"
+      },
+      "sources": [
+        "Dropped by Fell Fox (level 25) 1.2%",
+        "Sold by Morwen Hagg in Hagg End 1300 gold"
+      ]
+    },
+    {
+      "slug": "drove-dirk",
+      "name": "Drove Dirk",
+      "subtitle": "Dagger · weapon · level 31",
+      "description": "A long dirk with a horn grip. Drovers carried them for the road, not for sheep.",
+      "stats": {
+        "Damage": "15–23",
+        "Average damage": "19.0",
+        "Swing speed": "2.1s",
+        "Damage per second": "9.0",
+        "Required level": "31",
+        "Usable by": "All classes",
+        "Shop price": "2900 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2900 gold"
+      ]
+    },
+    {
+      "slug": "drove-shield",
+      "name": "Drove Shield",
+      "subtitle": "Off hand · level 28",
+      "description": "Oak boards under a skin of hide, rimmed in iron. A gate in miniature.",
+      "stats": {
+        "Armor": "14",
+        "Required level": "28",
+        "Usable by": "Paladin",
+        "Shop price": "1700 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 1700 gold"
+      ]
+    },
+    {
+      "slug": "drovers-cudgel",
+      "name": "Drover's Cudgel",
+      "subtitle": "Mace · weapon · level 27",
+      "description": "A blackthorn knob as big as a fist, bound with an iron ring.",
+      "stats": {
+        "Damage": "18–28",
+        "Average damage": "23.0",
+        "Swing speed": "3.7s",
+        "Damage per second": "6.2",
+        "Required level": "27",
+        "Usable by": "All classes",
+        "Shop price": "2200 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2200 gold"
+      ]
+    },
+    {
+      "slug": "drovers-jerkin",
+      "name": "Drover's Jerkin",
+      "subtitle": "Chest · level 27",
+      "description": "Thick oiled leather, made to keep the rain out for a month on the road.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "27",
+        "Usable by": "All classes",
+        "Shop price": "1700 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 1700 gold",
+        "Reward for The Drove from Ivo Hagg level 25+"
+      ]
+    },
+    {
+      "slug": "drovers-leggings",
+      "name": "Drover's Leggings",
+      "subtitle": "Legs · level 28",
+      "description": "Leather leggings, patched at both knees with better leather.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "28",
+        "Usable by": "All classes",
+        "Shop price": "1600 gold"
+      },
+      "sources": [
+        "Dropped by Barrow Hound (level 29) 1.2%",
+        "Sold by Morwen Hagg in Hagg End 1600 gold"
+      ]
+    },
+    {
+      "slug": "drovers-pie",
+      "name": "Drover's Pie",
+      "subtitle": "Food & potions · level 1",
+      "description": "Mutton and onion under a crust you could stand on.",
+      "stats": {
+        "Restores health": "150",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "120 gold"
+      },
+      "sources": [
+        "Sold by Goodman Hew in Clowder Fold 120 gold",
+        "Sold by Ivo Hagg in Hagg End 120 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-eel-pie",
+      "name": "Ebbing Eel Pie",
+      "subtitle": "Food & potions · level 1",
+      "description": "Eel and parsley under a hot-water crust, still warm from the Ferry Inn.",
+      "stats": {
+        "Restores health": "220",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "170 gold"
+      },
+      "sources": [
+        "Sold by Kit Mallow in The Sallow Levels 170 gold",
+        "Reward for Eel Rent from Sabine Coyle level 44+ · ×3"
+      ]
+    },
+    {
+      "slug": "ebbing-eel-glaive",
+      "name": "Eel Glaive",
+      "subtitle": "Spear · weapon · level 46",
+      "description": "A long eel spear with five flat tines. You learn to throw it straight or you go hungry.",
+      "stats": {
+        "Damage": "25–39",
+        "Average damage": "32.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "9.4",
+        "Required level": "46",
+        "Usable by": "All classes",
+        "Shop price": "3500 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 3500 gold"
+      ]
+    },
+    {
+      "slug": "eel-knife",
+      "name": "Eel Knife",
+      "subtitle": "Dagger · weapon · level 20",
+      "description": "Narrow, whippy and sharp enough to skin something that is still moving.",
+      "stats": {
+        "Damage": "9–14",
+        "Average damage": "11.5",
+        "Swing speed": "2.1s",
+        "Damage per second": "5.5",
+        "Required level": "20",
+        "Usable by": "All classes",
+        "Shop price": "980 gold"
+      },
+      "sources": [
+        "Sold by Ansel Reeve in Sallowford 980 gold"
+      ]
+    },
+    {
+      "slug": "eel-spear",
+      "name": "Eel Spear",
+      "subtitle": "Spear · weapon · level 58",
+      "description": "A many-tined fork on an ash pole, for eels. The barbs go in easily. Getting them out is the eel's business.",
+      "stats": {
+        "Damage": "33–50",
+        "Average damage": "41.5",
+        "Swing speed": "3.4s",
+        "Damage per second": "12.2",
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "6000 gold"
+      },
+      "sources": [
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6000 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-gutting-knife",
+      "name": "Eel-Gutting Knife",
+      "subtitle": "Dagger · weapon · level 45",
+      "description": "Thin, hooked and very sharp. The handle is cork, so it floats.",
+      "stats": {
+        "Damage": "22–33",
+        "Average damage": "27.5",
+        "Swing speed": "2.0s",
+        "Damage per second": "13.8",
+        "Required level": "45",
+        "Usable by": "All classes",
+        "Shop price": "3200 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 3200 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-eelskin-boots",
+      "name": "Eelskin Boots",
+      "subtitle": "Feet · level 44",
+      "description": "Soft boots that grip a wet plank. Ferrymen wear nothing else.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "44",
+        "Usable by": "All classes",
+        "Shop price": "2600 gold"
+      },
+      "sources": [
+        "Dropped by Grey Heron (level 45) 1.2%",
+        "Sold by Dorcas Wherry in The Sallow Levels 2600 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-eelskin-breeches",
+      "name": "Eelskin Breeches",
+      "subtitle": "Legs · level 45",
+      "description": "Wading breeches, eelskin to the thigh and leather above. They do not creak.",
+      "stats": {
+        "Armor": "12",
+        "Required level": "45",
+        "Usable by": "All classes",
+        "Shop price": "2900 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 2900 gold"
+      ]
+    },
+    {
+      "slug": "eelskin-gloves",
+      "name": "Eelskin Gloves",
+      "subtitle": "Hands · level 14",
+      "description": "Thin, tough and never quite dry.",
+      "stats": {
+        "Armor": "3",
+        "Required level": "14",
+        "Usable by": "All classes",
+        "Shop price": "320 gold"
+      },
+      "sources": [
+        "Dropped by Gallery Catcher (level 17) 3%",
+        "Dropped by Quiet Eel-Catcher (level 17) 2.5%",
+        "Sold by Ansel Reeve in Sallowford 320 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-eelskin-gloves",
+      "name": "Eelskin Gloves",
+      "subtitle": "Hands · level 44",
+      "description": "Thin, tough and a little slippery. Eel-catchers swear by them.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "44",
+        "Usable by": "All classes",
+        "Shop price": "2600 gold"
+      },
+      "sources": [
+        "Dropped by River Otter (level 44) 1.2%",
+        "Sold by Dorcas Wherry in The Sallow Levels 2600 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-eelskin-hood",
+      "name": "Eelskin Hood",
+      "subtitle": "Head · level 45",
+      "description": "Eelskin over felt, dark and supple. It sheds rain like a duck's back.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "45",
+        "Usable by": "All classes",
+        "Shop price": "2700 gold"
+      },
+      "sources": [
+        "Dropped by Smuggler (level 46) 1.2%",
+        "Sold by Dorcas Wherry in The Sallow Levels 2700 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-eelskin-jerkin",
+      "name": "Eelskin Jerkin",
+      "subtitle": "Chest · level 46",
+      "description": "Strips of eelskin stitched close over leather. It smells faintly of the river.",
+      "stats": {
+        "Armor": "15",
+        "Required level": "46",
+        "Usable by": "All classes",
+        "Shop price": "3200 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 3200 gold"
+      ]
+    },
+    {
+      "slug": "emerald-ring",
+      "name": "Emerald Ring",
+      "subtitle": "Ring · level 8",
+      "description": "A silver band set with a green stone. Your fingers feel lighter.",
+      "stats": {
+        "Required level": "8",
+        "Usable by": "All classes",
+        "Shop price": "380 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "eyrie-talon",
+      "name": "Eyrie Talon",
+      "subtitle": "Dagger · weapon · level 35",
+      "description": "A hooked blade, thin as a claw, found among the bones on the ledge.",
+      "stats": {
+        "Damage": "19–28",
+        "Average damage": "23.5",
+        "Swing speed": "2.1s",
+        "Damage per second": "11.2",
+        "Required level": "35",
+        "Usable by": "All classes",
+        "Shop price": "3400 gold"
+      },
+      "sources": [
+        "Dropped by The Eyrie Hen (level 35) 50%"
+      ]
+    },
+    {
+      "slug": "fang-of-the-pale-mother",
+      "name": "Fang of the Pale Mother",
+      "subtitle": "Dagger · weapon · level 25",
+      "description": "One of her small teeth. She had a great many.",
+      "stats": {
+        "Damage": "12–18",
+        "Average damage": "15.0",
+        "Swing speed": "2.1s",
+        "Damage per second": "7.1",
+        "Required level": "25",
+        "Usable by": "All classes",
+        "Shop price": "2000 gold"
+      },
+      "sources": [
+        "Dropped by The Pale Mother (level 27) 10%"
+      ]
+    },
+    {
+      "slug": "farriers-hammer",
+      "name": "Farrier's Hammer",
+      "subtitle": "Hammer · weapon · level 20",
+      "description": "Made for shoeing cart horses. Twelve carts' worth were ordered, and then they weren't.",
+      "stats": {
+        "Damage": "12–18",
+        "Average damage": "15.0",
+        "Swing speed": "3.6s",
+        "Damage per second": "4.2",
+        "Required level": "20",
+        "Usable by": "All classes",
+        "Shop price": "980 gold"
+      },
+      "sources": [
+        "Sold by Ansel Reeve in Sallowford 980 gold"
+      ]
+    },
+    {
+      "slug": "fell-ash-staff",
+      "name": "Fell Ash Staff",
+      "subtitle": "Staff · weapon · level 27",
+      "description": "Mountain ash, cut from a gill and shod with iron at both ends.",
+      "stats": {
+        "Damage": "9–16",
+        "Average damage": "12.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "3.2",
+        "Required level": "27",
+        "Usable by": "All classes",
+        "Shop price": "2200 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2200 gold"
+      ]
+    },
+    {
+      "slug": "fell-mutton-stew",
+      "name": "Fell Mutton Stew",
+      "subtitle": "Food & potions · level 1",
+      "description": "A bowl of mutton stew with barley, made with rainwater.",
+      "stats": {
+        "Restores health": "120",
+        "Restores mana": "60",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "130 gold"
+      },
+      "sources": [
+        "Sold by Goodman Hew in Clowder Fold 130 gold",
+        "Sold by Ivo Hagg in Hagg End 130 gold"
+      ]
+    },
+    {
+      "slug": "fell-wool-robe",
+      "name": "Fell Wool Robe",
+      "subtitle": "Chest · level 29",
+      "description": "Undyed wool from the fell sheep, heavy and warm. It smells faintly of the fold.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "29",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2000 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2000 gold"
+      ]
+    },
+    {
+      "slug": "fell-iron-axe",
+      "name": "Fell-Iron Axe",
+      "subtitle": "Axe · weapon · level 28",
+      "description": "A bearded axe for fencing and for firewood. It has done both.",
+      "stats": {
+        "Damage": "18–28",
+        "Average damage": "23.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "6.8",
+        "Required level": "28",
+        "Usable by": "All classes",
+        "Shop price": "2300 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2300 gold"
+      ]
+    },
+    {
+      "slug": "fell-iron-warhammer",
+      "name": "Fell-Iron Warhammer",
+      "subtitle": "Hammer · weapon · level 31",
+      "description": "A square iron head with a spike behind it, for walls and for worse.",
+      "stats": {
+        "Damage": "20–30",
+        "Average damage": "25.0",
+        "Swing speed": "3.6s",
+        "Damage per second": "6.9",
+        "Required level": "31",
+        "Usable by": "All classes",
+        "Shop price": "2900 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2900 gold"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,731 @@
+[
+  {
+    "id": "recipe-copper-bar",
+    "stationId": "furnace",
+    "station": "Furnace",
+    "name": "Copper Bar",
+    "needsRaw": "Smelting 1",
+    "takesRaw": "1 Coal, 2 Copper Ore",
+    "makesRaw": "1 Copper Bar"
+  },
+  {
+    "id": "recipe-bronze-bar",
+    "stationId": "furnace",
+    "station": "Furnace",
+    "name": "Bronze Bar",
+    "needsRaw": "Smelting 5",
+    "takesRaw": "1 Coal, 1 Copper Ore, 1 Tin Ore",
+    "makesRaw": "1 Bronze Bar"
+  },
+  {
+    "id": "recipe-iron-bar",
+    "stationId": "furnace",
+    "station": "Furnace",
+    "name": "Iron Bar",
+    "needsRaw": "Smelting 15",
+    "takesRaw": "2 Coal, 2 Iron Ore",
+    "makesRaw": "1 Iron Bar"
+  },
+  {
+    "id": "recipe-steel-bar",
+    "stationId": "furnace",
+    "station": "Furnace",
+    "name": "Steel Bar",
+    "needsRaw": "Smelting 25",
+    "takesRaw": "2 Coal, 1 Iron Bar",
+    "makesRaw": "1 Steel Bar"
+  },
+  {
+    "id": "recipe-nails",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Nails",
+    "needsRaw": "Smithing 1 · hammer",
+    "takesRaw": "1 Copper Bar",
+    "makesRaw": "5 Nails"
+  },
+  {
+    "id": "recipe-rivets",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Rivets",
+    "needsRaw": "Smithing 5 · hammer",
+    "takesRaw": "1 Bronze Bar",
+    "makesRaw": "5 Rivets"
+  },
+  {
+    "id": "recipe-bronze-dagger",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Dagger",
+    "needsRaw": "Smithing 6 · hammer",
+    "takesRaw": "1 Bronze Bar, 1 Grips",
+    "makesRaw": "1 Bronze Dagger"
+  },
+  {
+    "id": "recipe-bronze-axe",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Axe",
+    "needsRaw": "Smithing 8 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Handles",
+    "makesRaw": "1 Bronze Axe"
+  },
+  {
+    "id": "recipe-bronze-chisel",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Chisel",
+    "needsRaw": "Smithing 8 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Handles",
+    "makesRaw": "1 Bronze Chisel"
+  },
+  {
+    "id": "recipe-bronze-hammer",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Hammer",
+    "needsRaw": "Smithing 8 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Handles",
+    "makesRaw": "1 Bronze Hammer"
+  },
+  {
+    "id": "recipe-bronze-knife",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Knife",
+    "needsRaw": "Smithing 8 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Handles",
+    "makesRaw": "1 Bronze Knife"
+  },
+  {
+    "id": "recipe-bronze-needle",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Needle",
+    "needsRaw": "Smithing 8 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Handles",
+    "makesRaw": "1 Bronze Needle"
+  },
+  {
+    "id": "recipe-bronze-pestle",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Pestle",
+    "needsRaw": "Smithing 8 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Handles",
+    "makesRaw": "1 Bronze Pestle"
+  },
+  {
+    "id": "recipe-bronze-pickaxe",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Pickaxe",
+    "needsRaw": "Smithing 8 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Handles",
+    "makesRaw": "1 Bronze Pickaxe"
+  },
+  {
+    "id": "recipe-bronze-saw",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Saw",
+    "needsRaw": "Smithing 8 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Handles",
+    "makesRaw": "1 Bronze Saw"
+  },
+  {
+    "id": "recipe-bronze-shovel",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Shovel",
+    "needsRaw": "Smithing 8 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Handles",
+    "makesRaw": "1 Bronze Shovel"
+  },
+  {
+    "id": "recipe-bronze-sickle",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Sickle",
+    "needsRaw": "Smithing 8 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Handles",
+    "makesRaw": "1 Bronze Sickle"
+  },
+  {
+    "id": "recipe-bronze-sword",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Sword",
+    "needsRaw": "Smithing 10 · hammer",
+    "takesRaw": "3 Bronze Bar, 1 Grips, 2 Rivets",
+    "makesRaw": "1 Bronze Sword"
+  },
+  {
+    "id": "recipe-hinges",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Hinges",
+    "needsRaw": "Smithing 10 · hammer",
+    "takesRaw": "2 Bronze Bar, 2 Rivets",
+    "makesRaw": "1 Hinges"
+  },
+  {
+    "id": "recipe-bronze-helm",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Helm",
+    "needsRaw": "Smithing 12 · hammer",
+    "takesRaw": "3 Bronze Bar, 2 Rivets, 1 Straps",
+    "makesRaw": "1 Bronze Helm"
+  },
+  {
+    "id": "recipe-bronze-gauntlets",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Bronze Gauntlets",
+    "needsRaw": "Smithing 14 · hammer",
+    "takesRaw": "2 Bronze Bar, 1 Leather, 2 Rivets",
+    "makesRaw": "1 Bronze Gauntlets"
+  },
+  {
+    "id": "recipe-iron-axe",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Axe",
+    "needsRaw": "Smithing 18 · hammer",
+    "takesRaw": "1 Handles, 3 Iron Bar",
+    "makesRaw": "1 Iron Axe"
+  },
+  {
+    "id": "recipe-iron-chisel",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Chisel",
+    "needsRaw": "Smithing 18 · hammer",
+    "takesRaw": "1 Handles, 3 Iron Bar",
+    "makesRaw": "1 Iron Chisel"
+  },
+  {
+    "id": "recipe-iron-hammer",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Hammer",
+    "needsRaw": "Smithing 18 · hammer",
+    "takesRaw": "1 Handles, 3 Iron Bar",
+    "makesRaw": "1 Iron Hammer"
+  },
+  {
+    "id": "recipe-iron-knife",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Knife",
+    "needsRaw": "Smithing 18 · hammer",
+    "takesRaw": "1 Handles, 3 Iron Bar",
+    "makesRaw": "1 Iron Knife"
+  },
+  {
+    "id": "recipe-iron-needle",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Needle",
+    "needsRaw": "Smithing 18 · hammer",
+    "takesRaw": "1 Handles, 3 Iron Bar",
+    "makesRaw": "1 Iron Needle"
+  },
+  {
+    "id": "recipe-iron-pestle",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Pestle",
+    "needsRaw": "Smithing 18 · hammer",
+    "takesRaw": "1 Handles, 3 Iron Bar",
+    "makesRaw": "1 Iron Pestle"
+  },
+  {
+    "id": "recipe-iron-pickaxe",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Pickaxe",
+    "needsRaw": "Smithing 18 · hammer",
+    "takesRaw": "1 Handles, 3 Iron Bar",
+    "makesRaw": "1 Iron Pickaxe"
+  },
+  {
+    "id": "recipe-iron-saw",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Saw",
+    "needsRaw": "Smithing 18 · hammer",
+    "takesRaw": "1 Handles, 3 Iron Bar",
+    "makesRaw": "1 Iron Saw"
+  },
+  {
+    "id": "recipe-iron-shovel",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Shovel",
+    "needsRaw": "Smithing 18 · hammer",
+    "takesRaw": "1 Handles, 3 Iron Bar",
+    "makesRaw": "1 Iron Shovel"
+  },
+  {
+    "id": "recipe-iron-sickle",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Sickle",
+    "needsRaw": "Smithing 18 · hammer",
+    "takesRaw": "1 Handles, 3 Iron Bar",
+    "makesRaw": "1 Iron Sickle"
+  },
+  {
+    "id": "recipe-iron-sword",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Sword",
+    "needsRaw": "Smithing 20 · hammer",
+    "takesRaw": "1 Grips, 3 Iron Bar, 2 Rivets",
+    "makesRaw": "1 Iron Sword"
+  },
+  {
+    "id": "recipe-iron-helm",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Iron Helm",
+    "needsRaw": "Smithing 22 · hammer",
+    "takesRaw": "3 Iron Bar, 2 Rivets, 1 Straps",
+    "makesRaw": "1 Iron Helm"
+  },
+  {
+    "id": "recipe-chainmail-shirt",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Chainmail Shirt",
+    "needsRaw": "Smithing 25 · hammer",
+    "takesRaw": "5 Iron Bar, 1 Linen, 10 Rivets",
+    "makesRaw": "1 Chainmail Shirt"
+  },
+  {
+    "id": "recipe-steel-axe",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Steel Axe",
+    "needsRaw": "Smithing 28 · hammer",
+    "takesRaw": "1 Handles, 3 Steel Bar",
+    "makesRaw": "1 Steel Axe"
+  },
+  {
+    "id": "recipe-steel-chisel",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Steel Chisel",
+    "needsRaw": "Smithing 28 · hammer",
+    "takesRaw": "1 Handles, 3 Steel Bar",
+    "makesRaw": "1 Steel Chisel"
+  },
+  {
+    "id": "recipe-steel-hammer",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Steel Hammer",
+    "needsRaw": "Smithing 28 · hammer",
+    "takesRaw": "1 Handles, 3 Steel Bar",
+    "makesRaw": "1 Steel Hammer"
+  },
+  {
+    "id": "recipe-steel-knife",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Steel Knife",
+    "needsRaw": "Smithing 28 · hammer",
+    "takesRaw": "1 Handles, 3 Steel Bar",
+    "makesRaw": "1 Steel Knife"
+  },
+  {
+    "id": "recipe-steel-needle",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Steel Needle",
+    "needsRaw": "Smithing 28 · hammer",
+    "takesRaw": "1 Handles, 3 Steel Bar",
+    "makesRaw": "1 Steel Needle"
+  },
+  {
+    "id": "recipe-steel-pestle",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Steel Pestle",
+    "needsRaw": "Smithing 28 · hammer",
+    "takesRaw": "1 Handles, 3 Steel Bar",
+    "makesRaw": "1 Steel Pestle"
+  },
+  {
+    "id": "recipe-steel-pickaxe",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Steel Pickaxe",
+    "needsRaw": "Smithing 28 · hammer",
+    "takesRaw": "1 Handles, 3 Steel Bar",
+    "makesRaw": "1 Steel Pickaxe"
+  },
+  {
+    "id": "recipe-steel-saw",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Steel Saw",
+    "needsRaw": "Smithing 28 · hammer",
+    "takesRaw": "1 Handles, 3 Steel Bar",
+    "makesRaw": "1 Steel Saw"
+  },
+  {
+    "id": "recipe-steel-shovel",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Steel Shovel",
+    "needsRaw": "Smithing 28 · hammer",
+    "takesRaw": "1 Handles, 3 Steel Bar",
+    "makesRaw": "1 Steel Shovel"
+  },
+  {
+    "id": "recipe-steel-sickle",
+    "stationId": "anvil",
+    "station": "Anvil",
+    "name": "Steel Sickle",
+    "needsRaw": "Smithing 28 · hammer",
+    "takesRaw": "1 Handles, 3 Steel Bar",
+    "makesRaw": "1 Steel Sickle"
+  },
+  {
+    "id": "recipe-pine-planks",
+    "stationId": "sawpit",
+    "station": "Sawpit",
+    "name": "Pine Planks",
+    "needsRaw": "Carpentry 1 · saw",
+    "takesRaw": "2 Pine Logs",
+    "makesRaw": "2 Planks"
+  },
+  {
+    "id": "recipe-spruce-planks",
+    "stationId": "sawpit",
+    "station": "Sawpit",
+    "name": "Spruce Planks",
+    "needsRaw": "Carpentry 5 · saw",
+    "takesRaw": "2 Spruce Logs",
+    "makesRaw": "3 Planks"
+  },
+  {
+    "id": "recipe-spruce-beam",
+    "stationId": "sawpit",
+    "station": "Sawpit",
+    "name": "Spruce Beam",
+    "needsRaw": "Carpentry 8 · saw",
+    "takesRaw": "4 Spruce Logs",
+    "makesRaw": "1 Beams"
+  },
+  {
+    "id": "recipe-tamarack-beams",
+    "stationId": "sawpit",
+    "station": "Sawpit",
+    "name": "Tamarack Beams",
+    "needsRaw": "Carpentry 15 · saw",
+    "takesRaw": "3 Tamarack Logs",
+    "makesRaw": "2 Beams"
+  },
+  {
+    "id": "recipe-oak-planks",
+    "stationId": "sawpit",
+    "station": "Sawpit",
+    "name": "Oak Planks",
+    "needsRaw": "Carpentry 30 · saw",
+    "takesRaw": "2 Oak Logs",
+    "makesRaw": "2 Oak Planks"
+  },
+  {
+    "id": "recipe-pine-handles",
+    "stationId": "workbench",
+    "station": "Workbench",
+    "name": "Pine Handles",
+    "needsRaw": "Carpentry 3 · saw",
+    "takesRaw": "1 Pine Logs",
+    "makesRaw": "2 Handles"
+  },
+  {
+    "id": "recipe-training-shield",
+    "stationId": "workbench",
+    "station": "Workbench",
+    "name": "Training Shield",
+    "needsRaw": "Carpentry 4 · saw",
+    "takesRaw": "4 Nails, 3 Planks",
+    "makesRaw": "1 Training Shield"
+  },
+  {
+    "id": "recipe-tanning-bark",
+    "stationId": "workbench",
+    "station": "Workbench",
+    "name": "Tanning Bark",
+    "needsRaw": "Carpentry 6 · saw",
+    "takesRaw": "1 Spruce Logs",
+    "makesRaw": "2 Tanning Bark"
+  },
+  {
+    "id": "recipe-pine-shield",
+    "stationId": "workbench",
+    "station": "Workbench",
+    "name": "Pine Shield",
+    "needsRaw": "Carpentry 10 · saw",
+    "takesRaw": "6 Nails, 4 Planks, 1 Straps",
+    "makesRaw": "1 Pine Shield"
+  },
+  {
+    "id": "recipe-hazel-handles",
+    "stationId": "workbench",
+    "station": "Workbench",
+    "name": "Hazel Handles",
+    "needsRaw": "Carpentry 20 · saw",
+    "takesRaw": "1 Hazel Rods",
+    "makesRaw": "4 Handles"
+  },
+  {
+    "id": "recipe-kite-shield",
+    "stationId": "workbench",
+    "station": "Workbench",
+    "name": "Kite Shield",
+    "needsRaw": "Carpentry 32 · saw",
+    "takesRaw": "2 Iron Bar, 4 Oak Planks, 6 Rivets, 1 Straps",
+    "makesRaw": "1 Kite Shield"
+  },
+  {
+    "id": "recipe-charcoal",
+    "stationId": "kiln",
+    "station": "Kiln",
+    "name": "Charcoal",
+    "needsRaw": "Masonry 1",
+    "takesRaw": "3 Pine Logs",
+    "makesRaw": "2 Charcoal"
+  },
+  {
+    "id": "recipe-bricks",
+    "stationId": "kiln",
+    "station": "Kiln",
+    "name": "Bricks",
+    "needsRaw": "Masonry 8",
+    "takesRaw": "1 Charcoal, 2 Clay",
+    "makesRaw": "4 Bricks"
+  },
+  {
+    "id": "recipe-clay-vials",
+    "stationId": "kiln",
+    "station": "Kiln",
+    "name": "Clay Vials",
+    "needsRaw": "Masonry 12",
+    "takesRaw": "1 Charcoal, 1 Clay, 1 Sand",
+    "makesRaw": "2 Clay Vials"
+  },
+  {
+    "id": "recipe-cut-stone",
+    "stationId": "mason_bench",
+    "station": "Mason's Bench",
+    "name": "Cut Stone",
+    "needsRaw": "Masonry 1 · chisel",
+    "takesRaw": "2 Stone",
+    "makesRaw": "1 Cut Stone"
+  },
+  {
+    "id": "recipe-mortar",
+    "stationId": "mason_bench",
+    "station": "Mason's Bench",
+    "name": "Mortar",
+    "needsRaw": "Masonry 5 · chisel",
+    "takesRaw": "1 Clay, 1 Dirt, 1 Sand",
+    "makesRaw": "2 Mortar"
+  },
+  {
+    "id": "recipe-boar-leather",
+    "stationId": "tanning_rack",
+    "station": "Tanning Rack",
+    "name": "Boar Leather",
+    "needsRaw": "Leatherworking 1 · knife",
+    "takesRaw": "1 Boar Hide, 1 Tanning Bark",
+    "makesRaw": "1 Leather"
+  },
+  {
+    "id": "recipe-straps",
+    "stationId": "tanning_rack",
+    "station": "Tanning Rack",
+    "name": "Straps",
+    "needsRaw": "Leatherworking 3 · knife",
+    "takesRaw": "1 Leather",
+    "makesRaw": "3 Straps"
+  },
+  {
+    "id": "recipe-leather-gloves",
+    "stationId": "tanning_rack",
+    "station": "Tanning Rack",
+    "name": "Leather Gloves",
+    "needsRaw": "Leatherworking 4 · knife",
+    "takesRaw": "2 Leather, 1 Linen Thread",
+    "makesRaw": "1 Leather Gloves"
+  },
+  {
+    "id": "recipe-wolf-leather",
+    "stationId": "tanning_rack",
+    "station": "Tanning Rack",
+    "name": "Wolf Leather",
+    "needsRaw": "Leatherworking 5 · knife",
+    "takesRaw": "1 Tanning Bark, 2 Wolf Pelt",
+    "makesRaw": "2 Leather"
+  },
+  {
+    "id": "recipe-leather-cap",
+    "stationId": "tanning_rack",
+    "station": "Tanning Rack",
+    "name": "Leather Cap",
+    "needsRaw": "Leatherworking 6 · knife",
+    "takesRaw": "2 Leather, 1 Linen Thread",
+    "makesRaw": "1 Leather Cap"
+  },
+  {
+    "id": "recipe-grips",
+    "stationId": "tanning_rack",
+    "station": "Tanning Rack",
+    "name": "Grips",
+    "needsRaw": "Leatherworking 8 · knife",
+    "takesRaw": "1 Leather",
+    "makesRaw": "3 Grips"
+  },
+  {
+    "id": "recipe-leather-leggings",
+    "stationId": "tanning_rack",
+    "station": "Tanning Rack",
+    "name": "Leather Leggings",
+    "needsRaw": "Leatherworking 10 · knife",
+    "takesRaw": "3 Leather, 2 Linen Thread",
+    "makesRaw": "1 Leather Leggings"
+  },
+  {
+    "id": "recipe-deer-leather",
+    "stationId": "tanning_rack",
+    "station": "Tanning Rack",
+    "name": "Deer Leather",
+    "needsRaw": "Leatherworking 12 · knife",
+    "takesRaw": "1 Red Deer Hide, 1 Tanning Bark",
+    "makesRaw": "2 Leather"
+  },
+  {
+    "id": "recipe-linen-thread",
+    "stationId": "loom",
+    "station": "Loom",
+    "name": "Linen Thread",
+    "needsRaw": "Tailoring 1 · needle",
+    "takesRaw": "2 Flax",
+    "makesRaw": "2 Linen Thread"
+  },
+  {
+    "id": "recipe-rope",
+    "stationId": "loom",
+    "station": "Loom",
+    "name": "Rope",
+    "needsRaw": "Tailoring 3 · needle",
+    "takesRaw": "3 Nettle",
+    "makesRaw": "1 Rope"
+  },
+  {
+    "id": "recipe-linen",
+    "stationId": "loom",
+    "station": "Loom",
+    "name": "Linen",
+    "needsRaw": "Tailoring 5 · needle",
+    "takesRaw": "3 Linen Thread",
+    "makesRaw": "1 Linen"
+  },
+  {
+    "id": "recipe-novice-robe",
+    "stationId": "loom",
+    "station": "Loom",
+    "name": "Novice Robe",
+    "needsRaw": "Tailoring 8 · needle",
+    "takesRaw": "3 Linen, 2 Linen Thread",
+    "makesRaw": "1 Novice Robe"
+  },
+  {
+    "id": "recipe-minor-healing-potion",
+    "stationId": "alchemy_bench",
+    "station": "Alchemy Bench",
+    "name": "Minor Healing Potion",
+    "needsRaw": "Alchemy 1 · pestle",
+    "takesRaw": "1 Clay Vials, 3 Nettle",
+    "makesRaw": "1 Minor Healing Potion"
+  },
+  {
+    "id": "recipe-minor-mana-potion",
+    "stationId": "alchemy_bench",
+    "station": "Alchemy Bench",
+    "name": "Minor Mana Potion",
+    "needsRaw": "Alchemy 5 · pestle",
+    "takesRaw": "1 Clay Vials, 1 Nettle, 1 Slime Gel",
+    "makesRaw": "1 Minor Mana Potion"
+  },
+  {
+    "id": "recipe-healing-potion",
+    "stationId": "alchemy_bench",
+    "station": "Alchemy Bench",
+    "name": "Healing Potion",
+    "needsRaw": "Alchemy 15 · pestle",
+    "takesRaw": "2 Bog Myrtle, 1 Clay Vials, 2 Slime Gel, 4 Yarrow",
+    "makesRaw": "1 Healing Potion"
+  },
+  {
+    "id": "recipe-mana-potion",
+    "stationId": "alchemy_bench",
+    "station": "Alchemy Bench",
+    "name": "Mana Potion",
+    "needsRaw": "Alchemy 20 · pestle",
+    "takesRaw": "3 Bog Myrtle, 1 Clay Vials, 2 Slime Gel, 2 Yarrow",
+    "makesRaw": "1 Mana Potion"
+  },
+  {
+    "id": "recipe-greater-healing-potion",
+    "stationId": "alchemy_bench",
+    "station": "Alchemy Bench",
+    "name": "Greater Healing Potion",
+    "needsRaw": "Alchemy 30 · pestle",
+    "takesRaw": "1 Bear Claw, 2 Bog Myrtle, 1 Clay Vials, 3 Wintergreen",
+    "makesRaw": "1 Greater Healing Potion"
+  },
+  {
+    "id": "recipe-roast-meat",
+    "stationId": "hearth",
+    "station": "Hearth",
+    "name": "Roast Meat",
+    "needsRaw": "Cooking 1",
+    "takesRaw": "1 Pine Logs, 1 Raw Meat",
+    "makesRaw": "1 Roast Meat"
+  },
+  {
+    "id": "recipe-nettle-soup",
+    "stationId": "hearth",
+    "station": "Hearth",
+    "name": "Nettle Soup",
+    "needsRaw": "Cooking 5",
+    "takesRaw": "2 Nettle, 1 Pine Logs, 1 Raw Meat",
+    "makesRaw": "1 Nettle Soup"
+  },
+  {
+    "id": "recipe-venison-roast",
+    "stationId": "hearth",
+    "station": "Hearth",
+    "name": "Venison Roast",
+    "needsRaw": "Cooking 8",
+    "takesRaw": "1 Pine Logs, 1 Venison",
+    "makesRaw": "2 Roast Meat"
+  },
+  {
+    "id": "recipe-myrtle-smoked-venison",
+    "stationId": "hearth",
+    "station": "Hearth",
+    "name": "Myrtle-Smoked Venison",
+    "needsRaw": "Cooking 18",
+    "takesRaw": "2 Bog Myrtle, 1 Charcoal, 1 Venison",
+    "makesRaw": "1 Myrtle-Smoked Venison"
+  }
+]

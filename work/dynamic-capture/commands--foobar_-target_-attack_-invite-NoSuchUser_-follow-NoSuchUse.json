@@ -1,0 +1,161 @@
+{
+  "capturedAt": "2026-12-19T04:59:11.635Z",
+  "commands": [
+    "/foobar",
+    "/target",
+    "/attack",
+    "/invite NoSuchUser",
+    "/follow NoSuchUser",
+    "/trade NoSuchUser",
+    "/guild deposit 1"
+  ],
+  "timeline": [
+    {
+      "t": "2026-12-19T04:59:11.638Z",
+      "phase": "init",
+      "n": 16260,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-19T04:59:11.638Z",
+      "phase": "init",
+      "n": 16261,
+      "text": "Adventurers online: 2."
+    },
+    {
+      "t": "2026-12-19T04:59:11.638Z",
+      "phase": "init",
+      "n": 16262,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-19T04:59:11.638Z",
+      "phase": "init",
+      "n": 16263,
+      "text": "Marta's General Goods"
+    },
+    {
+      "t": "2026-12-19T04:59:11.638Z",
+      "phase": "init",
+      "n": 16264,
+      "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+    },
+    {
+      "t": "2026-12-19T04:59:11.638Z",
+      "phase": "init",
+      "n": 16265,
+      "text": "Marta, Marta's General Goods, is here."
+    },
+    {
+      "t": "2026-12-19T04:59:11.638Z",
+      "phase": "init",
+      "n": 16266,
+      "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+    },
+    {
+      "t": "2026-12-19T04:59:11.907Z",
+      "phase": "/foobar",
+      "n": 16267,
+      "text": "Unknown command: /foobar. Type /help for a list of commands."
+    },
+    {
+      "t": "2026-12-19T04:59:13.719Z",
+      "phase": "/target",
+      "n": 16268,
+      "text": "Unknown command: /target. Type /help for a list of commands."
+    },
+    {
+      "t": "2026-12-19T04:59:15.299Z",
+      "phase": "/attack",
+      "n": 16270,
+      "text": "Attack what? Pick a target or type /attack <name>."
+    },
+    {
+      "t": "2026-12-19T04:59:16.868Z",
+      "phase": "/invite NoSuchUser",
+      "n": 16271,
+      "text": "No one called NoSuchUser is online."
+    },
+    {
+      "t": "2026-12-19T04:59:18.452Z",
+      "phase": "/follow NoSuchUser",
+      "n": 16272,
+      "text": "You can only follow members of your group."
+    },
+    {
+      "t": "2026-12-19T04:59:19.765Z",
+      "phase": "/trade NoSuchUser",
+      "n": 16273,
+      "text": "You don't see NoSuchUser here."
+    },
+    {
+      "t": "2026-12-19T04:59:21.322Z",
+      "phase": "/guild deposit 1",
+      "n": 16274,
+      "text": "You are not in a guild."
+    }
+  ],
+  "steps": [
+    {
+      "cmd": "/foobar",
+      "sent": true,
+      "newLogs": [
+        "Unknown command: /foobar. Type /help for a list of commands."
+      ],
+      "tail": "isdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nUnknown command: /foobar. Type /help for a list of commands.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/target",
+      "sent": true,
+      "newLogs": [
+        "Unknown command: /target. Type /help for a list of commands."
+      ],
+      "tail": "rd\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nUnknown command: /target. Type /help for a list of commands.\n\nUnknown command: /foobar. Type /help for a list of commands.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/attack",
+      "sent": true,
+      "newLogs": [
+        "Attack what? Pick a target or type /attack <name>."
+      ],
+      "tail": "\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nAttack what? Pick a target or type /attack <name>.\n\nUnknown command: /target. Type /help for a list of commands.\n\nUnknown command: /foobar. Type /help for a list of commands.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/invite NoSuchUser",
+      "sent": true,
+      "newLogs": [
+        "No one called NoSuchUser is online."
+      ],
+      "tail": " to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nNo one called NoSuchUser is online.\n\nAttack what? Pick a target or type /attack <name>.\n\nUnknown command: /target. Type /help for a list of commands.\n\nUnknown command: /foobar. Type /help for a list of commands.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/follow NoSuchUser",
+      "sent": true,
+      "newLogs": [
+        "You can only follow members of your group."
+      ],
+      "tail": "rta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou can only follow members of your group.\n\nNo one called NoSuchUser is online.\n\nAttack what? Pick a target or type /attack <name>.\n\nUnknown command: /target. Type /help for a list of commands.\n\nUnknown command: /foobar. Type /help for a list of commands.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/trade NoSuchUser",
+      "sent": true,
+      "newLogs": [
+        "You don't see NoSuchUser here."
+      ],
+      "tail": "es of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou don't see NoSuchUser here.\n\nYou can only follow members of your group.\n\nNo one called NoSuchUser is online.\n\nAttack what? Pick a target or type /attack <name>.\n\nUnknown command: /target. Type /help for a list of commands.\n\nUnknown command: /foobar. Type /help for a list of commands.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    },
+    {
+      "cmd": "/guild deposit 1",
+      "sent": true,
+      "newLogs": [
+        "You are not in a guild."
+      ],
+      "tail": "tles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou are not in a guild.\n\nYou don't see NoSuchUser here.\n\nYou can only follow members of your group.\n\nNo one called NoSuchUser is online.\n\nAttack what? Pick a target or type /attack <name>.\n\nUnknown command: /target. Type /help for a list of commands.\n\nUnknown command: /foobar. Type /help for a list of commands.\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nQuest in progress\nMarta\nMarta's General Goods\nShop\nQuest"
+    }
+  ],
+  "initial": {
+    "scene": "Marta's General Goods",
+    "coords": "3, 0",
+    "zone": "Hollowbrook"
+  }
+}

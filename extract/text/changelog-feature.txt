@@ -1,0 +1,783 @@
+Weirholt
+Wiki
+Changelog
+Register
+Log in
+What's new
+Changelog
+Every update to the world, newest first.
+Search the changelog
+All
+New
+Balance
+Fix
+Interface
+88 updates match.
+Nothing matches that. Try another word or category.
+New
+15 Dec 2026
+Train your companions
+Your companions' points and rotations can now be managed while you play.
+The Character Sheet has a tab for each companion: spend their stat and ability points, unlock and rank up their skills and spells, or respec them.
+On a companion's tab, Rotation opens the rotation editor for that companion. They fight with what you save there straight away.
+New
+14 Dec 2026
+Bring your other characters along
+Up to two of your other characters can travel with the one you play.
+Pick them under Bring along on the characters page. They join you when you start playing and leave when you stop.
+They join your group, follow you from room to room and fight what you fight, each with its own saved rotation. Healers heal the group.
+When you accept or hand in a quest, they do too, if they can. They earn experience and quest rewards; loot and gold go to you, but a companion still gets the quest items it needs.
+New
+10 Dec 2026
+Every quest in the wiki
+The wiki has a Quests page: every quest in the world, lowest level first, with who gives it and where, what it asks, what it pays and which quest must come before it.
+Pick one of your characters to see which quests it has completed, is working on or hasn't started, and show only the completed ones or the rest.
+The quest journal on the play screen has an All quests link that opens the page with the quests you haven't completed.
+New
+10 Dec 2026
+Priest: every change so far
+The Priest stands in the front rank with a mace, healing and blessing whoever fights beside it.
+Mail, not robes: Priests wear the hauberks, helms and greaves of the Warrior and Paladin. Acolyte Vestments are now Acolyte's Mail. More strength and health, less wisdom and mana.
+Fervor (level 1): each weapon blow that lands gives a stack for 10 seconds, up to 5. Your next healing spell (Mend, Holy Light, Prayer of Healing) uses them all: each makes it 10% stronger and 15% quicker to cast. Rotations can check your Fervor.
+Smite: a blow of your weapon, 130% weapon damage plus holy light, with no cast time.
+Penitent Blow (level 3): an 80% weapon strike that heals whoever in your group, in the room, is most hurt for 125% of its damage.
+Blessing of Might (level 4, 5 ranks): an ally gets +1 accuracy, 2% more weapon damage and +2 strength a rank for five minutes. It and Blessing of Warding replace Blessing: whoever had learned Blessing has every point spent on it back.
+Quiet Light (level 8, 10 ranks): your healing draws 3% less threat a rank.
+Hymn of Battle (level 9): you and your group in the room get +5 accuracy and 10% more weapon damage for 30 seconds.
+Prayer of Healing (level 12): heals you and every member of your group in the room.
+Blessing of Warding (level 12, 5 ranks): an ally gets +3 armor, +2 constitution and 1 health every 5 seconds (in a fight too) a rank for five minutes. An ally can carry both blessings.
+Ward of Faith (level 16): a fifth of the damage an ally does becomes a shield on them for 20 seconds.
+Dawnbreaker (level 18): a 200% weapon strike that uses up your Fervor and heals you and your group in the room for 4% of maximum health a stack.
+Dawn's Mercy (level 20, 10 ranks, 5-minute cooldown): heals an ally for half their maximum health, and 5% more a rank above the first. No mana, no crit.
+Ranks: Mend, Smite and Holy Light go to 8; Divine Grace (+2 dodge) to 3.
+New
+9 Dec 2026
+The end of the war: the Ashmark and the Margrave's Camp (levels 74-80)
+The war goes home with the host. Go east over the top of the Ashen Gap, once you have taken the Gap Fort.
+The Ashmark (levels 74-79): the Margrave's own country, a thin land of empty granaries and fields nobody has sown. The reserve and the household hold it: standard-bearers bless the soldiers round them, Kindlers on the Tors shell the road, riders charge from the Horse Commons, and the household holds the Ash Bridge shut. The Ashwater Ford goes round it.
+Coldharbour, the vanguard's camp in a drovers' village: a wagon with gear for 75-77, tier 5 crafting, storage, and a teleport once you have reached it (*Thin Fields*). Down the Hospice Lane, the Menders' hospice is safe ground too.
+The Margrave's Camp, a raid for up to ten players of level 78 or more, from the palisade before his seat: the Captain of the Palisade, the Master of the Horse, the Great Engine, the Kindler Abbess and the Margrave himself. Shieldwalls, chargers and artillery now work inside raids and dungeons too.
+8 new quests, ending with Terms: the Margrave signs, and you take the news home to Crownhythe.
+New
+9 Dec 2026
+The war goes on: Saltreve and the Ashen Gap (levels 62-74)
+The war moves east, past the Brede. Take the Saltreve Road from the end of the Brede Crossings.
+The Siege of Saltreve (levels 62-68): the host is dug in round the last walled town before the hills. Get in by the postern at the end of their own trench, then break the siege from inside: the sappers under the wall, the Great Battery on Copse Hill, and the Siege-Marshal in his pavilion.
+Saltreve, the town inside the walls: shops with gear for 63-65 and 69-71, tier 5 crafting, and a teleport once you have come in by the postern (*Postern*).
+The Ashen Gap (levels 68-74): the pass the host goes home by. A fort holds every turn of the road, and the way round each is a goat path up onto the Heights, where Kindlers and archers shoot down on the road. At the top, the Gap Fort.
+A war horn now warns of anything that charges you, not only riders: the siege hounds and the Gap's skirmishers charge too.
+11 new quests. The Ashmark itself comes later.
+New
+9 Dec 2026
+The war in the east (levels 50-62)
+An army from the Ashmark, over the mountains, has come down into the King's lands and is taking the harvest. Go out by the Ox Gate at the east end of Crownhythe.
+Two new areas: the Fallow March (levels 50-56), farmland full of refugees and the host's foragers, and the Brede Crossings (56-62), a river the host holds at all four crossings.
+Haysend Muster, the King's war camp: shops with gear for 50-60, tier 4 crafting, storage, and a teleport once you have your commission (*Mustered*).
+The host fights like an army. Menders heal and bless the soldiers round them and walk over to a fight in the next room: take them first. Kindlers throw burning stones at a room a few rooms away; you are warned which way it is coming from, and stepping out in time makes it miss. Shieldwalls hold a bridge or a ford shut until the last of them falls, and there is always a way round. Riders wait at their posts and charge when you come near, with a war horn first.
+23 new quests, from Dame Rosamund in the palace to the Ferry Captain's landing. Saltreve, the Ashen Gap and the Ashmark come later.
+New
+9 Dec 2026
+The last chapter: down to the sea (levels 40-50)
+The story ends. Follow the Great Conduit down from Tarnholm to Crownhythe, the King's city at the mouth of the Sallow.
+Four new areas for levels 40-50: the Conduit Hills with the posting inn Gauntry, the Sallow Levels with the river village of Ebbing, the King's Approach and Crownhythe itself, the biggest town in the game.
+The way past the Weir at the end of the Withy Fen is open.
+The King's Cistern, the first raid: up to ten players, level 48, under the palace.
+Dungeons can now take a group of up to ten.
+Gear, shops and tier 4 crafting stations for the 40s and 50s, and a teleport to Crownhythe once you reach it.
+King Gyrth has gone home to his palace in Crownhythe, and A Royal Table went with him (now level 47).
+New
+8 Dec 2026
+Dikles: every change so far
+The Dikles is built on two lines of poison, and can turn them into healing.
+The lash: Thorn Lash (level 1) swings your staff and poisons the foe for part of your weapon damage every 2 seconds, 3 times. Envenomed Rend (40) and Serrated Lash (75) hit harder, and each replaces the one before on your hotbar and in your rotation.
+The rot: Taint (level 1) stacks: twice from rank 1, one more at ranks 3 and 5, up to 4. Septic Burn (25) and Necrotic Ichor (60) are stronger rots that replace it. All grow with your level and take 2 seconds to cast.
+Leechroot (level 3): roots of rot damage a foe every 2 seconds for 12 seconds, and half of what they do heals you.
+Soothing Tincture (level 5) and Restorative Vapor (40): for a while your poisons do less damage, but part of what they do heals whoever in your group, in the room, is worst hurt (you, when alone).
+Rot Attunement (15) and Necrotic Volatility (50) let your damage over time crit. Nothing else does.
+Combat Meditation (10) keeps some of your mana coming in a fight, and Staff Mastery goes to 10 ranks of accuracy.
+Every skill goes to rank 10, and each tier needs the one before it at rank 10.
+Leeching Rot, Blight, Plague, Spore Cloud, Wither, Entangling Roots, Renewal, Lifebloom, Verdant Bloom, Thick Bark and Meditate are gone.
+New
+8 Dec 2026
+Spiritmancer: every change so far
+The Spiritmancer calls spirits to do the fighting. What a spirit kills is your kill.
+Spirits: the quick Ember Wisp, the Stone Guardian that draws its victim's attacks, the Grave Moth whose dust eats at what it touches, the slowing Chill Shade, and the Ancestral Champion, now learned at level 100. Summoning trains Spirit Summoning, which makes them hit harder.
+Bound spirit: the first spirit you call is bound to you and stays until it's slain or sent away.
+Souls: every kill that gives you experience gives a soul, up to 3. While your bound spirit is out, calling another spends a soul, and that one stays only for its spell's time. With no soul, the new spirit takes your bound one's place.
+Communion: your spells do 10% more damage for every spirit you have out.
+Spirit Lash (level 4): every spirit you have out strikes your foe at once, for 150% of its blow.
+Spirit Bond (level 5, 3 ranks): your spirits have 10% more health and hit 10% harder a rank.
+Possess (level 11): your sturdiest spirit hits 50% harder and swings 50% faster for 10 seconds.
+Soul Feast (level 14): draw your sturdiest spirit back in and get back the health it had left, plus 10% of your maximum health.
+Spirit Link (level 18): for 15 seconds, 30% of every blow on you goes to your guardian, or your sturdiest spirit.
+Wraith Form (level 22, 5 ranks): when one of your spirits is slain, your spells do 5% more damage a rank for 10 seconds.
+Host of the Dead (level 25): for 20 seconds calling a spirit costs no soul, you can hold two more, and your spells cast in a tenth of the time.
+Spirits stay with you: they follow you into the next area, through teleports and in and out of dungeons, with the health and time they had left, and wait through a dropped connection or a refresh. They still fade when you log out or die, and don't come into the arena or a trial. Their time left counts down by the second.
+Ranks: Spirit Bolt, Call Ember Wisp and Call Ancestral Champion go to 8.
+Rotations can check your Souls and Communion stacks.
+New
+8 Dec 2026
+Assassin: every change so far
+The Assassin fights with a dagger in each hand and lets poison do the work.
+Dual wielding: a second dagger in the off hand swings on its own timer for half its damage. Its bonuses count in full, and both hands train your Dagger proficiency.
+Energy, not mana: 100 at every level. You gain 1 a second, in a fight or out of one, and 5 for every auto-attack that lands, with either hand. It stays as it is when you die, change zones or log out, and fills when you level up. Mana potions and spells do nothing for it.
+Coatings last five minutes, one at a time, and need a dagger: Deadly Poison poisons with every hit, Crippling Poison slows and blinds, and Leeching Venom heals you for half what it does.
+Venom Strike costs no energy and does 180% weapon damage to a poisoned target. Each one that lands gives a stack of Venom, up to 5, for 20 seconds.
+Eviscerate (level 5): 80% weapon damage, 20% more for every 10 energy left after its 40 cost, and 40% more for every Venom. It spends all your energy and all your Venom. No cooldown.
+Assassinate hits much harder against a poisoned target, and Garrote (level 18) stops a foe attacking for 2 seconds while it bleeds for 12.
+Double Attack (level 20, 10 ranks): a 2% chance a rank that an auto-attack is followed at once by a second.
+Damage abilities go to rank 10, 10% more damage a rank, and cost 1 more energy a rank (2 for Poison Vial and Assassinate).
+Rotations can check your energy and your Venom stacks.
+New
+8 Dec 2026
+Paladin: every change so far
+The Paladin is a tank with a hammer in one hand and a shield in the other.
+Shields block: a blocked blow does half damage, and your block chance shows on the character sheet. The Training, Pine and Oak Shields are Paladin shields.
+Hammers are their own type of weapon, with their own proficiency. Hammer Strike and Judgement need one; Shield Bash (which staggers its target) and Shield Slam need a shield and hit harder the heavier it is.
+Holy Bulwark raises your block, Sacred Renewal heals you over time (16 mana), and Challenge makes an enemy attack you.
+Aura of Mercy (level 8) and Aura of Cinders (level 11), 10 ranks each: five-minute auras that pulse every 5 seconds. Mercy heals you and your group in the room for 1 a rank; Cinders burns every enemy in the room that is fighting you or your group for 1 fire damage a rank (every enemy, with auto-grind on aggressive). Both can be up at once.
+Oaths (level 10, 10 ranks): swear one, and it rules out the other.
+Oath of the Wall, for tanks: +1% block, +1 armor and 10% more threat a rank. Bulwark: every blow you block heals you for 1% of your maximum health a rank, and your shield stops 3% more of it a rank: 80% at rank 10 instead of half.
+Oath of Embers, for damage: +1% crit and +1 damage to every weapon hit a rank. Kindling: every Hammer Strike or Judgement that lands sets the foe burning with holy fire for 9 seconds.
+Consecrate (level 18): every enemy in the room burns with holy light for 15 seconds and turns to fight you.
+Lay on Hands (level 20): you or someone in your group gets back 40% of their maximum health at once. 5-minute cooldown.
+Double Attack (level 20, 5 ranks): a 2% chance a rank that an auto-attack is followed at once by a second.
+A little more strength and charisma, a little less wisdom.
+Ranks: Hammer Strike, Judgement and Sacred Renewal go to 8; Devotion (+3 armor) and Stalwart (+15 maximum health) to 3.
+New
+8 Dec 2026
+Mage: every change so far
+From level 10 a Mage learns one of three masteries (10 ranks). Learning one rules out the other two; a respec lets you choose again.
+Fire Mastery: your fire spells do 13% more damage, burning included. Each fire crit gives a stack of Heating Up for 10 seconds, up to one a rank: +2% crit chance and +5% crit damage a stack. Each stack, up to 5, also makes Fireball and Pyroblast cast 15% faster and cost 10% less mana.
+Ice Mastery: every frost spell that hits Chills its target for 10 seconds, -10% attack speed a stack. At 5 stacks it turns Brittle for 10 seconds: -50% attack speed, and each frost spell that hits it bursts into ice shrapnel for 60% of the hit's damage (10% more a rank above the first), split among every enemy in the room.
+Arcane Mastery: each arcane spell gives a stack of Arcane Charge for 10 seconds, up to 5. Each makes your spells hit 5% harder (1% more a rank) and cast 5% faster, but cost 20% more mana.
+Slows on monsters have diminishing returns: the strongest counts in full, the next half, and so on, and nothing is slowed by more than 60%.
+Also new or changed:
+Frostbolt (level 3): a frost bolt that slows its target's attacks by 10% for 6 seconds, gaining 2 damage a level.
+Fireball has no cooldown.
+Frost Nova (level 14, 5 ranks): frost damage to every enemy in the room, frozen for 2 seconds.
+Arcane Unbinding (level 15, needs Arcane Mastery): an arcane blast that does 40% more damage for every Arcane Charge you have, then spends them all.
+Pyroblast (level 18): a 3-second cast for the Mage's hardest blow, leaving its target burning for 12 seconds.
+Combat Meditation (level 10, 10 ranks): 5% of your normal mana regeneration a rank keeps coming in a fight.
+Frost Armor: with a mastery, 5 more armor a rank. With Ice Mastery, each blow that lands on you has a 3% chance a rank to freeze its striker for a quarter of a second a rank.
+Arcane Shield: +20 armor, 10 more a rank, for 15 seconds, or 40 at rank 5. Arcane Mastery triples the armor.
+Ranks: Magic Missile, Fireball and Pyroblast go to 8; Arcane Reflexes (+3 dodge) to 3.
+New
+8 Dec 2026
+Warrior: every change so far
+The Warrior is a two-handed fighter on rage: harder-hitting than the Paladin, with no shield to hide behind.
+Rage is a red bar from 0 to 100 that pays for your skills. Every swing that lands gives 8, every blow you parry gives 5, and taking damage gives 5 for every tenth of your maximum health you lose. It starts empty, drains 2 a second out of a fight, and potions or spells that restore mana do nothing for it. Rotations can check it like mana.
+Swords take both hands: they swing slower and hit much harder, and nothing goes in the off hand beside them.
+What a Warrior learns:
+Bash (level 1, 8 ranks): full weapon damage and a stun of half a second a rank. 10 rage, 10-second cooldown.
+Sword Mastery (level 1, 5 ranks): +1 accuracy and +1 damage a rank with a sword.
+Heroic Strike (level 3, 8 ranks): 300% weapon damage for 15 rage, no cooldown. It's where spare rage goes.
+Outrage (level 5, 3 ranks): +50% threat from everything you do, a rank.
+Parry (level 5, 10 ranks): a 2% chance a rank to turn a melee blow aside, and 1% more for every 5 strength above 10, up to 40%. Needs a weapon in hand.
+War Cry (level 10, 10 ranks, 60-second cooldown): for 20 seconds your group in the room does 2% more physical damage a rank and the foe loses 1 accuracy a rank. It gives you 20 rage.
+Battle Fervor (level 10, 5 ranks): 4% of the damage you do a rank becomes a shield that soaks up damage taken, up to your maximum health. After a fight it fades, but never below a tenth of your maximum health, so you start the next fight with that much.
+Adrenaline Rush (level 15, 6 ranks): for 20 seconds you swing 20% faster and Battle Fervor's shield builds twice as fast. It gives you 30 rage. 3-minute cooldown, 10 seconds less a rank.
+Cleave (level 18, 8 ranks): 70% weapon damage to every enemy in the room. 20 rage, 4-second cooldown.
+Double Attack (level 20, 10 ranks): a 2% chance a rank that an auto-attack is followed at once by a second.
+Riposte (level 20, 10 ranks, needs Parry at rank 5): a 4% chance a rank to strike straight back after a parry, and 1% more for every 5 strength and constitution together above 20, up to 75%.
+Seasoned Fighter (level 25, 3 ranks): +1 maximum health for every 10 levels of weapon proficiency you have, all weapons together, and +1% parry for every 100, a rank.
+Enraged Regeneration (level 30, 10 ranks): for 50 rage and no cooldown, for 10 seconds 25% of your resting health regen a rank keeps coming in a fight, and your HP5 heals 10% more a rank: 250% and twice at rank 10. Out of a fight it never slows your resting.
+Taunt, Shield Wall, Battle Cry, Whirlwind, Toughness and Flurry are gone.
+New
+8 Dec 2026
+Creatures cast spells, and bosses shrug off stuns
+Some creatures and most bosses now have mana and spells: heavy fire and frost blasts, heals on themselves and their allies, buffs, and debuffs on you, your group or the whole room. Others have instant skills that land with no warning.
+A creature's mana shows as a blue bar under its health, and a spell being cast fills a bar under its name. Stun it before the bar fills and the spell is lost.
+Bosses now have a chance to shrug off a stun entirely, as well as shortening the ones that take. Examine a creature to see its mana and how it takes stuns.
+New
+7 Dec 2026
+A mace from Brother Wystan
+How Far Down (level 14) now also gives the Sounding Rod: a level 14 mace, 8–13 damage and +2 WIS. Until now, the next mace after the Oak Mace dropped from a boss at level 18.
+If you've already turned the quest in, you won't get the new reward.
+New
+6 Dec 2026
+weirholt.com opens on the login page
+Going to weirholt.com now takes you straight to the login page, or to your characters if you're already logged in.
+New
+6 Dec 2026
+A new front door and character screen
+Logging in and signing up: the form now sits beside the world as it is right now: who's online, how many adventurers there are, and the latest news. Switch between Log in and Sign up with the tabs at the top.
+Your characters: pick one from the list on the left to see it in full, with its health, gold, experience to the next level and the quests it has under way, then press Play.
+A new character takes two steps: choose a class, then a name.
+New
+6 Dec 2026
+Health and mana every 5 seconds
+Some gear now has HP5 or MP5: health or mana that comes back every 5 seconds, even in the middle of a fight. Your character sheet shows your total once you wear any.
+Five quests now give a piece of it:
+The Dammed Creek (level 2): Reed Band, a ring with HP5 1.
+A Pick for Hire (level 4): Miner's Mittens, +1 CON and HP5 2.
+Word Downstream (level 10): Waystone Ring, +1 WIS and MP5 2.
+The Count (level 12): Clerk's Gloves, +1 INT and MP5 3.
+The Collars (level 20): Kennelman's Jerkin, +2 CON, HP5 4 and MP5 2.
+If you've already turned one of these quests in, you won't get its new reward.
+New
+5 Dec 2026
+Any class can wield any weapon
+Weapons have no class any more: anyone can wield any weapon. Armour and off hands still belong to classes.
+Every class has a weapon mastery for its own kind of weapon (Sword, Staff, Mace, Dagger or Hammer Mastery, 5 ranks): +1 accuracy and +1 damage a rank, but only while that weapon is in your main hand.
+Skills that need a weapon (a hammer, a dagger) still need it.
+Every weapon swings more slowly than it used to (see "Every weapon swings more slowly").
+New
+4 Dec 2026
+Commands start with /
+Every command now starts with a slash: /help, /look, /n, /cast fireball, /g on my way. Anything you type without one is chat, sent to your default channel, even when it starts with a command word, so "look at this" is said, not looked at.
+'hello still says hello to the room, and the buttons and hotkeys work as before. Type /help for the full list.
+New
+4 Dec 2026
+Rotations can count your stacks
+The rotation editor has a new condition, Stacks on me of: how many stacks of an effect you carry. A Mage can also pick their mastery's effects in a condition: Heating Up or Arcane Charge on you, Chilled or Brittle on your target. For example: cast Fireball if Stacks on me of Heating Up ≥ 5.
+Stacks on target of now counts Chilled's stacks too.
+New
+4 Dec 2026
+Up the race: the fells, the pass and Tarnholm
+The third chapter, for levels 25 to 40. Ask Brother Tolan in Sallowford where the Old Race comes from.
+The Bracken Fells (25-35): high country east of the Old Race, over 2,000 rooms across open fell, raised ground and caves, with the drovers' inn at Hagg End and the hamlet of Clowder Fold.
+The High Coll (35-40): a mountain pass climbed floor by floor, with the Hospice of the Coll halfway up.
+Tarnholm: the third city, with shops for levels 36-40, the best crafting stations in the world, a guild registrar and a teleport once you're over the top.
+The Fount: a dungeon for five at level 40.
+Some places hide a way that no exit shows. Type search where something seems off.
+Two things from the Underwell finally have a use.
+New
+1 Dec 2026
+Guild workshops
+Guilds can build workshops on their land, and the crafts finally have somewhere to go.
+Seven to build, one of each: the Smithy (furnace and anvil), Sawmill (sawpit and workbench), Brickworks (kiln and mason's bench), Tannery, Weaving Shed, Apothecary and Kitchen.
+They're built from crafted goods in guild storage: nails, planks and beams for the frame, and bricks, cut stone, mortar, hinges, iron, rope, leather, linen or vials for the rest. The leader or an officer stands on claimed land and builds from the Compound window, or types workshop smithy.
+Each goes up to level 5. A workshop's stations are better than any in the world, and get better with every level: faster work, and fine pieces more often.
+Claiming land in rings 3 to 5 now takes planks, bricks and beams instead of pelts and claws, and Guild Hall upgrades past level 3 take nails, beams and bricks too.
+New
+1 Dec 2026
+Alchemy and Cooking
+Two more crafts, and three more herbs to pick.
+Cooking at Marta's hearth in Hollowbrook: roast meat from raw meat or venison, Nettle Soup (health and mana) and, from Cooking 18, Myrtle-Smoked Venison.
+Alchemy at Old Ysolde's alchemy bench: minor healing and mana potions, then healing and mana potions, and from Alchemy 30 Greater Healing Potions. Potions go in clay vials from the kiln. Alchemy needs a pestle: everyone has one, Brannoc sells another, and better ones can be smithed.
+New herbs: Yarrow (Herbalism 10) in the Frosted Clearing and on Jack Pine Ridge, Bog Myrtle (15) in the Tamarack Muskeg, and Wintergreen (25, bronze sickle) under the Hartwood's oaks.
+A good batch makes an extra portion or potion. The Poachers' Camp and the Wardens' Lodge in the King's Chase have a better hearth and bench.
+New
+1 Dec 2026
+Crafted gear, and how well it turns out
+The crafts now make gear: swords, helms and gauntlets at the anvil, shields at the workbench, gloves, caps and leggings at the tanning rack and robes at the loom. They are the pieces the shops sell, but a crafted one comes out:
+Poor (85%), Normal, Fine (110%), Superior (120%) or Masterwork (135%), scaling its armour, damage and bonuses. The quality is in its name: *Fine Bronze Sword*.
+The further your skill is above the recipe's level, and the better the station, the better the work tends to be. A Masterwork piece also rolls a bonus affix, and everyone online hears about it.
+A piece keeps its quality in storage and in trades. Selling all of an item leaves crafted pieces better than Normal alone, as it does pieces with affixes.
+New
+1 Dec 2026
+Herbalism, leather and linen
+Three new skills, and the Trapper's Cabin in Tamarack Reach has a tanning rack and a loom to use with them.
+Herbalism is a new gathering skill: pick Nettles in the Frosted Clearing and by the Beaver Pond, and Wild Flax on the Cart Trail and at the Edge of the Reach (level 5). It needs a sickle.
+Leatherworking at the tanning rack turns boar hides, wolf pelts and red deer hides into Leather, with Tanning Bark cut from spruce at a workbench, and leather into Straps and Grips. It needs a knife.
+Tailoring at the loom spins flax into Linen Thread and weaves it into Linen, and twists nettles into Rope. It needs a needle.
+Everyone has a starter sickle, knife and needle in new tool slots. Brannoc sells them, and they can be smithed in bronze, iron and steel.
+The Wardens' Lodge in the King's Chase has a better tanning rack and loom.
+New
+1 Dec 2026
+Masonry: stone, clay and the kiln
+Cold Creek in Tamarack Reach has a kiln and a mason's bench, and Masonry to work them.
+Everyone has a Mason's Chisel in a new tool slot; the mason's bench needs it. Brannoc sells another for 1 gold, and bronze, iron and steel chisels can be smithed.
+Mine Stone on the Snowfield and Jack Pine Ridge (Mining 5), dig Clay at Cold Creek and the Beaver Pond (Digging 5) and Sand at the Log Bridge and Cold Creek (Digging 10).
+At the kiln, burn pine logs into Charcoal, then fire Bricks (Masonry 8) and Clay Vials (12). At the bench, dress Cut Stone and mix Mortar (5).
+The Charcoal Hearths in the King's Chase have a better kiln and bench.
+New
+1 Dec 2026
+Carpentry, and new woods to cut
+There's a sawpit and a workbench by the Log Bridge in Tamarack Reach, and Carpentry to use them with.
+Everyone has a Woodworker's Saw in a new tool slot, and carpentry needs it equipped. Brannoc sells another for 1 gold, and bronze, iron and steel saws can be smithed like the other tools.
+Saw logs into Planks and Beams, and work them into Handles at the workbench.
+Tools at the anvil are now made from 3 bars and a handle instead of pine logs.
+New woods: Spruce in Spruce Wood and at the Edge of the Reach (Woodcutting 5), Tamarack in the muskeg (15, bronze axe), Hazel in the King's Chase Coppice (20, bronze axe) and Old Oak in the Hartwood (30, iron axe). Better wood gives more for the same work.
+The Wardens' Lodge in the King's Chase has a better sawpit and workbench: work there is faster and turns out well more often.
+New
+1 Dec 2026
+Bronze, iron and steel tools
+Brannoc's anvil now makes better tools, and better tools work faster.
+Every character has a Smith's Hammer in a new tool slot, and smithing needs it equipped. Brannoc sells another for 1 gold.
+Smith an axe, pickaxe, shovel or hammer in bronze (Smithing 8), iron (18) or steel (28), from 3 bars and 2 pine logs each.
+Each tier is 10% faster than the one before: a steel tool works in 70% of the time. A better hammer smiths faster too.
+Iron veins run through the Rime Gallery and Blue Ice Passage of Rimefall Hollow. They need Mining 15 and a bronze pickaxe or better; a padlock on a node shows what it asks for.
+At the furnace, Iron Bars take Smelting 15 (2 iron ore, 2 coal) and Steel Bars Smelting 25 (an iron bar and 2 coal).
+The Tools tab shows each tool's tier.
+New
+1 Dec 2026
+Smelting and Smithing at Brannoc's forge
+Brannoc's forge has a furnace and an anvil, and anyone may use them. They're listed under Stations in the room; click one, or type craft, to see what it makes.
+Tin veins and coal seams now turn up in Tamarack Reach beside the copper.
+At the furnace, Smelting turns copper ore and coal into Copper Bars, and from level 5 copper, tin and coal into Bronze Bars.
+At the anvil, Smithing makes Nails from copper bars and, from level 5, Rivets from bronze. Hinges need level 10.
+Each craft takes a few seconds, and you can queue 1, 10 or all you have the materials for: craft copper bar all. A fight pauses it; walking away stops it.
+The more levels you have over a recipe, the faster you work, and the more often a batch turns out fine or better and gives a little extra.
+Both skills go to level 50 and show on the Character Sheet under Crafting proficiencies.
+New
+30 Nov 2026
+Filter cards and hunts by zone
+The Cards window has a zone picker: choose a zone to see only the cards found there (dungeons included), and how many of them you own.
+The Hunt window has one too. With a zone chosen, the list shows only what lives there, and a hunt you start keeps to that zone: it walks there if it has to, and leaves the same creatures alone anywhere else.
+New
+30 Nov 2026
+Kill ten of a creature to hunt it
+Hunting a creature no longer takes its card. Kill 10 of a kind and that character can hunt it.
+The Hunt window lists every creature you have started on, with your count (7/10) and how many are left. You're told in the console when one unlocks.
+A kill counts for everyone in the room who shared it: the whole group, and everyone who fought a world boss. Kills made before this update weren't counted.
+Each character keeps its own count.
+If your account owns a creature's card, the characters you have now can still hunt it.
+Creature cards still drop and still complete sets. The set bonuses are what they are for now.
+Auto-gathering is unchanged: it still takes the node's card.
+New
+30 Nov 2026
+Weapon damage and weapon speed tinctures
+The tinctures dungeon bosses leave can now work on a weapon's own damage or speed.
+Weapon Damage tinctures named for a hand move both ends of a weapon's damage up or down by 1. Weapon Speed tinctures make it swing 0.1 seconds faster or slower. As with the others it's an even gamble, and it lasts.
+Each is made for one hand: *Main-hand* or *Off-hand*. Any weapon held there will do, and only that weapon changes.
+A weapon can't be made to swing faster than once every half second.
+New
+30 Nov 2026
+Leave the dungeon together
+When a group's leader walks out of a dungeon, everyone in the group who is inside it walks out with them, even in the middle of a fight.
+A member's auto-run carries on if the run was cleared, and is called off if it wasn't.
+New
+30 Nov 2026
+Groups of up to twenty
+A group can now hold twenty adventurers, enough to take on a world boss together.
+Dungeons are still built for five. When a bigger group goes in, the first five share the run and anyone after them is told it is full.
+The Group tab shows how many you are, and scrolls when the list gets long.
+New
+30 Nov 2026
+Quest marks on the map
+The minimap now shows where your quest business is.
+A yellow ! marks someone with a quest for you.
+A yellow ? marks someone you can hand a quest in to. It wins over a ! in the same room.
+Someone beyond the edge of the map is pinned, faded, to the edge in their direction, so you always know which way to walk. Hover a mark to see what it is.
+New
+29 Nov 2026
+The level cap is now 100
+The level cap is now 100, up from 50. Every level still earns a stat point and an ability point.
+New
+29 Nov 2026
+The King's Chase and the Pale Mother
+A new zone for levels 18 to 25, south of Tamarack Reach: the King's Chase, the royal forest where the King's wyrms are bred. It is the largest zone in the game by far.
+Walk in from the south edge of the Reach's spruce. The King's Ride runs straight down the middle, from the Wardens' Lodge at the top to the Mother's Pit at the bottom, and the country gets harder the further down it you go: the Hartwood, the Coppice over the water, the Sinks and the Brood Scar.
+At the Wardens' Lodge, Corwen Hale and Tamsin Reed have eleven quests between them, one of them a daily, and Goodwife Orla keeps a larder of food and potions.
+Three named creatures are worth looking for: Old Ninetines, Black Wat and the First Brand.
+Three new card sets: *The King's Chase*, *Poachers* and *The Brood*.
+At the bottom of the ride waits the game's first world boss, the Pale Mother. She is built for a crowd of about twenty, can't be stunned, and has a blow for her target and two that hit everyone around her.
+Everyone who fights her (or heals someone who does) shares the kill: each gets the full experience, their own gold and their own roll at her loot, and the kill counts for all their quests. You don't need to be in one group.
+Everyone online hears when she falls. She comes back two hours later.
+New
+28 Nov 2026
+Followers go into dungeons with you
+When you follow someone in your group and they step into a dungeon, you now go in right after them, into the same run. Before, you were left standing at the entrance.
+If a mob has you pinned, you go in as soon as you can move.
+You still need the dungeon's level to get in.
+New
+28 Nov 2026
+Dungeon mastery and auto-run
+Every dungeon now keeps track of how well you know it.
+Land the killing blow on 100 of its creatures and 10 of its bosses to master it. Your progress shows on the dungeon's entrance and while you're inside. In a group, a kill counts only for whoever lands the final blow.
+Once you've mastered a dungeon, Auto-run plays it for you. It walks you to each creature in turn, saving the boss for last, and fights with auto-grind. When the run is cleared it walks you out and takes you back in for another.
+The fights are real, so the loot is too. If you fall, the auto-run stops. Stop it yourself any time with the Stop button or autorun stop.
+Start it from the entrance or from inside the dungeon, with the button or by typing autorun (or ar).
+New
+28 Nov 2026
+Tinctures from dungeon bosses
+Dungeon bosses sometimes drop a tincture, a new kind of item that changes a piece of your gear for good.
+Each is made for one slot and one stat, and named for them: a *Cloudy Head Strength Tincture* works on the strength of what you wear on your head.
+Use it from your backpack. The piece worn in that slot must already have some of the stat.
+It's a gamble: half the time the stat goes up by 1, half the time down by 1. The change stays with the piece, in storage and in trades too.
+Cloudy is the only quality for now.
+New
+27 Nov 2026
+Every guild compound comes with its Guild Hall
+Your guild's compound now starts with a level 1 Guild Hall on its centre square, free. Guild perks can be spent there straight away.
+The centre square is still the gate: you leave for town from inside the hall.
+Guilds that hadn't built a hall get one on their centre square. A hall your guild already built moves there and keeps its level; the land it stood on stays yours.
+Upgrading the hall works as before.
+New
+27 Nov 2026
+Creatures give chase
+Walking away from a fight no longer ends it on the spot.
+A creature fighting you follows you into the next room and keeps attacking.
+It chases you up to three rooms from where the chase began. Get further than that and it gives up and walks back.
+Once it has nobody left to fight, it walks back the same way, and it attacks anyone it finds on the way if it's aggressive.
+Bosses never leave their rooms, and a creature that is frozen, bound or stunned can't follow: Frost Nova, Entangling Roots and Garrote are good ways to get clear.
+Nothing follows you into another zone.
+New
+27 Nov 2026
+The wilds come alive
+Creatures no longer wait on one spot for you to find them.
+Out in the wilds, everything that lives in a stretch of country turns up anywhere in it and wanders about: beavers all over the Beaver Pond, hares and grouse through the Spruce Wood, herons along the Still Water.
+The Low Road's deserters keep to their camp round the toll house, but move about inside it.
+In the dungeons the creatures roam their part of the halls too, so a quiet room may not stay quiet. Bosses stay where they are.
+Named creatures, such as the bull moose of the muskeg, still keep to their own ground.
+A creature in a fight, or stunned, stays put. One that wanders in on you behaves as it would anywhere: if it's aggressive, it attacks.
+New
+25 Nov 2026
+The Guild Hall
+Guilds can now build a Guild Hall on their land, and guild perks are spent there.
+Building it: the leader or an officer stands on claimed land (not the Gate), opens the compound's Map and presses Build the Guild Hall (or types hall build). It costs 200 Pine Logs, 200 Dirt and 100 Copper Ore from guild storage.
+Perks are spent in the hall: spending or resetting perk points now happens only while standing in your Guild Hall. The guild window still shows your perks anywhere. The leader and officers can both spend them now.
+Perk cap: a perk now holds 5 points with a level 1 hall, and every hall upgrade adds one more. Upgrade the hall from inside it (Upgrade the hall on the Map, or hall upgrade). Each level costs more, with Wolf Pelts from level 3 and Bear Claws from level 5. There is no top level.
+Points you already spent are kept, even above 5. They just can't go higher until your hall's cap passes them. A reset gives every point back, but they can only be spent again up to the hall's cap, so the reset button warns you first.
+Guilds without a hall keep their perks, but can't spend new points until they build one.
+New
+25 Nov 2026
+Guild compounds
+Every guild now has its own land. From Hollowbrook or Sallowford, press the new Compound button in the top bar (or type compound) to walk out to it.
+It starts small: one square, the Gate, in the middle of an 11 by 11 grid. Only members of the guild can go in.
+Clearing land is a chore for everyone: pines, hills and rock outcrops stand on most of the land around you. Any member can work the ones next to the guild's land with the right tool (axe, shovel or pickaxe). It gives skill XP and nothing else: no logs, dirt or ore, no cards. Each one takes 1,000 actions in the first ring and a third more in each ring out, and the guild wears it down together over as many sessions as it takes.
+Claiming land: once a square is cleared (open meadow needs no clearing), the guild's leader or an officer can claim it with the Claim button or claim. It is paid for with materials donated to guild storage: 20 Pine Logs, 20 Dirt and 10 Copper Ore in the first ring, more further out, and some loot from the third ring on.
+The map: the Map button under the minimap (or compound while you're there) shows the whole grid, the square you stand on and what claiming it costs.
+Going back: walk to the Gate and press Leave (or type leave). You come back to the town you left from. Logging out on your land puts you in that town too.
+Coming next: the Guild Hall, the first building on your land.
+New
+25 Nov 2026
+Account and guild storage
+You now have somewhere to keep things besides your backpack. Open the new Storage button in the top bar (or type storage). You can look anywhere, but things only go in and out while you are in a town: Hollowbrook or Sallowford.
+Account storage is shared by every character on your account, with no limit. Store gear, food and potions from your backpack and any materials from your bag, and take them out again on any character.
+Deposit All puts your whole backpack and materials bag into account storage in one click. The gear you are wearing and your equipped tools stay on.
+Guild storage holds up to 20 pieces of equipment that any member can put in or take out, so gear can be passed around the guild.
+Materials given to the guild stay with the guild. There is no limit on them, but once donated they can't be taken back out by anyone, so the window asks before you give.
+Both have the same search, slot, weapon type, class and sort filters as the wiki's item list, for what's in storage and for what you carry.
+New
+25 Nov 2026
+A card set for the melt-sick
+The cards of Rimefall Hollow's Sled Hound and the Cold Cellars now make a set: The Melt-Sick.
+Cards: Sled Hound, Melt-Sick Thief, Melt-Sick Hound, Melt-Sick Bruiser and Captain Ysane Coldhand.
+Bonus: +1 damage and +10 max HP for every character on your account once you own all five.
+If you already own those cards, the set is complete as soon as this update is live.
+Rare creatures now drop their cards 1 time in 50, the same as any other creature. It used to be 1 in 100.
+New
+24 Nov 2026
+Gathering moves into the world
+Gathering is now something you do yourself, out in the world. Expeditions, hirelings and crafting are gone; crafting will come back in a later update.
+Nodes: Pine Trees, Copper Veins and Dirt Patches grow in Tamarack Reach, two of each at a time. Click one in Room Targets (or type gather) to work it. Each action takes 3 seconds and gives 1 Pine Logs, Copper Ore or Dirt. A node lasts about 5 minutes; when it is worked out it turns up again elsewhere in the Reach 30 seconds later.
+Sharing: anyone can work the same node. The more people on it, the slower each action, up to twice as slow.
+Tools: everyone now carries a Woodcutter's Axe, a Miner's Pickaxe and a Digger's Shovel. Keep the right one equipped on the new Tools tab of your inventory. Brannoc sells spares.
+Proficiencies: Woodcutting, Mining and Digging level up as you gather, 1 experience per action, shown on your Character Sheet. A new Gathering leaderboard replaces Expeditions.
+Fights come first: being attacked, or attacking, stops the swing you were on. Gathering picks up again by itself when the fight is over.
+Cards: every action has a 1 in 2,000 chance to drop the node's card, and the three make the set *Tools of the Trade* (+5% gathering experience). A node's card unlocks Auto-gather for it, which walks you from node to node like Hunt does.
+What you gather goes on the new Materials tab of your inventory and sells for 1 gold each.
+Paid out: every material from the old gathering and crafting, any unclaimed expedition haul, and any crafting-only items in your backpack have been sold for you at shop prices, and the gold is in your purse. Gear you are wearing is untouched. Quest loot such as pelts and tokens is unchanged.
+Four favours that used to win a hireling (Hands for the Harvest, The Girdled Pines, The Dammed Creek, A Pick for Hire) now pay gold.
+New
+24 Nov 2026
+Server news: new levels and card finds
+The whole server now hears when someone does well.
+When anyone reaches a new level or finds a collectible card, everyone online sees it in the console, in gold: "Aria has reached level 5!" or "Aria has found a collectible card: Bull Moose!"
+You don't get a second line for your own: you still see your usual level-up and card messages.
+Too chatty? Hide it with the new Server news filter in the console settings.
+New
+24 Nov 2026
+Hunt the creatures whose cards you own
+Every card in your album is now a creature you can hunt.
+Open the Hunt window (button on the play screen, the Hunt button in your card album, or type hunt) and pick the creatures you're after.
+The hunt walks you to the nearest one that is alive, across zones if need be, and starts the fight. Turn on auto-grind to fight it with your rotation.
+It waits while you fight or are dead, waits for your quarry to respawn when none is left, and keeps to the open world: no dungeons, arena or PvP zones.
+Type hunt stop or press Stop to call it off.
+New
+23 Nov 2026
+Cards are shared by all your characters
+Your card collection now belongs to your account, not to one character.
+Every card any of your characters had found is now in one album that all of them share, dated from when it was first found.
+A card you already own won't drop again for any of your characters, so an alt can't find the same card twice.
+A set completed by any mix of your characters grants its bonus to all of them.
+The Cards leaderboard now ranks accounts, each under its highest-level character.
+New
+23 Nov 2026
+Teleport to a town
+Once you are far enough along a town's quests, you can go straight back to its well from anywhere in the open world.
+Hollowbrook opens once you have completed *Clean to the Source*.
+Sallowford opens once you have completed *The Count*.
+Open the Teleport window (button on the play screen, or press T) to see every town and what unlocks it, or type teleport sallowford (tp for short).
+You can't teleport in the middle of a fight, from inside a dungeon, or while dead, and only once every 15 minutes.
+New
+23 Nov 2026
+A wiki, starting with every item
+There is now a wiki for adventurers, linked from the top of the site and from the play screen. Its first page lists every item in the game.
+Search item names and descriptions, and filter by slot, weapon type, or the class that can use them.
+Sort by name, level, average damage, damage per second or armour, high to low or low to high.
+Can equip: when you're logged in, pick one of your characters to see only what they can wear right now, by class and level.
+Click an item for its full description and numbers, and where to find it: which creatures drop it, who sells it, which quests give it and how it is crafted.
+Every search is in the page's address, so you can share it.
+New
+23 Nov 2026
+Creatures on the move
+Some creatures no longer wait in one spot for you to find them.
+The timber wolves of the Burnt Stand, in Tamarack Reach, now roam its burnt rows, moving on every so often. Watch the console: you'll see a wolf wander off, or wander in.
+A wolf that wanders into your room attacks on sight, as it would have if you had walked in on it.
+Nothing moves on in the middle of a fight: a creature you are fighting, or casting at, stays put until it's over.
+A wolf comes back where it first appeared, and there are as many as before.
+New
+23 Nov 2026
+Three new drops, and a weapon that slows
+Three new items to hunt for, and the first weapon that does something extra when it lands.
+Ice Pick Bruiser (Warrior, level 7): a two-handed hammer, 9-17 damage. Each hit has a 10% chance to slow the enemy's attacks by 5% for 6 seconds. The slow doesn't stack, but another hit while it lasts starts it over. Dropped by the Ice-Pick Bruisers of Rimefall Hollow.
+Bull Moose Femur (Paladin, level 5): a one-handed hammer, 5-9 damage, +1 CON. Dropped by the Bull Moose of the Reach.
+Bear Tooth Ring (level 12): +2 damage. Dropped by grizzlies on the Low Road.
+A weapon's on-hit effect is listed with its stats wherever the item is shown.
+Warriors can wield a hammer, as long as it takes both hands.
+New
+22 Nov 2026
+Dungeon bosses fight back harder
+Every dungeon boss now has an ability of its own: a heavy blow it winds up before it lands.
+When a boss starts winding up, the room is warned in orange in the console, with the ability's name and who it is aimed at ("the whole room!" for one that hits everyone). The boss's name in Room Targets shows the ability while it gathers itself.
+A few seconds later the blow lands. It can't miss and is never a critical hit, but armour softens it and a shield can block it.
+Some abilities strike the boss's target; others hit everyone in the room. The boss doesn't swing while it winds up.
+Captain Ysane Coldhand, Brother Osric and the likenesses each have one; the Guest in the Well has two.
+The damage meter counts these blows under damage taken, by the boss's name.
+New
+22 Nov 2026
+The Fair Field and its tournaments
+South of Hollowbrook, down Drovers' Lane, the Fair Field has a roped ring and a tournament board.
+Set up a PvP tournament on the board: free for all, or a bracket of one-on-one fights. Pick a start on the quarter hour up to a week ahead, an entrance fee, and who may enter (levels and classes).
+Enter by paying the fee. The winner takes the whole pot. Withdraw before the start, or call off your own tournament, and the fees go back.
+Be standing at the Fair Field when your fight starts and you're called into the ring to fight it yourself. If you aren't there, a copy of you fights using your rotation.
+Nobody dies in the ring and nothing is lost but the fee: no experience, gold, loot or training, and you come out with the health you went in with.
+New
+22 Nov 2026
+Down the river: levels 9 to 20
+There is a way round Hollowbrook's wall, a road beyond it, and at the end of the road a town with people in it.
+Four new zones: the Low Road (levels 9-12), the Deep Workings under Rimefall Hollow (10-12), the Withy Fen (13-16) and the Old Race (16-18).
+A new town, Sallowford, with an inn, a smith who sells gear up to level 20, and a guild registrar: guilds can be founded there.
+Two new dungeons for a group of five. The Lower Works opens at level 16. The Underwell opens at level 19 and is much the longest run in the game, with four bosses.
+Twenty-two new quests. The main thread starts with Brother Halvard once you have finished Clean to the Source, and he has a use for Ysane's Cup at last.
+Thirty-four new creatures, each with a card, and three new card sets: The Low Road, The Quiet and Likenesses.
+Stronger potions: the Greater Healing Potion and the Mana Potion.
+New
+21 Nov 2026
+Hirelings gather for you now
+Gathering has been rebuilt. You no longer mine, chop, fish or farm yourself: you take on hirelings and send them on expeditions while you play. The G key and the Expeditions button open the new window.
+Your first hireling is free and you pick the trade: miner, woodcutter, angler or forager. Marta, Old Ysolde, Brother Halvard and Brannoc each have a quest that sends you another.
+A hireling works where the ground suits the trade. Tamarack Reach has wood, fish and crops; Rimefall Hollow has ore. Deeper ground gives better materials and more trouble, and needs a higher-level hireling.
+Pick a stance (Cautious, Balanced or Reckless) and a standing order. A run lasts until the bag is full or the hireling tires, between two and eight hours. Recall them early whenever you like, then claim the haul.
+Now and then a hireling sends you a decision, with the exact odds on each choice. You have 45 minutes; after that the standing order decides.
+If creatures harass a hireling, kill them in that zone for a faster run. A hireling captured on deep ground can be rescued by killing the captors, ransomed for gold, or left: after two hours the captors keep half the haul and let them go.
+Hirelings level up from expeditions, have morale, and each has a quirk. Nobody dies. An injured or exhausted hireling rests for an hour or two, or sooner for a healing potion or gold.
+The window's Stores tab shows your materials. The Gathering leaderboard is now Expeditions.
+Because this replaces the old skills, everyone starts fresh: all materials, gathering levels and crafting levels have been reset, and farm plots are gone. Gold, gear, food and potions are untouched.
+New
+21 Nov 2026
+Passives can have ranks too
+A passive can now be raised in rank like a skill or spell: each rank gives its bonus again, so a passive worth 3 armor is worth 9 at rank 3.
+How many ranks each skill, spell and passive has is now set one by one, so they no longer all stop at rank 5.
+The Character Sheet shows each ability's rank and what a rank adds; Rank up appears when you have a point to spend.
+A respec refunds the points spent on ranks, as before.
+New
+20 Nov 2026
+Mobs attack whoever threatens them most
+A mob used to stay on whoever hit it first. Now it keeps count of what everyone does to it and goes for the biggest threat.
+Damage is threat. Weapon swings, spells, each tick of a damage over time and your spirits' blows all count for you.
+It turns at 110%. Out-damage the one it is on by more than a tenth and it turns on you: the log says so.
+Tanks hold it. The Warrior's Bash, Cleave and Whirlwind and the Paladin's Hammer Strike and Judgement count double; Shield Bash and Shield Slam count triple.
+Assassins slip under it. Venom Strike, Twin Fangs and Assassinate count for three quarters.
+Taunt and Challenge put you level with the top of its list and turn it at once. Keep hitting to hold it.
+Walking out of the room wipes what it remembers of you. A guardian spirit still holds what it strikes, and a GyrthWyrm still only wants its quarry.
+A skill's tooltip says when it draws more or less attention than its damage.
+New
+20 Nov 2026
+Sell all of an item in one go
+Shops now take everything of one kind off your hands in a single sale.
+In a shop's Sell tab, every row you hold more than one of has an All button showing how many will go. Hover over it for the total.
+For gear it sells every copy of that item in your backpack, so twenty crafted swords are one click (it asks first). What you are wearing is never sold.
+Gear with affixes is safe: "All" only sweeps up the plain copies, and a special copy is only ever sold one piece at a time.
+Stacks of food and potions and your materials sell whole, past the old limit of 100 a sale.
+In the console, sell all <thing> (or sellall <thing>) does the same, e.g. sell all iron sword.
+New
+20 Nov 2026
+Auto-grind stays on, with two stances
+Auto-grind no longer switches itself off. It stays on until you turn it off: through zone changes, death (it picks up again when you are back on your feet) and logging out and back in.
+It also has two stances, set with the switch above the Auto-grind button (or auto aggressive and auto defensive):
+Aggressive fights whatever is in the room with you. This is how auto-grind worked before.
+Defensive only fights what attacks you. Your rotation still runs, so heals and buffs are kept up, and a fight you start by hand is carried on.
+New
+20 Nov 2026
+Rotations can heal and buff your group
+Auto-grind can now look after the group you are fighting with, not just yourself.
+Three new conditions in the rotation editor: A group member's health %, Seconds left on a group member of (an effect), and Group members here.
+Your group is you and the members of your group in the room with you. Alone, it is just you, so the same rotation works solo.
+A heal or buff for one ally is cast on the member those conditions find, the most hurt first. So: heal if a group member's health is below 50%, or keep a blessing up with "seconds left on a group member of it = 0".
+Conditions about a group member in one rule are about the same member: "health below 60% and no Renewal on them" finds someone who is both.
+Spells for the whole group work with the same conditions: they go off when anyone fits, and reach everyone.
+A rule without a group condition still casts heals and buffs on you, as before.
+New
+20 Nov 2026
+Hollowbrook has gone quiet
+Something has changed in Hollowbrook. The houses are empty, the East Gate is barred and the old drain has been capped. Marta, Brannoc and Old Ysolde are still at their stalls, and a Brother Halvard is keeping the well.
+The West Gate is open. Beyond it lies Tamarack Reach, northern woods for levels 1 to 4: hares and grouse by the gate, wolves, bears and worse further in.
+North of the Reach, under the ice, is Rimefall Hollow, for levels 5 to 8. The Hoarfrost Band has moved in.
+A new dungeon for up to five, the Cold Cellars, opens from the lower floor of the Hollow at level 5.
+Five new quests, from the shopkeepers and from Brother Halvard.
+Three new card sets: Fur and Feather, Tooth and Antler and the Hoarfrost Band. They replace the three old sets, whose bonuses no longer apply. Cards you already hold stay in your album.
+The Whispering Woods, the sewers and the Sunken Crypt are gone, along with their four quests. If you were part-way through one it has left your log; quests you had finished stay there. Anyone who was standing in those places wakes by the well.
+Registrar Odalys has left town with the guild rolls. New guilds can't be founded until she turns up elsewhere. Existing guilds are not affected.
+King Gyrth is still in town, as a guest, in the Royal Lodgings. He is not pleased with the welcome.
+New
+20 Nov 2026
+Spells take time to cast
+Spells no longer go off the instant you press the key: you cast them first, and they land when the cast is done.
+A cast bar above your abilities shows what you are casting and how far along it is. You can use nothing else until it finishes; your weapon keeps swinging.
+Most spells take 1 to 2.5 seconds. Each one's cast time is on its tooltip and on the Character Sheet. Skills are still instant, and so are a few reflexes: Blink, Arcane Shield, Holy Bulwark and Aegis.
+Mana is spent and the cooldown starts when the spell lands, not when you begin it.
+Walking out of the room loses the spell, and so does your target dying or leaving before it lands. A lost cast costs no mana and no cooldown.
+Auto-grind casts the same way, so a rotation of spells is a little slower than it was.
+New
+20 Nov 2026
+Collectible cards
+Every creature in the realm now has a collectible card, and any kill might drop it.
+The chance is small: 1 in 1,000 per kill, for whoever struck the killing blow. The card goes straight into your album.
+You can hold one card of each creature. Once you have it, it never drops for you again.
+Open your album with the Cards button, the K key or by typing cards. It shows every card there is, the ones you have found and the ones still missing.
+Some cards belong to a set. Own every card of a set and its bonus is yours for good: more health for the Vermin of the Undercity, damage and dodge for the Wilds of the Whispering Woods, critical chance and armor for the Court of the Drowned.
+There is a new Cards leaderboard for the fullest albums: ranks cards.
+New
+20 Nov 2026
+Leaderboards
+See who stands where in the realm: press Ranks (under the ability list), press R, or type leaderboard.
+Level: the highest level, then the most experience.
+Wealth: the most gold carried.
+Gathering and Crafting: the most experience across those skills, with the levels added up.
+Guilds: the greatest guilds, by prestige and then level.
+Each board lists the top 25, with your own row marked. If you are further down, your place is shown under the list. Name a board to open it directly: ranks wealth, ranks gathering, ranks guilds.
+New
+20 Nov 2026
+A damage meter for you and your group
+There is now a damage meter, for everyone who has ever wondered who is pulling their weight.
+Open it with the Meter button, the M key or by typing meter (dps works too). It is a small window you can drag anywhere, and it keeps counting while it is closed.
+It ranks you and the members of your group by damage done, with damage per second and each one's share. Switch it to Healing or to damage Taken with the buttons at the top.
+Fight shows the fight you are in (or the last one); Overall adds up everything since you last reset it. A fight is over after five seconds with no blows.
+Click a bar to see what the number is made of: weapon swings, each skill and spell, damage over time, and your spirits, with hits, crits and the biggest blow.
+The megaphone reports the top of the meter to your group (or to the room if you are alone), and the arrows reset it. Also: meter report and meter reset.
+It counts what happens in the zone you are in, so group members elsewhere in the world are not on it. A dungeon run is one zone: the whole party is.
+New
+20 Nov 2026
+Trading between players
+You can now trade with other adventurers: items, materials and gold, in any mix.
+Stand in the same room, target them and press Trade, or type trade <name>. They get a request to answer (the buttons, or trade accept and trade decline).
+The trade window shows both offers side by side. Put things on the table from your backpack and your materials bag, and type how much gold you add. Take anything back with the x next to it.
+Nothing changes hands until you both press Confirm, and then everything does at once. If either of you changes an offer, both confirmations are withdrawn, so you never agree to a deal you haven't seen.
+Gear trades as it is: the very copy you found, with its magical properties. Worn gear must come off first.
+Cancel at any time (the button, Escape or trade cancel). Walking out of the room or closing the game calls the trade off too.
+New
+20 Nov 2026
+Auto-grind, with a rotation you write
+You can now hand the fighting over: turn on Auto-grind and your character fights whatever is in the room and casts for you, by rules you set.
+The Auto-grind button is under the action bar (or type auto, auto on, auto off). While it is on you attack what attacks you first, then anything else in the room, and move on to the next when one dies.
+The Rotation button next to it (or type rotation) opens your rotation: a list of rules, most important first. Each rule is a skill or spell and the conditions for casting it. The first rule that is ready and whose conditions all hold is cast.
+Conditions can look at your health or mana, your target's health, how many enemies are in the room or attacking you, how many spirits you have out, and how long an effect still has to run on your target or on you. So: Mend if my health is below 50%, Blight if it has less than 2 seconds left on the target, Drain otherwise.
+A rule with no condition is cast whenever it is ready, so put emergencies at the top and your filler at the bottom.
+Cooldowns, mana and the global cooldown apply exactly as when you press the keys yourself, and with no rotation at all you simply keep swinging.
+Auto-grind stays in the room you are in. It turns off when you leave the zone or die, and it stops when you close the game: nobody grinds while away.
+New
+20 Nov 2026
+Dungeons: the Sunken Crypt
+Dungeons are here: places made for a full group of five, where your party gets a copy all to itself.
+The first is the Sunken Crypt, for level 4 and up. Its entrance is the Drowned Archway in the sewers under Hollowbrook, straight south of the ladder. Press Enter in Room Targets, or type enter.
+Your group shares one run, and nobody else can get in. Go in without a group and you face it alone, which it was not built for.
+The same kinds of creature wait inside every time, but how many of each is rolled afresh for every run. There is always a boss, marked Boss, and the run is cleared when the boss is dead.
+Nothing in a dungeon comes back once it is dead. If your party is wiped out, the run waits ten minutes for you to return; a cleared run ends when the last of you walks out, and the next one is new.
+Leave with the Leave button on the map or by typing leave: you come out at the entrance. Dying or logging out inside puts you there too.
+Type dungeon at an entrance to read about it, or inside to see how far your run is.
+New
+19 Nov 2026
+Shopkeepers you can find, and quests
+The people of Hollowbrook have more to say for themselves.
+Shops belong to their keepers now. Marta, Brannoc and Old Ysolde are listed under People in their stalls, each with a Shop button. Typing buy or sell (or pressing B) next to one opens their shop, and buy 3 bread or sell all copper ore still trade without a window.
+Quests have arrived. Someone with a task for you shows a marker next to their name: press their Quest button, type quest, or press J to see what they ask, what it pays, and to accept it.
+A quest can ask you to slay things, bring things or talk to someone. Kills count as you make them and show in the console; what you bring is taken when you hand the quest in. Gear with magical properties is never taken.
+The quest window's Journal tab lists everything you're on, where to hand it in, and what you've finished. Open it anywhere with quest or J.
+Start with Marta's Rat Catcher. It leads to two more errands around the market, and to Keep Them Down, which you can repeat every hour.
+New
+19 Nov 2026
+Guilds, the guild bank, perks and prestige
+Adventurers can now band together for good. Found a guild with Registrar Odalys in the Guild Registry, just east of the Throne Hall in Hollowbrook: it takes 1,000 gold and level 5 (guild create <TAG> <name>, or the form in the Guild tab while you stand with her).
+Invite anyone who is online with guild invite <name>; they answer with guild accept or guild decline. Your guild's tag shows next to your name, and gu <message> talks to the whole guild wherever its members are.
+The Guild tab and the guild window (type guild) show the roster, the bank, the perks and the greatest guilds of the realm (guilds). Leaders promote members to officers; officers invite, kick, set the message of the day and withdraw from the bank.
+The guild bank holds gold: guild deposit <gold> for everyone, guild withdraw <gold> for officers and the leader.
+Guilds level up. Every kill a member makes earns the guild the same experience, and gold that lifts the bank to a new record earns 1 experience per 10 gold. Each level makes room for two more members and earns a perk point.
+The leader spends perk points (guild perk <perk>) on more experience or gold from kills, or on damage, armor, accuracy, dodge and crit for every member, up to 10 points in each. A reset costs 500 gold from the bank.
+Prestige: at level 20 the leader can start the guild over at level 1 with its perks cleared (guild prestige). In return it keeps a permanent star, 3 perk points that are never lost and room for 5 more members. The bank and the members stay, and the climb is steeper every time, up to 10 stars.
+New
+19 Nov 2026
+A Character Sheet window, and ranks for skills and spells
+The Level Up button is now Character, and it opens your Character Sheet: level, attributes, proficiencies and every skill, spell and passive. Proficiencies have moved there from the side panel.
+Skills and spells now have ranks. Once you've learned one, spend more ability points on it to raise it, up to rank 5.
+Each rank adds 10% power to abilities that do damage or heal.
+Each rank adds 20% duration to buffs, debuffs and wards.
+Abilities that do neither, such as Taunt and Purify, cool down 10% faster per rank instead.
+Each ability shows its rank and what a rank adds; a Rank up button appears when you have a point to spend.
+A respec refunds the points spent on ranks along with everything else.
+New
+19 Nov 2026
+Weapon types, each with its own proficiency
+Every weapon is now a sword, axe, mace, dagger, staff, spear or bow, and you train each type separately. Bare fists count too, as Unarmed.
+Only auto-attack swings train a weapon, with the same chance as magic: 5% at first, shrinking as you improve.
+Each level adds 0.1% damage to your swings and to weapon skills such as Bash and Cleave with that type of weapon.
+Hover over your weapon on the character sheet to see its type.
+New
+19 Nov 2026
+Proficiencies: get better at what you use
+Your character now improves at the magic it casts, one proficiency for each thing a school does: Fire Damage, Holy Healing, Holy Damage, Poison Damage over Time, Poison Debuff and so on.
+Every cast has a chance to raise the proficiency it used by a level: 5% at first, and a little less with every level. There is no top level.
+Each level is worth 0.1%: more damage or healing, or a longer buff or debuff.
+Your proficiencies are listed on the character sheet, and the console tells you when one goes up.
+The Warrior's Weapon Training passive is gone, replaced by weapon proficiencies. If you had bought it, you have the ability point back.
+New
+19 Nov 2026
+Stat and ability points: choose how your character grows
+Every level, level 1 included, gives you a stat point and an ability point.
+Spend stat points to raise an attribute by 1.
+Spend ability points to unlock skills, spells and passives your class has reached.
+Every class knows one weapon skill for free: Bash, Staff Strike, Mend or Thorn Lash.
+Changed your mind? A free respec refunds every point.
+Existing characters get all the points their level has earned and pick their abilities again; their attributes stay as they are.
+New
+18 Nov 2026
+The king reads out a proclamation with every bounty
+When King Gyrth declares a bounty, the whole hall hears it: "Hear Our decree! A bounty is placed upon you for your insolence. Loose the GyrthWyrms!"
+New
+18 Nov 2026
+King Gyrth holds court
+Speak in the Throne Hall and King Gyrth answers. Mind your tongue: insult him and he puts a bounty on your head.
+Waves of GyrthWyrms hunt you from room to room, and zone to zone, growing stronger each wave.
+Outlast every wave to earn a pardon and some gold.
+New
+16 Nov 2026
+Magic items with tiered affixes
+Dropped equipment can roll prefixes and suffixes, like a Sturdy Iron Helm of the Fox. Tougher mobs can roll higher, rarer tiers.
+New
+14 Nov 2026
+Accounts use a username and password
+Sign up with just a username and a password; the game never emails you. Repeated failed logins are slowed down to keep accounts safe.
+New
+14 Nov 2026
+Groups and the follow command
+Team up with up to five players.
+invite, accept, decline, group leave and group kick.
+Group chat, and your group's health and whereabouts in the Group tab.
+Members share experience and gold from kills in their room.
+follow <name> walks after a group member, even into other zones.
+New
+14 Nov 2026
+Shops, loot, crafting, food and an action bar
+Gold and gathered materials finally have somewhere to go.
+Hollowbrook's market stalls have keepers: open a shop (B) or use list, buy and sell.
+Mobs drop loot straight into your bags.
+Smithing, woodworking and cooking turn materials into bars, gear and food (C).
+Food and potions restore health and mana, and an action bar holds your abilities.
+New
+14 Nov 2026
+Gathering skills
+Gather materials from nodes around the world while you get on with other things. The gathering window floats over the game, and each gathering skill levels up as you use it.
+New
+12 Nov 2026
+Rebindable hotkeys, the Dikles class, and working skills and spells
+Skills and spells now do what they say: damage, heals, buffs and effects over time.
+Rebind your hotkeys from the game's keybindings window.
+A new class joins the roster: the Dikles, who wither foes with lingering afflictions.
+We can't find the internet
+Attempting to reconnect
+Something went wrong!
+Attempting to reconnect

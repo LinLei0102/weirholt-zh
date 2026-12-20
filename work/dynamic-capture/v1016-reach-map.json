@@ -1,0 +1,407 @@
+{
+  "startedAt": "2026-12-19T12:29:04.098Z",
+  "nodes": {
+    "Tamarack Reach|14, 10": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 10",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|14, 9": {
+      "scene": "Cart Trail",
+      "desc": "Two deep ruts in frozen mud, heading west.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 9",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|14, 8": {
+      "scene": "Cart Trail",
+      "desc": "Two deep ruts in frozen mud, heading west.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 8",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|14, 7": {
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 7",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|14, 6": {
+      "scene": "Jack Pine Ridge",
+      "desc": "Thin pines on thin soil. The wind gets in here.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 6",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|14, 5": {
+      "scene": "Jack Pine Ridge",
+      "desc": "Thin pines on thin soil. The wind gets in here.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 5",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|14, 4": {
+      "scene": "Jack Pine Ridge",
+      "desc": "Thin pines on thin soil. The wind gets in here.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|14, 3": {
+      "scene": "Jack Pine Ridge",
+      "desc": "Thin pines on thin soil. The wind gets in here.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|14, 2": {
+      "scene": "Jack Pine Ridge",
+      "desc": "Thin pines on thin soil. The wind gets in here.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|14, 1": {
+      "scene": "Snowfield",
+      "desc": "Knee-deep snow, crusted. Your tracks are the only ones going up.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|14, 0": {
+      "scene": "Snowfield",
+      "desc": "Knee-deep snow, crusted. Your tracks are the only ones going up.",
+      "zone": "Tamarack Reach",
+      "coords": "14, 0",
+      "exits": [
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|15, 0": {
+      "scene": "Snowfield",
+      "desc": "Knee-deep snow, crusted. Your tracks are the only ones going up.",
+      "zone": "Tamarack Reach",
+      "coords": "15, 0",
+      "exits": [
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|15, 1": {
+      "scene": "Snowfield",
+      "desc": "Knee-deep snow, crusted. Your tracks are the only ones going up.",
+      "zone": "Tamarack Reach",
+      "coords": "15, 1",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|15, 2": {
+      "scene": "Snowfield",
+      "desc": "Knee-deep snow, crusted. Your tracks are the only ones going up.",
+      "zone": "Tamarack Reach",
+      "coords": "15, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|15, 3": {
+      "scene": "Jack Pine Ridge",
+      "desc": "Thin pines on thin soil. The wind gets in here.",
+      "zone": "Tamarack Reach",
+      "coords": "15, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Tamarack Reach|15, 4": {
+      "scene": "Jack Pine Ridge",
+      "desc": "Thin pines on thin soil. The wind gets in here.",
+      "zone": "Tamarack Reach",
+      "coords": "15, 4",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Tamarack Reach",
+      "seen": 2
+    },
+    "Hell|3, 2": {
+      "scene": "The Pit of Waiting",
+      "desc": "You stand in a hollow of cooling slag. Far above, very faintly, you can hear the world of the living.",
+      "zone": "Hell",
+      "coords": "3, 2",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "rawZone": "Hell",
+      "seen": 1
+    }
+  },
+  "edges": {
+    "Tamarack Reach|14, 10": {
+      "north": "Tamarack Reach|14, 9"
+    },
+    "Tamarack Reach|14, 9": {
+      "south": "Tamarack Reach|14, 10",
+      "north": "Tamarack Reach|14, 8"
+    },
+    "Tamarack Reach|14, 8": {
+      "south": "Tamarack Reach|14, 9",
+      "north": "Tamarack Reach|14, 7"
+    },
+    "Tamarack Reach|14, 7": {
+      "south": "Tamarack Reach|14, 8",
+      "north": "Tamarack Reach|14, 6"
+    },
+    "Tamarack Reach|14, 6": {
+      "south": "Tamarack Reach|14, 7",
+      "north": "Tamarack Reach|14, 5"
+    },
+    "Tamarack Reach|14, 5": {
+      "south": "Tamarack Reach|14, 6",
+      "north": "Tamarack Reach|14, 4"
+    },
+    "Tamarack Reach|14, 4": {
+      "south": "Tamarack Reach|14, 5",
+      "north": "Tamarack Reach|14, 3"
+    },
+    "Tamarack Reach|14, 3": {
+      "south": "Tamarack Reach|14, 4",
+      "north": "Tamarack Reach|14, 2"
+    },
+    "Tamarack Reach|14, 2": {
+      "south": "Tamarack Reach|14, 3",
+      "north": "Tamarack Reach|14, 1"
+    },
+    "Tamarack Reach|14, 1": {
+      "south": "Tamarack Reach|14, 2",
+      "north": "Tamarack Reach|14, 0"
+    },
+    "Tamarack Reach|14, 0": {
+      "south": "Tamarack Reach|14, 1",
+      "east": "Tamarack Reach|15, 0"
+    },
+    "Tamarack Reach|15, 0": {
+      "west": "Tamarack Reach|14, 0",
+      "south": "Tamarack Reach|15, 1"
+    },
+    "Tamarack Reach|15, 1": {
+      "north": "Tamarack Reach|15, 0",
+      "south": "Tamarack Reach|15, 2"
+    },
+    "Tamarack Reach|15, 2": {
+      "north": "Tamarack Reach|15, 1",
+      "south": "Tamarack Reach|15, 3"
+    },
+    "Tamarack Reach|15, 3": {
+      "north": "Tamarack Reach|15, 2",
+      "south": "Tamarack Reach|15, 4"
+    },
+    "Tamarack Reach|15, 4": {
+      "north": "Tamarack Reach|15, 3",
+      "south": "Hell|3, 2"
+    },
+    "Hell|3, 2": {
+      "north": "Tamarack Reach|15, 4"
+    }
+  },
+  "failed": {
+    "Tamarack Reach|14, 6|north": 1,
+    "Tamarack Reach|14, 2|north": 1,
+    "Tamarack Reach|15, 0|south": 1,
+    "Tamarack Reach|15, 1|south": 1,
+    "Tamarack Reach|15, 2|south": 1
+  },
+  "scenes": {
+    "Spruce Wood": {
+      "scene": "Spruce Wood",
+      "descs": {
+        "Black spruce, close and dark, hung with old man's beard.": 4
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    },
+    "Cart Trail": {
+      "scene": "Cart Trail",
+      "descs": {
+        "Two deep ruts in frozen mud, heading west.": 4
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    },
+    "Jack Pine Ridge": {
+      "scene": "Jack Pine Ridge",
+      "descs": {
+        "Thin pines on thin soil. The wind gets in here.": 14
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    },
+    "Snowfield": {
+      "scene": "Snowfield",
+      "descs": {
+        "Knee-deep snow, crusted. Your tracks are the only ones going up.": 10
+      },
+      "zones": [
+        "Tamarack Reach"
+      ]
+    },
+    "The Pit of Waiting": {
+      "scene": "The Pit of Waiting",
+      "descs": {
+        "You stand in a hollow of cooling slag. Far above, very faintly, you can hear the world of the living.": 1
+      },
+      "zones": [
+        "Hell"
+      ]
+    }
+  },
+  "zones": {
+    "Tamarack Reach": {
+      "coords": [
+        "14, 10",
+        "14, 9",
+        "14, 8",
+        "14, 7",
+        "14, 6",
+        "14, 5",
+        "14, 4",
+        "14, 3",
+        "14, 2",
+        "14, 1",
+        "14, 0",
+        "15, 0",
+        "15, 1",
+        "15, 2",
+        "15, 3",
+        "15, 4"
+      ],
+      "scenes": [
+        "Spruce Wood",
+        "Cart Trail",
+        "Jack Pine Ridge",
+        "Snowfield"
+      ]
+    },
+    "Hell": {
+      "coords": [
+        "3, 2"
+      ],
+      "scenes": [
+        "The Pit of Waiting"
+      ]
+    }
+  },
+  "errors": [
+    "dead at Hell|3, 2"
+  ],
+  "steps": 16,
+  "current": "Hell|3, 2",
+  "resumed": [],
+  "updatedAt": "2026-12-19T12:29:53.699Z",
+  "elapsedMs": 38345
+}

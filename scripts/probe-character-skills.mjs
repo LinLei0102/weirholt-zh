@@ -1,0 +1,11 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const id=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1100}});const page=await ctx.newPage();
+await page.goto('https://weirholt.com/play/'+id,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000});await page.waitForTimeout(2500);
+const clean=s=>(s||'').replace(/\u00a0/g,' ').replace(/[ \t]+/g,' ').replace(/\n{2,}/g,'\n').trim();
+await page.locator('#level-up-button').click({timeout:5000});await page.waitForTimeout(1000);
+const data=await page.evaluate(()=>({body:document.body.innerText,htmlButtons:[...document.querySelectorAll('button')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;}).map(e=>({id:e.id,text:(e.innerText||'').replace(/\s+/g,' ').trim().slice(0,120),click:e.getAttribute('phx-click'),value:e.getAttribute('phx-value-id')||e.getAttribute('phx-value-skill')||null}))}));
+fs.writeFileSync('work/dynamic-capture/character-skills.json',JSON.stringify({capturedAt:new Date().toISOString(),...data},null,2)+'\n');
+console.log(JSON.stringify({tail:clean(data.body).slice(-4000),buttons:data.htmlButtons.filter(b=>/skill|gather|prof|dig|wood|forest|herb|proficien|character|main/i.test((b.id||'')+' '+(b.text||'')+' '+(b.click||''))).slice(-70)},null,2));await browser.close();

@@ -1,0 +1,2572 @@
+{
+  "capturedAt": "2026-12-18T17:22:45.742Z",
+  "startKey": "Tamarack Reach|23, 10|Edge of the Reach",
+  "currentKey": "Tamarack Reach|22, 6|Spruce Wood",
+  "current": {
+    "zone": "Tamarack Reach",
+    "coords": "22, 6",
+    "scene": "Spruce Wood",
+    "targets": []
+  },
+  "foundTargetKey": null,
+  "rooms": [
+    {
+      "key": "Tamarack Reach|23, 10|Edge of the Reach",
+      "sceneName": "Edge of the Reach",
+      "description": "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+      "zone": "Tamarack Reach",
+      "coords": "23, 10",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "north": "Tamarack Reach|23, 9|Spruce Wood",
+        "south": "Tamarack Reach|23, 11|Spruce Wood",
+        "east": "Hollowbrook|0, 3|West Gate",
+        "west": "Tamarack Reach|22, 10|Cart Trail"
+      },
+      "targets": []
+    },
+    {
+      "key": "Tamarack Reach|23, 9|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "23, 9",
+      "exits": [
+        "north",
+        "south",
+        "west"
+      ],
+      "linked": {
+        "south": "Tamarack Reach|23, 10|Edge of the Reach",
+        "north": "Tamarack Reach|23, 8|Spruce Wood",
+        "west": "Tamarack Reach|22, 9|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|23, 11|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "23, 11",
+      "exits": [
+        "north",
+        "south",
+        "west"
+      ],
+      "linked": {
+        "north": "Tamarack Reach|23, 10|Edge of the Reach",
+        "south": "Tamarack Reach|23, 12|Spruce Wood",
+        "west": "Tamarack Reach|22, 11|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Hollowbrook|0, 3|West Gate",
+      "sceneName": "West Gate",
+      "description": "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+      "zone": "Hollowbrook",
+      "coords": "0, 3",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "west": "Tamarack Reach|23, 10|Edge of the Reach"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+        "West Gate"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|22, 10|Cart Trail",
+      "sceneName": "Cart Trail",
+      "description": "Two deep ruts in frozen mud, heading west.",
+      "zone": "Tamarack Reach",
+      "coords": "22, 10",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|23, 10|Edge of the Reach",
+        "north": "Tamarack Reach|22, 9|Spruce Wood",
+        "south": "Tamarack Reach|22, 11|Spruce Wood",
+        "west": "Tamarack Reach|21, 10|Cart Trail"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|23, 8|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "23, 8",
+      "exits": [
+        "north",
+        "south",
+        "west"
+      ],
+      "linked": {
+        "south": "Tamarack Reach|23, 9|Spruce Wood",
+        "north": "Tamarack Reach|23, 7|Spruce Wood",
+        "west": "Tamarack Reach|22, 8|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|22, 9|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "22, 9",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|23, 9|Spruce Wood",
+        "south": "Tamarack Reach|22, 10|Cart Trail",
+        "north": "Tamarack Reach|22, 8|Spruce Wood",
+        "west": "Tamarack Reach|21, 9|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|23, 12|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "23, 12",
+      "exits": [
+        "north",
+        "south",
+        "west"
+      ],
+      "linked": {
+        "north": "Tamarack Reach|23, 11|Spruce Wood",
+        "south": "The Low Road|0, 0|Creekside Path",
+        "west": "Tamarack Reach|22, 12|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|22, 11|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "22, 11",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|23, 11|Spruce Wood",
+        "north": "Tamarack Reach|22, 10|Cart Trail",
+        "south": "Tamarack Reach|22, 12|Spruce Wood",
+        "west": "Tamarack Reach|21, 11|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|21, 10|Cart Trail",
+      "sceneName": "Cart Trail",
+      "description": "Two deep ruts in frozen mud, heading west.",
+      "zone": "Tamarack Reach",
+      "coords": "21, 10",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|22, 10|Cart Trail",
+        "north": "Tamarack Reach|21, 9|Spruce Wood",
+        "south": "Tamarack Reach|21, 11|Spruce Wood",
+        "west": "Tamarack Reach|20, 10|Cart Trail"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|23, 7|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "23, 7",
+      "exits": [
+        "north",
+        "south",
+        "west"
+      ],
+      "linked": {
+        "south": "Tamarack Reach|23, 8|Spruce Wood",
+        "north": "Tamarack Reach|23, 6|Spruce Wood",
+        "west": "Tamarack Reach|22, 7|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|22, 8|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "22, 8",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|23, 8|Spruce Wood",
+        "south": "Tamarack Reach|22, 9|Spruce Wood",
+        "north": "Tamarack Reach|22, 7|Spruce Wood",
+        "west": "Tamarack Reach|21, 8|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|21, 9|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "21, 9",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|22, 9|Spruce Wood",
+        "south": "Tamarack Reach|21, 10|Cart Trail",
+        "north": "Tamarack Reach|21, 8|Spruce Wood",
+        "west": "Tamarack Reach|20, 9|Cold Creek"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "A Snowshoe Hare is here.",
+        "A Red Fox is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "The Low Road|0, 0|Creekside Path",
+      "sceneName": "Creekside Path",
+      "description": "A footpath between the creek and the town wall. The wall is in good repair. There is no way through it.",
+      "zone": "The Low Road",
+      "coords": "0, 0",
+      "exits": [
+        "north",
+        "south"
+      ],
+      "linked": {
+        "north": "Tamarack Reach|23, 12|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "A footpath between the creek and the town wall. The wall is in good repair. There is no way through it.",
+        "Creekside Path"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|22, 12|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "22, 12",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|23, 12|Spruce Wood",
+        "north": "Tamarack Reach|22, 11|Spruce Wood",
+        "south": "Tamarack Reach|22, 13|Spruce Wood",
+        "west": "Tamarack Reach|21, 12|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|21, 11|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "21, 11",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|22, 11|Spruce Wood",
+        "north": "Tamarack Reach|21, 10|Cart Trail",
+        "south": "Tamarack Reach|21, 12|Spruce Wood",
+        "west": "Tamarack Reach|20, 11|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|20, 10|Cart Trail",
+      "sceneName": "Cart Trail",
+      "description": "Two deep ruts in frozen mud, heading west.",
+      "zone": "Tamarack Reach",
+      "coords": "20, 10",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|21, 10|Cart Trail",
+        "north": "Tamarack Reach|20, 9|Cold Creek",
+        "south": "Tamarack Reach|20, 11|Spruce Wood",
+        "west": "Tamarack Reach|19, 10|Cart Trail"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|23, 6|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "23, 6",
+      "exits": [
+        "north",
+        "south",
+        "west"
+      ],
+      "linked": {
+        "south": "Tamarack Reach|23, 7|Spruce Wood",
+        "north": "Tamarack Reach|23, 5|Spruce Wood",
+        "west": "Tamarack Reach|22, 6|Spruce Wood"
+      },
+      "targets": [
+        {
+          "id": "target-3",
+          "text": "1 GyrthWarryor <ACE> Warrior 73",
+          "title": null
+        }
+      ],
+      "firstSeenLogs": [
+        "GyrthWarryor arrives from the south.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|22, 7|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "22, 7",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|23, 7|Spruce Wood",
+        "south": "Tamarack Reach|22, 8|Spruce Wood",
+        "north": "Tamarack Reach|22, 6|Spruce Wood",
+        "west": "Tamarack Reach|21, 7|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "A Spruce Grouse is here.",
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|21, 8|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "21, 8",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|22, 8|Spruce Wood",
+        "south": "Tamarack Reach|21, 9|Spruce Wood",
+        "north": "Tamarack Reach|21, 7|Spruce Wood",
+        "west": "Tamarack Reach|20, 8|Cold Creek"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|20, 9|Cold Creek",
+      "sceneName": "Cold Creek",
+      "description": "Still black water, skinned with ice at the edges.",
+      "zone": "Tamarack Reach",
+      "coords": "20, 9",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|21, 9|Spruce Wood",
+        "south": "Tamarack Reach|20, 10|Cart Trail",
+        "north": "Tamarack Reach|20, 8|Cold Creek",
+        "west": "Tamarack Reach|19, 9|Cold Creek"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|22, 13|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "22, 13",
+      "exits": [
+        "north",
+        "west"
+      ],
+      "linked": {
+        "north": "Tamarack Reach|22, 12|Spruce Wood",
+        "west": "Tamarack Reach|21, 13|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|21, 12|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "21, 12",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|22, 12|Spruce Wood",
+        "north": "Tamarack Reach|21, 11|Spruce Wood",
+        "south": "Tamarack Reach|21, 13|Spruce Wood",
+        "west": "Tamarack Reach|20, 12|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|20, 11|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "20, 11",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|21, 11|Spruce Wood",
+        "north": "Tamarack Reach|20, 10|Cart Trail",
+        "south": "Tamarack Reach|20, 12|Spruce Wood",
+        "west": "Tamarack Reach|19, 11|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|19, 10|Cart Trail",
+      "sceneName": "Cart Trail",
+      "description": "Two deep ruts in frozen mud, heading west.",
+      "zone": "Tamarack Reach",
+      "coords": "19, 10",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|20, 10|Cart Trail",
+        "north": "Tamarack Reach|19, 9|Cold Creek",
+        "south": "Tamarack Reach|19, 11|Spruce Wood",
+        "west": "Tamarack Reach|18, 10|Log Bridge"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|23, 5|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "23, 5",
+      "exits": [
+        "south",
+        "west"
+      ],
+      "linked": {
+        "south": "Tamarack Reach|23, 6|Spruce Wood",
+        "west": "Tamarack Reach|22, 5|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|22, 6|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "22, 6",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|23, 6|Spruce Wood",
+        "south": "Tamarack Reach|22, 7|Spruce Wood",
+        "north": "Tamarack Reach|22, 5|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|21, 7|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "21, 7",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|22, 7|Spruce Wood",
+        "south": "Tamarack Reach|21, 8|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "A Spruce Grouse is here.",
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|20, 8|Cold Creek",
+      "sceneName": "Cold Creek",
+      "description": "Still black water, skinned with ice at the edges.",
+      "zone": "Tamarack Reach",
+      "coords": "20, 8",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|21, 8|Spruce Wood",
+        "south": "Tamarack Reach|20, 9|Cold Creek"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|19, 9|Cold Creek",
+      "sceneName": "Cold Creek",
+      "description": "Still black water, skinned with ice at the edges.",
+      "zone": "Tamarack Reach",
+      "coords": "19, 9",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|20, 9|Cold Creek",
+        "south": "Tamarack Reach|19, 10|Cart Trail"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|21, 13|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "21, 13",
+      "exits": [
+        "north",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|22, 13|Spruce Wood",
+        "north": "Tamarack Reach|21, 12|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|20, 12|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "20, 12",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|21, 12|Spruce Wood",
+        "north": "Tamarack Reach|20, 11|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|19, 11|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "19, 11",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|20, 11|Spruce Wood",
+        "north": "Tamarack Reach|19, 10|Cart Trail"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|18, 10|Log Bridge",
+      "sceneName": "Log Bridge",
+      "description": "Split logs over fast brown water. The creek runs east, toward town.",
+      "zone": "Tamarack Reach",
+      "coords": "18, 10",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|19, 10|Cart Trail"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Split logs over fast brown water. The creek runs east, toward town.",
+        "Log Bridge"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|22, 5|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "22, 5",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {
+        "east": "Tamarack Reach|23, 5|Spruce Wood",
+        "south": "Tamarack Reach|22, 6|Spruce Wood"
+      },
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "key": "Tamarack Reach|21, 6|Spruce Wood",
+      "sceneName": "Spruce Wood",
+      "description": "Black spruce, close and dark, hung with old man's beard.",
+      "zone": "Tamarack Reach",
+      "coords": "21, 6",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "linked": {},
+      "targets": [],
+      "firstSeenLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    }
+  ],
+  "actions": [
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|23, 10|Edge of the Reach",
+      "to": "Tamarack Reach|23, 9|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|23, 10|Edge of the Reach",
+      "to": "Tamarack Reach|23, 11|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "from": "Tamarack Reach|23, 10|Edge of the Reach",
+      "to": "Hollowbrook|0, 3|West Gate",
+      "newLogs": [
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+        "West Gate"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "return": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|23, 10|Edge of the Reach",
+      "to": "Tamarack Reach|22, 10|Cart Trail",
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|23, 9|Spruce Wood",
+      "to": "Tamarack Reach|23, 8|Spruce Wood",
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|23, 9|Spruce Wood",
+      "to": "Tamarack Reach|22, 9|Spruce Wood",
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|23, 11|Spruce Wood",
+      "to": "Tamarack Reach|23, 12|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|23, 11|Spruce Wood",
+      "to": "Tamarack Reach|22, 11|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|22, 10|Cart Trail",
+      "to": "Tamarack Reach|22, 9|Spruce Wood",
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|22, 10|Cart Trail",
+      "to": "Tamarack Reach|22, 11|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|22, 10|Cart Trail",
+      "to": "Tamarack Reach|21, 10|Cart Trail",
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|23, 8|Spruce Wood",
+      "to": "Tamarack Reach|23, 7|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|23, 8|Spruce Wood",
+      "to": "Tamarack Reach|22, 8|Spruce Wood",
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse wanders in from the west.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|22, 9|Spruce Wood",
+      "to": "Tamarack Reach|22, 8|Spruce Wood",
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|22, 9|Spruce Wood",
+      "to": "Tamarack Reach|21, 9|Spruce Wood",
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "A Red Fox is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood",
+        "[Broadcast] GyrthWarryor: Hello"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|23, 12|Spruce Wood",
+      "to": "The Low Road|0, 0|Creekside Path",
+      "newLogs": [
+        "A footpath between the creek and the town wall. The wall is in good repair. There is no way through it.",
+        "Creekside Path"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|23, 12|Spruce Wood",
+      "to": "Tamarack Reach|22, 12|Spruce Wood",
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|22, 11|Spruce Wood",
+      "to": "Tamarack Reach|22, 12|Spruce Wood",
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|22, 11|Spruce Wood",
+      "to": "Tamarack Reach|21, 11|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|21, 10|Cart Trail",
+      "to": "Tamarack Reach|21, 9|Spruce Wood",
+      "newLogs": [
+        "The Snowshoe Hare wanders off to the east.",
+        "A Spruce Grouse is here.",
+        "A Snowshoe Hare is here.",
+        "A Red Fox is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|21, 10|Cart Trail",
+      "to": "Tamarack Reach|21, 11|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|21, 10|Cart Trail",
+      "to": "Tamarack Reach|20, 10|Cart Trail",
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|23, 7|Spruce Wood",
+      "to": "Tamarack Reach|23, 6|Spruce Wood",
+      "newLogs": [
+        "GyrthWarryor arrives from the south.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|23, 7|Spruce Wood",
+      "to": "Tamarack Reach|22, 7|Spruce Wood",
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|22, 8|Spruce Wood",
+      "to": "Tamarack Reach|22, 7|Spruce Wood",
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|22, 8|Spruce Wood",
+      "to": "Tamarack Reach|21, 8|Spruce Wood",
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|21, 9|Spruce Wood",
+      "to": "Tamarack Reach|21, 8|Spruce Wood",
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|21, 9|Spruce Wood",
+      "to": "Tamarack Reach|20, 9|Cold Creek",
+      "newLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|22, 12|Spruce Wood",
+      "to": "Tamarack Reach|22, 13|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|22, 12|Spruce Wood",
+      "to": "Tamarack Reach|21, 12|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|21, 11|Spruce Wood",
+      "to": "Tamarack Reach|21, 12|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|21, 11|Spruce Wood",
+      "to": "Tamarack Reach|20, 11|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|20, 10|Cart Trail",
+      "to": "Tamarack Reach|20, 9|Cold Creek",
+      "newLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|20, 10|Cart Trail",
+      "to": "Tamarack Reach|20, 11|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|20, 10|Cart Trail",
+      "to": "Tamarack Reach|19, 10|Cart Trail",
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|23, 6|Spruce Wood",
+      "to": "Tamarack Reach|23, 5|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|23, 6|Spruce Wood",
+      "to": "Tamarack Reach|22, 6|Spruce Wood",
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|22, 7|Spruce Wood",
+      "to": "Tamarack Reach|22, 6|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|22, 7|Spruce Wood",
+      "to": "Tamarack Reach|21, 7|Spruce Wood",
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.×3",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|21, 8|Spruce Wood",
+      "to": "Tamarack Reach|21, 7|Spruce Wood",
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "A Spruce Grouse is here.×2",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|21, 8|Spruce Wood",
+      "to": "Tamarack Reach|20, 8|Cold Creek",
+      "newLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "A Spruce Grouse is here.×2",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|20, 9|Cold Creek",
+      "to": "Tamarack Reach|20, 8|Cold Creek",
+      "newLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|20, 9|Cold Creek",
+      "to": "Tamarack Reach|19, 9|Cold Creek",
+      "newLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|22, 13|Spruce Wood",
+      "to": "Tamarack Reach|21, 13|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|21, 12|Spruce Wood",
+      "to": "Tamarack Reach|21, 13|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|21, 12|Spruce Wood",
+      "to": "Tamarack Reach|20, 12|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|20, 11|Spruce Wood",
+      "to": "Tamarack Reach|20, 12|Spruce Wood",
+      "newLogs": [
+        "A Snowshoe Hare is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|20, 11|Spruce Wood",
+      "to": "Tamarack Reach|19, 11|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|19, 10|Cart Trail",
+      "to": "Tamarack Reach|19, 9|Cold Creek",
+      "newLogs": [
+        "Still black water, skinned with ice at the edges.",
+        "Cold Creek"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "from": "Tamarack Reach|19, 10|Cart Trail",
+      "to": "Tamarack Reach|19, 11|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|19, 10|Cart Trail",
+      "to": "Tamarack Reach|18, 10|Log Bridge",
+      "newLogs": [
+        "Split logs over fast brown water. The creek runs east, toward town.",
+        "Log Bridge"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "travel": true,
+      "newLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "A Spruce Grouse is here.",
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|23, 5|Spruce Wood",
+      "to": "Tamarack Reach|22, 5|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/e",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "travel": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/n",
+      "from": "Tamarack Reach|22, 6|Spruce Wood",
+      "to": "Tamarack Reach|22, 5|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/s",
+      "return": true,
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    },
+    {
+      "cmd": "/w",
+      "from": "Tamarack Reach|22, 6|Spruce Wood",
+      "to": "Tamarack Reach|21, 6|Spruce Wood",
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ]
+    }
+  ],
+  "stats": {
+    "rooms": 36
+  }
+}

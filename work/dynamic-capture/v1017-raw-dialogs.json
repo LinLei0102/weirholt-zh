@@ -1,0 +1,1114 @@
+{
+  "capturedAt": "2026-12-19T13:56:22.457Z",
+  "cid": "634",
+  "mode": "raw-no-overlay; all dialogs dismissed; no confirmation accepted",
+  "dialogs": [
+    {
+      "type": "confirm",
+      "message": "Refund every stat and ability point you've spent? Abilities you bought lock again and ranks reset until you spend the points anew.",
+      "during": "refund-dialog"
+    }
+  ],
+  "errors": [],
+  "buttons": [
+    {
+      "tag": "initial",
+      "buttons": [
+        {
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "text": "Ranks",
+          "title": "The leaderboards: who stands where (R)",
+          "aria": "",
+          "click": "ranks_toggle",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "text": "Meter",
+          "title": "The damage meter: you and your group (M)",
+          "aria": "",
+          "click": "meter_toggle",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "text": "Teleport",
+          "title": "Teleport to a town you have unlocked (T)",
+          "aria": "",
+          "click": "teleport_toggle",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "more-tools-button",
+          "text": "More",
+          "title": "More windows",
+          "aria": "",
+          "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "cards-button",
+          "text": "Cards",
+          "title": "Your collectible cards and their sets (K)",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"cards_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "storage-button",
+          "text": "Storage",
+          "title": "Your account and guild storage (use it in a town)",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"storage_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": [
+            [
+              "id",
+              "storage-button"
+            ],
+            [
+              "phx-click",
+              "[[\"push\",{\"event\":\"storage_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+            ],
+            [
+              "title",
+              "Your account and guild storage (use it in a town)"
+            ]
+          ]
+        },
+        {
+          "tag": "BUTTON",
+          "id": "compound-button",
+          "text": "Compound",
+          "title": "Go out to your guild's land from a town, or see its map when you are there",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"compound_button\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "hunt-button",
+          "text": "Hunt",
+          "title": "Hunt the creatures you have killed enough of",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"hunt_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "autogather-button",
+          "text": "Auto-gather",
+          "title": "Gather the nodes whose cards you own, one after another",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"autogather_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "keybindings-button",
+          "text": "Keys",
+          "title": "Change your hotkeys",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"open_keybindings\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button",
+          "text": "Display",
+          "title": "What the log shows, and the chat window",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"display_open\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "A",
+          "id": "changelog-link",
+          "text": "Updates New",
+          "title": "New updates since you last looked",
+          "aria": "",
+          "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "A",
+          "id": "wiki-link",
+          "text": "Wiki",
+          "title": "Wiki: every item in the game",
+          "aria": "",
+          "click": null,
+          "attrs": []
+        },
+        {
+          "tag": "A",
+          "id": "discord-link",
+          "text": "Discord",
+          "title": "Join the community on Discord",
+          "aria": "",
+          "click": null,
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "welcome-dismiss",
+          "text": "",
+          "title": null,
+          "aria": "Dismiss",
+          "click": "[[\"hide\",{\"to\":\"#welcome\",\"transition\":[[\"ease-in\",\"duration-200\"],[\"opacity-100\"],[\"opacity-0\",\"-translate-y-2\"]]}],[\"push\",{\"event\":\"welcome_dismiss\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stat-points-hint",
+          "text": "1 stat point to spend CHARACTER",
+          "title": null,
+          "aria": "",
+          "click": "open_level_up",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "inventory-button",
+          "text": "Inventory",
+          "title": null,
+          "aria": "",
+          "click": "open_inventory",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "level-up-button",
+          "text": "Character 2 points to spend",
+          "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+          "aria": "",
+          "click": "open_level_up",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "quests-button",
+          "text": "Quests",
+          "title": "Your quests, and what the people here ask of you",
+          "aria": "",
+          "click": "open_quests",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "examine-button",
+          "text": "Examine",
+          "title": "Look at your target",
+          "aria": "",
+          "click": "examine_target",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-auto-grind",
+          "text": "Auto-grind Tap to fight on your own off",
+          "title": null,
+          "aria": "",
+          "click": "rotation_toggle_auto",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "aria": "",
+          "click": "rotation_stance",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "aria": "",
+          "click": "rotation_stance",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-rotation-edit",
+          "text": "Set up",
+          "title": null,
+          "aria": "",
+          "click": "rotation_open",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-north",
+          "text": "N",
+          "title": null,
+          "aria": "Move north",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-south",
+          "text": "S",
+          "title": null,
+          "aria": "Move south",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-west",
+          "text": "W",
+          "title": null,
+          "aria": "Move west",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-east",
+          "text": "E",
+          "title": null,
+          "aria": "Move east",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-up",
+          "text": "Up",
+          "title": null,
+          "aria": "Move up",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"up\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-down",
+          "text": "Down",
+          "title": null,
+          "aria": "Move down",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"down\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "edit-hotbar",
+          "text": "",
+          "title": "Choose what's on the action bar",
+          "aria": "Edit the action bar",
+          "click": "open_hotbar",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "hotbar-1",
+          "text": "1",
+          "title": "Empty slot: click to choose",
+          "aria": "",
+          "click": "hotbar",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "attack-button",
+          "text": "Attack",
+          "title": "Auto-attack your target",
+          "aria": "",
+          "click": "attack_target",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "aria": "",
+          "click": "stop_attack",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "aria": "",
+          "click": "rotation_stance",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "aria": "",
+          "click": "rotation_stance",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "auto-grind-button",
+          "text": "Auto-grind OFF",
+          "title": "Fight for you and cast your rotation, until you turn it off",
+          "aria": "",
+          "click": "rotation_toggle_auto",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "rotation-button",
+          "text": "Rotation",
+          "title": "Set what auto-grind casts, and when",
+          "aria": "",
+          "click": "rotation_open",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-points-hint",
+          "text": "1 ability point to spend",
+          "title": null,
+          "aria": "",
+          "click": "open_level_up",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "text": "skill: Bash 10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "aria": "",
+          "click": "use_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-info-bash",
+          "text": "",
+          "title": "About Bash",
+          "aria": "",
+          "click": "show_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "aria": "Display settings",
+          "click": "display_open",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-tab-fight",
+          "text": "Fight",
+          "title": null,
+          "aria": "",
+          "click": "mobile_tab",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-tab-world",
+          "text": "World",
+          "title": null,
+          "aria": "",
+          "click": "mobile_tab",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-tab-hero",
+          "text": "Hero 2",
+          "title": null,
+          "aria": "",
+          "click": "mobile_tab",
+          "attrs": []
+        }
+      ],
+      "confirmAttrs": [],
+      "onAttrs": []
+    },
+    {
+      "tag": "after-character-open",
+      "buttons": [
+        {
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "text": "Ranks",
+          "title": "The leaderboards: who stands where (R)",
+          "aria": "",
+          "click": "ranks_toggle",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "text": "Meter",
+          "title": "The damage meter: you and your group (M)",
+          "aria": "",
+          "click": "meter_toggle",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "text": "Teleport",
+          "title": "Teleport to a town you have unlocked (T)",
+          "aria": "",
+          "click": "teleport_toggle",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "more-tools-button",
+          "text": "More",
+          "title": "More windows",
+          "aria": "",
+          "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "cards-button",
+          "text": "Cards",
+          "title": "Your collectible cards and their sets (K)",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"cards_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "storage-button",
+          "text": "Storage",
+          "title": "Your account and guild storage (use it in a town)",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"storage_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": [
+            [
+              "id",
+              "storage-button"
+            ],
+            [
+              "phx-click",
+              "[[\"push\",{\"event\":\"storage_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]"
+            ],
+            [
+              "title",
+              "Your account and guild storage (use it in a town)"
+            ]
+          ]
+        },
+        {
+          "tag": "BUTTON",
+          "id": "compound-button",
+          "text": "Compound",
+          "title": "Go out to your guild's land from a town, or see its map when you are there",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"compound_button\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "hunt-button",
+          "text": "Hunt",
+          "title": "Hunt the creatures you have killed enough of",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"hunt_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "autogather-button",
+          "text": "Auto-gather",
+          "title": "Gather the nodes whose cards you own, one after another",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"autogather_toggle\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "keybindings-button",
+          "text": "Keys",
+          "title": "Change your hotkeys",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"open_keybindings\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button",
+          "text": "Display",
+          "title": "What the log shows, and the chat window",
+          "aria": "",
+          "click": "[[\"push\",{\"event\":\"display_open\"}],[\"add_class\",{\"names\":[\"lg:hidden\"],\"to\":\"#more-tools\"}],[\"remove_class\",{\"names\":[\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "A",
+          "id": "changelog-link",
+          "text": "Updates New",
+          "title": "New updates since you last looked",
+          "aria": "",
+          "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "A",
+          "id": "wiki-link",
+          "text": "Wiki",
+          "title": "Wiki: every item in the game",
+          "aria": "",
+          "click": null,
+          "attrs": []
+        },
+        {
+          "tag": "A",
+          "id": "discord-link",
+          "text": "Discord",
+          "title": "Join the community on Discord",
+          "aria": "",
+          "click": null,
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stat-points-hint",
+          "text": "1 stat point to spend CHARACTER",
+          "title": null,
+          "aria": "",
+          "click": "open_level_up",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "inventory-button",
+          "text": "Inventory",
+          "title": null,
+          "aria": "",
+          "click": "open_inventory",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "level-up-button",
+          "text": "Character 2 points to spend",
+          "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+          "aria": "",
+          "click": "open_level_up",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "quests-button",
+          "text": "Quests",
+          "title": "Your quests, and what the people here ask of you",
+          "aria": "",
+          "click": "open_quests",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "examine-button",
+          "text": "Examine",
+          "title": "Look at your target",
+          "aria": "",
+          "click": "examine_target",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-auto-grind",
+          "text": "Auto-grind Tap to fight on your own off",
+          "title": null,
+          "aria": "",
+          "click": "rotation_toggle_auto",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "aria": "",
+          "click": "rotation_stance",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "aria": "",
+          "click": "rotation_stance",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-rotation-edit",
+          "text": "Set up",
+          "title": null,
+          "aria": "",
+          "click": "rotation_open",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-north",
+          "text": "N",
+          "title": null,
+          "aria": "Move north",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-south",
+          "text": "S",
+          "title": null,
+          "aria": "Move south",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-west",
+          "text": "W",
+          "title": null,
+          "aria": "Move west",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-east",
+          "text": "E",
+          "title": null,
+          "aria": "Move east",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-up",
+          "text": "Up",
+          "title": null,
+          "aria": "Move up",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"up\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-move-down",
+          "text": "Down",
+          "title": null,
+          "aria": "Move down",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"down\"},\"event\":\"move\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "edit-hotbar",
+          "text": "",
+          "title": "Choose what's on the action bar",
+          "aria": "Edit the action bar",
+          "click": "open_hotbar",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "hotbar-1",
+          "text": "1",
+          "title": "Empty slot: click to choose",
+          "aria": "",
+          "click": "hotbar",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "attack-button",
+          "text": "Attack",
+          "title": "Auto-attack your target",
+          "aria": "",
+          "click": "attack_target",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "aria": "",
+          "click": "stop_attack",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "aria": "",
+          "click": "rotation_stance",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "aria": "",
+          "click": "rotation_stance",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "auto-grind-button",
+          "text": "Auto-grind OFF",
+          "title": "Fight for you and cast your rotation, until you turn it off",
+          "aria": "",
+          "click": "rotation_toggle_auto",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "rotation-button",
+          "text": "Rotation",
+          "title": "Set what auto-grind casts, and when",
+          "aria": "",
+          "click": "rotation_open",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-points-hint",
+          "text": "1 ability point to spend",
+          "title": null,
+          "aria": "",
+          "click": "open_level_up",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "text": "skill: Bash 10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "aria": "",
+          "click": "use_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-info-bash",
+          "text": "",
+          "title": "About Bash",
+          "aria": "",
+          "click": "show_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "aria": "Display settings",
+          "click": "display_open",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-tab-fight",
+          "text": "Fight",
+          "title": null,
+          "aria": "",
+          "click": "mobile_tab",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-tab-world",
+          "text": "World",
+          "title": null,
+          "aria": "",
+          "click": "mobile_tab",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mobile-tab-hero",
+          "text": "Hero 2",
+          "title": null,
+          "aria": "",
+          "click": "mobile_tab",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "raise-strength",
+          "text": "",
+          "title": "Spend a stat point: +1 Strength",
+          "aria": "Spend a stat point: +1 Strength",
+          "click": "raise_attribute",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "raise-constitution",
+          "text": "",
+          "title": "Spend a stat point: +1 Constitution",
+          "aria": "Spend a stat point: +1 Constitution",
+          "click": "raise_attribute",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "raise-agility",
+          "text": "",
+          "title": "Spend a stat point: +1 Agility",
+          "aria": "Spend a stat point: +1 Agility",
+          "click": "raise_attribute",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "raise-intelligence",
+          "text": "",
+          "title": "Spend a stat point: +1 Intelligence",
+          "aria": "Spend a stat point: +1 Intelligence",
+          "click": "raise_attribute",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "raise-wisdom",
+          "text": "",
+          "title": "Spend a stat point: +1 Wisdom",
+          "aria": "Spend a stat point: +1 Wisdom",
+          "click": "raise_attribute",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "raise-charisma",
+          "text": "",
+          "title": "Spend a stat point: +1 Charisma",
+          "aria": "Spend a stat point: +1 Charisma",
+          "click": "raise_attribute",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-tabs-skill",
+          "text": "Skill",
+          "title": null,
+          "aria": "",
+          "click": "skills_tab",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-tabs-spell",
+          "text": "Spell",
+          "title": null,
+          "aria": "",
+          "click": "skills_tab",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-tabs-passive",
+          "text": "Passive",
+          "title": null,
+          "aria": "",
+          "click": "skills_tab",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-tabs-all",
+          "text": "All",
+          "title": null,
+          "aria": "",
+          "click": "skills_tab",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-tabs-learned",
+          "text": "Learned",
+          "title": null,
+          "aria": "",
+          "click": "skills_tab",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "catalog-bash",
+          "text": "Bash 2/8 Learned, can rank up",
+          "title": null,
+          "aria": "",
+          "click": "select_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "catalog-heroic-strike",
+          "text": "Heroic Strike Unlocks at level 3",
+          "title": null,
+          "aria": "",
+          "click": "select_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "catalog-war-cry",
+          "text": "War Cry Unlocks at level 10",
+          "title": null,
+          "aria": "",
+          "click": "select_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "catalog-adrenaline-rush",
+          "text": "Adrenaline Rush Unlocks at level 15",
+          "title": null,
+          "aria": "",
+          "click": "select_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "catalog-cleave",
+          "text": "Cleave Unlocks at level 18",
+          "title": null,
+          "aria": "",
+          "click": "select_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "catalog-enraged-regeneration",
+          "text": "Enraged Regeneration Unlocks at level 30",
+          "title": null,
+          "aria": "",
+          "click": "select_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "rank-up-bash",
+          "text": "Rank up",
+          "title": "Spend an ability point: Bash to rank 3",
+          "aria": "",
+          "click": "rank_up_ability",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "breakdown-toggle-bash",
+          "text": "How it adds up",
+          "title": null,
+          "aria": "",
+          "click": "[[\"toggle\",{\"ins\":[[\"ease-out\",\"duration-150\"],[\"opacity-0\",\"-translate-y-1\"],[\"opacity-100\",\"translate-y-0\"]],\"to\":\"#breakdown-body-bash\",\"outs\":[[\"ease-in\",\"duration-100\"],[\"opacity-100\"],[\"opacity-0\"]]}],[\"toggle_attr\",{\"attr\":[\"aria-expanded\",\"true\",\"false\"]}],[\"toggle_class\",{\"names\":[\"rotate-90\"],\"to\":\"#breakdown-toggle-bash [data-chevron]\"}]]",
+          "attrs": []
+        },
+        {
+          "tag": "BUTTON",
+          "id": "respec-button",
+          "text": "Respec",
+          "title": "Refund all spent stat and ability points",
+          "aria": "",
+          "click": "respec",
+          "attrs": [
+            [
+              "id",
+              "respec-button"
+            ],
+            [
+              "phx-click",
+              "respec"
+            ],
+            [
+              "data-confirm",
+              "Refund every stat and ability point you've spent? Abilities you bought lock again and ranks reset until you spend the points anew."
+            ],
+            [
+              "title",
+              "Refund all spent stat and ability points"
+            ]
+          ]
+        }
+      ],
+      "confirmAttrs": [
+        {
+          "tag": "BUTTON",
+          "id": "respec-button",
+          "text": "Respec",
+          "value": "Refund every stat and ability point you've spent? Abilities you bought lock again and ranks reset until you spend the points anew."
+        }
+      ],
+      "onAttrs": []
+    }
+  ],
+  "confirmAttrs": [],
+  "onAttrs": [],
+  "screenshots": [
+    "work/dynamic-capture/v1017-raw-play.png",
+    "work/dynamic-capture/v1017-raw-character.png"
+  ],
+  "phase": "after-refund-dismiss",
+  "initial": {
+    "title": "Wayfareradte",
+    "scene": "Spruce Wood",
+    "coords": "13, 9",
+    "zone": "Tamarack Reach",
+    "dead": false
+  },
+  "screenshotRaw": "work/dynamic-capture/v1017-raw-play.png",
+  "characterButtonCount": 1,
+  "charAttempts": 1,
+  "charTabPresent": 1,
+  "screenshotChar": "work/dynamic-capture/v1017-raw-character.png",
+  "refundButtons": [
+    {
+      "id": "respec-button",
+      "text": "Respec",
+      "attrs": [
+        [
+          "phx-r",
+          ""
+        ],
+        [
+          "id",
+          "respec-button"
+        ],
+        [
+          "phx-click",
+          "respec"
+        ],
+        [
+          "data-confirm",
+          "Refund every stat and ability point you've spent? Abilities you bought lock again and ranks reset until you spend the points anew."
+        ],
+        [
+          "class",
+          "btn btn-ghost btn-xs"
+        ],
+        [
+          "title",
+          "Refund all spent stat and ability points"
+        ]
+      ]
+    }
+  ],
+  "refundClickable": 1,
+  "bodyHasRefund": false,
+  "ok": true
+}

@@ -1,0 +1,237 @@
+Weirholt
+· Wayfareradte
+Ranks
+Meter
+Teleport
+More
+Latency: 516 ms
+Updates
+New
+Wiki
+Discord
+Quit
+
+Weirholt
+
+Welcome, Wayfareradte.
+
+Hollowbrook · 1 adventurer online
+
+VITALS: WAYFARERADTE
+58 / 58
+0 / 100
+0.00%
+CHARACTER
+Main
+Guild
+Effects
+Group
+Level 1
+Warrior
+Exp
+0 (0.00%)
+Next level
+100
+1 stat point to spend
+CHARACTER
+Strength
+15
+Constitution
+14
+Agility
+11
+Intelligence
+6
+Wisdom
+7
+Charisma
+9
+Damage
+8 - 15
+Armor
+13
+Weapon
+Rusty Longsword
+Atk Speed
+4.3s
+Accuracy
+72
+Dodge
+10%
+Crit
+5%
+Gold
+0
+MENU
+Inventory
+Character
+2
+points to spend
+Quests
+Examine
+NO SPELL EFFECTS
+The Clear Well
+north
+south
+east
+west
+
+A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.
+
+NEXT
+Marta has work for you: look for the ! on the map.
+Quests
+
+The Clear Well
+
+Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).
+
+Adventurers online: 1.
+
+Welcome to Weirholt, Wayfareradte.
+
+GAINS THIS SESSION
+
+Loot, gold and experience add up here.
+
+1
+Attack
+Stop
+Aggressive
+Defensive
+Auto-grind
+OFF
+Rotation
+1 ability point to spend
+skill:
+Bash
+10 rage
+Input (default channel: say)
+Say
+BCast
+Group
+Guild
+GAME MAP
+Hollowbrook
+6, 3
+!
+▼
+The Clear Well
+N
+W
+E
+S
+U
+D
+No Target
+ROOM TARGETS
+
+Nobody else is here.
+
+Character Sheet · Wayfareradte
+Level 1
+0 / 100 exp
+
+You level up as soon as your experience fills the bar.
+
+Attributes
+1 stat point to spend
+STRENGTH
+15
+CONSTITUTION
+14
+AGILITY
+11
+INTELLIGENCE
+6
+WISDOM
+7
+CHARISMA
+9
+Proficiencies
+Trained by use · +0.1% a level
+
+Nothing trained yet. Swing a weapon or cast a spell and it will show up here.
+
+Gathering proficiencies
+Trained by gathering · top level 50
+WOODCUTTING
+1
+0 / 100 exp
+MINING
+1
+0 / 100 exp
+DIGGING
+1
+0 / 100 exp
+HERBALISM
+1
+0 / 100 exp
+Crafting proficiencies
+Trained at a furnace, anvil or other station · top level 50
+SMELTING
+1
+0 / 100 exp
+SMITHING
+1
+0 / 100 exp
+CARPENTRY
+1
+0 / 100 exp
+MASONRY
+1
+0 / 100 exp
+LEATHERWORKING
+1
+0 / 100 exp
+TAILORING
+1
+0 / 100 exp
+ALCHEMY
+1
+0 / 100 exp
+COOKING
+1
+0 / 100 exp
+Skills & spells
+1 ability point to spend
+Skill
+Spell
+Passive
+All
+Learned
+LEVEL 1
+Bash
+1/8
+Learned, can rank up
+LEVEL 3
+Heroic Strike
+Unlocks at level 3
+LEVEL 10
+War Cry
+Unlocks at level 10
+LEVEL 15
+Adrenaline Rush
+Unlocks at level 15
+LEVEL 18
+Cleave
+Unlocks at level 18
+LEVEL 30
+Enraged Regeneration
+Unlocks at level 30
+Bash
+SKILL
+Lv 1
+Rank 1/8
+
+10 rage · instant · 10s cooldown
+
+Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.
+
+Each rank: +10% power, +0.5s stun
+
+Learned
+
+Rank up
+How it adds up
+Changed your mind? A respec refunds every point, free.

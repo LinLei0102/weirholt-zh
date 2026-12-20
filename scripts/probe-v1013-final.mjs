@@ -1,0 +1,16 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';import crypto from 'node:crypto';
+const BASE='https://weirholt.com',edge='C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const built='userscript/weirholt-zh.user.js';const sha=crypto.createHash('sha256').update(fs.readFileSync(built)).digest('hex');
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const cid=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:edge,headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1000}});await ctx.addInitScript({path:built});
+const page=await ctx.newPage();const out={capturedAt:new Date().toISOString(),artifact:{path:built,bytes:fs.statSync(built).size,sha256:sha},errors:[]};
+page.on('pageerror',e=>out.errors.push(e.message));
+try{await page.goto(BASE+'/play/'+cid,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000}).catch(()=>{});await page.waitForTimeout(2600);
+out.actual=await page.evaluate(()=>{const c=s=>(s||'').replace(/\s+/g,' ').trim();const titles=[...document.querySelectorAll('#minimap [title]')].map(e=>c(e.getAttribute('title'))).filter(Boolean);const api={version:window.__WEIRHOLT_ZH__?.version,enabled:window.__WEIRHOLT_ZH__?.getEnabled?.()};const core={questHand:window.__WEIRHOLT_ZH__.translateCore('A quest on offer'),tipHand:window.__WEIRHOLT_ZH__.translateCore("Marta's General Goods · A quest to hand in"),tipOffer:window.__WEIRHOLT_ZH__.translateCore("Brannoc's Forge · A quest on offer")};const wrap=document.createElement('div');wrap.id='wh-final-live-probe';wrap.innerHTML="<div id='wh-final-tip' title='Marta&#39;s General Goods · A quest to hand in'>x</div><span id='wh-final-frag'>A quest to hand in</span>";document.body.appendChild(wrap);return {api,core,titles,coord:c(document.querySelector('#coordinates')?.innerText),scene:c(document.querySelector('#scene-name')?.innerText),zone:c(document.querySelector('#zone-name')?.innerText),world:document.body.innerText.includes('世界')};});
+await page.waitForTimeout(900);out.injected=await page.evaluate(()=>({title:document.querySelector('#wh-final-tip')?.getAttribute('title'),text:(document.querySelector('#wh-final-frag')?.textContent||'').trim()}));
+out.englishTitles=out.actual.titles.filter(t=>/[A-Za-z]{3,}/.test(t));const z=['落叶松苔沼','霜覆空地','河狸池','捕兽者小屋','焦木林'].filter(n=>out.actual.titles.some(t=>t.includes(n)));out.targetsSeen=z;
+out.ok=out.actual.api.version==='1.0.13'&&out.actual.api.enabled===true&&out.actual.core.questHand==='有可接任务'&&out.actual.core.tipHand==='玛塔杂货铺 · 有任务可交'&&out.actual.core.tipOffer==='布拉诺克铁匠铺 · 有可接任务'&&out.injected.title==='玛塔杂货铺 · 有任务可交'&&out.injected.text==='有任务可交'&&out.englishTitles.length===0&&out.errors.length===0;
+await page.screenshot({path:'work/dynamic-capture/v1013-overlay-final.png'});
+}catch(e){out.errors.push('fatal '+e.stack);out.ok=false;}finally{fs.writeFileSync('work/dynamic-capture/v1013-release-final.json',JSON.stringify(out,null,2));console.log(JSON.stringify(out,null,1));await browser.close();if(!out.ok)process.exitCode=2;}

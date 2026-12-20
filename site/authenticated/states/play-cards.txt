@@ -1,0 +1,810 @@
+Weirholt
+· Wayfareradte
+Ranks
+Meter
+Teleport
+More
+Latency: 510 ms
+Updates
+New
+Wiki
+Discord
+Quit
+
+Weirholt
+
+Welcome, Wayfareradte.
+
+Hollowbrook · 1 adventurer online
+
+VITALS: WAYFARERADTE
+58 / 58
+0 / 100
+0.00%
+CHARACTER
+Main
+Guild
+Effects
+Group
+Level 1
+Warrior
+Exp
+0 (0.00%)
+Next level
+100
+1 stat point to spend
+CHARACTER
+Strength
+15
+Constitution
+14
+Agility
+11
+Intelligence
+6
+Wisdom
+7
+Charisma
+9
+Damage
+8 - 15
+Armor
+13
+Weapon
+Rusty Longsword
+Atk Speed
+4.3s
+Accuracy
+72
+Dodge
+10%
+Crit
+5%
+Gold
+0
+MENU
+Inventory
+Character
+2
+points to spend
+Quests
+Examine
+NO SPELL EFFECTS
+The Clear Well
+north
+south
+east
+west
+
+A stone well at the heart of the square, scrubbed and freshly limed. A tin cup hangs from it on a chain. The cup is new.
+
+NEXT
+Marta has work for you: look for the ! on the map.
+Quests
+
+The Clear Well
+
+Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).
+
+Adventurers online: 1.
+
+Welcome to Weirholt, Wayfareradte.
+
+GAINS THIS SESSION
+
+Loot, gold and experience add up here.
+
+1
+Attack
+Stop
+Aggressive
+Defensive
+Auto-grind
+OFF
+Rotation
+1 ability point to spend
+skill:
+Bash
+10 rage
+Input (default channel: say)
+Say
+BCast
+Group
+Guild
+GAME MAP
+Hollowbrook
+6, 3
+!
+▼
+The Clear Well
+N
+W
+E
+S
+U
+D
+No Target
+ROOM TARGETS
+
+Nobody else is here.
+
+Card collection
+0 of 287 cards collected
+Any kill may drop the card of what you slew: 1 in 50. Any gathering action, the node's: 1 in 2000.
+
+Your album is shared by all your characters, and so are the bonuses of the sets you complete. Creature cards are for those bonuses: you don't need one to hunt its creature.
+
+Zone
+All zones
+Rimefall Hollow
+Tamarack Reach
+The Ashen Gap
+The Ashmark
+The Bracken Fells
+The Brede Crossings
+The Cold Cellars
+The Conduit Hills
+The Deep Workings
+The Fallow March
+The Fount
+The High Coll
+The King's Approach
+The King's Chase
+The King's Cistern
+The Low Road
+The Lower Works
+The Margrave's Camp
+The Old Race
+The Sallow Levels
+The Siege of Saltreve
+The Underwell
+The Withy Fen
+Not found yet
+Fur and Feather
+0/5
+
+Small lives of the Tamarack Reach.
+
+Set bonus: +10 maximum health
+Lv 1
+Snowshoe Hare
+Lv 1
+Spruce Grouse
+Lv 2
+Porcupine
+Lv 2
+Red Fox
+Lv 2
+Beaver
+Tooth and Antler
+0/5
+
+What hunts the Reach, and what it cannot bring down.
+
+Set bonus: +1 damage and +2 dodge
+Lv 3
+Lynx
+Lv 3
+Timber Wolf
+Lv 4
+Black Bear
+Lv 4
+Wolverine
+Lv 4
+Bull Moose
+The Hoarfrost Band
+0/6
+
+Thieves who came for an empty town and stayed too long.
+
+Set bonus: +4 armor and +2 critical chance
+Lv 5
+Hoarfrost Cutpurse
+Lv 5
+Hoarfrost Lookout
+Lv 6
+Hired Sellsword
+Lv 7
+Ice-Pick Bruiser
+Lv 7
+Hedge-Mage
+Lv 8
+Dask the Quartermaster
+The Melt-Sick
+0/5
+
+Someone scratched it into the ice: don't drink the melt.
+
+Set bonus: +1 damage and +10 maximum health
+Lv 5
+Sled Hound
+Lv 6
+Melt-Sick Thief
+Lv 6
+Melt-Sick Hound
+Lv 7
+Melt-Sick Bruiser
+Lv 8
+Captain Ysane Coldhand
+The Low Road
+0/6
+
+What took the road back when nobody was walking it.
+
+Set bonus: +15 maximum health
+Lv 9
+Coyote
+Lv 9
+Raven
+Lv 10
+Badger
+Lv 10
+White-Tailed Buck
+Lv 11
+Cougar
+Lv 12
+Grizzly
+The Quiet
+0/7
+
+They drank. They do not tire, and they make no sound at all.
+
+Set bonus: +4 armor and +10 maximum health
+Lv 14
+Quiet Otter
+Lv 14
+Still Heron
+Lv 16
+Quiet Stag
+Lv 16
+Quiet Mill-Hand
+Lv 17
+Quiet Eel-Catcher
+Lv 17
+Works Hound
+Lv 18
+Brother Osric
+Likenesses
+0/8
+
+Water, standing up, in the shape of whoever looked down at it.
+
+Set bonus: +2 critical chance and +2 damage
+Lv 19
+Unfinished Likeness
+Lv 19
+Likeness of a Child
+Lv 19
+Likeness of a Householder
+Lv 20
+Likeness of a Midwife
+Lv 19
+Likeness of a Carter
+Lv 20
+Likeness of a Gatekeeper
+Lv 20
+Likeness of an Alderman
+Lv 20
+The Guest in the Well
+The King's Chase
+0/7
+
+Game kept for a King who has gone north.
+
+Set bonus: +20 maximum health
+Lv 18
+Red Hind
+Lv 19
+Beech Marten
+Lv 19
+Chase Boar
+Lv 20
+Coppice Wolf
+Lv 22
+Pavement Adder
+Lv 23
+Brake Lynx
+Lv 20
+Old Ninetines
+Poachers
+0/3
+
+They have done very well out of the King being away.
+
+Set bonus: +2 accuracy and +2 critical chance
+Lv 20
+Poacher
+Lv 21
+Poacher Bowman
+Lv 22
+Black Wat
+The Brood
+0/10
+
+Every wyrm the King ever sent after anyone came out of her.
+
+Set bonus: +6 armor and +2 damage
+Lv 18
+Feral Wyrmling
+Lv 21
+Strayed Wyrm
+Lv 22
+Grey Wyrm
+Lv 23
+Swallow-Hole Wyrm
+Lv 24
+Brood Hatchling
+Lv 24
+Brood Guardian
+Lv 24
+Unbranded Wyrm
+Lv 25
+Brood Drake
+Lv 25
+The First Brand
+Lv 27
+The Pale Mother
+Tools of the Trade
+0/3
+
+What the Reach gives to anyone who brings the right tool.
+
+Set bonus: +5% gathering XP
+
+Each node card you own unlocks auto-gathering that kind of node.
+
+Woodcutting
+Pine Tree
+Mining
+Copper Vein
+Digging
+Dirt Patch
+Other cards
+Lv 1
+Sewer Rat
+Lv 2
+Giant Rat
+Lv 2
+Wild Boar
+Lv 3
+Forest Wolf
+Lv 3
+Sewer Slime
+Lv 4
+Bandit
+Lv 5
+Bone Archer
+Lv 5
+Crypt Ghoul
+Lv 6
+Brown Bear
+Lv 6
+Cellar Guard
+Lv 6
+Drowned Acolyte
+Lv 8
+Morvane the Drowned
+Lv 10
+Blind Salamander
+Lv 10
+GyrthWyrm
+Lv 10
+Pale Cave Cricket
+Lv 11
+Hoarfrost Deserter
+Lv 11
+Tunnel Bat
+Lv 12
+Culvert Warden
+Lv 12
+Harl the Unpaid
+Lv 13
+Muskrat
+Lv 13
+Snapping Turtle
+Lv 15
+Fen Boar
+Lv 16
+Race Pike
+Lv 17
+Gallery Catcher
+Lv 17
+Tank-Standing Hand
+Lv 18
+Quiet Cave Bear
+Lv 25
+Fell Fox
+Lv 25
+Quiet Ewe
+Lv 26
+Hooded Crows
+Lv 27
+Bracken Adder
+Lv 27
+Stoat
+Lv 27
+The Washfold Ram
+Lv 27
+Water Voles
+Lv 28
+Quiet Leat-Keeper
+Lv 29
+Barrow Hound
+Lv 29
+Peregrine
+Lv 29
+The Kestrel of the Leats
+Lv 30
+Moor Wight-Crow
+Lv 31
+Barrow-Walker
+Lv 31
+Swallow-Hole Bats
+Lv 31
+The First Out
+Lv 32
+Blind Eel
+Lv 32
+Quiet Cave-Keeper
+Lv 33
+Quiet Grey-Iron Smith
+Lv 33
+Scree Wolf
+Lv 33
+The Bed-Raker
+Lv 33
+The Founder
+Lv 34
+Ice-Tarn Pike
+Lv 35
+Quiet Carter
+Lv 35
+Snow Ram
+Lv 35
+The Cart-Master
+Lv 35
+The Eyrie Hen
+Lv 36
+Shelter-Keeper
+Lv 36
+The Old Tup
+Lv 37
+Gallery Lurker
+Lv 37
+Greymantle
+Lv 38
+Frozen Carter
+Lv 38
+Ridge Eagle
+Lv 38
+The Lammergeier
+Lv 38
+The Lead Carter
+Lv 39
+Brother of the Cloister
+Lv 39
+Keeper at the Font
+Lv 39
+One of the Rested
+Lv 39
+Stone-Setter
+Lv 39
+The Porter of the Fount
+Lv 39
+The Ring-Keeper
+Lv 40
+Brother of the Choir
+Lv 40
+Brother of the Quiet
+Lv 40
+Grille Eel
+Lv 40
+Prior Malachy
+Lv 40
+Quiet Conduit-Keeper
+Lv 40
+Rested From the Barrows
+Lv 40
+Tarn Gate Warden
+Lv 40
+The Cantor
+Lv 40
+The Captain of the Gate
+Lv 40
+The Keeper of the Font
+Lv 40
+The Warden of the Long Rest
+Lv 41
+Mountain Lynx
+Lv 41
+Raven Flock
+Lv 41
+The Gauger
+Lv 42
+Cutting Goat
+Lv 42
+Post-Road Wolf
+Lv 42
+Quiet Ostler
+Lv 42
+The Thing in the Long Tunnel
+Lv 42
+Tunnel Lurker
+Lv 43
+Clear Thing
+Lv 43
+Highwayman
+Lv 43
+Pond Heron
+Lv 43
+The Highwayman Captain
+Lv 44
+River Otter
+Lv 44
+Sallow Pike
+Lv 44
+The Settled
+Lv 45
+Arch Gull
+Lv 45
+Grey Heron
+Lv 45
+Tap-Villager
+Lv 46
+Old Slateback
+Lv 46
+Rat Swarm
+Lv 46
+Salt Crab
+Lv 46
+Smuggler
+Lv 46
+The Arch-Warden
+Lv 47
+Exciseman
+Lv 47
+Reed Boar
+Lv 47
+Stray Hound
+Lv 47
+The Smuggler Queen
+Lv 48
+Garden Wight
+Lv 48
+Palace Guard
+Lv 48
+Servant Below
+Lv 48
+The Gardener
+Lv 48
+The Yeoman of the Cellar
+Lv 48
+Yeoman Below
+Lv 49
+A Clear Thing
+Lv 49
+Brother Below
+Lv 49
+The Precentor
+Lv 49
+Voice of the Choir Below
+Lv 50
+A Face in the Water
+Lv 50
+Ashmark Outrider
+Lv 50
+Carrion Crow
+Lv 50
+Keeper of the Settling
+Lv 50
+Masterless Dog
+Lv 50
+The Last of the Water
+Lv 50
+The Sub-Prior
+Lv 51
+Ashmark Scout
+Lv 51
+The Outrider Captain
+Lv 52
+Ashmark Forager
+Lv 52
+Barn Rats
+Lv 52
+Loose Bull
+Lv 53
+Ashmark Markman
+Lv 53
+Grey Mender
+Lv 54
+Mill Rat
+Lv 54
+The Forage-Master
+Lv 55
+Ashmark Lancer
+Lv 55
+Kindler
+Lv 55
+Shieldwall Markman
+Lv 56
+Ashmark Drover
+Lv 56
+Ashmark Pikeman
+Lv 56
+Sergeant Ulric Hask
+Lv 57
+Brede Heron
+Lv 57
+Markman of the Line
+Lv 57
+Mender of the Line
+Lv 57
+Shieldwall in the Ford
+Lv 58
+Battery Kindler
+Lv 58
+Knoll Guard
+Lv 58
+Markman at the Barricade
+Lv 58
+Riderless Horse
+Lv 59
+Ashmark Reed-Rider
+Lv 59
+Brede Eel
+Lv 59
+The Bridge-Warden
+Lv 60
+Host Carter
+Lv 60
+Pikeman of the Line
+Lv 61
+Ferry Guard
+Lv 61
+Kindler of the Line
+Lv 62
+Ashmark Sapper
+Lv 62
+Carrion Kite
+Lv 62
+The Ferry Captain
+Lv 63
+Siege Hound
+Lv 64
+Mender of the Siege
+Lv 64
+Pikeman of the Siege
+Lv 64
+Sap Guard
+Lv 64
+The Sap-Captain
+Lv 65
+Battery Guard
+Lv 65
+Kindler of the Great Battery
+Lv 66
+The Battery-Master
+Lv 67
+Ashmark Veteran
+Lv 67
+Kindler of the Camp
+Lv 68
+Ash Wolf
+Lv 68
+Rearguard of the Host
+Lv 68
+The Siege-Marshal
+Lv 69
+Guard of the Fort
+Lv 70
+Kindler of the Heights
+Lv 70
+Mender of the Gap
+Lv 70
+The Captain of the Lower Fort
+Lv 71
+Archer of the Heights
+Lv 71
+Skirmisher of the Gap
+Lv 72
+Guard of the Upper Forts
+Lv 72
+Veteran of the Snowline
+Lv 73
+Guard of the Gap Fort
+Lv 73
+The Gap Commander
+Lv 74
+Hungry Wolf
+Lv 74
+Reserve of the Ashmark
+Lv 75
+Mender of the Reserve
+Lv 76
+Standard-Bearer of the Reserve
+Lv 76
+The Reserve Captain
+Lv 77
+Household at the Bridge
+Lv 77
+Trooper of the Household
+Lv 78
+Archer of the Palisade
+Lv 78
+Guard of the Household
+Lv 78
+Kindler of the Tors
+Lv 78
+Mender of the Heath
+Lv 78
+Rider of the Household
+Lv 78
+Shieldwall of the Gate
+Lv 78
+The Captain of the Palisade
+Lv 78
+The Margrave's Champion
+Lv 79
+Kindler of the School
+Lv 79
+Lancer of the Household
+Lv 79
+Mender of the Chapel
+Lv 79
+Novice of the School
+Lv 79
+The Great Engine
+Lv 79
+The Master of the Horse
+Lv 80
+The Kindler-Abbess
+Lv 80
+The Margrave of the Ashmark
+Lv 80
+The Margrave's Household
+Herbalism
+Bog Myrtle
+Digging
+Clay Bank
+Mining
+Coal Seam
+Mining
+Deep Coal Seam
+Digging
+Estuary Clay
+Woodcutting
+Hanger Oak
+Woodcutting
+Hazel Stool
+Mining
+Iron Vein
+Herbalism
+Nettle Patch
+Woodcutting
+Old Oak
+Digging
+Pond Clay Bed
+Mining
+Rich Iron Seam
+Digging
+Sand Bar
+Woodcutting
+Spruce Tree
+Mining
+Stone Outcrop
+Woodcutting
+Tamarack
+Mining
+Tin Vein
+Herbalism
+Water-Meadow Flax
+Herbalism
+Wild Flax
+Herbalism
+Wintergreen
+Herbalism
+Yarrow
+One card per creature and per kind of node. The fullest albums are on the Cards leaderboard.
+Auto-gather
+Hunt
+Close

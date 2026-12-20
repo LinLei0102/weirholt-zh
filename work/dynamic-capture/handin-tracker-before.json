@@ -1,0 +1,925 @@
+{
+  "capturedAt": "2026-12-19T07:25:23.325Z",
+  "errors": [],
+  "states": [
+    {
+      "label": "base",
+      "residual": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide "
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-20844",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-20842",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Spruce Wood · Yarrow (further this way) · Copper Vein (further this way) · Pine Tree (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Spruce Tree (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Pine Tree (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Bog Myrtle (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Wild Flax (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Bog Myrtle (further this way) · Tamarack (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Cart Trail · Clay Bank (further this way) · Wild Flax",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-amber-700"
+        },
+        {
+          "text": "Spruce Wood · Tamarack (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Dirt Patch (further this way) · Nettle Patch (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-amber-700"
+        },
+        {
+          "text": "云杉林 · 向南边通往The King's Chase · Dirt Patch (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-amber-700 z-[5] ring-1 ring-cyan-300 transition hover:ring-2 hover:"
+        }
+      ],
+      "residualCount": 26,
+      "hand": [],
+      "contexts": [],
+      "questEls": [
+        {
+          "tag": "BUTTON",
+          "id": "quests-button",
+          "cls": "btn btn-sm ",
+          "text": "任务",
+          "html": "<button id=\"quests-button\" phx-click=\"open_quests\" class=\"btn btn-sm \" title=\"你的任务，以及此处人们对你的请求\">\n        <span phx-r=\"\" class=\"hero-book-open-micro size-4\" data-phx-id=\"m42-phx-GPKW6AnTnan8D6ry\"></span> 任务\n      </button>"
+        }
+      ],
+      "bodyTail": "维尔霍尔特\n· Wayfareradte\n排行榜\n统计\n传送\n更多\n延迟：517 毫秒\n更新\n新\n百科\nDiscord\n退出\n\n维尔霍尔特\n\n欢迎， Wayfareradte.\n\n落叶松原 · 2 名冒险者在线\n\n状态：WAYFARERADTE\n66 / 66\n0 / 100\n47.62%\n角色\n概览\n公会\n效果\n队伍\n2 级\n战士\n经验\n100 (47.62%)\n下一级\n210\n1 点属性可分配\n角色\n力量\n16\n体质\n14\n敏捷\n11\n智力\n6\n智慧\n7\n魅力\n9\n伤害\n8 - 15\n护甲\n13\n武器\n生锈长剑\n攻击速度\n4.3 秒\n命中\n74\n闪避\n10%\n暴击\n5%\n金币\n14\n菜单\n背包\n角色\n2\n点可分配\n任务\n查看\n无持续法术效果\n大车道\n北\n南\n东\n西\n\n冻泥上留着两道深深的车辙，朝西延伸。\n\n大车道\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n落叶松原\n21, 10\n▶\n▼\n▼\n大车道\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n\n这里没有其他人。",
+      "title": "Wayfareradte"
+    },
+    {
+      "label": "quests-open",
+      "residual": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide "
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-20844",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-20842",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "Done: hand in to Marta",
+          "kind": "text",
+          "attr": null,
+          "tag": "P",
+          "id": "journal-quest-empty-larder",
+          "cls": "mt-0.5 flex items-center gap-1 text-[11px] font-medium text-base-content/50"
+        },
+        {
+          "text": "Completed",
+          "kind": "text",
+          "attr": null,
+          "tag": "H3",
+          "id": "journal-completed-title",
+          "cls": "mb-1 flex items-center justify-between text-[11px] font-semibold uppercase tracking-wide text-base-c"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Spruce Wood · Yarrow (further this way) · Copper Vein (further this way) · Pine Tree (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Spruce Tree (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Pine Tree (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Bog Myrtle (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Wild Flax (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Bog Myrtle (further this way) · Tamarack (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Cart Trail · Clay Bank (further this way) · Wild Flax",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-amber-700"
+        },
+        {
+          "text": "Spruce Wood · Tamarack (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Dirt Patch (further this way) · Nettle Patch (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-amber-700"
+        },
+        {
+          "text": "云杉林 · 向南边通往The King's Chase · Dirt Patch (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-amber-700 z-[5] ring-1 ring-cyan-300 transition hover:ring-2 hover:"
+        }
+      ],
+      "residualCount": 28,
+      "hand": [
+        {
+          "where": "text",
+          "text": "Done: hand in to Marta",
+          "html": "<p class=\"mt-0.5 flex items-center gap-1 text-[11px] font-medium text-base-content/50\">\n      <span data-phx-id=\"m113-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-map-pin-micro size-3\"></span>\n      \n          Done: hand in to Marta\n        \n    </p>",
+          "chain": [
+            {
+              "tag": "P",
+              "id": null,
+              "cls": "mt-0.5 flex items-center gap-1 text-[11px] font-medium text-base-content/50",
+              "text": "Done: hand in to Marta"
+            },
+            {
+              "tag": "DIV",
+              "id": null,
+              "cls": "min-w-0 flex-1",
+              "text": "空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta"
+            },
+            {
+              "tag": "LI",
+              "id": "journal-quest-empty-larder",
+              "cls": "flex items-start gap-3 rounded-md border px-3 py-2 transition border-success/40 bg-success/5",
+              "text": "空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃"
+            },
+            {
+              "tag": "UL",
+              "id": "journal-active",
+              "cls": "space-y-1.5",
+              "text": "空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃"
+            },
+            {
+              "tag": "SECTION",
+              "id": null,
+              "cls": "",
+              "text": "进行中 1/20 空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃"
+            },
+            {
+              "tag": "DIV",
+              "id": "quest-journal",
+              "cls": "space-y-3",
+              "text": "进行中 1/20 空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃 COMPLETED 收获帮手"
+            }
+          ]
+        }
+      ],
+      "contexts": [
+        "能可分配 | 技能： | 重击 | 10 怒气 | 输入（默认频道： 说) | 说 | 广播 | 队伍 | 公会 | 游戏地图 | 落叶松原 | 21, 10 | ▶ | ▼ | ▼ | 大车道 | N | W | E | S | U | D | 无目标 | 房间目标 | 这里没有其他人。 | 任务 · 日志 | 日志 | 进行中 | 1/20 | 空食橱 | 1 级 | 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 | 带来生肉 | 6/6 | 24 经验 · 15 金币 · 面包 ×2 | Done: hand in to Marta | 放弃 | COMPLETED | 收获帮手 | 击杀会在完成时计入；需上交的物品会在交任务时扣除。 | 全部任务",
+        "。 | 任务 · 日志 | 日志 | 进行中 | 1/20 | 空食橱 | 1 级 | 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 | 带来生肉 | 6/6 | 24 经验 · 15 金币 · 面包 ×2 | Done: hand in to Marta | 放弃 | COMPLETED | 收获帮手 | 击杀会在完成时计入；需上交的物品会在交任务时扣除。 | 全部任务"
+      ],
+      "questEls": [
+        {
+          "tag": "BUTTON",
+          "id": "quests-button",
+          "cls": "btn btn-sm",
+          "text": "任务",
+          "html": "<button id=\"quests-button\" phx-click=\"open_quests\" class=\"btn btn-sm\" title=\"你的任务，以及此处人们对你的请求\">\n        <span phx-r=\"\" class=\"hero-book-open-micro size-4\" data-phx-id=\"m42-phx-GPKW6AnTnan8D6ry\"></span> 任务\n      </button>"
+        },
+        {
+          "tag": "DIV",
+          "id": "quests",
+          "cls": "fixed inset-0 flex items-center justify-center bg-black/60 p-4 z-40",
+          "text": "任务 · 日志 日志 进行中 1/20 空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃 COMPLETED 收获帮手 击杀会在完成时计入；需上交的物品会在交任务时扣除。 全部任务",
+          "html": "<div data-phx-id=\"m104-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"quests\" class=\"fixed inset-0 flex items-center justify-center bg-black/60 p-4 z-40\" phx-window-keydown=\"close_quests\" phx-key=\"Escape\">\n  <div class=\"dialog-pop flex max-h-full w-full flex-col rounded-box border border-base-content/15 bg-base-100 shadow-2xl max-w-2xl\" phx-click-away=\"close_quests\" role=\"dialog\" aria-labelledby=\"quests-title\">\n    <div class=\"flex items-center justify-between gap-2 border-b border-base-content/10 px-4 py-2\">\n      <h2 id=\"quests-title\" class=\"flex min-w-0 items-center gap-2 font-semibold\">\n        <span data-phx-id=\"m105-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-book-open size-5 shrink-0 text-primary\"></span>\n        <span class=\"truncate\">任务 · 日志</span>\n      </h2>\n      <div class=\"flex items-center gap-2\">\n        \n        <button phx-click=\"close_quests\" class=\"btn btn-ghost btn-sm btn-square\" aria-label=\"关闭\">\n          <span data-phx-id=\"m106-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-x-mark size-5\"></span>\n        </button>\n      </div>\n    </div>\n    <div class=\"min-h-0 flex-1 overflow-y-auto\">\n      \n  <div phx-r=\"\" class=\"space-y-3 p-4\">\n    <div data-phx-id=\"m107-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"quest-tabs\" class=\"flex gap-0.5\">\n  <button id=\"quest-tabs-journal\" phx-click=\"quest_tab\" phx-value-tab=\"journal\" class=\"btn btn-xs flex-1 px-1 btn-primary\" aria-pressed=\"true\">\n    日"
+        },
+        {
+          "tag": "H2",
+          "id": "quests-title",
+          "cls": "flex min-w-0 items-center gap-2 font-semibold",
+          "text": "任务 · 日志",
+          "html": "<h2 id=\"quests-title\" class=\"flex min-w-0 items-center gap-2 font-semibold\">\n        <span data-phx-id=\"m105-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-book-open size-5 shrink-0 text-primary\"></span>\n        <span class=\"truncate\">任务 · 日志</span>\n      </h2>"
+        },
+        {
+          "tag": "DIV",
+          "id": "quest-tabs",
+          "cls": "flex gap-0.5",
+          "text": "日志",
+          "html": "<div data-phx-id=\"m107-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"quest-tabs\" class=\"flex gap-0.5\">\n  <button id=\"quest-tabs-journal\" phx-click=\"quest_tab\" phx-value-tab=\"journal\" class=\"btn btn-xs flex-1 px-1 btn-primary\" aria-pressed=\"true\">\n    日志\n  </button>\n</div>"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "quest-tabs-journal",
+          "cls": "btn btn-xs flex-1 px-1 btn-primary",
+          "text": "日志",
+          "html": "<button id=\"quest-tabs-journal\" phx-click=\"quest_tab\" phx-value-tab=\"journal\" class=\"btn btn-xs flex-1 px-1 btn-primary\" aria-pressed=\"true\">\n    日志\n  </button>"
+        },
+        {
+          "tag": "DIV",
+          "id": "quest-journal",
+          "cls": "space-y-3",
+          "text": "进行中 1/20 空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃 COMPLETED 收获帮手",
+          "html": "<div data-phx-id=\"m108-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"quest-journal\" class=\"space-y-3\">\n  <section aria-labelledby=\"journal-active-title\">\n    <h3 data-phx-id=\"m109-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"journal-active-title\" class=\"mb-1 flex items-center justify-between text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n  \n      进行中\n      <span phx-r=\"\" id=\"journal-count\" class=\"font-mono normal-case\">\n        1/20\n      </span>\n    \n</h3>\n    <ul id=\"journal-active\" class=\"space-y-1.5\">\n      \n      <li data-phx-id=\"m110-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"journal-quest-empty-larder\" class=\"flex items-start gap-3 rounded-md border px-3 py-2 transition border-success/40 bg-success/5\">\n  <div class=\"min-w-0 flex-1\">\n    <div class=\"flex flex-wrap items-center gap-x-2 gap-y-0.5\">\n      <span class=\"font-semibold\">空食橱</span>\n      <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\" title=\"适用于 1 级及以上\">\n        1 级\n      </span>\n      \n    </div>\n    <p class=\"mt-0.5 text-xs text-base-content/70\">\n      玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。\n    </p>\n    <ul class=\"mt-1.5 space-y-0.5\">\n      <li class=\"flex items-center gap-1.5 text-xs text-success\">\n        <span data-phx-id=\"m111-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-check-circle-micro size-3.5 shrink-0\"></span>\n        <span class=\"min-w-0 truncate\">带来生肉</span>\n   "
+        },
+        {
+          "tag": "LI",
+          "id": "journal-quest-empty-larder",
+          "cls": "flex items-start gap-3 rounded-md border px-3 py-2 transition border-success/40 bg-success/5",
+          "text": "空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃",
+          "html": "<li data-phx-id=\"m110-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"journal-quest-empty-larder\" class=\"flex items-start gap-3 rounded-md border px-3 py-2 transition border-success/40 bg-success/5\">\n  <div class=\"min-w-0 flex-1\">\n    <div class=\"flex flex-wrap items-center gap-x-2 gap-y-0.5\">\n      <span class=\"font-semibold\">空食橱</span>\n      <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\" title=\"适用于 1 级及以上\">\n        1 级\n      </span>\n      \n    </div>\n    <p class=\"mt-0.5 text-xs text-base-content/70\">\n      玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。\n    </p>\n    <ul class=\"mt-1.5 space-y-0.5\">\n      <li class=\"flex items-center gap-1.5 text-xs text-success\">\n        <span data-phx-id=\"m111-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-check-circle-micro size-3.5 shrink-0\"></span>\n        <span class=\"min-w-0 truncate\">带来生肉</span>\n        <span class=\"font-mono text-[11px]\">\n          6/6\n        </span>\n      </li>\n    </ul>\n    <p class=\"mt-1.5 flex flex-wrap items-center gap-x-1 text-[11px] text-base-content/60\">\n      <span data-phx-id=\"m112-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-gift-micro size-3 text-amber-400\"></span>\n      24 经验 · 15 金币 · 面包 ×2\n    </p>\n    <p class=\"mt-0.5 flex items-center gap-1 text-[11px] font-medium text-base-content/50\">\n      <span data-phx-id=\"m113-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-map-pin-micro size-3\"></sp"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "quest-abandon-empty-larder",
+          "cls": "btn btn-ghost btn-xs text-base-content/60 hover:text-error",
+          "text": "放弃",
+          "html": "<button phx-r=\"\" id=\"quest-abandon-empty-larder\" type=\"button\" phx-click=\"quest_abandon\" phx-value-id=\"5\" data-confirm=\"Abandon Empty Larder? Its progress is lost.\" class=\"btn btn-ghost btn-xs text-base-content/60 hover:text-error\">\n            <span data-phx-id=\"m114-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-x-mark-micro size-3\"></span> 放弃\n          </button>"
+        },
+        {
+          "tag": "A",
+          "id": "quests-wiki-link",
+          "cls": "btn btn-ghost btn-xs shrink-0 gap-1",
+          "text": "全部任务",
+          "html": "<a phx-r=\"\" id=\"quests-wiki-link\" href=\"/wiki/quests?character=634&amp;status=todo\" target=\"_blank\" rel=\"noopener\" class=\"btn btn-ghost btn-xs shrink-0 gap-1\" title=\"百科收录全部任务，并标出你尚未完成的那些\">\n      <span data-phx-id=\"m117-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-book-open-micro size-4\"></span> 全部任务\n    </a>"
+        }
+      ],
+      "bodyTail": "维尔霍尔特\n· Wayfareradte\n排行榜\n统计\n传送\n更多\n延迟：495 毫秒\n更新\n新\n百科\nDiscord\n退出\n状态：WAYFARERADTE\n66 / 66\n0 / 100\n47.62%\n角色\n概览\n公会\n效果\n队伍\n2 级\n战士\n经验\n100 (47.62%)\n下一级\n210\n1 点属性可分配\n角色\n力量\n16\n体质\n14\n敏捷\n11\n智力\n6\n智慧\n7\n魅力\n9\n伤害\n8 - 15\n护甲\n13\n武器\n生锈长剑\n攻击速度\n4.3 秒\n命中\n74\n闪避\n10%\n暴击\n5%\n金币\n14\n菜单\n背包\n角色\n2\n点可分配\n任务\n查看\n无持续法术效果\n大车道\n北\n南\n东\n西\n\n冻泥上留着两道深深的车辙，朝西延伸。\n\n大车道\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n落叶松原\n21, 10\n▶\n▼\n▼\n大车道\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n\n这里没有其他人。\n\n任务 · 日志\n日志\n进行中\n1/20\n空食橱\n1 级\n\n玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。\n\n带来生肉\n6/6\n\n24 经验 · 15 金币 · 面包 ×2\n\nDone: hand in to Marta\n\n放弃\nCOMPLETED\n收获帮手\n击杀会在完成时计入；需上交的物品会在交任务时扣除。\n全部任务",
+      "title": "Wayfareradte"
+    },
+    {
+      "label": "journal",
+      "residual": [
+        {
+          "text": "Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "client",
+          "cls": "truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content"
+        },
+        {
+          "text": "Discord",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "discord-link",
+          "cls": "hidden sm:inline"
+        },
+        {
+          "text": "状态：Wayfareradte",
+          "kind": "text",
+          "attr": null,
+          "tag": "H2",
+          "id": "game-panels",
+          "cls": "absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide "
+        },
+        {
+          "text": "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-20844",
+          "cls": ""
+        },
+        {
+          "text": "欢迎来到维尔霍尔特，Wayfareradte。",
+          "kind": "text",
+          "attr": null,
+          "tag": "SPAN",
+          "id": "log-20842",
+          "cls": ""
+        },
+        {
+          "text": "N",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "W",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "E",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "S",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "U",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "D",
+          "kind": "text",
+          "attr": null,
+          "tag": "BUTTON",
+          "id": "movement",
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "text": "Done: hand in to Marta",
+          "kind": "text",
+          "attr": null,
+          "tag": "P",
+          "id": "journal-quest-empty-larder",
+          "cls": "mt-0.5 flex items-center gap-1 text-[11px] font-medium text-base-content/50"
+        },
+        {
+          "text": "Completed",
+          "kind": "text",
+          "attr": null,
+          "tag": "H3",
+          "id": "journal-completed-title",
+          "cls": "mb-1 flex items-center justify-between text-[11px] font-semibold uppercase tracking-wide text-base-c"
+        },
+        {
+          "text": "输入聊天内容，或输入 /help 查看命令",
+          "kind": "attr",
+          "attr": "placeholder",
+          "tag": "INPUT",
+          "id": "command-input",
+          "cls": "input input-sm w-full font-mono max-lg:text-base"
+        },
+        {
+          "text": "排行榜：查看各榜排名（R）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "leaderboard-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+        },
+        {
+          "text": "伤害统计：你与队伍的数据（M）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "meter-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+        },
+        {
+          "text": "传送到已解锁的城镇（T）",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "BUTTON",
+          "id": "teleport-button",
+          "cls": "btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10"
+        },
+        {
+          "text": "加入 Discord 社区",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "A",
+          "id": "discord-link",
+          "cls": "btn btn-ghost btn-xs gap-1"
+        },
+        {
+          "text": "Spruce Wood · Yarrow (further this way) · Copper Vein (further this way) · Pine Tree (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Spruce Tree (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Pine Tree (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Bog Myrtle (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Wild Flax (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Bog Myrtle (further this way) · Tamarack (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Cart Trail · Clay Bank (further this way) · Wild Flax",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-amber-700"
+        },
+        {
+          "text": "Spruce Wood · Tamarack (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-green-800"
+        },
+        {
+          "text": "Spruce Wood · Dirt Patch (further this way) · Nettle Patch (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-amber-700"
+        },
+        {
+          "text": "云杉林 · 向南边通往The King's Chase · Dirt Patch (further this way)",
+          "kind": "attr",
+          "attr": "title",
+          "tag": "DIV",
+          "id": "minimap",
+          "cls": "relative size-4 rounded-[2px] bg-amber-700 z-[5] ring-1 ring-cyan-300 transition hover:ring-2 hover:"
+        }
+      ],
+      "residualCount": 28,
+      "hand": [
+        {
+          "where": "text",
+          "text": "Done: hand in to Marta",
+          "html": "<p class=\"mt-0.5 flex items-center gap-1 text-[11px] font-medium text-base-content/50\">\n      <span data-phx-id=\"m113-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-map-pin-micro size-3\"></span>\n      \n          Done: hand in to Marta\n        \n    </p>",
+          "chain": [
+            {
+              "tag": "P",
+              "id": null,
+              "cls": "mt-0.5 flex items-center gap-1 text-[11px] font-medium text-base-content/50",
+              "text": "Done: hand in to Marta"
+            },
+            {
+              "tag": "DIV",
+              "id": null,
+              "cls": "min-w-0 flex-1",
+              "text": "空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta"
+            },
+            {
+              "tag": "LI",
+              "id": "journal-quest-empty-larder",
+              "cls": "flex items-start gap-3 rounded-md border px-3 py-2 transition border-success/40 bg-success/5",
+              "text": "空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃"
+            },
+            {
+              "tag": "UL",
+              "id": "journal-active",
+              "cls": "space-y-1.5",
+              "text": "空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃"
+            },
+            {
+              "tag": "SECTION",
+              "id": null,
+              "cls": "",
+              "text": "进行中 1/20 空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃"
+            },
+            {
+              "tag": "DIV",
+              "id": "quest-journal",
+              "cls": "space-y-3",
+              "text": "进行中 1/20 空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃 COMPLETED 收获帮手"
+            }
+          ]
+        }
+      ],
+      "contexts": [
+        "能可分配 | 技能： | 重击 | 10 怒气 | 输入（默认频道： 说) | 说 | 广播 | 队伍 | 公会 | 游戏地图 | 落叶松原 | 21, 10 | ▶ | ▼ | ▼ | 大车道 | N | W | E | S | U | D | 无目标 | 房间目标 | 这里没有其他人。 | 任务 · 日志 | 日志 | 进行中 | 1/20 | 空食橱 | 1 级 | 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 | 带来生肉 | 6/6 | 24 经验 · 15 金币 · 面包 ×2 | Done: hand in to Marta | 放弃 | COMPLETED | 收获帮手 | 击杀会在完成时计入；需上交的物品会在交任务时扣除。 | 全部任务",
+        "。 | 任务 · 日志 | 日志 | 进行中 | 1/20 | 空食橱 | 1 级 | 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 | 带来生肉 | 6/6 | 24 经验 · 15 金币 · 面包 ×2 | Done: hand in to Marta | 放弃 | COMPLETED | 收获帮手 | 击杀会在完成时计入；需上交的物品会在交任务时扣除。 | 全部任务"
+      ],
+      "questEls": [
+        {
+          "tag": "BUTTON",
+          "id": "quests-button",
+          "cls": "btn btn-sm",
+          "text": "任务",
+          "html": "<button id=\"quests-button\" phx-click=\"open_quests\" class=\"btn btn-sm\" title=\"你的任务，以及此处人们对你的请求\">\n        <span phx-r=\"\" class=\"hero-book-open-micro size-4\" data-phx-id=\"m42-phx-GPKW6AnTnan8D6ry\"></span> 任务\n      </button>"
+        },
+        {
+          "tag": "DIV",
+          "id": "quests",
+          "cls": "fixed inset-0 flex items-center justify-center bg-black/60 p-4 z-40",
+          "text": "任务 · 日志 日志 进行中 1/20 空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃 COMPLETED 收获帮手 击杀会在完成时计入；需上交的物品会在交任务时扣除。 全部任务",
+          "html": "<div data-phx-id=\"m104-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"quests\" class=\"fixed inset-0 flex items-center justify-center bg-black/60 p-4 z-40\" phx-window-keydown=\"close_quests\" phx-key=\"Escape\">\n  <div class=\"dialog-pop flex max-h-full w-full flex-col rounded-box border border-base-content/15 bg-base-100 shadow-2xl max-w-2xl\" phx-click-away=\"close_quests\" role=\"dialog\" aria-labelledby=\"quests-title\">\n    <div class=\"flex items-center justify-between gap-2 border-b border-base-content/10 px-4 py-2\">\n      <h2 id=\"quests-title\" class=\"flex min-w-0 items-center gap-2 font-semibold\">\n        <span data-phx-id=\"m105-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-book-open size-5 shrink-0 text-primary\"></span>\n        <span class=\"truncate\">任务 · 日志</span>\n      </h2>\n      <div class=\"flex items-center gap-2\">\n        \n        <button phx-click=\"close_quests\" class=\"btn btn-ghost btn-sm btn-square\" aria-label=\"关闭\">\n          <span data-phx-id=\"m106-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-x-mark size-5\"></span>\n        </button>\n      </div>\n    </div>\n    <div class=\"min-h-0 flex-1 overflow-y-auto\">\n      \n  <div phx-r=\"\" class=\"space-y-3 p-4\">\n    <div data-phx-id=\"m107-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"quest-tabs\" class=\"flex gap-0.5\">\n  <button id=\"quest-tabs-journal\" phx-click=\"quest_tab\" phx-value-tab=\"journal\" class=\"btn btn-xs flex-1 px-1 btn-primary\" aria-pressed=\"true\">\n    日"
+        },
+        {
+          "tag": "H2",
+          "id": "quests-title",
+          "cls": "flex min-w-0 items-center gap-2 font-semibold",
+          "text": "任务 · 日志",
+          "html": "<h2 id=\"quests-title\" class=\"flex min-w-0 items-center gap-2 font-semibold\">\n        <span data-phx-id=\"m105-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-book-open size-5 shrink-0 text-primary\"></span>\n        <span class=\"truncate\">任务 · 日志</span>\n      </h2>"
+        },
+        {
+          "tag": "DIV",
+          "id": "quest-tabs",
+          "cls": "flex gap-0.5",
+          "text": "日志",
+          "html": "<div data-phx-id=\"m107-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"quest-tabs\" class=\"flex gap-0.5\">\n  <button id=\"quest-tabs-journal\" phx-click=\"quest_tab\" phx-value-tab=\"journal\" class=\"btn btn-xs flex-1 px-1 btn-primary\" aria-pressed=\"true\">\n    日志\n  </button>\n</div>"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "quest-tabs-journal",
+          "cls": "btn btn-xs flex-1 px-1 btn-primary",
+          "text": "日志",
+          "html": "<button id=\"quest-tabs-journal\" phx-click=\"quest_tab\" phx-value-tab=\"journal\" class=\"btn btn-xs flex-1 px-1 btn-primary\" aria-pressed=\"true\">\n    日志\n  </button>"
+        },
+        {
+          "tag": "DIV",
+          "id": "quest-journal",
+          "cls": "space-y-3",
+          "text": "进行中 1/20 空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃 COMPLETED 收获帮手",
+          "html": "<div data-phx-id=\"m108-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"quest-journal\" class=\"space-y-3\">\n  <section aria-labelledby=\"journal-active-title\">\n    <h3 data-phx-id=\"m109-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"journal-active-title\" class=\"mb-1 flex items-center justify-between text-[11px] font-semibold uppercase tracking-wide text-base-content/50\">\n  \n      进行中\n      <span phx-r=\"\" id=\"journal-count\" class=\"font-mono normal-case\">\n        1/20\n      </span>\n    \n</h3>\n    <ul id=\"journal-active\" class=\"space-y-1.5\">\n      \n      <li data-phx-id=\"m110-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"journal-quest-empty-larder\" class=\"flex items-start gap-3 rounded-md border px-3 py-2 transition border-success/40 bg-success/5\">\n  <div class=\"min-w-0 flex-1\">\n    <div class=\"flex flex-wrap items-center gap-x-2 gap-y-0.5\">\n      <span class=\"font-semibold\">空食橱</span>\n      <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\" title=\"适用于 1 级及以上\">\n        1 级\n      </span>\n      \n    </div>\n    <p class=\"mt-0.5 text-xs text-base-content/70\">\n      玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。\n    </p>\n    <ul class=\"mt-1.5 space-y-0.5\">\n      <li class=\"flex items-center gap-1.5 text-xs text-success\">\n        <span data-phx-id=\"m111-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-check-circle-micro size-3.5 shrink-0\"></span>\n        <span class=\"min-w-0 truncate\">带来生肉</span>\n   "
+        },
+        {
+          "tag": "LI",
+          "id": "journal-quest-empty-larder",
+          "cls": "flex items-start gap-3 rounded-md border px-3 py-2 transition border-success/40 bg-success/5",
+          "text": "空食橱 1 级 玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。 带来生肉 6/6 24 经验 · 15 金币 · 面包 ×2 Done: hand in to Marta 放弃",
+          "html": "<li data-phx-id=\"m110-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" id=\"journal-quest-empty-larder\" class=\"flex items-start gap-3 rounded-md border px-3 py-2 transition border-success/40 bg-success/5\">\n  <div class=\"min-w-0 flex-1\">\n    <div class=\"flex flex-wrap items-center gap-x-2 gap-y-0.5\">\n      <span class=\"font-semibold\">空食橱</span>\n      <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\" title=\"适用于 1 级及以上\">\n        1 级\n      </span>\n      \n    </div>\n    <p class=\"mt-0.5 text-xs text-base-content/70\">\n      玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。\n    </p>\n    <ul class=\"mt-1.5 space-y-0.5\">\n      <li class=\"flex items-center gap-1.5 text-xs text-success\">\n        <span data-phx-id=\"m111-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-check-circle-micro size-3.5 shrink-0\"></span>\n        <span class=\"min-w-0 truncate\">带来生肉</span>\n        <span class=\"font-mono text-[11px]\">\n          6/6\n        </span>\n      </li>\n    </ul>\n    <p class=\"mt-1.5 flex flex-wrap items-center gap-x-1 text-[11px] text-base-content/60\">\n      <span data-phx-id=\"m112-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-gift-micro size-3 text-amber-400\"></span>\n      24 经验 · 15 金币 · 面包 ×2\n    </p>\n    <p class=\"mt-0.5 flex items-center gap-1 text-[11px] font-medium text-base-content/50\">\n      <span data-phx-id=\"m113-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-map-pin-micro size-3\"></sp"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "quest-abandon-empty-larder",
+          "cls": "btn btn-ghost btn-xs text-base-content/60 hover:text-error",
+          "text": "放弃",
+          "html": "<button phx-r=\"\" id=\"quest-abandon-empty-larder\" type=\"button\" phx-click=\"quest_abandon\" phx-value-id=\"5\" data-confirm=\"Abandon Empty Larder? Its progress is lost.\" class=\"btn btn-ghost btn-xs text-base-content/60 hover:text-error\">\n            <span data-phx-id=\"m114-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-x-mark-micro size-3\"></span> 放弃\n          </button>"
+        },
+        {
+          "tag": "A",
+          "id": "quests-wiki-link",
+          "cls": "btn btn-ghost btn-xs shrink-0 gap-1",
+          "text": "全部任务",
+          "html": "<a phx-r=\"\" id=\"quests-wiki-link\" href=\"/wiki/quests?character=634&amp;status=todo\" target=\"_blank\" rel=\"noopener\" class=\"btn btn-ghost btn-xs shrink-0 gap-1\" title=\"百科收录全部任务，并标出你尚未完成的那些\">\n      <span data-phx-id=\"m117-phx-GPKW6AnTnan8D6ry\" phx-r=\"\" class=\"hero-book-open-micro size-4\"></span> 全部任务\n    </a>"
+        }
+      ],
+      "bodyTail": "维尔霍尔特\n· Wayfareradte\n排行榜\n统计\n传送\n更多\n延迟：495 毫秒\n更新\n新\n百科\nDiscord\n退出\n状态：WAYFARERADTE\n66 / 66\n0 / 100\n47.62%\n角色\n概览\n公会\n效果\n队伍\n2 级\n战士\n经验\n100 (47.62%)\n下一级\n210\n1 点属性可分配\n角色\n力量\n16\n体质\n14\n敏捷\n11\n智力\n6\n智慧\n7\n魅力\n9\n伤害\n8 - 15\n护甲\n13\n武器\n生锈长剑\n攻击速度\n4.3 秒\n命中\n74\n闪避\n10%\n暴击\n5%\n金币\n14\n菜单\n背包\n角色\n2\n点可分配\n任务\n查看\n无持续法术效果\n大车道\n北\n南\n东\n西\n\n冻泥上留着两道深深的车辙，朝西延伸。\n\n大车道\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n落叶松原\n21, 10\n▶\n▼\n▼\n大车道\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n\n这里没有其他人。\n\n任务 · 日志\n日志\n进行中\n1/20\n空食橱\n1 级\n\n玛塔有面粉，却没有一样东西能放进派里。西门外的云杉林里，野兔和松鸡多得成群。给她带些肉回来吧。\n\n带来生肉\n6/6\n\n24 经验 · 15 金币 · 面包 ×2\n\nDone: hand in to Marta\n\n放弃\nCOMPLETED\n收获帮手\n击杀会在完成时计入；需上交的物品会在交任务时扣除。\n全部任务",
+      "title": "Wayfareradte"
+    }
+  ]
+}

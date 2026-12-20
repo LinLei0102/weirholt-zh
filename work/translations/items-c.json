@@ -1,0 +1,1209 @@
+{
+  "items": {
+    "sallow-steel-blade": {
+      "name": "苍柳钢刃",
+      "subtitle": "剑 · 武器 · 18 级 · 双手",
+      "description": "安塞尔说，它在河水里淬过火，成色却丝毫不差。"
+    },
+    "sallow-wool-robe": {
+      "name": "苍柳羊毛长袍",
+      "subtitle": "胸部 · 15 级",
+      "description": "厚实的沼泽羊毛，用柳树皮染过。就算湿透了，也依旧暖和。"
+    },
+    "salmon-fillet": {
+      "name": "鲑鱼柳",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "肥美粉嫩，火候恰到好处。"
+    },
+    "salt-fish": {
+      "name": "咸鱼",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "从城里库房取出的咸鱼，库房如今大半只剩盐了。若有水，先泡一泡。"
+    },
+    "salt-pan-ring": {
+      "name": "盐田之戒",
+      "subtitle": "戒指 · 64 级",
+      "description": "一枚铁戒，戒面封着一小撮盐岸城的盐，用以祈求好运。"
+    },
+    "saltreve-axe": {
+      "name": "盐岸城之斧",
+      "subtitle": "斧 · 武器 · 64 级",
+      "description": "原本是盐桶堆场里箍桶匠用的斧子，为了守城重新装了斧柄。上面仍带着卤水的气味。"
+    },
+    "saltreve-longbow": {
+      "name": "盐岸城长弓",
+      "subtitle": "弓 · 武器 · 65 级 · 双手",
+      "description": "弓材取自制弓匠街的紫杉，弓弦是经耐盐处理的肠线。制弓匠们正在拼命赶工，可那仍算不上快。"
+    },
+    "saltworkers-boots": {
+      "name": "盐工靴",
+      "subtitle": "脚部 · 63 级",
+      "description": "木底皮面的靴子，专为湿漉漉的盐田而做。踩在鹅卵石路上咚咚响。"
+    },
+    "saltworkers-breeches": {
+      "name": "盐工马裤",
+      "subtitle": "腿部 · 64 级",
+      "description": "皮马裤，两膝各缝了一块补丁，方便跪在盐田边干活。"
+    },
+    "saltworkers-gloves": {
+      "name": "盐工手套",
+      "subtitle": "手部 · 63 级",
+      "description": "耙盐用的皮护手，初时硬挺，用久了便柔软了。"
+    },
+    "saltworkers-hood": {
+      "name": "盐工兜帽",
+      "subtitle": "头部 · 63 级",
+      "description": "盐田上用的硬皮兜帽，用来挡卤水，也能挡下许多别的麻烦。"
+    },
+    "saltworkers-jerkin": {
+      "name": "盐工短上衣",
+      "subtitle": "胸部 · 65 级",
+      "description": "厚实的盐鞣皮革，连刀也刺不进去；盐分析出的褶皱间泛着白色。"
+    },
+    "saltworkers-maul": {
+      "name": "盐工大锤",
+      "subtitle": "锤 · 武器 · 64 级",
+      "description": "用来砸碎盐饼的大锤，沉得足以砸碎别的东西。自围城开始，盐场便关了张。"
+    },
+    "sapphire-ring": {
+      "name": "蓝宝石戒指",
+      "subtitle": "戒指 · 6 级",
+      "description": "银戒圈上镶着一颗深蓝的宝石，摸上去冰凉。"
+    },
+    "scouts-boots": {
+      "name": "侦察兵靴",
+      "subtitle": "脚部 · 75 级",
+      "description": "柔软的靴子，走在丘陵草坡上悄然无声。"
+    },
+    "scouts-breeches": {
+      "name": "侦察兵马裤",
+      "subtitle": "腿部 · 76 级",
+      "description": "皮马裤，用来自隘口的山羊皮打了补丁。"
+    },
+    "scouts-gloves": {
+      "name": "侦察兵手套",
+      "subtitle": "手部 · 75 级",
+      "description": "薄手套，用于在寒冷的清晨握持弓弦。"
+    },
+    "scouts-hood": {
+      "name": "侦察兵兜帽",
+      "subtitle": "头部 · 75 级",
+      "description": "尘土色的皮兜帽，穿着它伏在灰烬领的山脊上，不会被人发现。"
+    },
+    "scouts-jerkin": {
+      "name": "侦察兵长皮衣",
+      "subtitle": "胸部 · 77 级",
+      "description": "同样以尘土色皮革裁成的长款皮衣，一个口袋装地图，一个口袋装面包。"
+    },
+    "scree-hide-hood": {
+      "name": "砾坡狼皮兜帽",
+      "subtitle": "头部 · 34 级",
+      "description": "灰狼皮做的兜帽，狼头还留在上面。你总要等它动弹，才看得见它。"
+    },
+    "crown-yew-longbow": {
+      "name": "海紫杉长弓",
+      "subtitle": "弓 · 武器 · 49 级 · 双手",
+      "description": "取海堤外悬崖上的长紫杉木制成，弓梢镶着角片。得有把子力气，才上得了弦。"
+    },
+    "crown-sealskin-boots": {
+      "name": "海豹皮靴",
+      "subtitle": "脚部 · 48 级",
+      "description": "柔软的靴底能扣住湿木板。海堤上的渔妇人人一双。"
+    },
+    "crown-sealskin-breeches": {
+      "name": "海豹皮马裤",
+      "subtitle": "腿部 · 49 级",
+      "description": "为风雨中的甲板而制的马裤，雨水打不透。"
+    },
+    "crown-sealskin-gloves": {
+      "name": "海豹皮手套",
+      "subtitle": "手部 · 48 级",
+      "description": "薄得几乎能打着结，却暖得足以应付海堤的寒冬。"
+    },
+    "crown-sealskin-hood": {
+      "name": "海豹皮兜帽",
+      "subtitle": "头部 · 48 级",
+      "description": "灰色海豹皮，内衬羊毛。雨水打在上面，就像打在海豹身上一样滚落。"
+    },
+    "crown-sealskin-jerkin": {
+      "name": "海豹皮短上衣",
+      "subtitle": "胸部 · 50 级",
+      "description": "剪裁贴身，双线密密缝就，钉着角质扣。北方的船只常拿海豹皮来换盐。"
+    },
+    "serpent-fang": {
+      "name": "蛇牙",
+      "subtitle": "匕首 · 武器 · 8 级",
+      "description": "弯弯的刀刃，沿刀身开着一道凹槽，无论涂上什么，都能稳稳兜住。"
+    },
+    "settled-mail": {
+      "name": "沉水锁甲",
+      "subtitle": "胸部 · 44 级",
+      "description": "曾在静水中浸了许久，却没有生锈，连一环都没有。"
+    },
+    "shark-steak": {
+      "name": "鲨鱼排",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "配得上英雄，也配得上一个饿极了的冒险者。"
+    },
+    "shearers-gloves": {
+      "name": "剪毛工手套",
+      "subtitle": "手部 · 27 级",
+      "description": "皮手套，指头处已经磨薄，正好牢牢攥住湿羊毛。"
+    },
+    "shearing-knife": {
+      "name": "剪毛刀",
+      "subtitle": "匕首 · 武器 · 27 级",
+      "description": "牧羊人的弯刀，磨得比牧羊人平日所用的锋利得多。"
+    },
+    "sheepskin-mittens": {
+      "name": "羊皮连指手套",
+      "subtitle": "手部 · 35 级",
+      "description": "内里是羊毛，外面是兽皮，掌心留着一道缝，需要时好伸出手指。"
+    },
+    "crown-shipwrights-maul": {
+      "name": "船匠大锤",
+      "subtitle": "锤 · 武器 · 49 级",
+      "description": "用来把木销钉敲进橡木。锤头是铁的，锤柄是白蜡木的，握把被焦油浸得乌黑。"
+    },
+    "shoeing-hammer": {
+      "name": "钉蹄锤",
+      "subtitle": "锤 · 武器 · 41 级",
+      "description": "蹄铁匠的锤子，沉得有些过头。打过四十匹马的马掌。"
+    },
+    "siege-bread": {
+      "name": "围城面包",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "灰扑扑的面包，掺了一半麸皮，是用城里最后一座还有木柴的烤炉烤的。这是你吃过最美味的东西。"
+    },
+    "sinkstone-maul": {
+      "name": "沉石大锤",
+      "subtitle": "锤 · 武器 · 22 级",
+      "description": "一块灰色石灰石装在白蜡木柄上。那间小屋的人用它来敲栅栏桩。"
+    },
+    "skinning-knife": {
+      "name": "剥皮刀",
+      "subtitle": "工具 · 刀 · 1 级",
+      "description": "一把短小的弯刀，用来刮削、裁切兽皮。"
+    },
+    "sallow-slatebacks-eye": {
+      "name": "岩背之眼",
+      "subtitle": "戒指 · 46 级",
+      "description": "用漂流木和铁丝绕着一颗从海鸥巢里捡来的黄色卵石做成的戒指。它能望得很远。"
+    },
+    "sluice-bar": {
+      "name": "水闸铁杆",
+      "subtitle": "钉锤 · 武器 · 18 级",
+      "description": "转动水闸轮盘的那根铁杆。上面覆着新抹的润滑脂，乌黑发亮。"
+    },
+    "smiths-hammer": {
+      "name": "铁匠锤",
+      "subtitle": "工具 · 锤 · 1 级",
+      "description": "一把平常的方头锤子。锤柄至少换过一次。"
+    },
+    "smoked-tarn-char": {
+      "name": "烟熏暗湖红点鲑",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "从深水处捕来的一整条红点鲑，用橡木熏制。肉色粉红，凉着吃正合适。"
+    },
+    "snowline-hood": {
+      "name": "雪线兜帽",
+      "subtitle": "头部 · 35 级",
+      "description": "白色毡羊毛兜帽，有一片护襟，用扣子扣在嘴前。"
+    },
+    "snowline-ring": {
+      "name": "雪线戒指",
+      "subtitle": "戒指 · 70 级",
+      "description": "用雪线以上的浅色石头制成的戒指，一年四季触手生凉。"
+    },
+    "soldiers-ring": {
+      "name": "士兵戒指",
+      "subtitle": "戒指 · 52 级",
+      "description": "一只黄铜戒指，内侧刻着一个名字。不是你的。梅布从不打听这些戒指的来历。"
+    },
+    "sounding-rod": {
+      "name": "测深杆",
+      "subtitle": "钉锤 · 武器 · 14 级",
+      "description": "一根测井深的铁杆，沿杆每一英尺刻一道槽，末端加了重。修士们对每一口井的深度，都清楚到一道刻槽。"
+    },
+    "spirit-lantern": {
+      "name": "灵体提灯",
+      "subtitle": "副手 · 6 级",
+      "description": "一盏没有火焰的提灯。灵体在它的光里能多留片刻。"
+    },
+    "spiritcloth-robe": {
+      "name": "灵布长袍",
+      "subtitle": "胸部 · 1 级",
+      "description": "灰布薄得近乎透明，连亡者都几乎察觉不到你穿着它。"
+    },
+    "squires-hauberk": {
+      "name": "侍从锁甲",
+      "subtitle": "胸部 · 1 级",
+      "description": "某个比你更出色的人穿过的锁甲。努力配得上它吧。"
+    },
+    "starfruit-tart": {
+      "name": "杨桃挞",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "表面泛着微微的光泽。你的思绪也随之清明起来。"
+    },
+    "steel-axe": {
+      "name": "钢斧",
+      "subtitle": "工具 · 斧 · 1 级",
+      "description": "一把伐木斧，钢制斧头装在松木柄上。"
+    },
+    "steel-chisel": {
+      "name": "钢凿",
+      "subtitle": "工具 · 凿 · 1 级",
+      "description": "一把刃口经过淬硬的钢凿。凿得准了，它会发出一声清鸣。"
+    },
+    "steel-greaves": {
+      "name": "钢护胫",
+      "subtitle": "腿部 · 12 级",
+      "description": "抛光的钢护胫，内垫狼皮。"
+    },
+    "steel-hammer": {
+      "name": "钢锤",
+      "subtitle": "工具 · 锤 · 1 级",
+      "description": "一把铁匠用的钢锤，锤头比看上去更沉。"
+    },
+    "steel-hauberk": {
+      "name": "钢锁甲",
+      "subtitle": "胸部 · 15 级",
+      "description": "铆接钢环一直垂到膝部。穿上它得两个人帮忙。"
+    },
+    "steel-knife": {
+      "name": "钢刀",
+      "subtitle": "工具 · 刀 · 1 级",
+      "description": "一把钢制剥皮刀，薄而弯，刃口长久不钝。"
+    },
+    "steel-needle": {
+      "name": "钢针",
+      "subtitle": "工具 · 针 · 1 级",
+      "description": "盒中一根钢针和一把锥子，用来缝制兽皮和亚麻布。"
+    },
+    "steel-pestle": {
+      "name": "钢杵",
+      "subtitle": "工具 · 杵 · 1 级",
+      "description": "一只包钢的杵，配着一只厚实耐用、从不缺口的研钵。"
+    },
+    "steel-pickaxe": {
+      "name": "钢镐",
+      "subtitle": "工具 · 镐 · 1 级",
+      "description": "长尖头的钢镐，专对付不肯轻易下来的矿石。"
+    },
+    "steel-saw": {
+      "name": "钢锯",
+      "subtitle": "工具 · 锯 · 1 级",
+      "description": "装在榛木锯框里的钢锯条。推锯时，它才咬进木头。"
+    },
+    "steel-shovel": {
+      "name": "钢铲",
+      "subtitle": "工具 · 铲 · 1 级",
+      "description": "松木杆上的钢铲头。连冻硬的土地也切得开。"
+    },
+    "steel-sickle": {
+      "name": "钢镰",
+      "subtitle": "工具 · 镰 · 1 级",
+      "description": "钢镰刀，刃口细密如锯齿。轻轻一碰，茎秆便断。"
+    },
+    "steel-sword": {
+      "name": "钢剑",
+      "subtitle": "剑 · 武器 · 14 级 · 双手",
+      "description": "安塞尔·里夫的作品：朴实、笔直，回火恰到好处。"
+    },
+    "still-water-jerkin": {
+      "name": "静水短上衣",
+      "subtitle": "胸部 · 50 级",
+      "description": "皮革被磨得光滑乌黑，像蓄水池的池壁。摸上去湿漉漉的，实际却干爽。"
+    },
+    "stillwater-staff": {
+      "name": "静水法杖",
+      "subtitle": "法杖 · 武器 · 44 级",
+      "description": "一根水闸看守用的长杆，从末池池底捞起时干干净净。"
+    },
+    "sunforged-hammer": {
+      "name": "日铸锤",
+      "subtitle": "锤 · 武器 · 12 级",
+      "description": "锤头摸上去暖烘烘的，仿佛刚从锻炉里取出来。"
+    },
+    "superior-healing-potion": {
+      "name": "高级治疗药水",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "一只厚实的药瓶，瓶身近乎乌黑，握在手里却会传来暖意。"
+    },
+    "surgeons-cordial": {
+      "name": "军医的甘露酒",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "棕色瓶子，入口有丁香的味道，一路烧到胃里。这可不是给病人喝的。"
+    },
+    "switchback-blade": {
+      "name": "盘山长刃",
+      "subtitle": "剑 · 武器 · 36 级 · 双手",
+      "description": "刀身长而沉重，专为清路而打造。安养院里备了两把，肯外借一把。"
+    },
+    "swordfish-steak": {
+      "name": "剑鱼排",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "肉质紧实、肥厚，吃下去很顶饱。"
+    },
+    "tailboard-shield": {
+      "name": "尾板盾",
+      "subtitle": "副手 · 35 级",
+      "description": "从大车尾板上裁下的一块木板，包了铁边做成盾。造车匠的印记还留在上面。"
+    },
+    "tailors-needle": {
+      "name": "裁缝针",
+      "subtitle": "工具 · 针 · 1 级",
+      "description": "皮套里一根长铜针，还有一束上过蜡的线。"
+    },
+    "tarn-pine-staff": {
+      "name": "暗湖松法杖",
+      "subtitle": "法杖 · 武器 · 38 级",
+      "description": "采自高岭口的矮松，生长缓慢，虬枝盘曲。它不会折断。"
+    },
+    "tarnsteel-cuirass": {
+      "name": "暗湖钢胸甲",
+      "subtitle": "胸部 · 39 级",
+      "description": "护住前胸和后背，用皮带系在两侧。寒风袭来，它能替你挡去寒意。"
+    },
+    "tarnsteel-dirk": {
+      "name": "暗湖钢短匕",
+      "subtitle": "匕首 · 武器 · 36 级",
+      "description": "灰色刃口的短刃，配骨质握柄。"
+    },
+    "tarnsteel-gauntlets": {
+      "name": "暗湖钢护手",
+      "subtitle": "手部 · 37 级",
+      "description": "指节上覆着甲片，掌心衬着锁甲。"
+    },
+    "tarnsteel-greatsword": {
+      "name": "暗湖钢巨剑",
+      "subtitle": "剑 · 武器 · 38 级 · 双手",
+      "description": "修长、朴实，泛着灰亮的冷光。希尔德·加罗说，这里锻造的东西没有一样会生锈。"
+    },
+    "tarnsteel-greaves": {
+      "name": "暗湖钢护胫",
+      "subtitle": "腿部 · 38 级",
+      "description": "灰色胫甲自膝覆至踝，内衬毛毡。"
+    },
+    "tarnsteel-helm": {
+      "name": "暗湖钢盔",
+      "subtitle": "头部 · 37 级",
+      "description": "一顶圆形钢盔，带有护鼻，磨得泛出灰光。"
+    },
+    "tarnsteel-sabatons": {
+      "name": "暗湖钢战靴",
+      "subtitle": "脚部 · 36 级",
+      "description": "包钢的靴子，鞋底钉着防滑钉，便于踏冰。"
+    },
+    "abbess-hood": {
+      "name": "女院长的兜帽",
+      "subtitle": "头部 · 80 级",
+      "description": "灰色兜帽，红色衬里，带着烟熏味。燃火会的人见了戴它的人，总会习惯性地躬身行礼。"
+    },
+    "abbess-robe": {
+      "name": "女院长的长袍",
+      "subtitle": "胸部 · 80 级",
+      "description": "灰色羊毛长袍，用红线绣着火焰的纹样，是燃火会女院长的袍服。"
+    },
+    "abbess-staff": {
+      "name": "女院长的法杖",
+      "subtitle": "法杖 · 武器 · 80 级",
+      "description": "一根高长的黑木法杖，杖首的铁火篮二十年来从未熄灭。杖身是暖的。"
+    },
+    "aldermans-ledger": {
+      "name": "市政官的账簿",
+      "subtitle": "副手 · 20 级",
+      "description": "一份笔迹工整的住户名册。这一册一直记到了纸页最底端。"
+    },
+    "sallow-arch-wardens-lantern": {
+      "name": "苍柳拱廊守卫长的提灯",
+      "subtitle": "副手 · 46 级",
+      "description": "一盏黄铜提灯，灯门上凿着一个朴素的圆环。多年来，它每晚都由人提着巡过拱廊顶部。"
+    },
+    "ashwater-ring": {
+      "name": "灰水之戒",
+      "subtitle": "戒指 · 78 级",
+      "description": "用灰桥的河铁打成的戒指，赠予攻下灰桥的人。"
+    },
+    "scorched-apron": {
+      "name": "炮台长的围裙",
+      "subtitle": "胸部 · 66 级",
+      "description": "皮质围裙的前襟烧得乌黑，里面罩着上等羊毛长袍。围裙上满是炮台的气味。"
+    },
+    "battery-masters-rod": {
+      "name": "炮台长的法杖",
+      "subtitle": "法杖 · 武器 · 66 级",
+      "description": "一根与人等高的铁杆，两端各有一只铁火篮。它进出炉火太多次，已通体烧黑。"
+    },
+    "black-tree-shield": {
+      "name": "黑树盾",
+      "subtitle": "副手 · 80 级",
+      "description": "曾经挂在边境侯座椅后方的盾牌，灰底黑树，上面留着灰烬领历次战争的伤痕。"
+    },
+    "branding-iron": {
+      "name": "火印烙铁",
+      "subtitle": "钉锤 · 武器 · 25 级",
+      "description": "一根长铁棍，末端铸着国王的徽记，经过千百次烈火的烧灼，通体焦黑。"
+    },
+    "cantors-knife": {
+      "name": "领唱人的小刀",
+      "subtitle": "匕首 · 武器 · 40 级",
+      "description": "一把削羽毛笔的小刀，磨得尖锐。它打拍子打得极准。"
+    },
+    "captains-backsword": {
+      "name": "队长的单刃剑",
+      "subtitle": "剑 · 武器 · 43 级 · 双手",
+      "description": "一把沉重的骑兵剑，配篮形护手。起初，它并不是他的。"
+    },
+    "captains-tricorne": {
+      "name": "队长的三角帽",
+      "subtitle": "头部 · 43 级",
+      "description": "一顶上好的黑帽子，插着一根羽毛。他是从一位治安官头上摘下来的。"
+    },
+    "cart-masters-ledger": {
+      "name": "车马总管的账簿",
+      "subtitle": "副手 · 35 级",
+      "description": "十二辆大车，购自苍柳渡，另有一列记着装载的货物。那一列每一笔都是‘一’。"
+    },
+    "cellarers-keys": {
+      "name": "酒窖管事的钥匙环",
+      "subtitle": "戒指 · 48 级",
+      "description": "一串地窖钥匙，每一把都用工整字迹标了名。最后一张标签却是空白的。"
+    },
+    "champions-favour": {
+      "name": "冠军的信物",
+      "subtitle": "戒指 · 79 级",
+      "description": "一枚戒指，是灰烬领宫廷的一位贵妇赠给冠军的，宝石下藏着一缕灰白发丝。"
+    },
+    "champions-greatsword": {
+      "name": "冠军巨剑",
+      "subtitle": "剑 · 武器 · 79 级 · 双手",
+      "description": "剑身上以黄金铸出黑树纹章的巨剑，由边境侯亲手赠予他的冠军。灰烬领的每一场比武大会上它都曾出战，从未落败。"
+    },
+    "champions-plate": {
+      "name": "冠军板甲",
+      "subtitle": "胸部 · 79 级",
+      "description": "黑金二色的板甲，做工精美；心口处有一道凹痕，来自唯一一次真正落到它身上的重击。"
+    },
+    "the-clear-blade": {
+      "name": "澄澈之刃",
+      "subtitle": "剑 · 武器 · 50 级 · 双手",
+      "description": "一柄通体透明的长剑，仿佛凝固的静水。它触手冰凉，却照不出你的脸。"
+    },
+    "the-crossing-book": {
+      "name": "渡口记事簿",
+      "subtitle": "副手 · 58 级",
+      "description": "芬尼克的本子：四十年来每一趟渡河，都记着船资和天气。最后一页写着大军压境的那天，船资一栏空着。"
+    },
+    "the-dry-staff": {
+      "name": "不湿之杖",
+      "subtitle": "法杖 · 武器 · 50 级",
+      "description": "一根灰铁法杖，杖首箍着铁环。它在水底伫立的时间，比整座城市立于水上的岁月还长。它却干爽无比。"
+    },
+    "engine-crank": {
+      "name": "巨机曲柄",
+      "subtitle": "锤 · 武器 · 80 级",
+      "description": "巨机的铁曲柄，有你一条胳膊那么长，沉得足以当作武器——如今它正是武器。"
+    },
+    "engine-tables": {
+      "name": "巨机测距表",
+      "subtitle": "副手 · 80 级",
+      "description": "巨机的测距表：营地每个区室以及通往王冠港的道路，都对应着距离与编号。通往王冠港的那条路被划掉了。"
+    },
+    "engine-wardens-gloves": {
+      "name": "巨机守卫的手套",
+      "subtitle": "手部 · 80 级",
+      "description": "厚皮手套，掌心被烧穿。那是装填巨机铁火篮时烙下的。"
+    },
+    "ferry-captains-hook": {
+      "name": "渡船船长的钩斧",
+      "subtitle": "斧 · 武器 · 62 级",
+      "description": "一把焊上了斧头的撑船长钩，既能拉渡船靠岸，也能把人推下船去。"
+    },
+    "the-ferry-seal": {
+      "name": "渡口印鉴",
+      "subtitle": "副手 · 62 级",
+      "description": "灰烬领的渡口关防印，装在木匣中：每辆过河的大车都得盖它的印。这样的印记足有成千上万枚。"
+    },
+    "first-outs-torc": {
+      "name": "先遣者的颈环",
+      "subtitle": "戒指 · 31 级",
+      "description": "扭绞的青铜颈环，开口只够从脖子上褪下来。"
+    },
+    "the-font-ewer": {
+      "name": "圣洗池执壶",
+      "subtitle": "副手 · 40 级",
+      "description": "一只用来往洗池里注水的锡镴壶。它已经注过无数次了。"
+    },
+    "forage-masters-tally": {
+      "name": "粮秣官的征调簿",
+      "subtitle": "副手 · 54 级",
+      "description": "文书的本子上记着从各座农场拿走的东西：多少袋，多少头。每一行旁边，另有一种笔迹写着灰烬领的一座村庄和要供养的人口数。"
+    },
+    "founders-hammer": {
+      "name": "创始人的锤",
+      "subtitle": "锤 · 武器 · 33 级",
+      "description": "灰铁一体铸成，锤头与锤柄浑然相接。放下时，它会发出一声清鸣。"
+    },
+    "founders-order-book": {
+      "name": "创始人的订货簿",
+      "subtitle": "副手 · 33 级",
+      "description": "灰炉的订货簿：成千上万枚灰铁扒钉，运往各处工地。今年有一单发往幽溪镇：为一顶帽子。"
+    },
+    "founders-charter": {
+      "name": "创始人的特许状",
+      "subtitle": "副手 · 41 级",
+      "description": "一张折成三折的羊皮纸，七枚封印皆已破碎。正中是三百年前的字迹：‘保持水的洁净，别向它索求任何东西。’"
+    },
+    "fount-ring": {
+      "name": "源泉之戒",
+      "subtitle": "戒指 · 40 级",
+      "description": "灰铁戒托上镶着澄澈的晶石。你往里看，有什么东西也自下而上凝望着你。"
+    },
+    "freedom-of-saltreve": {
+      "name": "盐岸城的自由之戒",
+      "subtitle": "戒指 · 67 级",
+      "description": "一枚银戒，刻着三颗星和一片盐田，是盐岸城授予破围者的荣誉。凭它，你可以走进盐岸城任何一座行会厅堂饱餐一顿——当然，得赶在有食物的时候。"
+    },
+    "gap-banner": {
+      "name": "隘口战旗",
+      "subtitle": "副手 · 73 级",
+      "description": "从隘口堡上落下的一角灰烬领军旗，灰底黑树，叠得小小一块。其余部分已送往王冠港。"
+    },
+    "gap-commanders-axe": {
+      "name": "隘口指挥官的斧",
+      "subtitle": "斧 · 武器 · 74 级",
+      "description": "一把宽刃斧，斧背带钩，年深日久已通体发黑；在今年之前，它已经为灰烬领守住了两次隘口。"
+    },
+    "gap-commanders-coat": {
+      "name": "隘口指挥官的外套",
+      "subtitle": "胸部 · 74 级",
+      "description": "灰色长大衣，内衬绵羊皮，肩头绣着黑树。"
+    },
+    "gap-seal": {
+      "name": "隘口印信",
+      "subtitle": "副手 · 74 级",
+      "description": "装在木匣中的隘口关防印：无论上山下山，没有它的印记，谁也不许通过。"
+    },
+    "sallow-gardeners-billhook": {
+      "name": "园丁的钩刀",
+      "subtitle": "斧 · 武器 · 48 级",
+      "description": "短白蜡木柄上的弯钩刀，五十年来每天早晨都要磨一遍。"
+    },
+    "sallow-gardeners-smock": {
+      "name": "园丁的罩衫",
+      "subtitle": "胸部 · 48 级",
+      "description": "胸口打着褶的绿色亚麻罩衫，每一道衣褶里都夹着紫杉针叶。"
+    },
+    "gatehouse-ring": {
+      "name": "门楼钥匙环",
+      "subtitle": "戒指 · 79 级",
+      "description": "一只沉重的铁钥匙环，挂着营地大门的钥匙，另有一把谁都不记得能开什么门的钥匙。"
+    },
+    "gaugers-cowl": {
+      "name": "量水官的兜帽",
+      "subtitle": "头部 · 41 级",
+      "description": "灰色羊毛兜帽，会里的制式，额前缝着一枚用布料剪成的圆环。"
+    },
+    "gaugers-ledger": {
+      "name": "量水官的账簿",
+      "subtitle": "副手 · 41 级",
+      "description": "三百年来，日日有人用不同的笔迹记下送往国王那里的水量。快翻到最后，有一行不是水量记录：‘一位来客。’"
+    },
+    "gauging-rod": {
+      "name": "量水杆",
+      "subtitle": "法杖 · 武器 · 41 级",
+      "description": "一根黑橡木杆，用黄铜钉标出英尺和英寸。它总是湿漉漉的。"
+    },
+    "heights-cloak-pin": {
+      "name": "高地徽针",
+      "subtitle": "副手 · 70 级",
+      "description": "一枚山羊形的别针，国王的军队把它颁给攻占高地的士兵。军队里倒有人懂得幽默。"
+    },
+    "horse-masters-axe": {
+      "name": "御马长的斧",
+      "subtitle": "斧 · 武器 · 79 级",
+      "description": "一把短柄骑兵斧，斧背作锤，在马鞍上挂了三十年。"
+    },
+    "horse-masters-coat": {
+      "name": "御马长的外套",
+      "subtitle": "胸部 · 79 级",
+      "description": "软灰皮制成的骑装外套，后摆开衩至腰，浑身马的气味。"
+    },
+    "keepers-gauge-rod": {
+      "name": "水政官的量水铁杆",
+      "subtitle": "钉锤 · 武器 · 50 级",
+      "description": "一根标着英尺与英寸的铁杆，底端装着沉重的黄铜脚。凡是送往国王那里的水，都要由它丈量。"
+    },
+    "kindlers-primer": {
+      "name": "燃火会启蒙读本",
+      "subtitle": "副手 · 80 级",
+      "description": "每个燃火会弟子都要学的第一本书，出自女院长亲笔：怎样生一小堆火，怎样生一大堆火，怎样把火放到想放的地方。最后一章一片空白。"
+    },
+    "kings-commission": {
+      "name": "国王的委任状",
+      "subtitle": "副手 · 51 级",
+      "description": "犊皮纸，丝带上坠着大印。开头是‘致我们可信而挚爱的’，接着空出一段，由元帅填上名字；后面洋洋洒洒写了忠诚，却只字未提要你做什么。"
+    },
+    "kings-favour": {
+      "name": "国王的恩宠",
+      "subtitle": "戒指 · 50 级",
+      "description": "一枚硕大的金戒指，从国王本人的手上摘下来，上面刻着维尔霍尔特的纹章。它大得谁都戴不上。"
+    },
+    "lightless-ring": {
+      "name": "无光之戒",
+      "subtitle": "戒指 · 42 级",
+      "description": "黑铁铸成。在黑暗里，它反倒比在光下更容易看清。"
+    },
+    "the-long-chain": {
+      "name": "长锁链",
+      "subtitle": "钉锤 · 武器 · 20 级",
+      "description": "一条水井用的铁链，长得远远超过一口井所需。"
+    },
+    "lower-fort-ring": {
+      "name": "下堡戒指",
+      "subtitle": "戒指 · 70 级",
+      "description": "一枚铜戒，上面压印着一座小堡垒，发给下堡的守军。"
+    },
+    "lower-fort-spear": {
+      "name": "下堡长矛",
+      "subtitle": "长矛 · 武器 · 70 级",
+      "description": "一支从下堡武器架上取下的长矛，矛杆上烙着堡垒的印记。"
+    },
+    "margraves-gauntlets": {
+      "name": "边境侯的护手",
+      "subtitle": "手部 · 80 级",
+      "description": "黑色护手，腕口绣着黑树。他是摘下它们之后才签的字。"
+    },
+    "margraves-mail": {
+      "name": "边境侯锁甲",
+      "subtitle": "胸部 · 80 级",
+      "description": "一件细密锁甲织成的长外套，内衬灰色皮革，是边境侯自己的；一位深爱他的人曾将它补了又补。"
+    },
+    "margraves-signet": {
+      "name": "边境侯的印章戒",
+      "subtitle": "戒指 · 80 级",
+      "description": "灰烬领的玺印：灰色石面上刻着一棵黑树。六年来，每一封寄往王冠港的信都由它压印封缄。"
+    },
+    "margraves-sword": {
+      "name": "边境侯之剑",
+      "subtitle": "剑 · 武器 · 80 级 · 双手",
+      "description": "边境侯自己的双手剑，样式朴素，年代极为久远，灰烬领历代边境侯都曾佩带。剑首上的黑树几乎被磨平了。"
+    },
+    "menders-lamp": {
+      "name": "疗伤者的油灯",
+      "subtitle": "副手 · 76 级",
+      "description": "一盏小陶灯，疗伤者巡行病床之间时常带这种灯；这是安养院的母亲送给你的。只需一点油，它就能亮很久。"
+    },
+    "the-mothers-eye": {
+      "name": "母亲之眼",
+      "subtitle": "戒指 · 25 级",
+      "description": "一枚浅色石头，中央有一道幽黑的竖缝。它会转动着跟随着你。"
+    },
+    "the-muster-roll": {
+      "name": "集结花名册",
+      "subtitle": "副手 · 51 级",
+      "description": "每一个来到海森德营地的人，无论男女，都按村庄记在上面，还写明了随身带来的东西。树篱钩刀尤其多。"
+    },
+    "one-armed-gauntlet": {
+      "name": "独臂护手",
+      "subtitle": "手部 · 76 级",
+      "description": "一只单独的板甲护手，是左手，指节处磨得锃亮。它的主人用不上右手。"
+    },
+    "outrider-captains-sabre": {
+      "name": "斥候队长的马刀",
+      "subtitle": "剑 · 武器 · 51 级",
+      "description": "一把轻巧的弯刃马刀，供骑在鞍上劈砍；护手上镂着一株白蜡树，那是灰烬领的树。"
+    },
+    "palisade-captains-glaive": {
+      "name": "栅防队长的长柄刀",
+      "subtitle": "长矛 · 武器 · 79 级",
+      "description": "长柄大刀，带一只能把人从木栅上钩下来的倒钩，从刀刃到插柄处都用沥青涂得乌黑。"
+    },
+    "porters-boots": {
+      "name": "守门人的靴子",
+      "subtitle": "脚部 · 39 级",
+      "description": "鞋底钉着平头钉；多年来，它们每晚都被摆得整整齐齐，紧靠着门边那一排。"
+    },
+    "porters-keyring": {
+      "name": "守门人的钥匙环",
+      "subtitle": "戒指 · 39 级",
+      "description": "一只大得能挂四十把钥匙的铁环，已被摩挲得光滑。钥匙却都不见了。"
+    },
+    "postern-key": {
+      "name": "后门钥匙",
+      "subtitle": "副手 · 62 级",
+      "description": "一把系在细绳上的铁钥匙，有你的手那么长。这样的钥匙只有三把，而哈罗队长特意命人为你打了一把。"
+    },
+    "precentors-pitch-pipe": {
+      "name": "领唱人的定音笛",
+      "subtitle": "副手 · 49 级",
+      "description": "一支灰铁小笛，只能吹出一个音。听过它的人，都会在接下来的一天里不由自主地哼起那个音。"
+    },
+    "the-priors-cup": {
+      "name": "院长的杯子",
+      "subtitle": "副手 · 40 级",
+      "description": "一只永远盛满的锡杯，杯中的水总在流动。"
+    },
+    "priors-habit": {
+      "name": "院长的修士袍",
+      "subtitle": "胸部 · 40 级",
+      "description": "普通的灰羊毛修士袍，与其他弟兄穿的一模一样。袖口向上挽起。"
+    },
+    "sallow-queens-cutlass": {
+      "name": "女王的短弯刀",
+      "subtitle": "剑 · 武器 · 47 级",
+      "description": "它原是一位女士从缉私巡艇上夺来的，镀金的篮形护手，此后她便一直佩着它。"
+    },
+    "sallow-queens-pruning-knife": {
+      "name": "女王的修枝刀",
+      "subtitle": "匕首 · 武器 · 47 级",
+      "description": "一把小小的折刀，刀柄上刻着王冠，用来剪玫瑰。它曾是她的东西。"
+    },
+    "sallow-queens-coat": {
+      "name": "女王的航海外套",
+      "subtitle": "胸部 · 47 级",
+      "description": "一件涂了焦油的皮革长外套，内衬丝绸。每一个口袋里都装着一只小酒壶。"
+    },
+    "range-tables": {
+      "name": "射程表",
+      "subtitle": "副手 · 66 级",
+      "description": "围攻阵地上每一处位置，都按距炮台的距离记录下来，并各对应一个编号。有些号码被划去，旁边改写了更小的数字。"
+    },
+    "ration-book": {
+      "name": "配给簿",
+      "subtitle": "副手 · 63 级",
+      "description": "盐岸城的配给簿：每家每户、几口人、多少面包。一页页翻过去，数字越来越小。"
+    },
+    "reeves-token": {
+      "name": "镇长的筹牌",
+      "subtitle": "副手 · 74 级",
+      "description": "一块来自寒港粮仓的木筹牌，每收一袋粮就刻一道。刻痕密密麻麻。粮仓如今空了。"
+    },
+    "reserve-captains-sword": {
+      "name": "后备队长的剑",
+      "subtitle": "剑 · 武器 · 76 级",
+      "description": "一把旧剑，握柄已经磨损，出自四十年前的一场战争。它原本一直挂在壁炉上方，直到今年春天才被取下来。"
+    },
+    "reserve-banner-pin": {
+      "name": "后备队旗徽针",
+      "subtitle": "副手 · 76 级",
+      "description": "一枚黑树徽针，原本缝在灰烬领后备队的战旗上——所谓的后备队，尽是老人和孩子。"
+    },
+    "rising-bell": {
+      "name": "起身铃",
+      "subtitle": "锤 · 武器 · 40 级",
+      "description": "一只装在长铁柄上的手摇铃，从前用来唤醒众人起床。"
+    },
+    "route-book": {
+      "name": "隘口路书",
+      "subtitle": "副手 · 69 级",
+      "description": "赶牲口的人记下的隘口路书：每一道急弯、每一处泉眼、哪里到很晚还有积雪，都写得清清楚楚。有人还在每个转弯处画上了小堡垒。"
+    },
+    "sap-lantern": {
+      "name": "坑道灯",
+      "subtitle": "副手 · 64 级",
+      "description": "一盏带遮光板的提灯，灯油只有顶针那么多，却能在地下燃上一整天。遮光板卡在了半开的位置。"
+    },
+    "sap-captains-pick": {
+      "name": "坑道队长的战镐",
+      "subtitle": "斧 · 武器 · 64 级",
+      "description": "一把矿镐，另一端装着斧刃，既能用来挖穿城墙脚下，也能用来对付城墙上的人。"
+    },
+    "sergeants-halberd": {
+      "name": "军士的戟",
+      "subtitle": "长矛 · 武器 · 56 级",
+      "description": "一支军士用的长戟，用来指指点点的时候不比用来厮杀的时候少。它曾指向过许多座桥。"
+    },
+    "the-shepherds-crook": {
+      "name": "牧羊人的曲杖",
+      "subtitle": "法杖 · 武器 · 26 级",
+      "description": "榛木曲杖，顶端镶角，杖身刻着一个如今已无人使用的名字。"
+    },
+    "siege-marshals-plate": {
+      "name": "围城元帅的板甲",
+      "subtitle": "胸部 · 68 级",
+      "description": "发蓝处理的板甲，胸前饰有黑树纹章，做工精美，经过多次修补。"
+    },
+    "siege-marshals-ring": {
+      "name": "围城元帅的戒指",
+      "subtitle": "戒指 · 68 级",
+      "description": "一枚沉甸甸的金戒指，戒面刻着黑树纹章，因为无数次压进军令的火漆，纹路都磨平了。"
+    },
+    "siege-marshals-sword": {
+      "name": "围城元帅之剑",
+      "subtitle": "剑 · 武器 · 68 级 · 双手",
+      "description": "一把长剑，剑身以白银嵌出黑树纹章。握柄用素面皮革重新缠过：剑是边境侯赠他的，他却不中意原来的握柄。"
+    },
+    "vanguard-star": {
+      "name": "先锋之星",
+      "subtitle": "副手 · 79 级",
+      "description": "一枚银星，是元帅为那些攻入边境侯营地的人特制的。获此殊荣的人并不多。"
+    },
+    "stirrup-ring": {
+      "name": "马镫戒指",
+      "subtitle": "戒指 · 79 级",
+      "description": "用马镫铁弯成圆环、锉得光滑的戒指。御马长会把它送给每一位归来的骑手。"
+    },
+    "sub-priors-habit": {
+      "name": "副院长的修士袍",
+      "subtitle": "胸部 · 50 级",
+      "description": "寻常的灰羊毛袍，外面挂着一条银质的水政官职务链。链子属于宫廷，羊毛袍却不然。"
+    },
+    "sub-priors-seal": {
+      "name": "副院长的印信",
+      "subtitle": "副手 · 50 级",
+      "description": "宫廷颁发的御水守护官印信：国王的纹章上，极细小地刻着一个贯穿其间的素环。"
+    },
+    "tanners-tally": {
+      "name": "制革匠的筹签",
+      "subtitle": "副手 · 30 级",
+      "description": "一根沿长度每五道刻一痕的木签。最后几道刻痕更深，出自另一个人的手。"
+    },
+    "the-upturned-cup": {
+      "name": "倒扣的杯子",
+      "subtitle": "副手 · 50 级",
+      "description": "一只来自幽溪镇清泉井的锡杯，倒扣着。杯里空空如也，干干的，而且一直如此。"
+    },
+    "vanguard-orders": {
+      "name": "先锋军军令",
+      "subtitle": "副手 · 75 级",
+      "description": "一本装订成册的元帅军令，条条款款极为严密，书末还粘着国王写给军队的信。那些信从来无人读过。"
+    },
+    "wardens-blade": {
+      "name": "守卫之刃",
+      "subtitle": "剑 · 武器 · 40 级 · 双手",
+      "description": "一把从未出鞘的长剑，只在列队时被带着沿队列走过，好让队伍站得笔直。"
+    },
+    "wardens-glaive": {
+      "name": "守卫的长柄刀",
+      "subtitle": "长矛 · 武器 · 59 级",
+      "description": "长杆上装着长刃，用来越过路障够取目标。桥守卫把它擦得油亮，从不叫它淋雨——在布雷德河上，这可不容易。"
+    },
+    "sallow-water-gate-key": {
+      "name": "水门钥匙",
+      "subtitle": "副手 · 47 级",
+      "description": "一把很长的铁钥匙，是修会统一形制。要是格栅这一面装有锁，它便能打开水门的格栅。"
+    },
+    "yeomans-halberd": {
+      "name": "国王侍卫的戟",
+      "subtitle": "长矛 · 武器 · 48 级",
+      "description": "禁卫的长戟，戟刃上铸着国王的纹章。它被携带过无数次，却从未真正用过。"
+    },
+    "thornwood-rod": {
+      "name": "棘木法杖",
+      "subtitle": "法杖 · 武器 · 1 级",
+      "description": "一根扭结的活棘木杖。嫩芽沿着杖身冒出来，随即枯萎。"
+    },
+    "sallow-tide-ring": {
+      "name": "潮汐戒指",
+      "subtitle": "戒指 · 46 级",
+      "description": "两枚银环反向转动，一如潮水逆着河流。"
+    },
+    "ebbing-tideblade": {
+      "name": "潮刃",
+      "subtitle": "剑 · 武器 · 46 级 · 双手",
+      "description": "修长的灰剑，血槽上刻着波浪纹。在驳船上打造，以河水淬火。"
+    },
+    "sallow-topiary-shield": {
+      "name": "树雕盾",
+      "subtitle": "副手 · 48 级",
+      "description": "圆形橡木盾，上面刻着一顶王冠，正是紫杉被修剪成的图样。"
+    },
+    "tower-shield": {
+      "name": "塔盾",
+      "subtitle": "副手 · 10 级",
+      "description": "装了把手的门板。躲到它后面，等他们砍累便是。"
+    },
+    "training-shield": {
+      "name": "训练盾",
+      "subtitle": "副手 · 1 级",
+      "description": "镇子里训练场上的一面饱经磕碰的木盾。"
+    },
+    "trappers-knot": {
+      "name": "捕手之结",
+      "subtitle": "戒指 · 4 级",
+      "description": "用捕兽套索铁丝紧紧拧成的一枚戒指。做它的人，是指望它熬过整个冬天的。"
+    },
+    "tuna-steak": {
+      "name": "金枪鱼排",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "厚厚一块鱼排，外皮煎得焦香。"
+    },
+    "tunnel-hide-jerkin": {
+      "name": "隧道兽皮短上衣",
+      "subtitle": "胸部 · 42 级",
+      "description": "苍白厚实的兽皮，穿上时冰凉，此后也暖不起来。"
+    },
+    "tunnellers-hood": {
+      "name": "坑道工的兜帽",
+      "subtitle": "头部 · 64 级",
+      "description": "顶部加厚的皮兜帽，用来防备低矮的坑顶，上面结满了盐岸城的黏土。"
+    },
+    "tups-horn-helm": {
+      "name": "公羊角盔",
+      "subtitle": "头部 · 36 级",
+      "description": "头盔两侧耳上各盘着一只弯曲的公羊角。谁戴上它，都很难被撞倒。"
+    },
+    "unbranded-hide-leggings": {
+      "name": "无印蛟龙皮护腿",
+      "subtitle": "腿部 · 24 级",
+      "description": "一张苍白的蛟龙皮，从这头到那头都光洁无痕。"
+    },
+    "vanguard-axe": {
+      "name": "先锋战斧",
+      "subtitle": "斧 · 武器 · 76 级",
+      "description": "一把带须刃的战斧，斧面铸有国王的印记，用来劈开栅墙，也劈开躲在墙后的人。"
+    },
+    "vanguard-cuirass": {
+      "name": "先锋胸甲",
+      "subtitle": "胸部 · 77 级",
+      "description": "国王配发的全套胸甲，颈后覆有一片锁甲。"
+    },
+    "vanguard-dirk": {
+      "name": "先锋短匕",
+      "subtitle": "匕首 · 武器 · 75 级",
+      "description": "一把黄铜护手的长短匕，是国王的斥候在灰烬领的随身之物；那里万籁俱寂，而你也想保持安静。"
+    },
+    "vanguard-gauntlets": {
+      "name": "先锋护手",
+      "subtitle": "手部 · 75 级",
+      "description": "国王配发的护手，左手那只的指套被人截短过——显然他需要这样。"
+    },
+    "vanguard-glaive": {
+      "name": "先锋长刀",
+      "subtitle": "长矛 · 武器 · 76 级",
+      "description": "长矛的矛头宽大而单刃，用来守住道路、抵挡骑兵。"
+    },
+    "vanguard-greatsword": {
+      "name": "先锋巨剑",
+      "subtitle": "剑 · 武器 · 77 级 · 双手",
+      "description": "一把出自国王军械库的双手剑，与另外四十把一同装车送上了隘口。有人在剑根处刻了一只山羊。"
+    },
+    "vanguard-greaves": {
+      "name": "先锋护胫",
+      "subtitle": "腿部 · 76 级",
+      "description": "保护双腿的板甲，以系带在背后束紧，被隘口的碎石坡磨出一道道白痕。"
+    },
+    "vanguard-helm": {
+      "name": "先锋头盔",
+      "subtitle": "头部 · 75 级",
+      "description": "一顶全封闭式头盔，额前饰着戴冠塔楼，在灰烬领的太阳下戴着太热了。"
+    },
+    "vanguard-mace": {
+      "name": "先锋钉锤",
+      "subtitle": "钉锤 · 武器 · 76 级",
+      "description": "一把黑铁制的凸棱钉锤，锤头沉得有些过头。"
+    },
+    "vanguard-maul": {
+      "name": "先锋大锤",
+      "subtitle": "锤 · 武器 · 76 级",
+      "description": "一柄长重锤，用来砸倒木桩、大门，或任何挡路的东西。"
+    },
+    "vanguard-ration": {
+      "name": "先锋口粮",
+      "subtitle": "食物与药水 · 1 级",
+      "description": "硬面包、硬奶酪和一头洋葱，是国王配给的一天行军口粮。它随着大车越过了隘口。"
+    },
+    "vanguard-ring": {
+      "name": "先锋戒指",
+      "subtitle": "戒指 · 76 级",
+      "description": "一枚刻着戴冠塔楼的黄铜戒指，授予每一位随先锋队翻越隘口的士兵。"
+    },
+    "vanguard-sabatons": {
+      "name": "先锋战靴",
+      "subtitle": "脚部 · 75 级",
+      "description": "一双走东行长路的板甲靴，在盐岸城换了鞋底。"
+    },
+    "vanguard-shield": {
+      "name": "先锋盾",
+      "subtitle": "副手 · 76 级",
+      "description": "一面鸢盾，绘着国王的戴冠塔楼徽记，过了隘口之后重新漆过。"
+    },
+    "vanguard-staff": {
+      "name": "先锋法杖",
+      "subtitle": "法杖 · 武器 · 76 级",
+      "description": "一根老橡木法杖，两端包着黄铜，发给军中寥寥几位法师，随杖还附了一封长篇大论讲述如何保养的信。"
+    },
+    "vanguard-sword": {
+      "name": "先锋佩剑",
+      "subtitle": "剑 · 武器 · 75 级",
+      "description": "一把朴素的国王制式佩剑。剑身锻得扎实，剑柄却装得糟糕——国王的制式装备无不如此。"
+    },
+    "vanguard-warbow": {
+      "name": "先锋战弓",
+      "subtitle": "弓 · 武器 · 77 级 · 双手",
+      "description": "国王弓手所用的紫杉大战弓，打过蜡，以防灰烬领干燥的风。"
+    },
+    "crown-velvet-cap": {
+      "name": "天鹅绒帽",
+      "subtitle": "头部 · 48 级",
+      "description": "绿色天鹅绒帽，那是宫廷的颜色，别着一枚银别针。"
+    },
+    "crown-velvet-gloves": {
+      "name": "天鹅绒手套",
+      "subtitle": "手部 · 48 级",
+      "description": "精细的手套，指尖处特意留空，方便翻动书页。"
+    },
+    "crown-velvet-hose": {
+      "name": "天鹅绒紧身裤",
+      "subtitle": "腿部 · 49 级",
+      "description": "膝上为绿，膝下为黑。绸缎商说这正是当下的时兴款式。"
+    },
+    "crown-velvet-robe": {
+      "name": "天鹅绒长袍",
+      "subtitle": "胸部 · 50 级",
+      "description": "一件绿色天鹅绒长礼服，内衬花缎。宫廷里的人赴宴时都穿这一式。"
+    },
+    "crown-velvet-slippers": {
+      "name": "天鹅绒便鞋",
+      "subtitle": "脚部 · 48 级",
+      "description": "软底便鞋，适合画廊与长廊里穿。走起来悄无声息。"
+    },
+    "verderers-boots": {
+      "name": "护林官的靴子",
+      "subtitle": "脚部 · 19 级",
+      "description": "染成绿色的靴子，专为从黎明到黄昏站在湿漉漉的蕨丛里而做。"
+    },
+    "wading-boots": {
+      "name": "涉水靴",
+      "subtitle": "脚部 · 58 级",
+      "description": "长靴及膝以上，靴筒可以翻折。一入水立刻就灌满了布雷德的河水，此后便一直灌着。"
+    },
+    "wading-breeches": {
+      "name": "涉水马裤",
+      "subtitle": "腿部 · 58 级",
+      "description": "皮马裤从臀部往下都涂了油脂，正如捕鳗人穿的式样。"
+    },
+    "wall-partisan": {
+      "name": "城防长戟",
+      "subtitle": "长矛 · 武器 · 64 级",
+      "description": "宽刃长矛，用于城墙巡道，矛头两侧的凸耳可以卡住梯级横档。"
+    },
+    "wall-shield": {
+      "name": "城防长盾",
+      "subtitle": "副手 · 64 级",
+      "description": "一面高盾，绘着盐岸城的纹章：一片盐田和三颗星，底色已被硝烟熏成灰黑。"
+    },
+    "wall-sword": {
+      "name": "城墙短剑",
+      "subtitle": "剑 · 武器 · 63 级",
+      "description": "一把短而沉重的剑，专为城墙巡道上的近身搏斗而铸——在那里，长兵器根本抡不开。"
+    },
+    "watch-cuirass": {
+      "name": "守城胸甲",
+      "subtitle": "胸部 · 65 级",
+      "description": "护胸护背，表面发黑，铆接加固，出自守城卫队自己的军械库。"
+    },
+    "watch-gauntlets": {
+      "name": "守城护手",
+      "subtitle": "手部 · 63 级",
+      "description": "板甲护手，掌心衬皮，因常年摩挲城墙石块而磨得光滑。"
+    },
+    "watch-greatsword": {
+      "name": "守城巨剑",
+      "subtitle": "剑 · 武器 · 65 级 · 双手",
+      "description": "守城卫队的双手剑，挂在城门上当作摆设整整六十年，今年夏天才被取下。剑刃是上周刚开好的。"
+    },
+    "watch-greaves": {
+      "name": "守城护胫",
+      "subtitle": "腿部 · 64 级",
+      "description": "护胫上的皮带换成了盐鞣皮革。"
+    },
+    "watch-sabatons": {
+      "name": "守城战靴",
+      "subtitle": "脚部 · 63 级",
+      "description": "包覆足部的板甲靴，供人在各种天气里巡行城墙。"
+    },
+    "watch-sallet": {
+      "name": "守城轻盔",
+      "subtitle": "头部 · 63 级",
+      "description": "一顶萨莱特轻盔，额前饰着盐岸城的星徽。它是从一名不再需要它的守夜人头上摘下来的。"
+    },
+    "watch-staff": {
+      "name": "守城法杖",
+      "subtitle": "法杖 · 武器 · 64 级",
+      "description": "守城卫队的一根包铁长杖，杖上带着挂提灯的钩子，夜里巡墙时使用。"
+    },
+    "waystone-ring": {
+      "name": "路石戒指",
+      "subtitle": "戒指 · 10 级",
+      "description": "一枚铜托戒指，镶着圆润的灰色卵石。它贴着皮肤凉丝丝的，心随着它也静了下来。"
+    },
+    "whisperwood-staff": {
+      "name": "低语木法杖",
+      "subtitle": "法杖 · 武器 · 1 级",
+      "description": "苍白的木杖上挂着一串小骨头。把它握稳不动，便能听见它们在说话。"
+    },
+    "wickham-mill-plate": {
+      "name": "威克姆磨坊板甲",
+      "subtitle": "胸部 · 56 级",
+      "description": "灰烬领的灰色板甲，每个接缝里都嵌着面粉。军士曾穿着它睡在磨坊地板上。"
+    },
+    "widowmaker": {
+      "name": "寡妇制造者",
+      "subtitle": "匕首 · 武器 · 16 级",
+      "description": "刃身薄而灰暗，配重恰到好处。还没有人见过它第二次。"
+    },
+    "willow-staff": {
+      "name": "柳木法杖",
+      "subtitle": "法杖 · 武器 · 16 级",
+      "description": "从截头柳上砍下的青木，慢慢阴干而成。它仍然宁弯不折。"
+    },
+    "ebbing-windlass-mace": {
+      "name": "绞盘钉锤",
+      "subtitle": "钉锤 · 武器 · 45 级",
+      "description": "一只水闸用的绞盘，头部灌了铅。能打开水闸，也能终结大多数争论。"
+    },
+    "withy-cap": {
+      "name": "柳条帽",
+      "subtitle": "头部 · 14 级",
+      "description": "油浸皮革里衬着柳条编成的帽胎。轻巧，还能挡雨。"
+    },
+    "ebbing-withy-axe": {
+      "name": "砍柳工的斧",
+      "subtitle": "斧 · 武器 · 45 级",
+      "description": "一把短柄重斧，用来成捆砍取柳条。砍断手腕也同样轻易。"
+    },
+    "wolfstooth-band": {
+      "name": "狼牙戒",
+      "subtitle": "戒指 · 3 级",
+      "description": "一枚以编绞筋腱为戒圈、镶着狼牙的戒指。"
+    },
+    "woodcutters-axe": {
+      "name": "伐木斧",
+      "subtitle": "工具 · 斧 · 1 级",
+      "description": "短斧，白蜡木柄。斧刃已被磨退了许多次。"
+    },
+    "woodworkers-saw": {
+      "name": "木工锯",
+      "subtitle": "工具 · 锯 · 1 级",
+      "description": "弓框锯，锯条用铜铆钉固定。每三颗锯齿便有一颗是手工拨正的。"
+    },
+    "worn-boots": {
+      "name": "破旧靴子",
+      "subtitle": "脚部 · 1 级",
+      "description": "它们已经走过很长很长的路了。"
+    },
+    "worn-dirk": {
+      "name": "破旧短匕",
+      "subtitle": "匕首 · 武器 · 1 级",
+      "description": "窄刃匕首，反复磨了太多次，剩下的刃身已不多了。"
+    },
+    "wyrmkeepers-crook": {
+      "name": "蛟龙看守的曲杖",
+      "subtitle": "法杖 · 武器 · 25 级",
+      "description": "驯龙人的牧杖，用来拨转蛟龙的头，又不至于让自己挡在它正前方。她在蛟龙坑里备了许多根这样的杖。"
+    },
+    "wyrmkeepers-gauntlets": {
+      "name": "蛟龙看守的护手",
+      "subtitle": "手部 · 18 级",
+      "description": "厚实的皮革护手一直包到手肘，上面布满划痕。蛟龙的嘴比看上去温和些——也仅限于一点点。"
+    },
+    "wyrmmasters-ring": {
+      "name": "御龙大师的戒指",
+      "subtitle": "戒指 · 25 级",
+      "description": "铁制的戒指，造型是一条咬住自己尾巴的蛟龙。国王的御龙总管曾戴着它，后来将它送了人。"
+    }
+  }
+}

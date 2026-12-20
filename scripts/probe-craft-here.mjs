@@ -1,0 +1,10 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const id=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:'C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe',headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1100}});const page=await ctx.newPage();
+await page.goto('https://weirholt.com/play/'+id,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000});await page.waitForTimeout(2600);
+const clean=s=>(s||'').replace(/\u00a0/g,' ').replace(/[ \t]+/g,' ').replace(/\n{2,}/g,'\n').trim();
+const out={capturedAt:new Date().toISOString(),stations:[]};
+for(const st of await page.locator('button[phx-click="craft_open"]').all()){const id=await st.getAttribute('id');try{await st.evaluate(el=>el.click());await page.waitForTimeout(900);}catch(e){out.stations.push({id,error:e.message});continue;}const body=await page.locator('body').innerText();const btns=await page.evaluate(()=>[...document.querySelectorAll('button')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0;}).map(e=>({id:e.id,text:(e.innerText||'').replace(/\s+/g,' ').trim(),click:e.getAttribute('phx-click'),value:e.getAttribute('phx-value-id'),disabled:e.disabled})));out.stations.push({station:id,text:clean(body).slice(-2300),craftButtons:btns.filter(b=>/^recipe-|craft/.test(b.id||'')||b.click==='craft_start').slice(0,40)});const close=page.locator('#close-crafting,button[phx-click="craft_close"]');if(await close.count())await close.first().evaluate(el=>el.click());await page.waitForTimeout(500);}
+fs.writeFileSync('work/dynamic-capture/craft-probe-logbridge.json',JSON.stringify(out,null,2)+'\n');console.log(JSON.stringify(out,null,2));await browser.close();

@@ -1,0 +1,354 @@
+{
+  "tail": "维尔霍尔特\n· Wayfareradte\n排行榜\n统计\n传送\n更多\n延迟：505 毫秒\n更新\n新\n百科\nDiscord\n退出\n状态：WAYFARERADTE\n66 / 66\n0 / 100\n70.48%\n角色\n概览\n公会\n效果\n队伍\n2 级\n战士\n经验\n148 (70.48%)\n下一级\n210\n1 点属性可分配\n角色\n力量\n16\n体质\n14\n敏捷\n11\n智力\n6\n智慧\n7\n魅力\n9\n伤害\n8 - 15\n护甲\n13\n武器\n生锈长剑\n攻击速度\n4.3 秒\n命中\n74\n闪避\n10%\n暴击\n5%\n金币\n25\n菜单\n背包\n角色\n2\n点可分配\n任务\n查看\n无持续法术效果\n古玩摊\n北\n\n羽毛、骨头和磨光的石头垂挂在遮阳篷下。架子上有什么东西在滴答作响。\n\n下一步\n老伊索尔德在这里，有活儿交给你。\n交谈\n\n老伊索尔德 说：“法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：1 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n!\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n有任务给你\n老伊索尔德\n古玩摊\n商店\n任务\n背包 · Wayfareradte\n装备\n工具\n材料\n5\n已装备\n伤害 8-15 · 护甲 13\n主手\n生锈长剑\n卸下\n副手\n空\n头部\n空\n胸部\n锁子甲衫\n卸下\n手部\n空\n腿部\n空\n脚部\n破旧靴子\n卸下\n戒指\n空\n背包\n3\n任意属性\n力量\n体质\n敏捷\n智力\n智慧\n魅力\n命中\n闪避\n暴击率\n攻击速度\n伤害\n护甲\n格挡\n招架\n反击\n连击\n吸收\n最大生命\n每 10 点武器熟练度提供的最大生命\n每 100 点武器熟练度提供的招架\n持续伤害暴击率（千分点）\n持续伤害暴击伤害\n战斗中法力回复\n每 5 秒回复生命\n每 5 秒回复法力\n灵体\n灵体持续时间\n灵体强度\n灵体消散时的法术伤害\n仇恨\n降低治疗产生的仇恨\n全部\n武器\n护甲\n消耗品\n烤马铃薯\n×2\n消耗品\n使用\n面包\n×2\n消耗品\n使用\n皮帽\n头部\n穿戴\n烤马铃薯 ×2\n\n消耗品\n\n恢复 12 点生命\n\n外皮焦脆，内里绵软。\n使用",
+  "nodes": [],
+  "btn": [
+    {
+      "id": "leaderboard-button",
+      "txt": "排行榜",
+      "click": "ranks_toggle",
+      "val": null
+    },
+    {
+      "id": "meter-button",
+      "txt": "统计",
+      "click": "meter_toggle",
+      "val": null
+    },
+    {
+      "id": "teleport-button",
+      "txt": "传送",
+      "click": "teleport_toggle",
+      "val": null
+    },
+    {
+      "id": "more-tools-button",
+      "txt": "更多",
+      "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "概览",
+      "click": "stats_tab",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "公会",
+      "click": "stats_tab",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "效果",
+      "click": "stats_tab",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "队伍",
+      "click": "stats_tab",
+      "val": null
+    },
+    {
+      "id": "stat-points-hint",
+      "txt": "1 点属性可分配 角色",
+      "click": "open_level_up",
+      "val": null
+    },
+    {
+      "id": "inventory-button",
+      "txt": "背包",
+      "click": "open_inventory",
+      "val": null
+    },
+    {
+      "id": "level-up-button",
+      "txt": "角色 2 点可分配",
+      "click": "open_level_up",
+      "val": null
+    },
+    {
+      "id": "quests-button",
+      "txt": "任务",
+      "click": "open_quests",
+      "val": null
+    },
+    {
+      "id": "examine-button",
+      "txt": "查看",
+      "click": "examine_target",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "北",
+      "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+      "val": null
+    },
+    {
+      "id": "next-step-talk",
+      "txt": "交谈",
+      "click": "[[\"push\",{\"value\":{\"npc\":4},\"event\":\"open_quests\"}]]",
+      "val": null
+    },
+    {
+      "id": "edit-hotbar",
+      "txt": "",
+      "click": "open_hotbar",
+      "val": null
+    },
+    {
+      "id": "hotbar-1",
+      "txt": "1",
+      "click": "hotbar",
+      "val": null
+    },
+    {
+      "id": "attack-button",
+      "txt": "攻击",
+      "click": "attack_target",
+      "val": null
+    },
+    {
+      "id": "stop-attack-button",
+      "txt": "停止",
+      "click": "stop_attack",
+      "val": null
+    },
+    {
+      "id": "auto-stance-aggressive",
+      "txt": "进攻姿态",
+      "click": "rotation_stance",
+      "val": null
+    },
+    {
+      "id": "auto-stance-defensive",
+      "txt": "防御姿态",
+      "click": "rotation_stance",
+      "val": null
+    },
+    {
+      "id": "auto-grind-button",
+      "txt": "自动刷怪 关",
+      "click": "rotation_toggle_auto",
+      "val": null
+    },
+    {
+      "id": "rotation-button",
+      "txt": "技能循环",
+      "click": "rotation_open",
+      "val": null
+    },
+    {
+      "id": "ability-points-hint",
+      "txt": "1 点技能可分配",
+      "click": "open_level_up",
+      "val": null
+    },
+    {
+      "id": "ability-bash",
+      "txt": "技能： 重击 10 怒气",
+      "click": "use_ability",
+      "val": null
+    },
+    {
+      "id": "ability-info-bash",
+      "txt": "",
+      "click": "show_ability",
+      "val": "4"
+    },
+    {
+      "id": "display-button-console",
+      "txt": "",
+      "click": "display_open",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "说",
+      "click": "set_channel",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "广播",
+      "click": "set_channel",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "队伍",
+      "click": "set_channel",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "公会",
+      "click": "set_channel",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "N",
+      "click": "move",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "W",
+      "click": "move",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "",
+      "click": "command",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "E",
+      "click": "move",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "S",
+      "click": "move",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "U",
+      "click": "move",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "D",
+      "click": "move",
+      "val": null
+    },
+    {
+      "id": "station-alchemy_bench",
+      "txt": "炼金台 炼金术 制作",
+      "click": "craft_open",
+      "val": null
+    },
+    {
+      "id": "npc-shop-old-ysolde",
+      "txt": "商店",
+      "click": "open_shop",
+      "val": null
+    },
+    {
+      "id": "npc-quest-old-ysolde",
+      "txt": "任务",
+      "click": "open_quests",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "",
+      "click": "close_inventory",
+      "val": null
+    },
+    {
+      "id": "inventory-tab-gear",
+      "txt": "装备",
+      "click": "inventory_tab",
+      "val": null
+    },
+    {
+      "id": "inventory-tab-tools",
+      "txt": "工具",
+      "click": "inventory_tab",
+      "val": null
+    },
+    {
+      "id": "inventory-tab-materials",
+      "txt": "材料 5",
+      "click": "inventory_tab",
+      "val": null
+    },
+    {
+      "id": "",
+      "txt": "主手 生锈长剑",
+      "click": "inventory_select",
+      "val": "16634"
+    },
+    {
+      "id": "",
+      "txt": "卸下",
+      "click": "remove",
+      "val": "16634"
+    },
+    {
+      "id": "",
+      "txt": "胸部 锁子甲衫",
+      "click": "inventory_select",
+      "val": "16635"
+    },
+    {
+      "id": "",
+      "txt": "卸下",
+      "click": "remove",
+      "val": "16635"
+    },
+    {
+      "id": "",
+      "txt": "脚部 破旧靴子",
+      "click": "inventory_select",
+      "val": "16636"
+    },
+    {
+      "id": "",
+      "txt": "卸下",
+      "click": "remove",
+      "val": "16636"
+    },
+    {
+      "id": "",
+      "txt": "烤马铃薯 ×2 消耗品",
+      "click": "inventory_select",
+      "val": "16665"
+    },
+    {
+      "id": "use-16665",
+      "txt": "使用",
+      "click": "use_item",
+      "val": "16665"
+    },
+    {
+      "id": "",
+      "txt": "面包 ×2 消耗品",
+      "click": "inventory_select",
+      "val": "16703"
+    },
+    {
+      "id": "use-16703",
+      "txt": "使用",
+      "click": "use_item",
+      "val": "16703"
+    },
+    {
+      "id": "",
+      "txt": "皮帽 头部",
+      "click": "inventory_select",
+      "val": "16637"
+    },
+    {
+      "id": "wear-16637",
+      "txt": "穿戴",
+      "click": "wear",
+      "val": "16637"
+    },
+    {
+      "id": "detail-use-16665",
+      "txt": "使用",
+      "click": "use_item",
+      "val": "16665"
+    }
+  ]
+}

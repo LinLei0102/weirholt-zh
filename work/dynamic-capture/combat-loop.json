@@ -1,0 +1,179 @@
+{
+  "capturedAt": "2026-12-18T17:16:17.536Z",
+  "characterId": 634,
+  "initialLevel": null,
+  "finalLevel": null,
+  "timeline": [
+    {
+      "t": "2026-12-18T17:15:25.514Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8789,
+      "text": "You are now targeting the Red Fox."
+    },
+    {
+      "t": "2026-12-18T17:15:27.004Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8791,
+      "text": "You attack the Red Fox!"
+    },
+    {
+      "t": "2026-12-18T17:15:27.004Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8792,
+      "text": "You hit the Red Fox for 9 damage."
+    },
+    {
+      "t": "2026-12-18T17:15:27.417Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8793,
+      "text": "You are now targeting the Red Fox."
+    },
+    {
+      "t": "2026-12-18T17:15:27.417Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8794,
+      "text": "The Red Fox misses you."
+    },
+    {
+      "t": "2026-12-18T17:15:27.417Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8795,
+      "text": "You are already attacking the Red Fox!"
+    },
+    {
+      "t": "2026-12-18T17:15:29.973Z",
+      "phase": "engage:1 Level 2 Red Fox 100%",
+      "n": 8797,
+      "text": "The Red Fox nips you for 2 damage."
+    },
+    {
+      "t": "2026-12-18T17:15:31.505Z",
+      "phase": "bash",
+      "n": 8798,
+      "text": "You hit the Red Fox for 13 damage."
+    },
+    {
+      "t": "2026-12-18T17:15:31.505Z",
+      "phase": "bash",
+      "n": 8799,
+      "text": "You have slain the Red Fox!"
+    },
+    {
+      "t": "2026-12-18T17:15:31.505Z",
+      "phase": "bash",
+      "n": 8800,
+      "text": "You gain 18 experience."
+    },
+    {
+      "t": "2026-12-18T17:15:31.505Z",
+      "phase": "bash",
+      "n": 8801,
+      "text": "You loot a Fox Pelt."
+    },
+    {
+      "t": "2026-12-18T17:15:31.505Z",
+      "phase": "bash",
+      "n": 8802,
+      "text": "A collectible card drops: Red Fox! It goes into your album (1 of 287 cards)."
+    },
+    {
+      "t": "2026-12-18T17:15:31.813Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 8803,
+      "text": "Use Bash on what? Pick a target or type /cast bash <target>."
+    },
+    {
+      "t": "2026-12-18T17:15:32.231Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 8804,
+      "text": "You are now targeting the Snowshoe Hare."
+    },
+    {
+      "t": "2026-12-18T17:15:33.421Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 8806,
+      "text": "You attack the Snowshoe Hare!"
+    },
+    {
+      "t": "2026-12-18T17:15:33.652Z",
+      "phase": "engage:1 Level 1 Snowshoe Hare 100%",
+      "n": 8807,
+      "text": "You hit the Snowshoe Hare for 9 damage."
+    },
+    {
+      "t": "2026-12-18T17:15:35.227Z",
+      "phase": "bash",
+      "n": 8808,
+      "text": "The Snowshoe Hare misses you."
+    },
+    {
+      "t": "2026-12-18T17:15:35.227Z",
+      "phase": "bash",
+      "n": 8809,
+      "text": "You use Bash."
+    },
+    {
+      "t": "2026-12-18T17:15:35.227Z",
+      "phase": "bash",
+      "n": 8810,
+      "text": "Your Bash misses the Snowshoe Hare."
+    },
+    {
+      "t": "2026-12-18T17:15:35.227Z",
+      "phase": "bash",
+      "n": 8811,
+      "text": "The Snowshoe Hare is stunned for 1s!"
+    },
+    {
+      "t": "2026-12-18T17:15:36.386Z",
+      "phase": "bash",
+      "n": 8812,
+      "text": "The Snowshoe Hare misses you."
+    },
+    {
+      "t": "2026-12-18T17:15:38.240Z",
+      "phase": "bash",
+      "n": 8813,
+      "text": "You miss the Snowshoe Hare."
+    },
+    {
+      "t": "2026-12-18T17:15:38.240Z",
+      "phase": "bash",
+      "n": 8814,
+      "text": "The Snowshoe Hare misses you."
+    },
+    {
+      "t": "2026-12-18T17:15:42.433Z",
+      "phase": "bash",
+      "n": 8816,
+      "text": "The Snowshoe Hare kicks you for 1 damage."
+    },
+    {
+      "t": "2026-12-18T17:15:42.433Z",
+      "phase": "bash",
+      "n": 8817,
+      "text": "You hit the Snowshoe Hare for 8 damage."
+    },
+    {
+      "t": "2026-12-18T17:15:42.433Z",
+      "phase": "bash",
+      "n": 8818,
+      "text": "You have slain the Snowshoe Hare!"
+    },
+    {
+      "t": "2026-12-18T17:15:42.433Z",
+      "phase": "bash",
+      "n": 8819,
+      "text": "You gain 9 experience."
+    }
+  ],
+  "final": {
+    "hp": 58,
+    "hpMax": 58,
+    "res": 0,
+    "resMax": 100,
+    "level": null,
+    "mobs": [],
+    "bodyTail": "oe Hare for 8 damage.\n\nThe Snowshoe Hare kicks you for 1 damage.\n\nThe Snowshoe Hare misses you.×2\n\nYou miss the Snowshoe Hare.\n\nThe Snowshoe Hare misses you.\n\nThe Snowshoe Hare is stunned for 1s!\n\nYour Bash misses the Snowshoe Hare.\n\nYou use Bash.\n\nThe Snowshoe Hare misses you.\n\nYou hit the Snowshoe Hare for 9 damage.\n\nYou attack the Snowshoe Hare!\n\nYou are now targeting the Snowshoe Hare.×2\n\nUse Bash on what? Pick a target or type /cast bash <target>.\n\nA collectible card drops: Red Fox! It goes into your album (1 of 287 cards).\n\nYou loot a Fox Pelt.\n\nYou gain 18 experience.\n\nYou have slain the Red Fox!\n\nYou hit the Red Fox for 13 damage.\n\nThe Red Fox nips you for 2 damage.\n\nYou are already attacking the Red Fox!\n\nThe Red Fox misses you.\n\nYou are now targeting the Red Fox.\n\nYou hit the Red Fox for 9 damage.\n\nYou attack the Red Fox!\n\nYou are now targeting the Red Fox.×2\n\nA Snowshoe Hare is here.\n\nA Red Fox is here.\n\nSpruce Wood\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\nClear\nExperience\n+27\nFox Pelt\n×1\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n23, 8\n▶\n▼\nSpruce Wood\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\n\nNobody else is here."
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "capturedAt": "2026-12-19T11:22:58.069Z",
+  "cid": "634",
+  "api": {
+    "version": "1.0.13",
+    "enabled": true
+  },
+  "phase": "done",
+  "reverse": {
+    "done": 198,
+    "total": 210,
+    "skipped": [
+      {
+        "i": 163,
+        "via": "north",
+        "dir": "south",
+        "why": "missing south",
+        "coord": "2, 6"
+      },
+      {
+        "i": 162,
+        "via": "north",
+        "dir": "south",
+        "why": "missing south",
+        "coord": "2, 6"
+      },
+      {
+        "i": 150,
+        "via": "west",
+        "dir": "east",
+        "why": "missing east",
+        "coord": "3, 6"
+      },
+      {
+        "i": 149,
+        "via": "north",
+        "dir": "south",
+        "why": "missing south",
+        "coord": "3, 6"
+      },
+      {
+        "i": 148,
+        "via": "west",
+        "dir": "east",
+        "why": "missing east",
+        "coord": "3, 6"
+      },
+      {
+        "i": 147,
+        "via": "east",
+        "dir": "west",
+        "why": "missing west",
+        "coord": "3, 6"
+      },
+      {
+        "i": 146,
+        "via": "north",
+        "dir": "south",
+        "why": "missing south",
+        "coord": "3, 6"
+      },
+      {
+        "i": 95,
+        "via": "north",
+        "dir": "south",
+        "why": "missing south",
+        "coord": "1, 4"
+      },
+      {
+        "i": 67,
+        "via": "north",
+        "dir": "south",
+        "why": "missing south",
+        "coord": "0, 4"
+      },
+      {
+        "i": 61,
+        "via": "south",
+        "dir": "north",
+        "why": "missing north",
+        "coord": "1, 2"
+      },
+      {
+        "i": 57,
+        "via": "north",
+        "dir": "south",
+        "why": "missing south",
+        "coord": "0, 4"
+      },
+      {
+        "i": 51,
+        "via": "south",
+        "dir": "north",
+        "why": "missing north",
+        "coord": "1, 2"
+      }
+    ],
+    "errors": []
+  },
+  "targets": {},
+  "milestones": [
+    {
+      "where": "start",
+      "coord": "2, 6",
+      "scene": "织工之家",
+      "zone": "幽溪镇",
+      "api": {
+        "version": "1.0.13",
+        "enabled": true
+      }
+    },
+    {
+      "where": "reverse-end",
+      "coord": "21, 8",
+      "scene": "云杉林",
+      "zone": "落叶松原",
+      "api": {
+        "version": "1.0.13",
+        "enabled": true
+      }
+    }
+  ],
+  "combat": [
+    "老伊索尔德（古玩摊）在这里。"
+  ],
+  "errors": []
+}

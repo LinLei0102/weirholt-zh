@@ -1,0 +1,4409 @@
+{
+  "capturedAt": "2026-12-19T02:54:54.351Z",
+  "start": "Tamarack Reach|23, 10|Edge of the Reach",
+  "scans": [
+    {
+      "current": "Tamarack Reach|23, 10|Edge of the Reach",
+      "target": "Tamarack Reach|23, 10|Edge of the Reach",
+      "ok": true,
+      "scene": "Edge of the Reach",
+      "coords": "23, 10",
+      "zone": "Tamarack Reach",
+      "desc": "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+      "bodyTail": "telligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nEdge of the Reach\nnorth\nsouth\neast\nwest\n\nThe trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.\n\nEdge of the Reach\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n23, 10\n▶\n▼\nEdge of the Reach\nEast to Hollowbrook\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\n\nNobody else is here.",
+      "candidates": [
+        {
+          "tag": "BUTTON",
+          "id": "welcome-dismiss",
+          "text": "",
+          "title": null,
+          "aria": "Dismiss",
+          "click": "[[\"hide\",{\"to\":\"#welcome\",\"transition\":[[\"ease-in\",\"duration-200\"],[\"opacity-100\"],[\"opacity-0\",\"-translate-y-2\"]]}],[\"push\",{\"event\":\"welcome_dismiss\"}]]",
+          "value": null,
+          "cls": "shrink-0 rounded p-0.5 sm:self-start text-base-content/40 transition-colors group-hover:text-base-co"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "aria": null,
+          "click": "use_ability",
+          "value": null,
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "aria": "Display settings",
+          "click": "display_open",
+          "value": null,
+          "cls": "btn btn-ghost btn-xs btn-square"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "aria": "Move north",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "aria": "Move west",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "aria": "Look around",
+          "click": "command",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-ghost"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "aria": "Move east",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "aria": "Move south",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "aria": "Move up",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "aria": "Move down",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        }
+      ],
+      "allButtons": [
+        {
+          "id": "leaderboard-button",
+          "text": "Ranks",
+          "title": "The leaderboards: who stands where (R)",
+          "click": "ranks_toggle",
+          "value": null
+        },
+        {
+          "id": "meter-button",
+          "text": "Meter",
+          "title": "The damage meter: you and your group (M)",
+          "click": "meter_toggle",
+          "value": null
+        },
+        {
+          "id": "teleport-button",
+          "text": "Teleport",
+          "title": "Teleport to a town you have unlocked (T)",
+          "click": "teleport_toggle",
+          "value": null
+        },
+        {
+          "id": "more-tools-button",
+          "text": "More",
+          "title": "More windows",
+          "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "value": null
+        },
+        {
+          "id": "changelog-link",
+          "text": "Updates\nNew",
+          "title": "New updates since you last looked",
+          "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+          "value": null
+        },
+        {
+          "id": "wiki-link",
+          "text": "Wiki",
+          "title": "Wiki: every item in the game",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": "discord-link",
+          "text": "Discord",
+          "title": "Join the community on Discord",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Quit",
+          "title": null,
+          "click": null,
+          "value": null
+        },
+        {
+          "id": "welcome-dismiss",
+          "text": "",
+          "title": null,
+          "click": "[[\"hide\",{\"to\":\"#welcome\",\"transition\":[[\"ease-in\",\"duration-200\"],[\"opacity-100\"],[\"opacity-0\",\"-translate-y-2\"]]}],[\"push\",{\"event\":\"welcome_dismiss\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": "stat-points-hint",
+          "text": "1 stat point to spend\nCHARACTER",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "inventory-button",
+          "text": "Inventory",
+          "title": null,
+          "click": "open_inventory",
+          "value": null
+        },
+        {
+          "id": "level-up-button",
+          "text": "Character\n2\npoints to spend",
+          "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "quests-button",
+          "text": "Quests",
+          "title": "Your quests, and what the people here ask of you",
+          "click": "open_quests",
+          "value": null
+        },
+        {
+          "id": "examine-button",
+          "text": "Examine",
+          "title": "Look at your target",
+          "click": "examine_target",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": "edit-hotbar",
+          "text": "",
+          "title": "Choose what's on the action bar",
+          "click": "open_hotbar",
+          "value": null
+        },
+        {
+          "id": "hotbar-1",
+          "text": "1",
+          "title": "Empty slot: click to choose",
+          "click": "hotbar",
+          "value": null
+        },
+        {
+          "id": "attack-button",
+          "text": "Attack",
+          "title": "Auto-attack your target",
+          "click": "attack_target",
+          "value": null
+        },
+        {
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "click": "stop_attack",
+          "value": null
+        },
+        {
+          "id": "auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-grind-button",
+          "text": "Auto-grind\nOFF",
+          "title": "Fight for you and cast your rotation, until you turn it off",
+          "click": "rotation_toggle_auto",
+          "value": null
+        },
+        {
+          "id": "rotation-button",
+          "text": "Rotation",
+          "title": "Set what auto-grind casts, and when",
+          "click": "rotation_open",
+          "value": null
+        },
+        {
+          "id": "ability-points-hint",
+          "text": "1 ability point to spend",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "click": "use_ability",
+          "value": null
+        },
+        {
+          "id": "ability-info-bash",
+          "text": "",
+          "title": "About Bash",
+          "click": "show_ability",
+          "value": "4"
+        },
+        {
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "click": "display_open",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "click": "command",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "click": "move",
+          "value": null
+        }
+      ]
+    },
+    {
+      "current": "Tamarack Reach|23, 9|Spruce Wood",
+      "target": "Tamarack Reach|23, 9|Spruce Wood",
+      "ok": true,
+      "scene": "Spruce Wood",
+      "coords": "23, 9",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "bodyTail": "ngth\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nSpruce Wood\nnorth\nsouth\nwest\n\nBlack spruce, close and dark, hung with old man's beard.\n\nA Spruce Grouse is here.\n\nSpruce Wood\n\nEdge of the Reach\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n23, 9\n▶\n▼\nSpruce Wood\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nCREATURES\n1\n1\nLevel\n1\nSpruce Grouse\n100%",
+      "candidates": [
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "aria": null,
+          "click": "use_ability",
+          "value": null,
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "aria": "Display settings",
+          "click": "display_open",
+          "value": null,
+          "cls": "btn btn-ghost btn-xs btn-square"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "aria": "Move north",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 opacity-60"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "aria": "Move west",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 opacity-60"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "aria": "Look around",
+          "click": "command",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-ghost"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "aria": "Move east",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "aria": "Move south",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 opacity-60"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "aria": "Move up",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "aria": "Move down",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mob-151",
+          "text": "1\nLevel\n1\nSpruce Grouse\n100%",
+          "title": null,
+          "aria": null,
+          "click": "select_target",
+          "value": "151",
+          "cls": "block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 "
+        }
+      ],
+      "allButtons": [
+        {
+          "id": "leaderboard-button",
+          "text": "Ranks",
+          "title": "The leaderboards: who stands where (R)",
+          "click": "ranks_toggle",
+          "value": null
+        },
+        {
+          "id": "meter-button",
+          "text": "Meter",
+          "title": "The damage meter: you and your group (M)",
+          "click": "meter_toggle",
+          "value": null
+        },
+        {
+          "id": "teleport-button",
+          "text": "Teleport",
+          "title": "Teleport to a town you have unlocked (T)",
+          "click": "teleport_toggle",
+          "value": null
+        },
+        {
+          "id": "more-tools-button",
+          "text": "More",
+          "title": "More windows",
+          "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "value": null
+        },
+        {
+          "id": "changelog-link",
+          "text": "Updates\nNew",
+          "title": "New updates since you last looked",
+          "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+          "value": null
+        },
+        {
+          "id": "wiki-link",
+          "text": "Wiki",
+          "title": "Wiki: every item in the game",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": "discord-link",
+          "text": "Discord",
+          "title": "Join the community on Discord",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Quit",
+          "title": null,
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": "stat-points-hint",
+          "text": "1 stat point to spend\nCHARACTER",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "inventory-button",
+          "text": "Inventory",
+          "title": null,
+          "click": "open_inventory",
+          "value": null
+        },
+        {
+          "id": "level-up-button",
+          "text": "Character\n2\npoints to spend",
+          "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "quests-button",
+          "text": "Quests",
+          "title": "Your quests, and what the people here ask of you",
+          "click": "open_quests",
+          "value": null
+        },
+        {
+          "id": "examine-button",
+          "text": "Examine",
+          "title": "Look at your target",
+          "click": "examine_target",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": "edit-hotbar",
+          "text": "",
+          "title": "Choose what's on the action bar",
+          "click": "open_hotbar",
+          "value": null
+        },
+        {
+          "id": "hotbar-1",
+          "text": "1",
+          "title": "Empty slot: click to choose",
+          "click": "hotbar",
+          "value": null
+        },
+        {
+          "id": "attack-button",
+          "text": "Attack",
+          "title": "Auto-attack your target",
+          "click": "attack_target",
+          "value": null
+        },
+        {
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "click": "stop_attack",
+          "value": null
+        },
+        {
+          "id": "auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-grind-button",
+          "text": "Auto-grind\nOFF",
+          "title": "Fight for you and cast your rotation, until you turn it off",
+          "click": "rotation_toggle_auto",
+          "value": null
+        },
+        {
+          "id": "rotation-button",
+          "text": "Rotation",
+          "title": "Set what auto-grind casts, and when",
+          "click": "rotation_open",
+          "value": null
+        },
+        {
+          "id": "ability-points-hint",
+          "text": "1 ability point to spend",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "click": "use_ability",
+          "value": null
+        },
+        {
+          "id": "ability-info-bash",
+          "text": "",
+          "title": "About Bash",
+          "click": "show_ability",
+          "value": "4"
+        },
+        {
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "click": "display_open",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "click": "command",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": "mob-151",
+          "text": "1\nLevel\n1\nSpruce Grouse\n100%",
+          "title": null,
+          "click": "select_target",
+          "value": "151"
+        }
+      ]
+    },
+    {
+      "current": "Tamarack Reach|22, 10|Cart Trail",
+      "target": "Tamarack Reach|22, 10|Cart Trail",
+      "ok": true,
+      "scene": "Cart Trail",
+      "coords": "22, 10",
+      "zone": "Tamarack Reach",
+      "desc": "Two deep ruts in frozen mud, heading west.",
+      "bodyTail": "th\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCart Trail\nnorth\nsouth\neast\nwest\n\nTwo deep ruts in frozen mud, heading west.\n\nCart Trail\n\nEdge of the Reach\n\nA Spruce Grouse is here.\n\nSpruce Wood\n\nEdge of the Reach\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n22, 10\n▶\n▼\nCart Trail\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\n\nNobody else is here.",
+      "candidates": [
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "aria": null,
+          "click": "use_ability",
+          "value": null,
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "aria": "Display settings",
+          "click": "display_open",
+          "value": null,
+          "cls": "btn btn-ghost btn-xs btn-square"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "aria": "Move north",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "aria": "Move west",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "aria": "Look around",
+          "click": "command",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-ghost"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "aria": "Move east",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "aria": "Move south",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "aria": "Move up",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "aria": "Move down",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        }
+      ],
+      "allButtons": [
+        {
+          "id": "leaderboard-button",
+          "text": "Ranks",
+          "title": "The leaderboards: who stands where (R)",
+          "click": "ranks_toggle",
+          "value": null
+        },
+        {
+          "id": "meter-button",
+          "text": "Meter",
+          "title": "The damage meter: you and your group (M)",
+          "click": "meter_toggle",
+          "value": null
+        },
+        {
+          "id": "teleport-button",
+          "text": "Teleport",
+          "title": "Teleport to a town you have unlocked (T)",
+          "click": "teleport_toggle",
+          "value": null
+        },
+        {
+          "id": "more-tools-button",
+          "text": "More",
+          "title": "More windows",
+          "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "value": null
+        },
+        {
+          "id": "changelog-link",
+          "text": "Updates\nNew",
+          "title": "New updates since you last looked",
+          "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+          "value": null
+        },
+        {
+          "id": "wiki-link",
+          "text": "Wiki",
+          "title": "Wiki: every item in the game",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": "discord-link",
+          "text": "Discord",
+          "title": "Join the community on Discord",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Quit",
+          "title": null,
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": "stat-points-hint",
+          "text": "1 stat point to spend\nCHARACTER",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "inventory-button",
+          "text": "Inventory",
+          "title": null,
+          "click": "open_inventory",
+          "value": null
+        },
+        {
+          "id": "level-up-button",
+          "text": "Character\n2\npoints to spend",
+          "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "quests-button",
+          "text": "Quests",
+          "title": "Your quests, and what the people here ask of you",
+          "click": "open_quests",
+          "value": null
+        },
+        {
+          "id": "examine-button",
+          "text": "Examine",
+          "title": "Look at your target",
+          "click": "examine_target",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": "edit-hotbar",
+          "text": "",
+          "title": "Choose what's on the action bar",
+          "click": "open_hotbar",
+          "value": null
+        },
+        {
+          "id": "hotbar-1",
+          "text": "1",
+          "title": "Empty slot: click to choose",
+          "click": "hotbar",
+          "value": null
+        },
+        {
+          "id": "attack-button",
+          "text": "Attack",
+          "title": "Auto-attack your target",
+          "click": "attack_target",
+          "value": null
+        },
+        {
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "click": "stop_attack",
+          "value": null
+        },
+        {
+          "id": "auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-grind-button",
+          "text": "Auto-grind\nOFF",
+          "title": "Fight for you and cast your rotation, until you turn it off",
+          "click": "rotation_toggle_auto",
+          "value": null
+        },
+        {
+          "id": "rotation-button",
+          "text": "Rotation",
+          "title": "Set what auto-grind casts, and when",
+          "click": "rotation_open",
+          "value": null
+        },
+        {
+          "id": "ability-points-hint",
+          "text": "1 ability point to spend",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "click": "use_ability",
+          "value": null
+        },
+        {
+          "id": "ability-info-bash",
+          "text": "",
+          "title": "About Bash",
+          "click": "show_ability",
+          "value": "4"
+        },
+        {
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "click": "display_open",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "click": "command",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "click": "move",
+          "value": null
+        }
+      ]
+    },
+    {
+      "current": "Tamarack Reach|22, 9|Spruce Wood",
+      "target": "Tamarack Reach|22, 9|Spruce Wood",
+      "ok": true,
+      "scene": "Spruce Wood",
+      "coords": "22, 9",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "bodyTail": "e\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nSpruce Wood\nnorth\nsouth\neast\nwest\n\nBlack spruce, close and dark, hung with old man's beard.\n\nA Snowshoe Hare is here.\n\nSpruce Wood\n\nCart Trail\n\nEdge of the Reach\n\nA Spruce Grouse is here.\n\nSpruce Wood\n\nEdge of the Reach\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n22, 9\n▶\n▼\nSpruce Wood\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nCREATURES\n1\n1\nLevel\n1\nSnowshoe Hare\n100%",
+      "candidates": [
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "aria": null,
+          "click": "use_ability",
+          "value": null,
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "aria": "Display settings",
+          "click": "display_open",
+          "value": null,
+          "cls": "btn btn-ghost btn-xs btn-square"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "aria": "Move north",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "aria": "Move west",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "aria": "Look around",
+          "click": "command",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-ghost"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "aria": "Move east",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "aria": "Move south",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "aria": "Move up",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "aria": "Move down",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": "mob-130",
+          "text": "1\nLevel\n1\nSnowshoe Hare\n100%",
+          "title": null,
+          "aria": null,
+          "click": "select_target",
+          "value": "130",
+          "cls": "block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 "
+        }
+      ],
+      "allButtons": [
+        {
+          "id": "leaderboard-button",
+          "text": "Ranks",
+          "title": "The leaderboards: who stands where (R)",
+          "click": "ranks_toggle",
+          "value": null
+        },
+        {
+          "id": "meter-button",
+          "text": "Meter",
+          "title": "The damage meter: you and your group (M)",
+          "click": "meter_toggle",
+          "value": null
+        },
+        {
+          "id": "teleport-button",
+          "text": "Teleport",
+          "title": "Teleport to a town you have unlocked (T)",
+          "click": "teleport_toggle",
+          "value": null
+        },
+        {
+          "id": "more-tools-button",
+          "text": "More",
+          "title": "More windows",
+          "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "value": null
+        },
+        {
+          "id": "changelog-link",
+          "text": "Updates\nNew",
+          "title": "New updates since you last looked",
+          "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+          "value": null
+        },
+        {
+          "id": "wiki-link",
+          "text": "Wiki",
+          "title": "Wiki: every item in the game",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": "discord-link",
+          "text": "Discord",
+          "title": "Join the community on Discord",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Quit",
+          "title": null,
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": "stat-points-hint",
+          "text": "1 stat point to spend\nCHARACTER",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "inventory-button",
+          "text": "Inventory",
+          "title": null,
+          "click": "open_inventory",
+          "value": null
+        },
+        {
+          "id": "level-up-button",
+          "text": "Character\n2\npoints to spend",
+          "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "quests-button",
+          "text": "Quests",
+          "title": "Your quests, and what the people here ask of you",
+          "click": "open_quests",
+          "value": null
+        },
+        {
+          "id": "examine-button",
+          "text": "Examine",
+          "title": "Look at your target",
+          "click": "examine_target",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": "edit-hotbar",
+          "text": "",
+          "title": "Choose what's on the action bar",
+          "click": "open_hotbar",
+          "value": null
+        },
+        {
+          "id": "hotbar-1",
+          "text": "1",
+          "title": "Empty slot: click to choose",
+          "click": "hotbar",
+          "value": null
+        },
+        {
+          "id": "attack-button",
+          "text": "Attack",
+          "title": "Auto-attack your target",
+          "click": "attack_target",
+          "value": null
+        },
+        {
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "click": "stop_attack",
+          "value": null
+        },
+        {
+          "id": "auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-grind-button",
+          "text": "Auto-grind\nOFF",
+          "title": "Fight for you and cast your rotation, until you turn it off",
+          "click": "rotation_toggle_auto",
+          "value": null
+        },
+        {
+          "id": "rotation-button",
+          "text": "Rotation",
+          "title": "Set what auto-grind casts, and when",
+          "click": "rotation_open",
+          "value": null
+        },
+        {
+          "id": "ability-points-hint",
+          "text": "1 ability point to spend",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "click": "use_ability",
+          "value": null
+        },
+        {
+          "id": "ability-info-bash",
+          "text": "",
+          "title": "About Bash",
+          "click": "show_ability",
+          "value": "4"
+        },
+        {
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "click": "display_open",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "click": "command",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": "mob-130",
+          "text": "1\nLevel\n1\nSnowshoe Hare\n100%",
+          "title": null,
+          "click": "select_target",
+          "value": "130"
+        }
+      ]
+    },
+    {
+      "current": "Tamarack Reach|21, 10|Cart Trail",
+      "target": "Tamarack Reach|21, 10|Cart Trail",
+      "ok": true,
+      "scene": "Cart Trail",
+      "coords": "21, 10",
+      "zone": "Tamarack Reach",
+      "desc": "Two deep ruts in frozen mud, heading west.",
+      "bodyTail": " (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCart Trail\nnorth\nsouth\neast\nwest\n\nTwo deep ruts in frozen mud, heading west.\n\nCart Trail\n\nCart Trail\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n21, 10\n▶\n▼\n▼\nCart Trail\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\n\nNobody else is here.",
+      "candidates": [
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "aria": null,
+          "click": "use_ability",
+          "value": null,
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "aria": "Display settings",
+          "click": "display_open",
+          "value": null,
+          "cls": "btn btn-ghost btn-xs btn-square"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "aria": "Move north",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "aria": "Move west",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "aria": "Look around",
+          "click": "command",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-ghost"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "aria": "Move east",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "aria": "Move south",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "aria": "Move up",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "aria": "Move down",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        }
+      ],
+      "allButtons": [
+        {
+          "id": "leaderboard-button",
+          "text": "Ranks",
+          "title": "The leaderboards: who stands where (R)",
+          "click": "ranks_toggle",
+          "value": null
+        },
+        {
+          "id": "meter-button",
+          "text": "Meter",
+          "title": "The damage meter: you and your group (M)",
+          "click": "meter_toggle",
+          "value": null
+        },
+        {
+          "id": "teleport-button",
+          "text": "Teleport",
+          "title": "Teleport to a town you have unlocked (T)",
+          "click": "teleport_toggle",
+          "value": null
+        },
+        {
+          "id": "more-tools-button",
+          "text": "More",
+          "title": "More windows",
+          "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "value": null
+        },
+        {
+          "id": "changelog-link",
+          "text": "Updates\nNew",
+          "title": "New updates since you last looked",
+          "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+          "value": null
+        },
+        {
+          "id": "wiki-link",
+          "text": "Wiki",
+          "title": "Wiki: every item in the game",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": "discord-link",
+          "text": "Discord",
+          "title": "Join the community on Discord",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Quit",
+          "title": null,
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": "stat-points-hint",
+          "text": "1 stat point to spend\nCHARACTER",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "inventory-button",
+          "text": "Inventory",
+          "title": null,
+          "click": "open_inventory",
+          "value": null
+        },
+        {
+          "id": "level-up-button",
+          "text": "Character\n2\npoints to spend",
+          "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "quests-button",
+          "text": "Quests",
+          "title": "Your quests, and what the people here ask of you",
+          "click": "open_quests",
+          "value": null
+        },
+        {
+          "id": "examine-button",
+          "text": "Examine",
+          "title": "Look at your target",
+          "click": "examine_target",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": "edit-hotbar",
+          "text": "",
+          "title": "Choose what's on the action bar",
+          "click": "open_hotbar",
+          "value": null
+        },
+        {
+          "id": "hotbar-1",
+          "text": "1",
+          "title": "Empty slot: click to choose",
+          "click": "hotbar",
+          "value": null
+        },
+        {
+          "id": "attack-button",
+          "text": "Attack",
+          "title": "Auto-attack your target",
+          "click": "attack_target",
+          "value": null
+        },
+        {
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "click": "stop_attack",
+          "value": null
+        },
+        {
+          "id": "auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-grind-button",
+          "text": "Auto-grind\nOFF",
+          "title": "Fight for you and cast your rotation, until you turn it off",
+          "click": "rotation_toggle_auto",
+          "value": null
+        },
+        {
+          "id": "rotation-button",
+          "text": "Rotation",
+          "title": "Set what auto-grind casts, and when",
+          "click": "rotation_open",
+          "value": null
+        },
+        {
+          "id": "ability-points-hint",
+          "text": "1 ability point to spend",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "click": "use_ability",
+          "value": null
+        },
+        {
+          "id": "ability-info-bash",
+          "text": "",
+          "title": "About Bash",
+          "click": "show_ability",
+          "value": "4"
+        },
+        {
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "click": "display_open",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "click": "command",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "click": "move",
+          "value": null
+        }
+      ]
+    },
+    {
+      "current": "Tamarack Reach|21, 9|Spruce Wood",
+      "target": "Tamarack Reach|21, 9|Spruce Wood",
+      "ok": true,
+      "scene": "Spruce Wood",
+      "coords": "21, 9",
+      "zone": "Tamarack Reach",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "bodyTail": " stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nSpruce Wood\nnorth\nsouth\neast\nwest\n\nBlack spruce, close and dark, hung with old man's beard.\n\nSpruce Wood\n\nCart Trail\n\nCart Trail\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n21, 9\n▶\n▼\nSpruce Wood\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\n\nNobody else is here.",
+      "candidates": [
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "aria": null,
+          "click": "use_ability",
+          "value": null,
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "aria": "Display settings",
+          "click": "display_open",
+          "value": null,
+          "cls": "btn btn-ghost btn-xs btn-square"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "aria": "Move north",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "aria": "Move west",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "aria": "Look around",
+          "click": "command",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-ghost"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "aria": "Move east",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "aria": "Move south",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "aria": "Move up",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "aria": "Move down",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        }
+      ],
+      "allButtons": [
+        {
+          "id": "leaderboard-button",
+          "text": "Ranks",
+          "title": "The leaderboards: who stands where (R)",
+          "click": "ranks_toggle",
+          "value": null
+        },
+        {
+          "id": "meter-button",
+          "text": "Meter",
+          "title": "The damage meter: you and your group (M)",
+          "click": "meter_toggle",
+          "value": null
+        },
+        {
+          "id": "teleport-button",
+          "text": "Teleport",
+          "title": "Teleport to a town you have unlocked (T)",
+          "click": "teleport_toggle",
+          "value": null
+        },
+        {
+          "id": "more-tools-button",
+          "text": "More",
+          "title": "More windows",
+          "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "value": null
+        },
+        {
+          "id": "changelog-link",
+          "text": "Updates\nNew",
+          "title": "New updates since you last looked",
+          "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+          "value": null
+        },
+        {
+          "id": "wiki-link",
+          "text": "Wiki",
+          "title": "Wiki: every item in the game",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": "discord-link",
+          "text": "Discord",
+          "title": "Join the community on Discord",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Quit",
+          "title": null,
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": "stat-points-hint",
+          "text": "1 stat point to spend\nCHARACTER",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "inventory-button",
+          "text": "Inventory",
+          "title": null,
+          "click": "open_inventory",
+          "value": null
+        },
+        {
+          "id": "level-up-button",
+          "text": "Character\n2\npoints to spend",
+          "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "quests-button",
+          "text": "Quests",
+          "title": "Your quests, and what the people here ask of you",
+          "click": "open_quests",
+          "value": null
+        },
+        {
+          "id": "examine-button",
+          "text": "Examine",
+          "title": "Look at your target",
+          "click": "examine_target",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": "edit-hotbar",
+          "text": "",
+          "title": "Choose what's on the action bar",
+          "click": "open_hotbar",
+          "value": null
+        },
+        {
+          "id": "hotbar-1",
+          "text": "1",
+          "title": "Empty slot: click to choose",
+          "click": "hotbar",
+          "value": null
+        },
+        {
+          "id": "attack-button",
+          "text": "Attack",
+          "title": "Auto-attack your target",
+          "click": "attack_target",
+          "value": null
+        },
+        {
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "click": "stop_attack",
+          "value": null
+        },
+        {
+          "id": "auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-grind-button",
+          "text": "Auto-grind\nOFF",
+          "title": "Fight for you and cast your rotation, until you turn it off",
+          "click": "rotation_toggle_auto",
+          "value": null
+        },
+        {
+          "id": "rotation-button",
+          "text": "Rotation",
+          "title": "Set what auto-grind casts, and when",
+          "click": "rotation_open",
+          "value": null
+        },
+        {
+          "id": "ability-points-hint",
+          "text": "1 ability point to spend",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "click": "use_ability",
+          "value": null
+        },
+        {
+          "id": "ability-info-bash",
+          "text": "",
+          "title": "About Bash",
+          "click": "show_ability",
+          "value": "4"
+        },
+        {
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "click": "display_open",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "click": "command",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "click": "move",
+          "value": null
+        }
+      ]
+    },
+    {
+      "current": "Tamarack Reach|20, 10|Cart Trail",
+      "target": "Tamarack Reach|20, 10|Cart Trail",
+      "ok": true,
+      "scene": "Cart Trail",
+      "coords": "20, 10",
+      "zone": "Tamarack Reach",
+      "desc": "Two deep ruts in frozen mud, heading west.",
+      "bodyTail": " to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCart Trail\nnorth\nsouth\neast\nwest\n\nTwo deep ruts in frozen mud, heading west.\n\nCart Trail\n\nCart Trail\n\nSpruce Wood\n\nCart Trail\n\nCart Trail\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 10\n▶\n▼\n▼\nCart Trail\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\n\nNobody else is here.",
+      "candidates": [
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "aria": null,
+          "click": "use_ability",
+          "value": null,
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "aria": "Display settings",
+          "click": "display_open",
+          "value": null,
+          "cls": "btn btn-ghost btn-xs btn-square"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "aria": "Move north",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "aria": "Move west",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "aria": "Look around",
+          "click": "command",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-ghost"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "aria": "Move east",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "aria": "Move south",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "aria": "Move up",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "aria": "Move down",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        }
+      ],
+      "allButtons": [
+        {
+          "id": "leaderboard-button",
+          "text": "Ranks",
+          "title": "The leaderboards: who stands where (R)",
+          "click": "ranks_toggle",
+          "value": null
+        },
+        {
+          "id": "meter-button",
+          "text": "Meter",
+          "title": "The damage meter: you and your group (M)",
+          "click": "meter_toggle",
+          "value": null
+        },
+        {
+          "id": "teleport-button",
+          "text": "Teleport",
+          "title": "Teleport to a town you have unlocked (T)",
+          "click": "teleport_toggle",
+          "value": null
+        },
+        {
+          "id": "more-tools-button",
+          "text": "More",
+          "title": "More windows",
+          "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "value": null
+        },
+        {
+          "id": "changelog-link",
+          "text": "Updates\nNew",
+          "title": "New updates since you last looked",
+          "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+          "value": null
+        },
+        {
+          "id": "wiki-link",
+          "text": "Wiki",
+          "title": "Wiki: every item in the game",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": "discord-link",
+          "text": "Discord",
+          "title": "Join the community on Discord",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Quit",
+          "title": null,
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": "stat-points-hint",
+          "text": "1 stat point to spend\nCHARACTER",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "inventory-button",
+          "text": "Inventory",
+          "title": null,
+          "click": "open_inventory",
+          "value": null
+        },
+        {
+          "id": "level-up-button",
+          "text": "Character\n2\npoints to spend",
+          "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "quests-button",
+          "text": "Quests",
+          "title": "Your quests, and what the people here ask of you",
+          "click": "open_quests",
+          "value": null
+        },
+        {
+          "id": "examine-button",
+          "text": "Examine",
+          "title": "Look at your target",
+          "click": "examine_target",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": "edit-hotbar",
+          "text": "",
+          "title": "Choose what's on the action bar",
+          "click": "open_hotbar",
+          "value": null
+        },
+        {
+          "id": "hotbar-1",
+          "text": "1",
+          "title": "Empty slot: click to choose",
+          "click": "hotbar",
+          "value": null
+        },
+        {
+          "id": "attack-button",
+          "text": "Attack",
+          "title": "Auto-attack your target",
+          "click": "attack_target",
+          "value": null
+        },
+        {
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "click": "stop_attack",
+          "value": null
+        },
+        {
+          "id": "auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-grind-button",
+          "text": "Auto-grind\nOFF",
+          "title": "Fight for you and cast your rotation, until you turn it off",
+          "click": "rotation_toggle_auto",
+          "value": null
+        },
+        {
+          "id": "rotation-button",
+          "text": "Rotation",
+          "title": "Set what auto-grind casts, and when",
+          "click": "rotation_open",
+          "value": null
+        },
+        {
+          "id": "ability-points-hint",
+          "text": "1 ability point to spend",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "click": "use_ability",
+          "value": null
+        },
+        {
+          "id": "ability-info-bash",
+          "text": "",
+          "title": "About Bash",
+          "click": "show_ability",
+          "value": "4"
+        },
+        {
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "click": "display_open",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "click": "command",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "click": "move",
+          "value": null
+        }
+      ]
+    },
+    {
+      "current": "Tamarack Reach|20, 9|Cold Creek",
+      "target": "Tamarack Reach|20, 9|Cold Creek",
+      "ok": true,
+      "scene": "Cold Creek",
+      "coords": "20, 9",
+      "zone": "Tamarack Reach",
+      "desc": "Still black water, skinned with ice at the edges.",
+      "bodyTail": "age\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nCold Creek\n\nCart Trail\n\nCart Trail\n\nSpruce Wood\n\nCart Trail\n\nCart Trail\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT",
+      "candidates": [
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "aria": null,
+          "click": "stats_tab",
+          "value": null,
+          "cls": "btn btn-xs flex-1 px-1 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "aria": null,
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null,
+          "cls": "rounded border border-cyan-400/30 bg-cyan-400/5 px-1.5 font-mono text-[11px] text-cyan-700 dark:text"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "aria": null,
+          "click": "use_ability",
+          "value": null,
+          "cls": "relative flex cursor-pointer items-center gap-1.5 overflow-hidden px-1.5 py-0.5 text-left transition"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "aria": "Display settings",
+          "click": "display_open",
+          "value": null,
+          "cls": "btn btn-ghost btn-xs btn-square"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs btn-primary"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "aria": null,
+          "click": "set_channel",
+          "value": null,
+          "cls": "btn btn-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "aria": "Move north",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 opacity-60"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "aria": "Move west",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 opacity-60"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "aria": "Look around",
+          "click": "command",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-ghost"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "aria": "Move east",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 opacity-60"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "aria": "Move south",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 opacity-60"
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "aria": "Move up",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "aria": "Move down",
+          "click": "move",
+          "value": null,
+          "cls": "btn btn-square btn-sm btn-primary transition-opacity duration-150 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": "node-19",
+          "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+          "title": "Digging: gives Sand. Click to gather.",
+          "aria": null,
+          "click": "gather",
+          "value": "19",
+          "cls": "block w-full rounded border px-1.5 py-1 text-left text-xs transition duration-150 hover:bg-base-200 "
+        },
+        {
+          "tag": "BUTTON",
+          "id": "station-kiln",
+          "text": "Kiln\nMASONRY\nCRAFT",
+          "title": "Kiln: Masonry. Click to craft.",
+          "aria": null,
+          "click": "craft_open",
+          "value": null,
+          "cls": "flex w-full items-center gap-1.5 rounded border border-base-content/10 px-1.5 py-1 text-left text-xs"
+        },
+        {
+          "tag": "BUTTON",
+          "id": "station-mason_bench",
+          "text": "Mason's Bench\nMASONRY\nCRAFT",
+          "title": "Mason's Bench: Masonry. Click to craft.",
+          "aria": null,
+          "click": "craft_open",
+          "value": null,
+          "cls": "flex w-full items-center gap-1.5 rounded border border-base-content/10 px-1.5 py-1 text-left text-xs"
+        }
+      ],
+      "allButtons": [
+        {
+          "id": "leaderboard-button",
+          "text": "Ranks",
+          "title": "The leaderboards: who stands where (R)",
+          "click": "ranks_toggle",
+          "value": null
+        },
+        {
+          "id": "meter-button",
+          "text": "Meter",
+          "title": "The damage meter: you and your group (M)",
+          "click": "meter_toggle",
+          "value": null
+        },
+        {
+          "id": "teleport-button",
+          "text": "Teleport",
+          "title": "Teleport to a town you have unlocked (T)",
+          "click": "teleport_toggle",
+          "value": null
+        },
+        {
+          "id": "more-tools-button",
+          "text": "More",
+          "title": "More windows",
+          "click": "[[\"toggle_class\",{\"names\":[\"lg:hidden\",\"lg:flex\"],\"to\":\"#more-tools\"}]]",
+          "value": null
+        },
+        {
+          "id": "changelog-link",
+          "text": "Updates\nNew",
+          "title": "New updates since you last looked",
+          "click": "[[\"hide\",{\"to\":\"#changelog-new-dot\"}]]",
+          "value": null
+        },
+        {
+          "id": "wiki-link",
+          "text": "Wiki",
+          "title": "Wiki: every item in the game",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": "discord-link",
+          "text": "Discord",
+          "title": "Join the community on Discord",
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Quit",
+          "title": null,
+          "click": null,
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Main",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Effects",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": null,
+          "click": "stats_tab",
+          "value": null
+        },
+        {
+          "id": "stat-points-hint",
+          "text": "1 stat point to spend\nCHARACTER",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "inventory-button",
+          "text": "Inventory",
+          "title": null,
+          "click": "open_inventory",
+          "value": null
+        },
+        {
+          "id": "level-up-button",
+          "text": "Character\n2\npoints to spend",
+          "title": "Your character sheet: level up, attributes, proficiencies and every skill, spell and passive",
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "quests-button",
+          "text": "Quests",
+          "title": "Your quests, and what the people here ask of you",
+          "click": "open_quests",
+          "value": null
+        },
+        {
+          "id": "examine-button",
+          "text": "Examine",
+          "title": "Look at your target",
+          "click": "examine_target",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "north",
+          "title": "Move north",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"north\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "south",
+          "title": "Move south",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"south\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "east",
+          "title": "Move east",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"east\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "west",
+          "title": "Move west",
+          "click": "[[\"push\",{\"value\":{\"dir\":\"west\"},\"event\":\"move\"}]]",
+          "value": null
+        },
+        {
+          "id": "edit-hotbar",
+          "text": "",
+          "title": "Choose what's on the action bar",
+          "click": "open_hotbar",
+          "value": null
+        },
+        {
+          "id": "hotbar-1",
+          "text": "1",
+          "title": "Empty slot: click to choose",
+          "click": "hotbar",
+          "value": null
+        },
+        {
+          "id": "attack-button",
+          "text": "Attack",
+          "title": "Auto-attack your target",
+          "click": "attack_target",
+          "value": null
+        },
+        {
+          "id": "stop-attack-button",
+          "text": "Stop",
+          "title": null,
+          "click": "stop_attack",
+          "value": null
+        },
+        {
+          "id": "auto-stance-aggressive",
+          "text": "Aggressive",
+          "title": "Aggressive: fight whatever is in the room",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-stance-defensive",
+          "text": "Defensive",
+          "title": "Defensive: only fight what attacks you",
+          "click": "rotation_stance",
+          "value": null
+        },
+        {
+          "id": "auto-grind-button",
+          "text": "Auto-grind\nOFF",
+          "title": "Fight for you and cast your rotation, until you turn it off",
+          "click": "rotation_toggle_auto",
+          "value": null
+        },
+        {
+          "id": "rotation-button",
+          "text": "Rotation",
+          "title": "Set what auto-grind casts, and when",
+          "click": "rotation_open",
+          "value": null
+        },
+        {
+          "id": "ability-points-hint",
+          "text": "1 ability point to spend",
+          "title": null,
+          "click": "open_level_up",
+          "value": null
+        },
+        {
+          "id": "ability-bash",
+          "text": "skill:\nBash\n10 rage",
+          "title": "Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for. Instant. Click to use.",
+          "click": "use_ability",
+          "value": null
+        },
+        {
+          "id": "ability-info-bash",
+          "text": "",
+          "title": "About Bash",
+          "click": "show_ability",
+          "value": "4"
+        },
+        {
+          "id": "display-button-console",
+          "text": "",
+          "title": "Display: what the log shows, and the chat window",
+          "click": "display_open",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Say",
+          "title": "Send plain text to Say",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "BCast",
+          "title": "Send plain text to BCast",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Group",
+          "title": "Join a group first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "Guild",
+          "title": "Join a guild first",
+          "click": "set_channel",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "N",
+          "title": "Move north",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "W",
+          "title": "Move west",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "",
+          "title": "Look",
+          "click": "command",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "E",
+          "title": "Move east",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "S",
+          "title": "Move south",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "U",
+          "title": "Move up",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": null,
+          "text": "D",
+          "title": "Move down",
+          "click": "move",
+          "value": null
+        },
+        {
+          "id": "node-19",
+          "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+          "title": "Digging: gives Sand. Click to gather.",
+          "click": "gather",
+          "value": "19"
+        },
+        {
+          "id": "station-kiln",
+          "text": "Kiln\nMASONRY\nCRAFT",
+          "title": "Kiln: Masonry. Click to craft.",
+          "click": "craft_open",
+          "value": null
+        },
+        {
+          "id": "station-mason_bench",
+          "text": "Mason's Bench\nMASONRY\nCRAFT",
+          "title": "Mason's Bench: Masonry. Click to craft.",
+          "click": "craft_open",
+          "value": null
+        }
+      ]
+    }
+  ],
+  "moves": [
+    {
+      "from": "Tamarack Reach|23, 10|Edge of the Reach",
+      "dir": "north",
+      "to": "Tamarack Reach|23, 9|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|23, 9|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|23, 10|Edge of the Reach",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|23, 10|Edge of the Reach",
+      "dir": "west",
+      "to": "Tamarack Reach|22, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 10|Cart Trail",
+      "dir": "north",
+      "to": "Tamarack Reach|22, 9|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|22, 9|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|22, 10|Cart Trail",
+      "moved": false
+    },
+    {
+      "from": "Tamarack Reach|22, 10|Cart Trail",
+      "dir": "west",
+      "to": "Tamarack Reach|21, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|21, 10|Cart Trail",
+      "dir": "north",
+      "to": "Tamarack Reach|21, 9|Spruce Wood",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|21, 9|Spruce Wood",
+      "dir": "south",
+      "to": "Tamarack Reach|21, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|21, 10|Cart Trail",
+      "dir": "west",
+      "to": "Tamarack Reach|20, 10|Cart Trail",
+      "moved": true
+    },
+    {
+      "from": "Tamarack Reach|20, 10|Cart Trail",
+      "dir": "north",
+      "to": "Tamarack Reach|20, 9|Cold Creek",
+      "moved": true
+    }
+  ]
+}

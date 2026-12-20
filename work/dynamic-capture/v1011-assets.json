@@ -1,0 +1,29 @@
+{
+  "capturedAt": "2026-12-19T09:54:09.743Z",
+  "refs": {
+    "scripts": [
+      "https://weirholt.com/assets/js/app-818495310f94009ad8ac8df0756abe88.js?vsn=d"
+    ],
+    "styles": [
+      "https://weirholt.com/assets/css/app-0da2253e99492c69af8f837748c153f7.css?vsn=d"
+    ],
+    "resources": [
+      "https://weirholt.com/assets/css/app-0da2253e99492c69af8f837748c153f7.css?vsn=d",
+      "https://weirholt.com/assets/js/app-818495310f94009ad8ac8df0756abe88.js?vsn=d"
+    ]
+  },
+  "assets": [
+    {
+      "url": "https://weirholt.com/assets/js/app-818495310f94009ad8ac8df0756abe88.js?vsn=d",
+      "status": 200,
+      "bytes": 160672,
+      "file": "work/_assets-v1011/00-app-818495310f94009ad8ac8df0756abe88.js"
+    },
+    {
+      "url": "https://weirholt.com/assets/css/app-0da2253e99492c69af8f837748c153f7.css?vsn=d",
+      "status": 200,
+      "bytes": 364860,
+      "file": "work/_assets-v1011/01-app-0da2253e99492c69af8f837748c153f7.css"
+    }
+  ]
+}

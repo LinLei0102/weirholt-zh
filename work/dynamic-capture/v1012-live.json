@@ -1,0 +1,519 @@
+{
+  "capturedAt": "2026-12-19T10:20:41.133Z",
+  "cid": "634",
+  "states": {
+    "before": {
+      "logs": {
+        "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.",
+        "tail": [
+          {
+            "id": "log-24654",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+            "html": "<p id=\"log-24654\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m59-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).</span></p>"
+          },
+          {
+            "id": "log-24653",
+            "cls": "font-semibold text-emerald-400",
+            "text": "Adventurers online: 1.",
+            "html": "<p id=\"log-24653\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m58-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Adventurers online: 1.</span></p>"
+          },
+          {
+            "id": "log-24652",
+            "cls": "font-semibold text-emerald-400",
+            "text": "Welcome to Weirholt, Wayfareradte.",
+            "html": "<p id=\"log-24652\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m57-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Welcome to Weirholt, Wayfareradte.</span></p>"
+          }
+        ]
+      },
+      "gains": {
+        "found": true,
+        "text": "GAINS THIS SESSION\n\nLoot, gold and experience add up here.",
+        "html": "<aside phx-r=\"\" id=\"gains\" aria-label=\"What you have gained this session\" class=\"flex min-h-0 flex-col overflow-hidden rounded border border-base-content/10 bg-black/90 font-mono text-xs w-52 shrink-0 max-xl:hidden\" data-phx-id=\"m60-phx-GPKgeJ9tbAJmAFXi\">\n  <div class=\"flex shrink-0 items-center justify-between border-b border-base-content/10 px-2 py-1.5\">\n    <span class=\"font-sans text-[10px] font-semibold uppercase tracking-wider text-stone-400\">\n      Gains this session\n    </span>\n    \n  </div>\n  <div class=\"min-h-0 flex-1 space-y-2 overflow-y-auto p-2 [scrollbar-width:thin]\">\n    <p class=\"font-sans italic text-stone-500\">\n      Loot, gold and experience add up here.\n    </p>\n    \n    \n    \n  </div>\n</aside>"
+      },
+      "auto": {
+        "html": "<button id=\"auto-grind-button\" phx-click=\"rotation_toggle_auto\" aria-pressed=\"false\" class=\"group flex min-w-0 flex-1 items-center justify-center gap-1.5 rounded border px-2 py-1 text-xs font-semibold transition duration-150 active:scale-[0.98] border-base-content/15 bg-base-200 hover:border-error/50 hover:bg-error/10 hover:text-error\" title=\"Fight for you and cast your rotation, until you turn it off\">\n    <span phx-r=\"\" class=\"hero-arrow-path size-4 transition group-hover:rotate-45\" data-phx-id=\"m69-phx-GPKgeJ9tbAJmAFXi\"></span>\n    <span class=\"truncate\">Auto-grind</span>\n    <span id=\"auto-grind-state\" class=\"rounded px-1 font-mono text-[10px] uppercase leading-4 bg-base-300 text-base-content/60\">\n      off\n    </span>\n  </button>",
+        "pressed": "false"
+      }
+    },
+    "on": {
+      "seen": true,
+      "logs": {
+        "text": "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).\n\nAuto-grind is on: you fight whatever is in the room with you.\n\nSpruce Wood\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.",
+        "tail": [
+          {
+            "id": "log-24658",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).",
+            "html": "<p id=\"log-24658\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m105-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).</span></p>"
+          },
+          {
+            "id": "log-24657",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "Auto-grind is on: you fight whatever is in the room with you.",
+            "html": "<p id=\"log-24657\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m104-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Auto-grind is on: you fight whatever is in the room with you.</span></p>"
+          },
+          {
+            "id": "log-24656",
+            "cls": "text-stone-300 lg:hidden",
+            "text": "Black spruce, close and dark, hung with old man's beard.",
+            "html": "<p id=\"log-24656\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m103-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>"
+          },
+          {
+            "id": "log-24655",
+            "cls": "mt-2 font-bold text-white",
+            "text": "Spruce Wood",
+            "html": "<p id=\"log-24655\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m102-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Spruce Wood</span></p>"
+          },
+          {
+            "id": "log-24654",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+            "html": "<p id=\"log-24654\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m59-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).</span></p>"
+          },
+          {
+            "id": "log-24653",
+            "cls": "font-semibold text-emerald-400",
+            "text": "Adventurers online: 1.",
+            "html": "<p id=\"log-24653\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m58-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Adventurers online: 1.</span></p>"
+          },
+          {
+            "id": "log-24652",
+            "cls": "font-semibold text-emerald-400",
+            "text": "Welcome to Weirholt, Wayfareradte.",
+            "html": "<p id=\"log-24652\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m57-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Welcome to Weirholt, Wayfareradte.</span></p>"
+          }
+        ]
+      },
+      "auto": {
+        "html": "<button id=\"auto-grind-button\" phx-click=\"rotation_toggle_auto\" aria-pressed=\"true\" class=\"group flex min-w-0 flex-1 items-center justify-center gap-1.5 rounded border px-2 py-1 text-xs font-semibold transition duration-150 active:scale-[0.98] border-error/60 bg-error/15 text-error\" title=\"Fight for you and cast your rotation, until you turn it off\">\n    <span phx-r=\"\" class=\"hero-arrow-path size-4 transition motion-safe:animate-spin\" data-phx-id=\"m69-phx-GPKgeJ9tbAJmAFXi\"></span>\n    <span class=\"truncate\">Auto-grind</span>\n    <span id=\"auto-grind-state\" class=\"rounded px-1 font-mono text-[10px] uppercase leading-4 bg-error text-error-content\">\n      on\n    </span>\n  </button>",
+        "pressed": "true"
+      }
+    },
+    "off": {
+      "seen": false,
+      "logs": {
+        "text": "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).\n\nAuto-grind is on: you fight whatever is in the room with you.\n\nSpruce Wood\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.",
+        "tail": [
+          {
+            "id": "log-24658",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).",
+            "html": "<p id=\"log-24658\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m105-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).</span></p>"
+          },
+          {
+            "id": "log-24657",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "Auto-grind is on: you fight whatever is in the room with you.",
+            "html": "<p id=\"log-24657\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m104-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Auto-grind is on: you fight whatever is in the room with you.</span></p>"
+          },
+          {
+            "id": "log-24656",
+            "cls": "text-stone-300 lg:hidden",
+            "text": "Black spruce, close and dark, hung with old man's beard.",
+            "html": "<p id=\"log-24656\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m103-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>"
+          },
+          {
+            "id": "log-24655",
+            "cls": "mt-2 font-bold text-white",
+            "text": "Spruce Wood",
+            "html": "<p id=\"log-24655\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m102-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Spruce Wood</span></p>"
+          },
+          {
+            "id": "log-24654",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+            "html": "<p id=\"log-24654\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m59-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).</span></p>"
+          },
+          {
+            "id": "log-24653",
+            "cls": "font-semibold text-emerald-400",
+            "text": "Adventurers online: 1.",
+            "html": "<p id=\"log-24653\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m58-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Adventurers online: 1.</span></p>"
+          },
+          {
+            "id": "log-24652",
+            "cls": "font-semibold text-emerald-400",
+            "text": "Welcome to Weirholt, Wayfareradte.",
+            "html": "<p id=\"log-24652\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m57-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Welcome to Weirholt, Wayfareradte.</span></p>"
+          }
+        ]
+      },
+      "gains": {
+        "found": true,
+        "text": "GAINS THIS SESSION\n\nLoot, gold and experience add up here.",
+        "html": "<aside phx-r=\"\" id=\"gains\" aria-label=\"What you have gained this session\" class=\"flex min-h-0 flex-col overflow-hidden rounded border border-base-content/10 bg-black/90 font-mono text-xs w-52 shrink-0 max-xl:hidden\" data-phx-id=\"m60-phx-GPKgeJ9tbAJmAFXi\">\n  <div class=\"flex shrink-0 items-center justify-between border-b border-base-content/10 px-2 py-1.5\">\n    <span class=\"font-sans text-[10px] font-semibold uppercase tracking-wider text-stone-400\">\n      Gains this session\n    </span>\n    \n  </div>\n  <div class=\"min-h-0 flex-1 space-y-2 overflow-y-auto p-2 [scrollbar-width:thin]\">\n    <p class=\"font-sans italic text-stone-500\">\n      Loot, gold and experience add up here.\n    </p>\n    \n    \n    \n  </div>\n</aside>"
+      },
+      "auto": {
+        "html": "<button id=\"auto-grind-button\" phx-click=\"rotation_toggle_auto\" aria-pressed=\"true\" class=\"group flex min-w-0 flex-1 items-center justify-center gap-1.5 rounded border px-2 py-1 text-xs font-semibold transition duration-150 active:scale-[0.98] border-error/60 bg-error/15 text-error phx-click-loading\" title=\"Fight for you and cast your rotation, until you turn it off\" data-phx-ref-src=\"phx-GPKgeJ9tbAJmAFXi\" data-phx-ref-loading=\"2\" data-phx-ref-lock=\"2\">\n    <span phx-r=\"\" class=\"hero-arrow-path size-4 transition motion-safe:animate-spin\" data-phx-id=\"m69-phx-GPKgeJ9tbAJmAFXi\"></span>\n    <span class=\"truncate\">Auto-grind</span>\n    <span id=\"auto-grind-state\" class=\"rounded px-1 font-mono text-[10px] uppercase leading-4 bg-error text-error-content\">\n      on\n    </span>\n  </button>",
+        "pressed": "true"
+      }
+    },
+    "gainsLater": {
+      "gotClear": false,
+      "gains": {
+        "found": true,
+        "text": "GAINS THIS SESSION\n\nLoot, gold and experience add up here.",
+        "html": "<aside phx-r=\"\" id=\"gains\" aria-label=\"What you have gained this session\" class=\"flex min-h-0 flex-col overflow-hidden rounded border border-base-content/10 bg-black/90 font-mono text-xs w-52 shrink-0 max-xl:hidden\" data-phx-id=\"m60-phx-GPKgeJ9tbAJmAFXi\">\n  <div class=\"flex shrink-0 items-center justify-between border-b border-base-content/10 px-2 py-1.5\">\n    <span class=\"font-sans text-[10px] font-semibold uppercase tracking-wider text-stone-400\">\n      Gains this session\n    </span>\n    \n  </div>\n  <div class=\"min-h-0 flex-1 space-y-2 overflow-y-auto p-2 [scrollbar-width:thin]\">\n    <p class=\"font-sans italic text-stone-500\">\n      Loot, gold and experience add up here.\n    </p>\n    \n    \n    \n  </div>\n</aside>"
+      },
+      "logs": {
+        "text": "Auto-grind is off. You finish the fight you're in.\n\nYou have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).\n\nAuto-grind is on: you fight whatever is in the room with you.\n\nSpruce Wood\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.",
+        "tail": [
+          {
+            "id": "log-24659",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "Auto-grind is off. You finish the fight you're in.",
+            "html": "<p id=\"log-24659\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m106-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Auto-grind is off. You finish the fight you're in.</span></p>"
+          },
+          {
+            "id": "log-24658",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).",
+            "html": "<p id=\"log-24658\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m105-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">You have no rotation, so you only swing your weapon. Set one with the Rotation button (or type /rotation).</span></p>"
+          },
+          {
+            "id": "log-24657",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "Auto-grind is on: you fight whatever is in the room with you.",
+            "html": "<p id=\"log-24657\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m104-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Auto-grind is on: you fight whatever is in the room with you.</span></p>"
+          },
+          {
+            "id": "log-24656",
+            "cls": "text-stone-300 lg:hidden",
+            "text": "Black spruce, close and dark, hung with old man's beard.",
+            "html": "<p id=\"log-24656\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m103-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Black spruce, close and dark, hung with old man's beard.</span></p>"
+          },
+          {
+            "id": "log-24655",
+            "cls": "mt-2 font-bold text-white",
+            "text": "Spruce Wood",
+            "html": "<p id=\"log-24655\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m102-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Spruce Wood</span></p>"
+          },
+          {
+            "id": "log-24654",
+            "cls": "whitespace-pre-wrap text-sky-300",
+            "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+            "html": "<p id=\"log-24654\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m59-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).</span></p>"
+          },
+          {
+            "id": "log-24653",
+            "cls": "font-semibold text-emerald-400",
+            "text": "Adventurers online: 1.",
+            "html": "<p id=\"log-24653\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m58-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Adventurers online: 1.</span></p>"
+          },
+          {
+            "id": "log-24652",
+            "cls": "font-semibold text-emerald-400",
+            "text": "Welcome to Weirholt, Wayfareradte.",
+            "html": "<p id=\"log-24652\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m57-phx-GPKgeJ9tbAJmAFXi\" phx-r=\"\">Welcome to Weirholt, Wayfareradte.</span></p>"
+          }
+        ]
+      }
+    },
+    "characterOpen": {
+      "charOpen": true
+    },
+    "tabs": {
+      "skill": {
+        "list": [
+          {
+            "id": "catalog-bash",
+            "text": "Bash 2/8 Learned, can rank up",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-heroic-strike",
+            "text": "Heroic Strike Unlocks at level 3",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-war-cry",
+            "text": "War Cry Unlocks at level 10",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-adrenaline-rush",
+            "text": "Adrenaline Rush Unlocks at level 15",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-cleave",
+            "text": "Cleave Unlocks at level 18",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-enraged-regeneration",
+            "text": "Enraged Regeneration Unlocks at level 30",
+            "title": null,
+            "aria": null
+          }
+        ],
+        "catalog-bash": {
+          "ok": true,
+          "detail": {
+            "name": "Bash",
+            "text": "Bash\nSKILL\nLv 1\nRank 2/8\n\n10 rage · instant · 10s cooldown\n\nSlam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.\n\nEach rank: +10% power, +0.5s stun\n\nLearned\n\nRank up\nHow it adds up",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" data-slug=\"bash\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\">\n      \n      <div data-phx-id=\"m153-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-bash\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Bash</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      skill\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 1\n    </span>\n    <span id=\"rank-bash\" class=\"rounded px-1 font-mono text-[10px] bg-info/20 text-info\">\n      Rank 2/8\n    </span>\n  </div>\n  <p id=\"ability-details-cost\" class=\"font-mono text-xs text-base-content/60\">\n    10 rage · instant · 10s cooldown\n  </p>\n  <p class=\"text-sm text-base-content/80\">\n    Slam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.\n  </p>\n  <p id=\"rank-info-bash\" class=\"text-xs text-info/80\">\n    Each rank: +10% power, +0.5s stun\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Learned\n  </p>\n  \n  <button id=\"rank-up-bash\" data-spend=\"\" type=\"button\" phx-click=\"rank_up_ability\" phx-value-slug=\"bash\" title=\"Spend an ability point: Bash to rank 3\" class=\"btn btn-sm border-info/50 bg-info/20 text-info transition hover:bg-info/40 active:scale-95 phx-click-loading:opacity-60\">\n    <span data-phx-id=\"m154-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-chevron-double-up-micro size-3.5\"></span> Rank up\n  </button>\n  \n  <div phx-r=\"\" id=\"breakdown-bash\" class=\"mt-1\">\n  <button type=\"button\" id=\"breakdown-toggle-bash\" aria-expanded=\"false\" aria-controls=\"breakdown-body-bash\" phx-click=\"[[&quot;toggle&quot;,{&quot;ins&quot;:[[&quot;ease-out&quot;,&quot;duration-150&quot;],[&quot;opacity-0&quot;,&quot;-translate-y-1&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;]],&quot;to&quot;:&quot;#breakdown-body-bash&quot;,&quot;outs&quot;:[[&quot;ease-in&quot;,&quot;duration-100&quot;],[&quot;opacity-100&quot;],[&quot;opacity-0&quot;]]}],[&quot;toggle_attr&quot;,{&quot;attr&quot;:[&quot;aria-expanded&quot;,&quot;true&quot;,&quot;false&quot;]}],[&quot;toggle_class&quot;,{&quot;names&quot;:[&quot;rotate-90&quot;],&quot;to&quot;:&quot;#breakdown-toggle-bash [data-chevron]&quot;}]]\" class=\"group/toggle flex items-center gap-1 rounded text-[11px] font-medium text-base-content/60 transition hover:text-base-content\">\n    <span data-chevron=\"\" class=\"flex transition-transform duration-150\">\n      <span data-phx-id=\"m155-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-chevron-right-micro size-3.5\"></span>\n    </span>\n    <span data-phx-id=\"m156-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-calculator-micro size-3.5\"></span>\n    <span class=\"underline decoration-dotted underline-offset-2 group-hover/toggle:decoration-solid\">\n      How it adds up\n    </span>\n  </button>\n\n  <div id=\"breakdown-body-bash\" class=\"mt-1.5 hidden space-y-1.5\">\n    <div id=\"breakdown-bash-0\" class=\"rounded border border-base-content/10 bg-base-100/60 px-2 py-1.5\">\n      <div class=\"flex items-baseline justify-between gap-2\">\n        <span class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/70\">\n          Weapon strike\n        </span>\n\n        <span data-amount=\"\" class=\"text-right font-mono text-xs font-semibold text-accent\">\n          8.8–16.5\n        </span>\n      </div>\n\n      <dl class=\"mt-1 grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-0.5 text-[11px]\">\n        \n          <dt class=\"truncate text-base-content/60\">Rusty Longsword</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">8–15 a hit, Strength and gear included</dd>\n        \n          <dt class=\"truncate text-base-content/60\">This skill</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">100% of it</dd>\n        \n          <dt class=\"truncate text-base-content/60\">Sword proficiency 1</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">+0.1% (0.1% a level)</dd>\n        \n          <dt class=\"truncate text-base-content/60\">Rank 2 of 8</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">+10% (10% a rank)</dd>\n        \n          <dt class=\"truncate text-base-content/60\">Critical chance 5%</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">×1.5 when it lands</dd>\n        \n      </dl>\n\n      <p class=\"mt-1 text-[11px] italic text-base-content/50\">\n        Rolls to hit and is reduced by the target's armour.\n      </p>\n    </div>\n\n    <p class=\"text-[10px] text-base-content/40\">\n      Before the target's armour. A fraction is the chance of one more point.\n    </p>\n  </div>\n</div>\n</div>\n    </div>",
+            "parentText": "LEVEL 1\nBash\n2/8\nLearned, can rank up\nLEVEL 3\nHeroic Strike\nUnlocks at level 3\nLEVEL 10\nWar Cry\nUnlocks at level 10\nLEVEL 15\nAdrenaline Rush\nUnlocks at level 15\nLEVEL 18\nCleave\nUnlocks at level 18\nLEVEL 30\nEnraged Regeneration\nUnlocks at level 30\nBash\nSKILL\nLv 1\nRank 2/8\n\n10 rage · instant · 10s cooldown\n\nSlam your weapon into a foe for full weapon damage and stun it for half a second for each rank: it can't attack, and loses anything it was gathering itself for.\n\nEach rank: +10% power, +0.5s stun\n\nLearned\n\nRank up\nHow it adds up"
+          }
+        },
+        "catalog-heroic-strike": {
+          "ok": true,
+          "detail": {
+            "name": "Heroic Strike",
+            "text": "Heroic Strike\nSKILL\nLv 3\nRank 1/8\n\n15 rage · instant\n\nPut your rage behind a single swing: 300% weapon damage.\n\nEach rank: +10% power\n\nUnlocks at level 3\n\nHow it adds up",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" data-slug=\"heroic-strike\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\">\n      \n      <div data-phx-id=\"m153-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-heroic-strike\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Heroic Strike</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      skill\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 3\n    </span>\n    <span id=\"rank-heroic-strike\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/8\n    </span>\n  </div>\n  <p id=\"ability-details-cost\" class=\"font-mono text-xs text-base-content/60\">\n    15 rage · instant\n  </p>\n  <p class=\"text-sm text-base-content/80\">\n    Put your rage behind a single swing: 300% weapon damage.\n  </p>\n  <p id=\"rank-info-heroic-strike\" class=\"text-xs text-info/80\">\n    Each rank: +10% power\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 3\n  </p>\n  \n  \n  \n  <div phx-r=\"\" id=\"breakdown-heroic-strike\" class=\"mt-1\">\n  <button type=\"button\" id=\"breakdown-toggle-heroic-strike\" aria-expanded=\"false\" aria-controls=\"breakdown-body-heroic-strike\" phx-click=\"[[&quot;toggle&quot;,{&quot;ins&quot;:[[&quot;ease-out&quot;,&quot;duration-150&quot;],[&quot;opacity-0&quot;,&quot;-translate-y-1&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;]],&quot;to&quot;:&quot;#breakdown-body-heroic-strike&quot;,&quot;outs&quot;:[[&quot;ease-in&quot;,&quot;duration-100&quot;],[&quot;opacity-100&quot;],[&quot;opacity-0&quot;]]}],[&quot;toggle_attr&quot;,{&quot;attr&quot;:[&quot;aria-expanded&quot;,&quot;true&quot;,&quot;false&quot;]}],[&quot;toggle_class&quot;,{&quot;names&quot;:[&quot;rotate-90&quot;],&quot;to&quot;:&quot;#breakdown-toggle-heroic-strike [data-chevron]&quot;}]]\" class=\"group/toggle flex items-center gap-1 rounded text-[11px] font-medium text-base-content/60 transition hover:text-base-content\">\n    <span data-chevron=\"\" class=\"flex transition-transform duration-150\">\n      <span data-phx-id=\"m155-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-chevron-right-micro size-3.5\"></span>\n    </span>\n    <span data-phx-id=\"m156-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-calculator-micro size-3.5\"></span>\n    <span class=\"underline decoration-dotted underline-offset-2 group-hover/toggle:decoration-solid\">\n      How it adds up\n    </span>\n  </button>\n\n  <div id=\"breakdown-body-heroic-strike\" class=\"mt-1.5 hidden space-y-1.5\">\n    <div id=\"breakdown-heroic-strike-0\" class=\"rounded border border-base-content/10 bg-base-100/60 px-2 py-1.5\">\n      <div class=\"flex items-baseline justify-between gap-2\">\n        <span class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/70\">\n          Weapon strike\n        </span>\n\n        <span data-amount=\"\" class=\"text-right font-mono text-xs font-semibold text-accent\">\n          24–45\n        </span>\n      </div>\n\n      <dl class=\"mt-1 grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-0.5 text-[11px]\">\n        \n          <dt class=\"truncate text-base-content/60\">Rusty Longsword</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">8–15 a hit, Strength and gear included</dd>\n        \n          <dt class=\"truncate text-base-content/60\">This skill</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">300% of it</dd>\n        \n          <dt class=\"truncate text-base-content/60\">Sword proficiency 1</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">+0.1% (0.1% a level)</dd>\n        \n          <dt class=\"truncate text-base-content/60\">Rank 1 of 8</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">+0% (10% a rank)</dd>\n        \n          <dt class=\"truncate text-base-content/60\">Critical chance 5%</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">×1.5 when it lands</dd>\n        \n      </dl>\n\n      <p class=\"mt-1 text-[11px] italic text-base-content/50\">\n        Rolls to hit and is reduced by the target's armour.\n      </p>\n    </div>\n\n    <p class=\"text-[10px] text-base-content/40\">\n      Before the target's armour. A fraction is the chance of one more point.\n    </p>\n  </div>\n</div>\n</div>\n    </div>",
+            "parentText": "LEVEL 1\nBash\n2/8\nLearned, can rank up\nLEVEL 3\nHeroic Strike\nUnlocks at level 3\nLEVEL 10\nWar Cry\nUnlocks at level 10\nLEVEL 15\nAdrenaline Rush\nUnlocks at level 15\nLEVEL 18\nCleave\nUnlocks at level 18\nLEVEL 30\nEnraged Regeneration\nUnlocks at level 30\nHeroic Strike\nSKILL\nLv 3\nRank 1/8\n\n15 rage · instant\n\nPut your rage behind a single swing: 300% weapon damage.\n\nEach rank: +10% power\n\nUnlocks at level 3\n\nHow it adds up"
+          }
+        },
+        "catalog-war-cry": {
+          "ok": true,
+          "detail": {
+            "name": "War Cry",
+            "text": "War Cry\nSKILL\nLv 10\nRank 1/10\n\nno rage · instant · 60s cooldown\n\nRoar at a foe for 20 seconds: for each rank, your group in the room does 2% more physical damage and the foe loses 1 accuracy. The roar gives you 20 rage.\n\nEach rank: +2% physical damage, -1 accuracy\n\nUnlocks at level 10\n\nHow it adds up",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" data-slug=\"war-cry\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\">\n      \n      <div data-phx-id=\"m153-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-war-cry\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">War Cry</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      skill\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 10\n    </span>\n    <span id=\"rank-war-cry\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/10\n    </span>\n  </div>\n  <p id=\"ability-details-cost\" class=\"font-mono text-xs text-base-content/60\">\n    no rage · instant · 60s cooldown\n  </p>\n  <p class=\"text-sm text-base-content/80\">\n    Roar at a foe for 20 seconds: for each rank, your group in the room does 2% more physical damage and the foe loses 1 accuracy. The roar gives you 20 rage.\n  </p>\n  <p id=\"rank-info-war-cry\" class=\"text-xs text-info/80\">\n    Each rank: +2% physical damage, -1 accuracy\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 10\n  </p>\n  \n  \n  \n  <div phx-r=\"\" id=\"breakdown-war-cry\" class=\"mt-1\">\n  <button type=\"button\" id=\"breakdown-toggle-war-cry\" aria-expanded=\"false\" aria-controls=\"breakdown-body-war-cry\" phx-click=\"[[&quot;toggle&quot;,{&quot;ins&quot;:[[&quot;ease-out&quot;,&quot;duration-150&quot;],[&quot;opacity-0&quot;,&quot;-translate-y-1&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;]],&quot;to&quot;:&quot;#breakdown-body-war-cry&quot;,&quot;outs&quot;:[[&quot;ease-in&quot;,&quot;duration-100&quot;],[&quot;opacity-100&quot;],[&quot;opacity-0&quot;]]}],[&quot;toggle_attr&quot;,{&quot;attr&quot;:[&quot;aria-expanded&quot;,&quot;true&quot;,&quot;false&quot;]}],[&quot;toggle_class&quot;,{&quot;names&quot;:[&quot;rotate-90&quot;],&quot;to&quot;:&quot;#breakdown-toggle-war-cry [data-chevron]&quot;}]]\" class=\"group/toggle flex items-center gap-1 rounded text-[11px] font-medium text-base-content/60 transition hover:text-base-content\">\n    <span data-chevron=\"\" class=\"flex transition-transform duration-150\">\n      <span data-phx-id=\"m155-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-chevron-right-micro size-3.5\"></span>\n    </span>\n    <span data-phx-id=\"m156-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-calculator-micro size-3.5\"></span>\n    <span class=\"underline decoration-dotted underline-offset-2 group-hover/toggle:decoration-solid\">\n      How it adds up\n    </span>\n  </button>\n\n  <div id=\"breakdown-body-war-cry\" class=\"mt-1.5 hidden space-y-1.5\">\n    <div id=\"breakdown-war-cry-0\" class=\"rounded border border-base-content/10 bg-base-100/60 px-2 py-1.5\">\n      <div class=\"flex items-baseline justify-between gap-2\">\n        <span class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/70\">\n          Group buff\n        </span>\n\n        <span data-amount=\"\" class=\"text-right font-mono text-xs font-semibold text-accent\">\n          +2% physical damage for 20s\n        </span>\n      </div>\n\n      <dl class=\"mt-1 grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-0.5 text-[11px]\">\n        \n          <dt class=\"truncate text-base-content/60\">Base</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">20s</dd>\n        \n      </dl>\n\n      <p class=\"mt-1 text-[11px] italic text-base-content/50\">\n        One per target: a new cast replaces it.\n      </p>\n    </div><div id=\"breakdown-war-cry-1\" class=\"rounded border border-base-content/10 bg-base-100/60 px-2 py-1.5\">\n      <div class=\"flex items-baseline justify-between gap-2\">\n        <span class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/70\">\n          Debuff\n        </span>\n\n        <span data-amount=\"\" class=\"text-right font-mono text-xs font-semibold text-accent\">\n          -1 accuracy for 20s\n        </span>\n      </div>\n\n      <dl class=\"mt-1 grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-0.5 text-[11px]\">\n        \n          <dt class=\"truncate text-base-content/60\">Base</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">20s</dd>\n        \n      </dl>\n\n      <p class=\"mt-1 text-[11px] italic text-base-content/50\">\n        One per target: a new cast replaces it.\n      </p>\n    </div>\n\n    <p class=\"text-[10px] text-base-content/40\">\n      Before the target's armour. A fraction is the chance of one more point.\n    </p>\n  </div>\n</div>\n</div>\n    </div>",
+            "parentText": "LEVEL 1\nBash\n2/8\nLearned, can rank up\nLEVEL 3\nHeroic Strike\nUnlocks at level 3\nLEVEL 10\nWar Cry\nUnlocks at level 10\nLEVEL 15\nAdrenaline Rush\nUnlocks at level 15\nLEVEL 18\nCleave\nUnlocks at level 18\nLEVEL 30\nEnraged Regeneration\nUnlocks at level 30\nWar Cry\nSKILL\nLv 10\nRank 1/10\n\nno rage · instant · 60s cooldown\n\nRoar at a foe for 20 seconds: for each rank, your group in the room does 2% more physical damage and the foe loses 1 accuracy. The roar gives you 20 rage.\n\nEach rank: +2% physical damage, -1 accuracy\n\nUnlocks at level 10\n\nHow it adds up"
+          }
+        },
+        "catalog-adrenaline-rush": {
+          "ok": true,
+          "detail": {
+            "name": "Adrenaline Rush",
+            "text": "Adrenaline Rush\nSKILL\nLv 15\nRank 1/6\n\nno rage · instant · 180s cooldown\n\nFor 20 seconds you swing 20% faster, and Battle Fervor turns twice as much of the damage you do into a shield. It gives you 30 rage at once. Each rank takes 10 seconds off the cooldown.\n\nEach rank: -10s cooldown\n\nUnlocks at level 15\n\nHow it adds up",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" data-slug=\"adrenaline-rush\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\">\n      \n      <div data-phx-id=\"m153-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-adrenaline-rush\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Adrenaline Rush</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      skill\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 15\n    </span>\n    <span id=\"rank-adrenaline-rush\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/6\n    </span>\n  </div>\n  <p id=\"ability-details-cost\" class=\"font-mono text-xs text-base-content/60\">\n    no rage · instant · 180s cooldown\n  </p>\n  <p class=\"text-sm text-base-content/80\">\n    For 20 seconds you swing 20% faster, and Battle Fervor turns twice as much of the damage you do into a shield. It gives you 30 rage at once. Each rank takes 10 seconds off the cooldown.\n  </p>\n  <p id=\"rank-info-adrenaline-rush\" class=\"text-xs text-info/80\">\n    Each rank: -10s cooldown\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 15\n  </p>\n  \n  \n  \n  <div phx-r=\"\" id=\"breakdown-adrenaline-rush\" class=\"mt-1\">\n  <button type=\"button\" id=\"breakdown-toggle-adrenaline-rush\" aria-expanded=\"false\" aria-controls=\"breakdown-body-adrenaline-rush\" phx-click=\"[[&quot;toggle&quot;,{&quot;ins&quot;:[[&quot;ease-out&quot;,&quot;duration-150&quot;],[&quot;opacity-0&quot;,&quot;-translate-y-1&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;]],&quot;to&quot;:&quot;#breakdown-body-adrenaline-rush&quot;,&quot;outs&quot;:[[&quot;ease-in&quot;,&quot;duration-100&quot;],[&quot;opacity-100&quot;],[&quot;opacity-0&quot;]]}],[&quot;toggle_attr&quot;,{&quot;attr&quot;:[&quot;aria-expanded&quot;,&quot;true&quot;,&quot;false&quot;]}],[&quot;toggle_class&quot;,{&quot;names&quot;:[&quot;rotate-90&quot;],&quot;to&quot;:&quot;#breakdown-toggle-adrenaline-rush [data-chevron]&quot;}]]\" class=\"group/toggle flex items-center gap-1 rounded text-[11px] font-medium text-base-content/60 transition hover:text-base-content\">\n    <span data-chevron=\"\" class=\"flex transition-transform duration-150\">\n      <span data-phx-id=\"m155-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-chevron-right-micro size-3.5\"></span>\n    </span>\n    <span data-phx-id=\"m156-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-calculator-micro size-3.5\"></span>\n    <span class=\"underline decoration-dotted underline-offset-2 group-hover/toggle:decoration-solid\">\n      How it adds up\n    </span>\n  </button>\n\n  <div id=\"breakdown-body-adrenaline-rush\" class=\"mt-1.5 hidden space-y-1.5\">\n    <div id=\"breakdown-adrenaline-rush-0\" class=\"rounded border border-base-content/10 bg-base-100/60 px-2 py-1.5\">\n      <div class=\"flex items-baseline justify-between gap-2\">\n        <span class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/70\">\n          Buff\n        </span>\n\n        <span data-amount=\"\" class=\"text-right font-mono text-xs font-semibold text-accent\">\n          +100 absorb boost, +20% attack speed for 20s\n        </span>\n      </div>\n\n      <dl class=\"mt-1 grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-0.5 text-[11px]\">\n        \n          <dt class=\"truncate text-base-content/60\">Base</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">20s</dd>\n        \n      </dl>\n\n      \n    </div>\n\n    <p class=\"text-[10px] text-base-content/40\">\n      Before the target's armour. A fraction is the chance of one more point.\n    </p>\n  </div>\n</div>\n</div>\n    </div>",
+            "parentText": "LEVEL 1\nBash\n2/8\nLearned, can rank up\nLEVEL 3\nHeroic Strike\nUnlocks at level 3\nLEVEL 10\nWar Cry\nUnlocks at level 10\nLEVEL 15\nAdrenaline Rush\nUnlocks at level 15\nLEVEL 18\nCleave\nUnlocks at level 18\nLEVEL 30\nEnraged Regeneration\nUnlocks at level 30\nAdrenaline Rush\nSKILL\nLv 15\nRank 1/6\n\nno rage · instant · 180s cooldown\n\nFor 20 seconds you swing 20% faster, and Battle Fervor turns twice as much of the damage you do into a shield. It gives you 30 rage at once. Each rank takes 10 seconds off the cooldown.\n\nEach rank: -10s cooldown\n\nUnlocks at level 15\n\nHow it adds up"
+          }
+        },
+        "catalog-cleave": {
+          "ok": true,
+          "detail": {
+            "name": "Cleave",
+            "text": "Cleave\nSKILL\nLv 18\nRank 1/8\n\n20 rage · instant · 4s cooldown\n\nSweep your blade through every enemy in the room, each for 70% weapon damage.\n\nEach rank: +10% power\n\nUnlocks at level 18\n\nHow it adds up",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" data-slug=\"cleave\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\">\n      \n      <div data-phx-id=\"m153-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-cleave\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Cleave</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      skill\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 18\n    </span>\n    <span id=\"rank-cleave\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/8\n    </span>\n  </div>\n  <p id=\"ability-details-cost\" class=\"font-mono text-xs text-base-content/60\">\n    20 rage · instant · 4s cooldown\n  </p>\n  <p class=\"text-sm text-base-content/80\">\n    Sweep your blade through every enemy in the room, each for 70% weapon damage.\n  </p>\n  <p id=\"rank-info-cleave\" class=\"text-xs text-info/80\">\n    Each rank: +10% power\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 18\n  </p>\n  \n  \n  \n  <div phx-r=\"\" id=\"breakdown-cleave\" class=\"mt-1\">\n  <button type=\"button\" id=\"breakdown-toggle-cleave\" aria-expanded=\"false\" aria-controls=\"breakdown-body-cleave\" phx-click=\"[[&quot;toggle&quot;,{&quot;ins&quot;:[[&quot;ease-out&quot;,&quot;duration-150&quot;],[&quot;opacity-0&quot;,&quot;-translate-y-1&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;]],&quot;to&quot;:&quot;#breakdown-body-cleave&quot;,&quot;outs&quot;:[[&quot;ease-in&quot;,&quot;duration-100&quot;],[&quot;opacity-100&quot;],[&quot;opacity-0&quot;]]}],[&quot;toggle_attr&quot;,{&quot;attr&quot;:[&quot;aria-expanded&quot;,&quot;true&quot;,&quot;false&quot;]}],[&quot;toggle_class&quot;,{&quot;names&quot;:[&quot;rotate-90&quot;],&quot;to&quot;:&quot;#breakdown-toggle-cleave [data-chevron]&quot;}]]\" class=\"group/toggle flex items-center gap-1 rounded text-[11px] font-medium text-base-content/60 transition hover:text-base-content\">\n    <span data-chevron=\"\" class=\"flex transition-transform duration-150\">\n      <span data-phx-id=\"m155-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-chevron-right-micro size-3.5\"></span>\n    </span>\n    <span data-phx-id=\"m156-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-calculator-micro size-3.5\"></span>\n    <span class=\"underline decoration-dotted underline-offset-2 group-hover/toggle:decoration-solid\">\n      How it adds up\n    </span>\n  </button>\n\n  <div id=\"breakdown-body-cleave\" class=\"mt-1.5 hidden space-y-1.5\">\n    <div id=\"breakdown-cleave-0\" class=\"rounded border border-base-content/10 bg-base-100/60 px-2 py-1.5\">\n      <div class=\"flex items-baseline justify-between gap-2\">\n        <span class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/70\">\n          Weapon strike\n        </span>\n\n        <span data-amount=\"\" class=\"text-right font-mono text-xs font-semibold text-accent\">\n          5–10\n        </span>\n      </div>\n\n      <dl class=\"mt-1 grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-0.5 text-[11px]\">\n        \n          <dt class=\"truncate text-base-content/60\">Rusty Longsword</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">8–15 a hit, Strength and gear included</dd>\n        \n          <dt class=\"truncate text-base-content/60\">This skill</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">70% of it</dd>\n        \n          <dt class=\"truncate text-base-content/60\">Sword proficiency 1</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">+0.1% (0.1% a level)</dd>\n        \n          <dt class=\"truncate text-base-content/60\">Rank 1 of 8</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">+0% (10% a rank)</dd>\n        \n          <dt class=\"truncate text-base-content/60\">Critical chance 5%</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">×1.5 when it lands</dd>\n        \n      </dl>\n\n      <p class=\"mt-1 text-[11px] italic text-base-content/50\">\n        Rolls to hit and is reduced by the target's armour.\n      </p>\n    </div>\n\n    <p class=\"text-[10px] text-base-content/40\">\n      Before the target's armour. A fraction is the chance of one more point.\n    </p>\n  </div>\n</div>\n</div>\n    </div>",
+            "parentText": "LEVEL 1\nBash\n2/8\nLearned, can rank up\nLEVEL 3\nHeroic Strike\nUnlocks at level 3\nLEVEL 10\nWar Cry\nUnlocks at level 10\nLEVEL 15\nAdrenaline Rush\nUnlocks at level 15\nLEVEL 18\nCleave\nUnlocks at level 18\nLEVEL 30\nEnraged Regeneration\nUnlocks at level 30\nCleave\nSKILL\nLv 18\nRank 1/8\n\n20 rage · instant · 4s cooldown\n\nSweep your blade through every enemy in the room, each for 70% weapon damage.\n\nEach rank: +10% power\n\nUnlocks at level 18\n\nHow it adds up"
+          }
+        },
+        "catalog-enraged-regeneration": {
+          "ok": true,
+          "detail": {
+            "name": "Enraged Regeneration",
+            "text": "Enraged Regeneration\nSKILL\nLv 30\nRank 1/10\n\n50 rage · instant\n\nTurn your rage inward for 10 seconds. For each rank, 25% of the health you get back resting keeps coming even in a fight, and your HP5 heals 10% more: at rank 10, two and a half times your resting regeneration, and twice your HP5.\n\nEach rank: +25% combat hp regen, +10% hp5 boost\n\nUnlocks at level 30\n\nHow it adds up",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" data-slug=\"enraged-regeneration\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\">\n      \n      <div data-phx-id=\"m153-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-enraged-regeneration\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Enraged Regeneration</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      skill\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 30\n    </span>\n    <span id=\"rank-enraged-regeneration\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/10\n    </span>\n  </div>\n  <p id=\"ability-details-cost\" class=\"font-mono text-xs text-base-content/60\">\n    50 rage · instant\n  </p>\n  <p class=\"text-sm text-base-content/80\">\n    Turn your rage inward for 10 seconds. For each rank, 25% of the health you get back resting keeps coming even in a fight, and your HP5 heals 10% more: at rank 10, two and a half times your resting regeneration, and twice your HP5.\n  </p>\n  <p id=\"rank-info-enraged-regeneration\" class=\"text-xs text-info/80\">\n    Each rank: +25% combat hp regen, +10% hp5 boost\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 30\n  </p>\n  \n  \n  \n  <div phx-r=\"\" id=\"breakdown-enraged-regeneration\" class=\"mt-1\">\n  <button type=\"button\" id=\"breakdown-toggle-enraged-regeneration\" aria-expanded=\"false\" aria-controls=\"breakdown-body-enraged-regeneration\" phx-click=\"[[&quot;toggle&quot;,{&quot;ins&quot;:[[&quot;ease-out&quot;,&quot;duration-150&quot;],[&quot;opacity-0&quot;,&quot;-translate-y-1&quot;],[&quot;opacity-100&quot;,&quot;translate-y-0&quot;]],&quot;to&quot;:&quot;#breakdown-body-enraged-regeneration&quot;,&quot;outs&quot;:[[&quot;ease-in&quot;,&quot;duration-100&quot;],[&quot;opacity-100&quot;],[&quot;opacity-0&quot;]]}],[&quot;toggle_attr&quot;,{&quot;attr&quot;:[&quot;aria-expanded&quot;,&quot;true&quot;,&quot;false&quot;]}],[&quot;toggle_class&quot;,{&quot;names&quot;:[&quot;rotate-90&quot;],&quot;to&quot;:&quot;#breakdown-toggle-enraged-regeneration [data-chevron]&quot;}]]\" class=\"group/toggle flex items-center gap-1 rounded text-[11px] font-medium text-base-content/60 transition hover:text-base-content\">\n    <span data-chevron=\"\" class=\"flex transition-transform duration-150\">\n      <span data-phx-id=\"m155-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-chevron-right-micro size-3.5\"></span>\n    </span>\n    <span data-phx-id=\"m156-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-calculator-micro size-3.5\"></span>\n    <span class=\"underline decoration-dotted underline-offset-2 group-hover/toggle:decoration-solid\">\n      How it adds up\n    </span>\n  </button>\n\n  <div id=\"breakdown-body-enraged-regeneration\" class=\"mt-1.5 hidden space-y-1.5\">\n    <div id=\"breakdown-enraged-regeneration-0\" class=\"rounded border border-base-content/10 bg-base-100/60 px-2 py-1.5\">\n      <div class=\"flex items-baseline justify-between gap-2\">\n        <span class=\"text-[11px] font-semibold uppercase tracking-wide text-base-content/70\">\n          Buff\n        </span>\n\n        <span data-amount=\"\" class=\"text-right font-mono text-xs font-semibold text-accent\">\n          +25 combat hp regen, +10 hp5 boost for 10s\n        </span>\n      </div>\n\n      <dl class=\"mt-1 grid grid-cols-[minmax(0,1fr)_auto] gap-x-3 gap-y-0.5 text-[11px]\">\n        \n          <dt class=\"truncate text-base-content/60\">Base</dt>\n\n          <dd class=\"text-right font-mono text-base-content/80\">10s</dd>\n        \n      </dl>\n\n      \n    </div>\n\n    <p class=\"text-[10px] text-base-content/40\">\n      Before the target's armour. A fraction is the chance of one more point.\n    </p>\n  </div>\n</div>\n</div>\n    </div>",
+            "parentText": "LEVEL 1\nBash\n2/8\nLearned, can rank up\nLEVEL 3\nHeroic Strike\nUnlocks at level 3\nLEVEL 10\nWar Cry\nUnlocks at level 10\nLEVEL 15\nAdrenaline Rush\nUnlocks at level 15\nLEVEL 18\nCleave\nUnlocks at level 18\nLEVEL 30\nEnraged Regeneration\nUnlocks at level 30\nEnraged Regeneration\nSKILL\nLv 30\nRank 1/10\n\n50 rage · instant\n\nTurn your rage inward for 10 seconds. For each rank, 25% of the health you get back resting keeps coming even in a fight, and your HP5 heals 10% more: at rank 10, two and a half times your resting regeneration, and twice your HP5.\n\nEach rank: +25% combat hp regen, +10% hp5 boost\n\nUnlocks at level 30\n\nHow it adds up"
+          }
+        }
+      },
+      "spell": {
+        "list": []
+      },
+      "passive": {
+        "list": [
+          {
+            "id": "catalog-sword-mastery",
+            "text": "Sword Mastery Ready to unlock for an ability point",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-outrage",
+            "text": "Outrage Unlocks at level 5",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-parry",
+            "text": "Parry Unlocks at level 5",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-battle-fervor",
+            "text": "Battle Fervor Unlocks at level 10",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-double-attack",
+            "text": "Double Attack Unlocks at level 20",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-riposte",
+            "text": "Riposte Unlocks at level 20",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-seasoned-fighter",
+            "text": "Seasoned Fighter Unlocks at level 25",
+            "title": null,
+            "aria": null
+          }
+        ],
+        "catalog-sword-mastery": {
+          "ok": true,
+          "detail": {
+            "name": "Sword Mastery",
+            "text": "Sword Mastery\nPASSIVE\nLv 1\nRank 1/5\n\nLong practice with the sword: +1 accuracy and +1 damage for each rank, while you wield one.\n\nEach rank: +1 accuracy, +1 damage\n\nReady to unlock for an ability point\n\nUnlock",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\" data-slug=\"sword-mastery\">\n      \n      <div data-phx-id=\"m182-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-sword-mastery\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Sword Mastery</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 1\n    </span>\n    <span id=\"rank-sword-mastery\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/5\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    Long practice with the sword: +1 accuracy and +1 damage for each rank, while you wield one.\n  </p>\n  <p id=\"rank-info-sword-mastery\" class=\"text-xs text-info/80\">\n    Each rank: +1 accuracy, +1 damage\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Ready to unlock for an ability point\n  </p>\n  \n  \n  <button id=\"unlock-sword-mastery\" data-spend=\"\" type=\"button\" phx-click=\"unlock_ability\" phx-value-slug=\"sword-mastery\" class=\"btn btn-sm border-amber-400/50 bg-amber-400/20 text-amber-700 transition hover:bg-amber-400/40 active:scale-95 phx-click-loading:opacity-60 dark:text-amber-200\">\n    <span data-phx-id=\"m183-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" class=\"hero-lock-open-micro size-3.5\"></span> Unlock\n  </button>\n  \n</div>\n    </div>",
+            "parentText": "LEVEL 1\nSword Mastery\nReady to unlock for an ability point\nLEVEL 5\nOutrage\nUnlocks at level 5\nParry\nUnlocks at level 5\nLEVEL 10\nBattle Fervor\nUnlocks at level 10\nLEVEL 20\nDouble Attack\nUnlocks at level 20\nRiposte\nUnlocks at level 20\nLEVEL 25\nSeasoned Fighter\nUnlocks at level 25\nSword Mastery\nPASSIVE\nLv 1\nRank 1/5\n\nLong practice with the sword: +1 accuracy and +1 damage for each rank, while you wield one.\n\nEach rank: +1 accuracy, +1 damage\n\nReady to unlock for an ability point\n\nUnlock"
+          }
+        },
+        "catalog-outrage": {
+          "ok": true,
+          "detail": {
+            "name": "Outrage",
+            "text": "Outrage\nPASSIVE\nLv 5\nRank 1/3\n\nYour fury draws every eye: +50% threat from everything you do, for each rank.\n\nEach rank: +50% threat\n\nUnlocks at level 5",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\" data-slug=\"outrage\">\n      \n      <div data-phx-id=\"m182-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-outrage\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Outrage</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 5\n    </span>\n    <span id=\"rank-outrage\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/3\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    Your fury draws every eye: +50% threat from everything you do, for each rank.\n  </p>\n  <p id=\"rank-info-outrage\" class=\"text-xs text-info/80\">\n    Each rank: +50% threat\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 5\n  </p>\n  \n  \n  \n  \n</div>\n    </div>",
+            "parentText": "LEVEL 1\nSword Mastery\nReady to unlock for an ability point\nLEVEL 5\nOutrage\nUnlocks at level 5\nParry\nUnlocks at level 5\nLEVEL 10\nBattle Fervor\nUnlocks at level 10\nLEVEL 20\nDouble Attack\nUnlocks at level 20\nRiposte\nUnlocks at level 20\nLEVEL 25\nSeasoned Fighter\nUnlocks at level 25\nOutrage\nPASSIVE\nLv 5\nRank 1/3\n\nYour fury draws every eye: +50% threat from everything you do, for each rank.\n\nEach rank: +50% threat\n\nUnlocks at level 5"
+          }
+        },
+        "catalog-parry": {
+          "ok": true,
+          "detail": {
+            "name": "Parry",
+            "text": "Parry\nPASSIVE\nLv 5\nRank 1/10\n\nTurn a blow aside with your weapon so it does no damage: +2% chance to parry a melee attack for each rank, and 1% more for every 5 strength above 10. Needs a weapon in hand.\n\nEach rank: +2% parry\n\nUnlocks at level 5",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\" data-slug=\"parry\">\n      \n      <div data-phx-id=\"m182-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-parry\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Parry</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 5\n    </span>\n    <span id=\"rank-parry\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/10\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    Turn a blow aside with your weapon so it does no damage: +2% chance to parry a melee attack for each rank, and 1% more for every 5 strength above 10. Needs a weapon in hand.\n  </p>\n  <p id=\"rank-info-parry\" class=\"text-xs text-info/80\">\n    Each rank: +2% parry\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 5\n  </p>\n  \n  \n  \n  \n</div>\n    </div>",
+            "parentText": "LEVEL 1\nSword Mastery\nReady to unlock for an ability point\nLEVEL 5\nOutrage\nUnlocks at level 5\nParry\nUnlocks at level 5\nLEVEL 10\nBattle Fervor\nUnlocks at level 10\nLEVEL 20\nDouble Attack\nUnlocks at level 20\nRiposte\nUnlocks at level 20\nLEVEL 25\nSeasoned Fighter\nUnlocks at level 25\nParry\nPASSIVE\nLv 5\nRank 1/10\n\nTurn a blow aside with your weapon so it does no damage: +2% chance to parry a melee attack for each rank, and 1% more for every 5 strength above 10. Needs a weapon in hand.\n\nEach rank: +2% parry\n\nUnlocks at level 5"
+          }
+        },
+        "catalog-battle-fervor": {
+          "ok": true,
+          "detail": {
+            "name": "Battle Fervor",
+            "text": "Battle Fervor\nPASSIVE\nLv 10\nRank 1/5\n\nEvery blow you land steels you: 4% of the damage you do becomes a shield that soaks up damage taken, for each rank. The shield can grow as large as your maximum health. Once the fighting stops it fades, but never below a tenth of your maximum health: that much you keep for the next fight.\n\nEach rank: +4% absorb\n\nUnlocks at level 10",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\" data-slug=\"battle-fervor\">\n      \n      <div data-phx-id=\"m182-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-battle-fervor\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Battle Fervor</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 10\n    </span>\n    <span id=\"rank-battle-fervor\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/5\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    Every blow you land steels you: 4% of the damage you do becomes a shield that soaks up damage taken, for each rank. The shield can grow as large as your maximum health. Once the fighting stops it fades, but never below a tenth of your maximum health: that much you keep for the next fight.\n  </p>\n  <p id=\"rank-info-battle-fervor\" class=\"text-xs text-info/80\">\n    Each rank: +4% absorb\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 10\n  </p>\n  \n  \n  \n  \n</div>\n    </div>",
+            "parentText": "LEVEL 1\nSword Mastery\nReady to unlock for an ability point\nLEVEL 5\nOutrage\nUnlocks at level 5\nParry\nUnlocks at level 5\nLEVEL 10\nBattle Fervor\nUnlocks at level 10\nLEVEL 20\nDouble Attack\nUnlocks at level 20\nRiposte\nUnlocks at level 20\nLEVEL 25\nSeasoned Fighter\nUnlocks at level 25\nBattle Fervor\nPASSIVE\nLv 10\nRank 1/5\n\nEvery blow you land steels you: 4% of the damage you do becomes a shield that soaks up damage taken, for each rank. The shield can grow as large as your maximum health. Once the fighting stops it fades, but never below a tenth of your maximum health: that much you keep for the next fight.\n\nEach rank: +4% absorb\n\nUnlocks at level 10"
+          }
+        },
+        "catalog-double-attack": {
+          "ok": true,
+          "detail": {
+            "name": "Double Attack",
+            "text": "Double Attack\nPASSIVE\nLv 20\nRank 1/10\n\nOne swing becomes two: +2% chance for each rank that an auto-attack, with either hand, is followed at once by a second.\n\nEach rank: +2% double attack\n\nUnlocks at level 20",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\" data-slug=\"double-attack\">\n      \n      <div data-phx-id=\"m182-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-double-attack\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Double Attack</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 20\n    </span>\n    <span id=\"rank-double-attack\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/10\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    One swing becomes two: +2% chance for each rank that an auto-attack, with either hand, is followed at once by a second.\n  </p>\n  <p id=\"rank-info-double-attack\" class=\"text-xs text-info/80\">\n    Each rank: +2% double attack\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 20\n  </p>\n  \n  \n  \n  \n</div>\n    </div>",
+            "parentText": "LEVEL 1\nSword Mastery\nReady to unlock for an ability point\nLEVEL 5\nOutrage\nUnlocks at level 5\nParry\nUnlocks at level 5\nLEVEL 10\nBattle Fervor\nUnlocks at level 10\nLEVEL 20\nDouble Attack\nUnlocks at level 20\nRiposte\nUnlocks at level 20\nLEVEL 25\nSeasoned Fighter\nUnlocks at level 25\nDouble Attack\nPASSIVE\nLv 20\nRank 1/10\n\nOne swing becomes two: +2% chance for each rank that an auto-attack, with either hand, is followed at once by a second.\n\nEach rank: +2% double attack\n\nUnlocks at level 20"
+          }
+        },
+        "catalog-riposte": {
+          "ok": true,
+          "detail": {
+            "name": "Riposte",
+            "text": "Riposte\nPASSIVE\nLv 20\nRank 1/10\n\nStrike straight back after a parry with a normal swing of your weapon: +4% chance for each rank, and 1% more for every 5 points of strength and constitution together above 20. Needs Parry at rank 5.\n\nEach rank: +4% riposte\n\nUnlocks at level 20",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\" data-slug=\"riposte\">\n      \n      <div data-phx-id=\"m182-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-riposte\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Riposte</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 20\n    </span>\n    <span id=\"rank-riposte\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/10\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    Strike straight back after a parry with a normal swing of your weapon: +4% chance for each rank, and 1% more for every 5 points of strength and constitution together above 20. Needs Parry at rank 5.\n  </p>\n  <p id=\"rank-info-riposte\" class=\"text-xs text-info/80\">\n    Each rank: +4% riposte\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 20\n  </p>\n  \n  \n  \n  \n</div>\n    </div>",
+            "parentText": "LEVEL 1\nSword Mastery\nReady to unlock for an ability point\nLEVEL 5\nOutrage\nUnlocks at level 5\nParry\nUnlocks at level 5\nLEVEL 10\nBattle Fervor\nUnlocks at level 10\nLEVEL 20\nDouble Attack\nUnlocks at level 20\nRiposte\nUnlocks at level 20\nLEVEL 25\nSeasoned Fighter\nUnlocks at level 25\nRiposte\nPASSIVE\nLv 20\nRank 1/10\n\nStrike straight back after a parry with a normal swing of your weapon: +4% chance for each rank, and 1% more for every 5 points of strength and constitution together above 20. Needs Parry at rank 5.\n\nEach rank: +4% riposte\n\nUnlocks at level 20"
+          }
+        },
+        "catalog-seasoned-fighter": {
+          "ok": true,
+          "detail": {
+            "name": "Seasoned Fighter",
+            "text": "Seasoned Fighter\nPASSIVE\nLv 25\nRank 1/3\n\nEvery weapon you have learned leaves its mark. For each rank: +1 maximum health for every 10 levels of weapon proficiency you have, all weapons added together, and +1% chance to parry for every 100. Parrying needs a weapon in hand.\n\nEach rank: +1 weapon max hp, +1 weapon parry\n\nUnlocks at level 25",
+            "html": "<div id=\"ability-details\" role=\"region\" aria-label=\"Ability details\" tabindex=\"-1\" class=\"min-h-0 overflow-y-auto rounded border border-base-content/10 p-3 outline-none focus-visible:ring-2 focus-visible:ring-inset focus-visible:ring-info/60\" data-slug=\"seasoned-fighter\">\n      \n      <div data-phx-id=\"m182-phx-GPKggVmxD1wZxHOR\" phx-r=\"\" id=\"ability-details-seasoned-fighter\" class=\"space-y-2\">\n  <div class=\"flex flex-wrap items-center gap-x-2 gap-y-1\">\n    <h4 id=\"ability-details-name\" class=\"text-base font-semibold\">Seasoned Fighter</h4>\n    <span class=\"rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70\">\n      passive\n    </span>\n    <span class=\"rounded bg-base-300 px-1 font-mono text-[10px] text-base-content/70\">\n      Lv 25\n    </span>\n    <span id=\"rank-seasoned-fighter\" class=\"rounded px-1 font-mono text-[10px] bg-base-300 text-base-content/70\">\n      Rank 1/3\n    </span>\n  </div>\n  \n  <p class=\"text-sm text-base-content/80\">\n    Every weapon you have learned leaves its mark. For each rank: +1 maximum health for every 10 levels of weapon proficiency you have, all weapons added together, and +1% chance to parry for every 100. Parrying needs a weapon in hand.\n  </p>\n  <p id=\"rank-info-seasoned-fighter\" class=\"text-xs text-info/80\">\n    Each rank: +1 weapon max hp, +1 weapon parry\n  </p>\n  <p id=\"ability-details-status\" class=\"text-xs font-medium text-base-content/60\">\n    Unlocks at level 25\n  </p>\n  \n  \n  \n  \n</div>\n    </div>",
+            "parentText": "LEVEL 1\nSword Mastery\nReady to unlock for an ability point\nLEVEL 5\nOutrage\nUnlocks at level 5\nParry\nUnlocks at level 5\nLEVEL 10\nBattle Fervor\nUnlocks at level 10\nLEVEL 20\nDouble Attack\nUnlocks at level 20\nRiposte\nUnlocks at level 20\nLEVEL 25\nSeasoned Fighter\nUnlocks at level 25\nSeasoned Fighter\nPASSIVE\nLv 25\nRank 1/3\n\nEvery weapon you have learned leaves its mark. For each rank: +1 maximum health for every 10 levels of weapon proficiency you have, all weapons added together, and +1% chance to parry for every 100. Parrying needs a weapon in hand.\n\nEach rank: +1 weapon max hp, +1 weapon parry\n\nUnlocks at level 25"
+          }
+        }
+      },
+      "all": {
+        "list": [
+          {
+            "id": "catalog-bash",
+            "text": "Bash 2/8 Learned, can rank up",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-sword-mastery",
+            "text": "Sword Mastery Ready to unlock for an ability point",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-heroic-strike",
+            "text": "Heroic Strike Unlocks at level 3",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-outrage",
+            "text": "Outrage Unlocks at level 5",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-parry",
+            "text": "Parry Unlocks at level 5",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-battle-fervor",
+            "text": "Battle Fervor Unlocks at level 10",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-war-cry",
+            "text": "War Cry Unlocks at level 10",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-adrenaline-rush",
+            "text": "Adrenaline Rush Unlocks at level 15",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-cleave",
+            "text": "Cleave Unlocks at level 18",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-double-attack",
+            "text": "Double Attack Unlocks at level 20",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-riposte",
+            "text": "Riposte Unlocks at level 20",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-seasoned-fighter",
+            "text": "Seasoned Fighter Unlocks at level 25",
+            "title": null,
+            "aria": null
+          },
+          {
+            "id": "catalog-enraged-regeneration",
+            "text": "Enraged Regeneration Unlocks at level 30",
+            "title": null,
+            "aria": null
+          }
+        ]
+      },
+      "learned": {
+        "list": []
+      }
+    }
+  },
+  "errors": [],
+  "stateNames": [
+    "before",
+    "on",
+    "off",
+    "gainsLater",
+    "characterOpen",
+    "tabs"
+  ]
+}

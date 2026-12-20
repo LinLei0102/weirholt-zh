@@ -1,0 +1,458 @@
+{
+  "capturedAt": "2026-12-19T13:38:41.854Z",
+  "artifact": {
+    "path": "userscript/weirholt-zh.user.js",
+    "bytes": 534522,
+    "sha256": "2858b70ed49df72b4136f396438a1566bc88eb25e170db8e2feed95799e90e8f"
+  },
+  "mode": "live authenticated /play/634: separate raw page and built-userscript page; new log rows, skill options and all area cards injected into the overlay page (actual gameplay did not deliberately trigger every message)",
+  "errors": [],
+  "raw": {
+    "apiPresent": false,
+    "scene": "Spruce Wood",
+    "desc": "Black spruce, close and dark, hung with old man's beard.",
+    "descClass": "mt-0.5 line-clamp-2 text-xs text-base-content/60",
+    "coords": "13, 9",
+    "zone": "Tamarack Reach"
+  },
+  "actual": {
+    "runtime": "1.0.16",
+    "enabled": true,
+    "scene": "云杉林",
+    "desc": "黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。",
+    "descTitle": "黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。",
+    "descClass": "mt-0.5 line-clamp-2 text-xs text-base-content/60",
+    "coords": "13, 9",
+    "zone": "落叶松原"
+  },
+  "injected": {
+    "texts": {
+      "rage": "你的怒气不足，无法使用重击（需要 10 点）。",
+      "rotation": "技能循环已保存：1 条规则。",
+      "wounded": "赤狐受了伤。这应该很轻松。",
+      "barely": "云杉松鸡已经快站不稳了。这应该很轻松。",
+      "learned": "你已学会英勇打击！",
+      "footer": "已学会。15 怒气，瞬发。第 1 阶 / 共 8 阶。",
+      "appears": "雪鞋兔出现了。",
+      "done": "《环剥松林》已经完成：去找老伊索尔德交付。",
+      "consume": "你吃下了面包，恢复了 30 点生命值。",
+      "full": "你还很饱（还需 8.0 秒）。",
+      "crit": "你的重击暴击了豪猪，造成 14 点伤害！"
+    },
+    "areas": [
+      {
+        "title": "杰克松岭",
+        "desc": "瘦土上长着细瘦的松树。风从这里钻进来。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "霜覆空地",
+        "desc": "枯草与柳兰的茎秆上，覆着一层白霜。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "雪原",
+        "desc": "雪深及膝，表面结了一层硬壳。往上去的脚印只有你这一串。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "落叶松苔沼",
+        "desc": "金针落叶松下铺着苔藓，踩上去软得像床垫。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "焦木林",
+        "desc": "焦黑的树干成排立着。四周已经挖了一圈沟。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "赶牲口巷",
+        "desc": "编条篱笆之间是被踩实的泥路，宽得足以赶羊通过。它从镇子的南街一直通到集市广场。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "集市广场",
+        "desc": "经年累月的秋日集市，把这片平地上的草踩出了一大片光秃秃的圆圈。有人在中央周围钉下木桩、拉起绳子，又往门柱上钉了一块记名的木板。板上的粉笔字还很新。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "东门",
+        "desc": "城门关着。一根横梁落下，被人用钉子固定住了。横梁在这一侧。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "市政官之家",
+        "desc": "一本账簿摊开在住户名单那一页。页面最后三分之一空着。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "面包师之家",
+        "desc": "发面盆上还蒙着布。面团涨起、塌陷，已经风干了。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "商人之家",
+        "desc": "镇上最好的椅子围着冷掉的壁炉摆成一圈。灰泥墙上有几块颜色较浅的方印，那里曾挂过什么大东西，钉子还留在上面。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "旧登记处",
+        "desc": "空荡荡的架子一直顶到房梁。灰尘里留着账簿被搬走后的一圈圈印痕。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "教堂司事之家",
+        "desc": "门边摆着一排靴子，从大到小。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "布拉诺克铁匠铺",
+        "desc": "灼热的锻炉散发着滚滚热浪。刀剑与头盔挂在墙边的钩子上。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "国王猎道",
+        "desc": "国王猎场的大道，自北向南笔直如尺。旧日的蹄印、旧日的车辙之上，又压着一道长长的平滑犁沟——那是某个没有脚的东西留下的。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "雄鹿渡",
+        "desc": "猎道从铺过石的浅滩涉水而过。水边的滩岸上刻着长长的沟痕，像是有什么沉重的东西被来回拖过许多次。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "母亲之坑",
+        "desc": "坑口宽得像一个集市广场，坑壁被某个极其庞大的东西磨得光滑如镜。坑里盘满了一圈又一圈的东西，正在蠕动。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "坑缘",
+        "desc": "坑口周围的地面支离破碎。四周钉着四十根铁桩，桩眼上穿过一根编皮粗索。粗索已被绷紧，扯向坑中央，有几根铁桩甚至被拔了出来。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      }
+    ],
+    "options": [
+      "英勇打击（技能）",
+      "重击（技能）",
+      "战吼（技能）",
+      "肾上腺素激增（技能）",
+      "顺劈斩（技能）",
+      "狂怒再生（技能）"
+    ],
+    "titleAttr": "英勇打击（技能）",
+    "stunnedClass": "badge uppercase bg-sky-500",
+    "critDamage": "14",
+    "critClass": "damage-number font-bold text-stone-100",
+    "critTitle": "物理伤害",
+    "critChildren": 1,
+    "critSpans": 2
+  },
+  "restored": {
+    "texts": {
+      "rage": "You don't have enough rage for Bash (it costs 10).",
+      "rotation": "Rotation saved: 1 rule.",
+      "wounded": "The Red Fox is wounded. It should be easy.",
+      "barely": "The Spruce Grouse is barely standing. It should be easy.",
+      "learned": "You have learned Heroic Strike!",
+      "footer": "Learned. 15 rage, instant. Rank 1/8.",
+      "appears": "A Snowshoe Hare appears.",
+      "done": "The Girdled Pines is done: hand it in to Old Ysolde.",
+      "consume": "You consume the Bread and recover 30 health.",
+      "full": "You're still full (8.0s).",
+      "crit": "Your Bash critically hits the Porcupine for 14 damage!"
+    },
+    "areas": [
+      {
+        "title": "Jack Pine Ridge",
+        "desc": "Thin pines on thin soil. The wind gets in here.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "Frosted Clearing",
+        "desc": "Dead grass and fireweed stalks, white with frost.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "Snowfield",
+        "desc": "Knee-deep snow, crusted. Your tracks are the only ones going up.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "Tamarack Muskeg",
+        "desc": "Gold-needled tamarack over moss that gives underfoot like a mattress.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The Burnt Stand",
+        "desc": "Charred trunks stand in rows. A ditch has been dug all the way round.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "Drovers' Lane",
+        "desc": "Trodden mud between wattle hurdles, wide enough to drive sheep down. It runs from the town's south street to the fair field.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The Fair Field",
+        "desc": "Flat grass worn bare in a wide circle by years of autumn fairs. Someone has hammered stakes around the middle and roped them off, and nailed a board to the gatepost for names. The chalk on it is fresh.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "East Gate",
+        "desc": "The gate is shut. A beam has been dropped across it and nailed in place. The beam is on this side.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The Alderman's House",
+        "desc": "A ledger lies open at a list of households. The last third of the page is blank.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The Baker's House",
+        "desc": "Proving bowls sit under their cloths. The dough rose, fell and dried.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The Merchant's House",
+        "desc": "The best chairs in town, drawn up round a cold hearth. Paler squares on the plaster where something large hung, and the nails still above them.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The Old Registry",
+        "desc": "Empty shelves to the rafters. Dust marks the outlines of ledgers that were carried away.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The Sexton's House",
+        "desc": "Boots stand by the door in a row, largest to smallest.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "Brannoc's Forge",
+        "desc": "Heat rolls off a glowing forge. Blades and helms hang from hooks along the wall.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The King's Ride",
+        "desc": "The great ride of the Chase, straight as a rule from north to south. Old hoof marks, old wheel marks, and over them a long smooth furrow left by something with no feet.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The Hart's Ford",
+        "desc": "The ride crosses the water on a paved ford. Beside the stones the bank is scored in long grooves, as if something heavy had been dragged across, many times.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The Mother's Pit",
+        "desc": "A pit as wide as a market square, its sides worn glassy by the turning of something very large. Something fills it, coil on coil, and moves.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "The Pit's Rim",
+        "desc": "Broken ground round the lip of a pit. Iron stakes are driven in all the way round, forty of them, with a hawser of plaited hide run through the eyes. The hawser has been dragged taut toward the middle, and some of the stakes have come out.",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      }
+    ],
+    "options": [
+      "Heroic Strike (skill)",
+      "Bash (skill)",
+      "War Cry (skill)",
+      "Adrenaline Rush (skill)",
+      "Cleave (skill)",
+      "Enraged Regeneration (skill)"
+    ],
+    "titleAttr": "Heroic Strike (skill)",
+    "stunnedClass": "badge uppercase bg-sky-500",
+    "critDamage": "14",
+    "critClass": "damage-number font-bold text-stone-100",
+    "critTitle": "Physical damage",
+    "critChildren": 1,
+    "critSpans": 4
+  },
+  "relocalized": {
+    "texts": {
+      "rage": "你的怒气不足，无法使用重击（需要 10 点）。",
+      "rotation": "技能循环已保存：1 条规则。",
+      "wounded": "赤狐受了伤。这应该很轻松。",
+      "barely": "云杉松鸡已经快站不稳了。这应该很轻松。",
+      "learned": "你已学会英勇打击！",
+      "footer": "已学会。15 怒气，瞬发。第 1 阶 / 共 8 阶。",
+      "appears": "雪鞋兔出现了。",
+      "done": "《环剥松林》已经完成：去找老伊索尔德交付。",
+      "consume": "你吃下了面包，恢复了 30 点生命值。",
+      "full": "你还很饱（还需 8.0 秒）。",
+      "crit": "你的重击暴击了豪猪，造成 14 点伤害！"
+    },
+    "areas": [
+      {
+        "title": "杰克松岭",
+        "desc": "瘦土上长着细瘦的松树。风从这里钻进来。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "霜覆空地",
+        "desc": "枯草与柳兰的茎秆上，覆着一层白霜。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "雪原",
+        "desc": "雪深及膝，表面结了一层硬壳。往上去的脚印只有你这一串。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "落叶松苔沼",
+        "desc": "金针落叶松下铺着苔藓，踩上去软得像床垫。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "焦木林",
+        "desc": "焦黑的树干成排立着。四周已经挖了一圈沟。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "赶牲口巷",
+        "desc": "编条篱笆之间是被踩实的泥路，宽得足以赶羊通过。它从镇子的南街一直通到集市广场。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "集市广场",
+        "desc": "经年累月的秋日集市，把这片平地上的草踩出了一大片光秃秃的圆圈。有人在中央周围钉下木桩、拉起绳子，又往门柱上钉了一块记名的木板。板上的粉笔字还很新。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "东门",
+        "desc": "城门关着。一根横梁落下，被人用钉子固定住了。横梁在这一侧。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "市政官之家",
+        "desc": "一本账簿摊开在住户名单那一页。页面最后三分之一空着。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "面包师之家",
+        "desc": "发面盆上还蒙着布。面团涨起、塌陷，已经风干了。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "商人之家",
+        "desc": "镇上最好的椅子围着冷掉的壁炉摆成一圈。灰泥墙上有几块颜色较浅的方印，那里曾挂过什么大东西，钉子还留在上面。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "旧登记处",
+        "desc": "空荡荡的架子一直顶到房梁。灰尘里留着账簿被搬走后的一圈圈印痕。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "教堂司事之家",
+        "desc": "门边摆着一排靴子，从大到小。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "布拉诺克铁匠铺",
+        "desc": "灼热的锻炉散发着滚滚热浪。刀剑与头盔挂在墙边的钩子上。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "国王猎道",
+        "desc": "国王猎场的大道，自北向南笔直如尺。旧日的蹄印、旧日的车辙之上，又压着一道长长的平滑犁沟——那是某个没有脚的东西留下的。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "雄鹿渡",
+        "desc": "猎道从铺过石的浅滩涉水而过。水边的滩岸上刻着长长的沟痕，像是有什么沉重的东西被来回拖过许多次。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "母亲之坑",
+        "desc": "坑口宽得像一个集市广场，坑壁被某个极其庞大的东西磨得光滑如镜。坑里盘满了一圈又一圈的东西，正在蠕动。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      },
+      {
+        "title": "坑缘",
+        "desc": "坑口周围的地面支离破碎。四周钉着四十根铁桩，桩眼上穿过一根编皮粗索。粗索已被绷紧，扯向坑中央，有几根铁桩甚至被拔了出来。",
+        "descClass": "italic text-stone-400",
+        "titleClass": "font-bold text-stone-100"
+      }
+    ],
+    "options": [
+      "英勇打击（技能）",
+      "重击（技能）",
+      "战吼（技能）",
+      "肾上腺素激增（技能）",
+      "顺劈斩（技能）",
+      "狂怒再生（技能）"
+    ],
+    "titleAttr": "英勇打击（技能）",
+    "stunnedClass": "badge uppercase bg-sky-500",
+    "critDamage": "14",
+    "critClass": "damage-number font-bold text-stone-100",
+    "critTitle": "物理伤害",
+    "critChildren": 1,
+    "critSpans": 2
+  },
+  "checks": {
+    "rawApiAbsent": true,
+    "samePlace": true,
+    "actualAreaTranslated": true,
+    "dynWait": true,
+    "zhInjected": true,
+    "zhRelocalized": true,
+    "enRestored": true
+  },
+  "ok": true
+}

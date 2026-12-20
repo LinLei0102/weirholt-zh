@@ -1,0 +1,470 @@
+Weirholt
+Wiki
+Changelog
+Register
+Log in
+Wiki
+Recipes
+What each crafting station makes, and what it takes.
+Overview
+Items
+Recipes
+Quests
+Furnace
+Anvil
+Sawpit
+Workbench
+Kiln
+Mason's Bench
+Tanning Rack
+Loom
+Alchemy Bench
+Hearth
+Furnace
+Recipe
+Needs
+Takes
+Makes
+Copper Bar
+Smelting 1
+1 Coal, 2 Copper Ore
+1 Copper Bar
+Bronze Bar
+Smelting 5
+1 Coal, 1 Copper Ore, 1 Tin Ore
+1 Bronze Bar
+Iron Bar
+Smelting 15
+2 Coal, 2 Iron Ore
+1 Iron Bar
+Steel Bar
+Smelting 25
+2 Coal, 1 Iron Bar
+1 Steel Bar
+Anvil
+Recipe
+Needs
+Takes
+Makes
+Nails
+Smithing 1
+· hammer
+1 Copper Bar
+5 Nails
+Rivets
+Smithing 5
+· hammer
+1 Bronze Bar
+5 Rivets
+Bronze Dagger
+Smithing 6
+· hammer
+1 Bronze Bar, 1 Grips
+1 Bronze Dagger
+Bronze Axe
+Smithing 8
+· hammer
+3 Bronze Bar, 1 Handles
+1 Bronze Axe
+Bronze Chisel
+Smithing 8
+· hammer
+3 Bronze Bar, 1 Handles
+1 Bronze Chisel
+Bronze Hammer
+Smithing 8
+· hammer
+3 Bronze Bar, 1 Handles
+1 Bronze Hammer
+Bronze Knife
+Smithing 8
+· hammer
+3 Bronze Bar, 1 Handles
+1 Bronze Knife
+Bronze Needle
+Smithing 8
+· hammer
+3 Bronze Bar, 1 Handles
+1 Bronze Needle
+Bronze Pestle
+Smithing 8
+· hammer
+3 Bronze Bar, 1 Handles
+1 Bronze Pestle
+Bronze Pickaxe
+Smithing 8
+· hammer
+3 Bronze Bar, 1 Handles
+1 Bronze Pickaxe
+Bronze Saw
+Smithing 8
+· hammer
+3 Bronze Bar, 1 Handles
+1 Bronze Saw
+Bronze Shovel
+Smithing 8
+· hammer
+3 Bronze Bar, 1 Handles
+1 Bronze Shovel
+Bronze Sickle
+Smithing 8
+· hammer
+3 Bronze Bar, 1 Handles
+1 Bronze Sickle
+Bronze Sword
+Smithing 10
+· hammer
+3 Bronze Bar, 1 Grips, 2 Rivets
+1 Bronze Sword
+Hinges
+Smithing 10
+· hammer
+2 Bronze Bar, 2 Rivets
+1 Hinges
+Bronze Helm
+Smithing 12
+· hammer
+3 Bronze Bar, 2 Rivets, 1 Straps
+1 Bronze Helm
+Bronze Gauntlets
+Smithing 14
+· hammer
+2 Bronze Bar, 1 Leather, 2 Rivets
+1 Bronze Gauntlets
+Iron Axe
+Smithing 18
+· hammer
+1 Handles, 3 Iron Bar
+1 Iron Axe
+Iron Chisel
+Smithing 18
+· hammer
+1 Handles, 3 Iron Bar
+1 Iron Chisel
+Iron Hammer
+Smithing 18
+· hammer
+1 Handles, 3 Iron Bar
+1 Iron Hammer
+Iron Knife
+Smithing 18
+· hammer
+1 Handles, 3 Iron Bar
+1 Iron Knife
+Iron Needle
+Smithing 18
+· hammer
+1 Handles, 3 Iron Bar
+1 Iron Needle
+Iron Pestle
+Smithing 18
+· hammer
+1 Handles, 3 Iron Bar
+1 Iron Pestle
+Iron Pickaxe
+Smithing 18
+· hammer
+1 Handles, 3 Iron Bar
+1 Iron Pickaxe
+Iron Saw
+Smithing 18
+· hammer
+1 Handles, 3 Iron Bar
+1 Iron Saw
+Iron Shovel
+Smithing 18
+· hammer
+1 Handles, 3 Iron Bar
+1 Iron Shovel
+Iron Sickle
+Smithing 18
+· hammer
+1 Handles, 3 Iron Bar
+1 Iron Sickle
+Iron Sword
+Smithing 20
+· hammer
+1 Grips, 3 Iron Bar, 2 Rivets
+1 Iron Sword
+Iron Helm
+Smithing 22
+· hammer
+3 Iron Bar, 2 Rivets, 1 Straps
+1 Iron Helm
+Chainmail Shirt
+Smithing 25
+· hammer
+5 Iron Bar, 1 Linen, 10 Rivets
+1 Chainmail Shirt
+Steel Axe
+Smithing 28
+· hammer
+1 Handles, 3 Steel Bar
+1 Steel Axe
+Steel Chisel
+Smithing 28
+· hammer
+1 Handles, 3 Steel Bar
+1 Steel Chisel
+Steel Hammer
+Smithing 28
+· hammer
+1 Handles, 3 Steel Bar
+1 Steel Hammer
+Steel Knife
+Smithing 28
+· hammer
+1 Handles, 3 Steel Bar
+1 Steel Knife
+Steel Needle
+Smithing 28
+· hammer
+1 Handles, 3 Steel Bar
+1 Steel Needle
+Steel Pestle
+Smithing 28
+· hammer
+1 Handles, 3 Steel Bar
+1 Steel Pestle
+Steel Pickaxe
+Smithing 28
+· hammer
+1 Handles, 3 Steel Bar
+1 Steel Pickaxe
+Steel Saw
+Smithing 28
+· hammer
+1 Handles, 3 Steel Bar
+1 Steel Saw
+Steel Shovel
+Smithing 28
+· hammer
+1 Handles, 3 Steel Bar
+1 Steel Shovel
+Steel Sickle
+Smithing 28
+· hammer
+1 Handles, 3 Steel Bar
+1 Steel Sickle
+Sawpit
+Recipe
+Needs
+Takes
+Makes
+Pine Planks
+Carpentry 1
+· saw
+2 Pine Logs
+2 Planks
+Spruce Planks
+Carpentry 5
+· saw
+2 Spruce Logs
+3 Planks
+Spruce Beam
+Carpentry 8
+· saw
+4 Spruce Logs
+1 Beams
+Tamarack Beams
+Carpentry 15
+· saw
+3 Tamarack Logs
+2 Beams
+Oak Planks
+Carpentry 30
+· saw
+2 Oak Logs
+2 Oak Planks
+Workbench
+Recipe
+Needs
+Takes
+Makes
+Pine Handles
+Carpentry 3
+· saw
+1 Pine Logs
+2 Handles
+Training Shield
+Carpentry 4
+· saw
+4 Nails, 3 Planks
+1 Training Shield
+Tanning Bark
+Carpentry 6
+· saw
+1 Spruce Logs
+2 Tanning Bark
+Pine Shield
+Carpentry 10
+· saw
+6 Nails, 4 Planks, 1 Straps
+1 Pine Shield
+Hazel Handles
+Carpentry 20
+· saw
+1 Hazel Rods
+4 Handles
+Kite Shield
+Carpentry 32
+· saw
+2 Iron Bar, 4 Oak Planks, 6 Rivets, 1 Straps
+1 Kite Shield
+Kiln
+Recipe
+Needs
+Takes
+Makes
+Charcoal
+Masonry 1
+3 Pine Logs
+2 Charcoal
+Bricks
+Masonry 8
+1 Charcoal, 2 Clay
+4 Bricks
+Clay Vials
+Masonry 12
+1 Charcoal, 1 Clay, 1 Sand
+2 Clay Vials
+Mason's Bench
+Recipe
+Needs
+Takes
+Makes
+Cut Stone
+Masonry 1
+· chisel
+2 Stone
+1 Cut Stone
+Mortar
+Masonry 5
+· chisel
+1 Clay, 1 Dirt, 1 Sand
+2 Mortar
+Tanning Rack
+Recipe
+Needs
+Takes
+Makes
+Boar Leather
+Leatherworking 1
+· knife
+1 Boar Hide, 1 Tanning Bark
+1 Leather
+Straps
+Leatherworking 3
+· knife
+1 Leather
+3 Straps
+Leather Gloves
+Leatherworking 4
+· knife
+2 Leather, 1 Linen Thread
+1 Leather Gloves
+Wolf Leather
+Leatherworking 5
+· knife
+1 Tanning Bark, 2 Wolf Pelt
+2 Leather
+Leather Cap
+Leatherworking 6
+· knife
+2 Leather, 1 Linen Thread
+1 Leather Cap
+Grips
+Leatherworking 8
+· knife
+1 Leather
+3 Grips
+Leather Leggings
+Leatherworking 10
+· knife
+3 Leather, 2 Linen Thread
+1 Leather Leggings
+Deer Leather
+Leatherworking 12
+· knife
+1 Red Deer Hide, 1 Tanning Bark
+2 Leather
+Loom
+Recipe
+Needs
+Takes
+Makes
+Linen Thread
+Tailoring 1
+· needle
+2 Flax
+2 Linen Thread
+Rope
+Tailoring 3
+· needle
+3 Nettle
+1 Rope
+Linen
+Tailoring 5
+· needle
+3 Linen Thread
+1 Linen
+Novice Robe
+Tailoring 8
+· needle
+3 Linen, 2 Linen Thread
+1 Novice Robe
+Alchemy Bench
+Recipe
+Needs
+Takes
+Makes
+Minor Healing Potion
+Alchemy 1
+· pestle
+1 Clay Vials, 3 Nettle
+1 Minor Healing Potion
+Minor Mana Potion
+Alchemy 5
+· pestle
+1 Clay Vials, 1 Nettle, 1 Slime Gel
+1 Minor Mana Potion
+Healing Potion
+Alchemy 15
+· pestle
+2 Bog Myrtle, 1 Clay Vials, 2 Slime Gel, 4 Yarrow
+1 Healing Potion
+Mana Potion
+Alchemy 20
+· pestle
+3 Bog Myrtle, 1 Clay Vials, 2 Slime Gel, 2 Yarrow
+1 Mana Potion
+Greater Healing Potion
+Alchemy 30
+· pestle
+1 Bear Claw, 2 Bog Myrtle, 1 Clay Vials, 3 Wintergreen
+1 Greater Healing Potion
+Hearth
+Recipe
+Needs
+Takes
+Makes
+Roast Meat
+Cooking 1
+1 Pine Logs, 1 Raw Meat
+1 Roast Meat
+Nettle Soup
+Cooking 5
+2 Nettle, 1 Pine Logs, 1 Raw Meat
+1 Nettle Soup
+Venison Roast
+Cooking 8
+1 Pine Logs, 1 Venison
+2 Roast Meat
+Myrtle-Smoked Venison
+Cooking 18
+2 Bog Myrtle, 1 Charcoal, 1 Venison
+1 Myrtle-Smoked Venison
+We can't find the internet
+Attempting to reconnect
+Something went wrong!
+Attempting to reconnect

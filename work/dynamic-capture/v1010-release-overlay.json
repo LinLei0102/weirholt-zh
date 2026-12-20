@@ -1,0 +1,222 @@
+{
+  "capturedAt": "2026-12-19T09:39:05.884Z",
+  "cid": "634",
+  "userscript": "v1.0.10 overlay",
+  "states": {
+    "base": {
+      "channel": {
+        "textContent": "\n        输入（默认频道： 说)\n      ",
+        "innerText": "输入（默认频道： 说)",
+        "html": "<label for=\"command-input\" class=\"text-base-content/60 max-lg:sr-only\">\n        输入（默认频道： <span id=\"channel\" class=\"text-base-content\">说</span>)\n      </label>"
+      },
+      "api": {
+        "version": "1.0.10",
+        "enabled": true
+      }
+    },
+    "channelSwitch": {
+      "bcCount": 1
+    },
+    "channelBroadcast": {
+      "channel": {
+        "textContent": "\n        输入（默认频道： 广播)\n      ",
+        "innerText": "输入（默认频道： 广播)",
+        "html": "<label for=\"command-input\" class=\"text-base-content/60 max-lg:sr-only\">\n        输入（默认频道： <span id=\"channel\" class=\"text-base-content\">广播</span>)\n      </label>"
+      }
+    },
+    "inventoryText": "维尔霍尔特\n· Wayfareradte\n排行榜\n统计\n传送\n更多\n延迟：938 毫秒\n更新\n新\n百科\nDiscord\n退出\n状态：WAYFARERADTE\n66 / 66\n0 / 100\n55.24%\n角色\n概览\n公会\n效果\n队伍\n2 级\n战士\n经验\n116 (55.24%)\n下一级\n210\n1 点属性可分配\n角色\n力量\n16\n体质\n14\n敏捷\n11\n智力\n6\n智慧\n7\n魅力\n9\n伤害\n8 - 15\n护甲\n13\n武器\n生锈长剑\n攻击速度\n4.3 秒\n命中\n74\n闪避\n10%\n暴击\n5%\n金币\n14\n菜单\n背包\n角色\n2\n点可分配\n任务\n查看\n无持续法术效果\n云杉林\n北\n南\n东\n西\n\n黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。\n\n赤狐向北边游荡而去。\n\n云杉松鸡 在这里。×2\n\n赤狐 在这里。\n\n云杉林\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：1 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n落叶松原\n21, 5\n▶\n云杉林\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n生物\n2\n1\n等级\n1\n云杉松鸡\n×2\n100%\n背包 · Wayfareradte\n装备\n工具\n材料\n5\n已装备\n伤害 8-15 · 护甲 13\n主手\n生锈长剑\n卸下\n副手\n空\n头部\n空\n胸部\n锁子甲衫\n卸下\n手部\n空\n腿部\n空\n脚部\n破旧靴子\n卸下\n戒指\n空\n背包\n2\n任意属性\n力量\n体质\n敏捷\n智力\n智慧\n魅力\n命中\n闪避\n暴击率\n攻击速度\n伤害\n护甲\n格挡\n招架\n反击\n连击\n吸收\n最大生命\n每 10 点武器熟练度提供的最大生命\n每 100 点武器熟练度提供的招架\n持续伤害暴击率（千分点）\n持续伤害暴击伤害\n战斗中法力回复\n每 5 秒回复生命\n每 5 秒回复法力\n灵体\n灵体持续时间\n灵体强度\n灵体消散时的法术伤害\n仇恨\n降低治疗产生的仇恨\n全部\n武器\n护甲\n消耗品\n烤马铃薯\n消耗品\n使用\n皮帽\n头部\n穿戴\n烤马铃薯\n\n消耗品\n\n恢复 12 点生命\n\n外皮焦脆，内里绵软。\n使用",
+    "gearSelections": [
+      {
+        "name": "烤马铃薯",
+        "title": null,
+        "detail": "烤马铃薯\n\n消耗品\n\n恢复 12 点生命\n\n外皮焦脆，内里绵软。\n使用"
+      },
+      {
+        "name": "锁子甲衫",
+        "title": null,
+        "detail": "锁子甲衫\n\n胸部 · 装备在胸部 · 仅限战士和牧师\n\n护甲\n5\n沉重、吵闹，却让人格外安心。\n卸下"
+      },
+      {
+        "name": "锁子甲衫",
+        "title": null,
+        "detail": "锁子甲衫\n\n胸部 · 装备在胸部 · 仅限战士和牧师\n\n护甲\n5\n沉重、吵闹，却让人格外安心。\n卸下"
+      },
+      {
+        "name": "破旧靴子",
+        "title": null,
+        "detail": "破旧靴子\n\n脚部 · 装备在脚部\n\n护甲\n1\n它们已经走过很长很长的路了。\n卸下"
+      },
+      {
+        "name": "皮帽",
+        "title": null,
+        "detail": "皮帽\n\n头部\n\n头部装备栏为空\n\n护甲\n1\n+1\n聊胜于无。\n穿戴"
+      }
+    ],
+    "tools": {
+      "tab": "工具",
+      "empty": "没有备用工具。铁匠有售。",
+      "emptyHtml": "<li id=\"tool-backpack-empty\" class=\"rounded-md border border-dashed border-base-content/15 p-3 text-center text-xs italic text-base-content/50\">\n        没有备用工具。铁匠有售。\n      </li>",
+      "tier": "铜",
+      "unequip": "卸下",
+      "unequipTitle": null,
+      "section": "斧 · 伐木\n伐木斧\n铜\n卸下\n镐 · 采矿\n矿工镐\n铜\n卸下\n铲 · 挖掘\n挖掘工的铲子\n铜\n卸下\n锤 · 锻造\n铁匠锤\n铜\n卸下\n锯 · 木工\n木工锯\n铜\n卸下\n凿 · 石工\n石匠凿\n铜\n卸下\n镰 · 草药学\n草药师镰刀\n铜\n卸下\n刀 · 制皮\n剥皮刀\n铜\n卸下\n针 · 裁缝\n裁缝针\n铜\n卸下\n杵 · 炼金术\n草药师研杵\n铜\n卸下"
+    },
+    "materials": {
+      "loot": "战利品\n4\n生肉\n×6\n野兔皮\n×5\n松鸡羽毛\n×3\n狐皮\n×1",
+      "heading": "战利品\n4"
+    },
+    "rotationRule": {
+      "text": "1\n施放\n选择技能或法术\n重击\n只要就绪就施放。\n条件",
+      "selectLabel": "规则 1：施放什么",
+      "options": [
+        "选择技能或法术",
+        "重击"
+      ],
+      "buttons": [
+        {
+          "id": "rotation-rule-0-up",
+          "title": "更重要",
+          "aria": "将规则 1 上移",
+          "text": ""
+        },
+        {
+          "id": "rotation-rule-0-down",
+          "title": "不太重要",
+          "aria": "将规则 1 下移",
+          "text": ""
+        },
+        {
+          "id": "rotation-rule-0-remove",
+          "title": "移除此规则",
+          "aria": "移除规则 1",
+          "text": ""
+        },
+        {
+          "id": "rotation-rule-0-add-condition",
+          "title": null,
+          "aria": null,
+          "text": "条件"
+        }
+      ]
+    },
+    "rotationCondition": {
+      "text": "如果\n我的生命值%\n我的怒气值%\n目标的生命值%\n房间内的敌人\n正在攻击我的敌人\n我召唤出的精魂\n目标身上该效果的剩余秒数\n目标身上该效果的层数\n我身上该效果的剩余秒数\n我身上该效果的层数\n此处的队伍成员\n某位队伍成员的生命值%\n某位队伍成员身上该效果的剩余秒数\n<\n≤\n>\n≥\n=",
+      "html": "<div id=\"rotation-rule-0-condition-0\" class=\"ml-8 flex flex-wrap items-start gap-x-2\">\n          <span class=\"mt-2.5 w-7 shrink-0 text-xs font-semibold uppercase tracking-wide text-base-content/60\">\n            如果\n          </span>\n          <div class=\"min-w-40 flex-1\">\n            <div data-phx-id=\"m120-phx-GPKeOcBLqrSSGjVi\" phx-r=\"\" class=\"fieldset mb-2\">\n  <label for=\"rotation-rule-0-condition-0-subject\">\n    \n    <select id=\"rotation-rule-0-condition-0-subject\" name=\"rotation[rules][0][conditions][0][subject]\" class=\"select select-sm w-full\" aria-label=\"观察什么\">\n      \n      <option selected=\"\" value=\"hp\">我的生命值%</option><option value=\"mp\">我的怒气值%</option><option value=\"target_hp\">目标的生命值%</option><option value=\"enemies\">房间内的敌人</option><option value=\"attackers\">正在攻击我的敌人</option><option value=\"spirits\">我召唤出的精魂</option><option value=\"target_time\">目标身上该效果的剩余秒数</option><option value=\"target_stacks\">目标身上该效果的层数</option><option value=\"self_time\">我身上该效果的剩余秒数</option><option value=\"self_stacks\">我身上该效果的层数</option><option value=\"group_size\">此处的队伍成员</option><option value=\"group_hp\">某位队伍成员的生命值%</option><option value=\"group_time\">某位队伍成员身上该效果的剩余秒数</option>\n    </select>\n  </label>\n  \n</div>\n          </div>\n          \n          <div class=\"w-16 shrink-0\">\n            <div data-phx-id=\"m121-phx-GPKeOcBLqrSSGjVi\" phx-r=\"\" class=\"fieldset mb-2\">\n  <label for=\"rotation-rule-0-condition-0-op\">\n    \n    <select id=\"rotation-rule-0-condition-0-op\" name=\"rotation[rules][0][conditions][0][op]\" class=\"select select-sm w-full\" aria-label=\"比较\">\n      \n      <option selected=\"\" value=\"lt\">&lt;</option><option value=\"lte\">≤</option><option value=\"gt\">&gt;</option><option value=\"gte\">≥</option><option value=\"eq\">=</option>\n    </select>\n  </label>\n  \n</div>\n          </div>\n          <div class=\"w-20 shrink-0\">\n            <div data-phx-id=\"m122-phx-GPKeOcBLqrSSGjVi\" phx-r=\"\" class=\"fieldset mb-2\">\n  <label for=\"rotation-rule-0-condition-0-value\">\n    \n    <input type=\"number\" name=\"rotation[rules][0][conditions][0][value]\" id=\"rotation-rule-0-condition-0-value\" value=\"50\" class=\"input input-sm w-full\" max=\"999\" min=\"0\" aria-label=\"数值\">\n  </label>\n  \n</div>\n          </div>\n          <button type=\"button\" id=\"rotation-rule-0-condition-0-remove\" phx-click=\"rotation_remove_condition\" phx-value-rule=\"0\" phx-value-condition=\"0\" class=\"btn btn-ghost btn-xs btn-square mt-1 hover:text-error\" title=\"移除此条件\" aria-label=\"移除此条件\">\n            <span data-phx-id=\"m123-phx-GPKeOcBLqrSSGjVi\" phx-r=\"\" class=\"hero-x-mark-micro size-4\"></span>\n          </button>\n        </div>",
+      "subjectLabel": "观察什么",
+      "subjectOptions": [
+        "我的生命值%",
+        "我的怒气值%",
+        "目标的生命值%",
+        "房间内的敌人",
+        "正在攻击我的敌人",
+        "我召唤出的精魂",
+        "目标身上该效果的剩余秒数",
+        "目标身上该效果的层数",
+        "我身上该效果的剩余秒数",
+        "我身上该效果的层数",
+        "此处的队伍成员",
+        "某位队伍成员的生命值%",
+        "某位队伍成员身上该效果的剩余秒数"
+      ],
+      "opLabel": "比较",
+      "valueLabel": "数值",
+      "removeTitle": "移除此条件",
+      "removeAria": "移除此条件"
+    },
+    "rotationEffect": {
+      "exists": true,
+      "label": "哪种效果",
+      "options": [
+        "哪种效果",
+        "重击"
+      ]
+    },
+    "combatStart": {
+      "mobs": 3,
+      "text": "维尔霍尔特\n· Wayfareradte\n排行榜\n统计\n传送\n更多\n延迟：527 毫秒\n更新\n新\n百科\nDiscord\n退出\n\n维尔霍尔特\n\n欢迎， Wayfareradte.\n\n落叶松原 · 1 名冒险者在线\n\n状态：WAYFARERADTE\n66 / 66\n0 / 100\n55.24%\n角色\n概览\n公会\n效果\n队伍\n2 级\n战士\n经验\n116 (55.24%)\n下一级\n210\n1 点属性可分配\n角色\n力量\n16\n体质\n14\n敏捷\n11\n智力\n6\n智慧\n7\n魅力\n9\n伤害\n8 - 15\n护甲\n13\n武器\n生锈长剑\n攻击速度\n4.3 秒\n命中\n74\n闪避\n10%\n暴击\n5%\n金币\n14\n菜单\n背包\n角色\n2\n点可分配\n任务\n查看\n无持续法术效果\n云杉林\n北\n南\n东\n西\n\n黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。\n\n云杉松鸡 在这里。×2\n\n云杉林\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：1 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n落叶松原\n21, 5\n▶\n云杉林\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n生物\n2\n1\n等级\n1\n云杉松鸡\n×2\n100%"
+    },
+    "examineLogs": {
+      "lines": [
+        "云杉松鸡状态绝佳。这应该很轻松。",
+        "云杉松鸡（1 级）。一只肥嘟嘟、不慌不忙的鸟，任你径直走到它跟前。"
+      ],
+      "target": "无目标"
+    },
+    "combatLogs": [
+      "赤狐向北边游荡而去。",
+      "云杉松鸡向西边游荡而去。",
+      "赤狐从北边游荡进来。",
+      "云杉松鸡向北边游荡而去。",
+      "云杉松鸡状态绝佳。这应该很轻松。",
+      "云杉松鸡（1 级）。一只肥嘟嘟、不慌不忙的鸟，任你径直走到它跟前。",
+      "你现在的目标是云杉松鸡。",
+      "云杉松鸡 在这里。×2",
+      "黑云杉密密匝匝，幽暗阴森，枝上垂着松萝。",
+      "云杉林",
+      "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+      "当前在线冒险者：1 人。",
+      "欢迎来到维尔霍尔特，Wayfareradte。"
+    ],
+    "meterDamage": {
+      "kindDamage": "伤害",
+      "fight": "尚未进入战斗",
+      "total": null,
+      "totalHtml": null,
+      "empty": "还没有人造成伤害。",
+      "rows": []
+    },
+    "meterTaken": {
+      "kindDamage": "伤害",
+      "fight": "尚未进入战斗",
+      "total": null,
+      "totalHtml": null,
+      "empty": "还没有人受到伤害。",
+      "rows": []
+    },
+    "meterHealing": {
+      "kindDamage": "伤害",
+      "fight": "尚未进入战斗",
+      "total": null,
+      "totalHtml": null,
+      "empty": "还没有人治疗过任何人。",
+      "rows": []
+    },
+    "meterOverall": {
+      "kindDamage": "伤害",
+      "fight": "自上次重置以来",
+      "total": null,
+      "totalHtml": null,
+      "empty": "还没有人造成伤害。",
+      "rows": []
+    },
+    "meterReset": {
+      "kindDamage": "伤害",
+      "fight": "自上次重置以来",
+      "total": null,
+      "totalHtml": null,
+      "empty": "还没有人造成伤害。",
+      "rows": []
+    }
+  },
+  "errors": [],
+  "stateNames": [
+    "base",
+    "channelSwitch",
+    "channelBroadcast",
+    "inventoryText",
+    "gearSelections",
+    "tools",
+    "materials",
+    "rotationRule",
+    "rotationCondition",
+    "rotationEffect",
+    "combatStart",
+    "examineLogs",
+    "combatLogs",
+    "meterDamage",
+    "meterTaken",
+    "meterHealing",
+    "meterOverall",
+    "meterReset"
+  ]
+}

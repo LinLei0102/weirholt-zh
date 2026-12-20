@@ -1,0 +1,897 @@
+{
+  "checked": 464,
+  "leftover": [
+    [
+      "N",
+      "N"
+    ],
+    [
+      "W",
+      "W"
+    ],
+    [
+      "E",
+      "E"
+    ],
+    [
+      "S",
+      "S"
+    ],
+    [
+      "U",
+      "U"
+    ],
+    [
+      "D",
+      "D"
+    ],
+    [
+      "I",
+      "I"
+    ],
+    [
+      "L",
+      "L"
+    ],
+    [
+      "B",
+      "B"
+    ],
+    [
+      "J",
+      "J"
+    ],
+    [
+      "M",
+      "M"
+    ],
+    [
+      "R",
+      "R"
+    ],
+    [
+      "K",
+      "K"
+    ],
+    [
+      "T",
+      "T"
+    ],
+    [
+      "Num8",
+      "Num8"
+    ],
+    [
+      "Num2",
+      "Num2"
+    ],
+    [
+      "Num4",
+      "Num4"
+    ],
+    [
+      "Num6",
+      "Num6"
+    ],
+    [
+      "PgUp",
+      "PgUp"
+    ],
+    [
+      "Num9",
+      "Num9"
+    ],
+    [
+      "PgDn",
+      "PgDn"
+    ],
+    [
+      "Num3",
+      "Num3"
+    ],
+    [
+      "Num5",
+      "Num5"
+    ],
+    [
+      "Enter",
+      "Enter"
+    ],
+    [
+      "LinLei",
+      "LinLei"
+    ],
+    [
+      "Ctrl+1",
+      "Ctrl+1"
+    ],
+    [
+      "Ctrl+2",
+      "Ctrl+2"
+    ],
+    [
+      "Ctrl+3",
+      "Ctrl+3"
+    ],
+    [
+      "Ctrl+4",
+      "Ctrl+4"
+    ],
+    [
+      "Ctrl+5",
+      "Ctrl+5"
+    ],
+    [
+      "Ctrl+A",
+      "Ctrl+A"
+    ],
+    [
+      "Discord",
+      "Discord"
+    ],
+    [
+      "Shift+`",
+      "Shift+`"
+    ],
+    [
+      "Ctrl+Num1",
+      "Ctrl+Num1"
+    ],
+    [
+      "Ctrl+Num2",
+      "Ctrl+Num2"
+    ],
+    [
+      "Ctrl+Num3",
+      "Ctrl+Num3"
+    ],
+    [
+      "Ctrl+Num4",
+      "Ctrl+Num4"
+    ],
+    [
+      "Ctrl+Num5",
+      "Ctrl+Num5"
+    ],
+    [
+      "Updates New",
+      "Updates New"
+    ],
+    [
+      "call it off",
+      "call it off"
+    ],
+    [
+      "Wayfareradte",
+      "Wayfareradte"
+    ],
+    [
+      "LinLei 站在这里。",
+      "LinLei 站在这里。"
+    ],
+    [
+      "传送到已解锁的城镇（T）",
+      "传送到已解锁的城镇（T）"
+    ],
+    [
+      "/ranks guilds",
+      "/ranks guilds"
+    ],
+    [
+      "排行榜：查看各榜排名（R）",
+      "排行榜：查看各榜排名（R）"
+    ],
+    [
+      "加入 Discord 社区",
+      "加入 Discord 社区"
+    ],
+    [
+      "Auto-grind OFF",
+      "Auto-grind OFF"
+    ],
+    [
+      "FEET Worn Boots",
+      "FEET Worn Boots"
+    ],
+    [
+      "状态：Wayfareradte",
+      "状态：Wayfareradte"
+    ],
+    [
+      "伤害统计：你与队伍的数据（M）",
+      "伤害统计：你与队伍的数据（M）"
+    ],
+    [
+      "Leather Cap HEAD",
+      "Leather Cap HEAD"
+    ],
+    [
+      "背包 · Wayfareradte",
+      "背包 · Wayfareradte"
+    ],
+    [
+      "Kiln MASONRY CRAFT",
+      "Kiln MASONRY CRAFT"
+    ],
+    [
+      "或输入：teleport <城镇名>",
+      "或输入：teleport <城镇名>"
+    ],
+    [
+      "skill: Bash 10 rage",
+      "skill: Bash 10 rage"
+    ],
+    [
+      "Ctrl+1 or Ctrl+Num1",
+      "Ctrl+1 or Ctrl+Num1"
+    ],
+    [
+      "角色面板 · Wayfareradte",
+      "角色面板 · Wayfareradte"
+    ],
+    [
+      "Hearth COOKING CRAFT",
+      "Hearth COOKING CRAFT"
+    ],
+    [
+      "of your guild's land",
+      "of your guild's land"
+    ],
+    [
+      "LinLei - Hollowbrook",
+      "LinLei - 幽溪镇"
+    ],
+    [
+      "CHEST Chainmail Shirt",
+      "CHEST Chainmail Shirt"
+    ],
+    [
+      "输入聊天内容，或输入 /help 查看命令",
+      "输入聊天内容，或输入 /help 查看命令"
+    ],
+    [
+      "/stop - stop attacking",
+      "/stop - 停止攻击"
+    ],
+    [
+      "/exits - list the exits",
+      "/exits - list the exits"
+    ],
+    [
+      "/craft [recipe] [n|all]",
+      "/craft [recipe] [n|all]"
+    ],
+    [
+      "one alive / call it off",
+      "one alive / call it off"
+    ],
+    [
+      "/autorun, /autorun stop",
+      "/autorun, /autorun stop"
+    ],
+    [
+      "Tin Vein MINING 100/100",
+      "Tin Vein MINING 100/100"
+    ],
+    [
+      "Coal Seam MINING 99/100",
+      "Coal Seam MINING 99/100"
+    ],
+    [
+      "Coal Seam MINING 94/100",
+      "Coal Seam MINING 94/100"
+    ],
+    [
+      "欢迎来到维尔霍尔特，Wayfareradte。",
+      "欢迎来到维尔霍尔特，Wayfareradte。"
+    ],
+    [
+      "Coal Seam MINING 100/100",
+      "Coal Seam MINING 100/100"
+    ],
+    [
+      "MAIN HAND Rusty Longsword",
+      "MAIN HAND Rusty Longsword"
+    ],
+    [
+      "Coal Seam MINING 1 98/100",
+      "Coal Seam MINING 1 98/100"
+    ],
+    [
+      "/attack, /kill (/k) [name]",
+      "/attack, /kill (/k) [name]"
+    ],
+    [
+      "/who - list players online",
+      "/who - list players online"
+    ],
+    [
+      "/unfollow - stop following",
+      "/unfollow - stop following"
+    ],
+    [
+      "/hall build, /hall upgrade",
+      "/hall build, /hall upgrade"
+    ],
+    [
+      "a perk hold one more point",
+      "a perk hold one more point"
+    ],
+    [
+      "/guild create <TAG> <name>",
+      "/guild create <TAG> <name>"
+    ],
+    [
+      "Wayfareradte - Hollowbrook",
+      "Wayfareradte - 幽溪镇"
+    ],
+    [
+      "Character 2 points to spend",
+      "Character 2 points to spend"
+    ],
+    [
+      "Mason's Bench MASONRY CRAFT",
+      "Mason's Bench MASONRY CRAFT"
+    ],
+    [
+      "/craft stop - stop crafting",
+      "/craft stop - stop crafting"
+    ],
+    [
+      "进入每个房间时的描述段落。输入 /look 仍会显示。",
+      "进入每个房间时的描述段落。输入 /look 仍会显示。"
+    ],
+    [
+      "(dual-wielding classes only)",
+      "(dual-wielding classes only)"
+    ],
+    [
+      "complete a set for its bonus",
+      "complete a set for its bonus"
+    ],
+    [
+      "better than the ones in town",
+      "better than the ones in town"
+    ],
+    [
+      "/respawn town, /respawn zone",
+      "/respawn town, /respawn zone"
+    ],
+    [
+      "1 Level 1 Spruce Grouse 100%",
+      "1 Level 1 Spruce Grouse 100%"
+    ],
+    [
+      "1 Level 1 Snowshoe Hare 100%",
+      "1 Level 1 Snowshoe Hare 100%"
+    ],
+    [
+      "/trade accept, /trade decline",
+      "/trade accept, /trade decline"
+    ],
+    [
+      "/gather stop - stop gathering",
+      "/gather stop - 停止采集"
+    ],
+    [
+      "/autogather, /autogather stop",
+      "/autogather, /autogather stop"
+    ],
+    [
+      "Join the community on Discord",
+      "加入 Discord 社区"
+    ],
+    [
+      "/look (/l) - describe the room",
+      "/look (/l) - describe the room"
+    ],
+    [
+      "/cast, /use <ability> [target]",
+      "/cast, /use <ability> [target]"
+    ],
+    [
+      "its bosses / stop auto-running",
+      "its bosses / stop auto-running"
+    ],
+    [
+      "You don't see NoSuchUser here.",
+      "你在此处没看到NoSuchUser。"
+    ],
+    [
+      "1 stat point to spend CHARACTER",
+      "1 stat point to spend CHARACTER"
+    ],
+    [
+      "1 GyrthWarryor <ACE> Warrior 73",
+      "1 GyrthWarryor <ACE> Warrior 73"
+    ],
+    [
+      "/guild prestige, /guild disband)",
+      "/guild prestige, /guild disband)"
+    ],
+    [
+      "Welcome to Weirholt, Wayfareradte.",
+      "欢迎来到维尔霍尔特，Wayfareradte。"
+    ],
+    [
+      "Sand Bar DIGGING Digging 10 100/100",
+      "Sand Bar DIGGING Digging 10 100/100"
+    ],
+    [
+      "/workshop <name>, /workshop upgrade",
+      "/workshop <name>, /workshop upgrade"
+    ],
+    [
+      "No one called NoSuchUser is online.",
+      "没有名为 NoSuchUser 的玩家在线。"
+    ],
+    [
+      "Clay Bank DIGGING Digging 5 100/100",
+      "Clay Bank DIGGING Digging 5 100/100"
+    ],
+    [
+      "You need Digging 10 to work this.×2",
+      "You need Digging 10 to work this.×2"
+    ],
+    [
+      "/inventory (/i) - list what you carry",
+      "/inventory (/i) - list what you carry"
+    ],
+    [
+      "/remove <item> - take off a worn item",
+      "/remove <item> - take off a worn item"
+    ],
+    [
+      "Yarrow HERBALISM Herbalism 10 100/100",
+      "Yarrow HERBALISM Herbalism 10 100/100"
+    ],
+    [
+      "takes a level you were already holding",
+      "takes a level you were already holding"
+    ],
+    [
+      "The leaderboards: who stands where (R)",
+      "排行榜：查看各榜排名（R）"
+    ],
+    [
+      "Wild Flax HERBALISM Herbalism 5 100/100",
+      "Wild Flax HERBALISM Herbalism 5 100/100"
+    ],
+    [
+      "/bc <msg> - broadcast to everyone online",
+      "/bc <msg> - broadcast to everyone online"
+    ],
+    [
+      "/accept, /decline - answer an invitation",
+      "/accept, /decline - answer an invitation"
+    ],
+    [
+      "The damage meter: you and your group (M)",
+      "伤害统计：你与队伍的数据（M）"
+    ],
+    [
+      "Teleport to a town you have unlocked (T)",
+      "传送到已解锁的城镇（T）"
+    ],
+    [
+      "/search - look for a way nobody shows you",
+      "/search - look for a way nobody shows you"
+    ],
+    [
+      "/say <msg> (or '<msg>) - talk to the room",
+      "/say <msg> (or '<msg>) - talk to the room"
+    ],
+    [
+      "Your collectible cards and their sets (K)",
+      "你的收集卡牌与套装（K）"
+    ],
+    [
+      "/dismiss - send your summoned spirits away",
+      "/dismiss - send your summoned spirits away"
+    ],
+    [
+      "/guilds - the greatest guilds of the realm",
+      "/guilds - the greatest guilds of the realm"
+    ],
+    [
+      "/equipment (/eq) - list what you're wearing",
+      "/equipment (/eq) - list what you're wearing"
+    ],
+    [
+      "your guild's by gathering what stands on it",
+      "your guild's by gathering what stands on it"
+    ],
+    [
+      "you turn it off (also the Auto-grind button)",
+      "you turn it off (also the Auto-grind button)"
+    ],
+    [
+      "Nothing changes hands until you both confirm",
+      "Nothing changes hands until you both confirm"
+    ],
+    [
+      "and every gathering action that of the node;",
+      "and every gathering action that of the node;"
+    ],
+    [
+      "paid from guild storage (leader and officers)",
+      "paid from guild storage (leader and officers)"
+    ],
+    [
+      "Spruce Tree WOODCUTTING Woodcutting 5 100/100",
+      "Spruce Tree WOODCUTTING Woodcutting 5 100/100"
+    ],
+    [
+      "/skills, /spells - list your class's abilities",
+      "/skills, /spells - list your class's abilities"
+    ],
+    [
+      "map when you are there. Clear the land next to",
+      "map when you are there. Clear the land next to"
+    ],
+    [
+      "Tannery, Weaving Shed, Apothecary, Kitchen) on",
+      "Tannery, Weaving Shed, Apothecary, Kitchen) on"
+    ],
+    [
+      "are in (leader and officers). Its stations are",
+      "are in (leader and officers). Its stations are"
+    ],
+    [
+      "craft a recipe of it n times (default 1) or as",
+      "craft a recipe of it n times (default 1) or as"
+    ],
+    [
+      "many as your bag covers: /craft copper bar all",
+      "many as your bag covers: /craft copper bar all"
+    ],
+    [
+      "/rotation - set what auto-grind casts, and when",
+      "/rotation - 设置自动刷怪施放什么以及何时施放"
+    ],
+    [
+      "Not from a fight or a dungeon; every 15 minutes",
+      "Not from a fight or a dungeon; every 15 minutes"
+    ],
+    [
+      "- build a workshop (Smithy, Sawmill, Brickworks,",
+      "- build a workshop (Smithy, Sawmill, Brickworks,"
+    ],
+    [
+      "or upgrade it from inside (leader and officers).",
+      "or upgrade it from inside (leader and officers)."
+    ],
+    [
+      "Guild perks are spent in it, and each level lets",
+      "Guild perks are spent in it, and each level lets"
+    ],
+    [
+      "- open the crafting window at a station here, or",
+      "- open the crafting window at a station here, or"
+    ],
+    [
+      "quests (T; without a town: the Teleport window).",
+      "quests (T; without a town: the Teleport window)."
+    ],
+    [
+      "fell in (also the buttons under the death timer)",
+      "fell in (also the buttons under the death timer)"
+    ],
+    [
+      "combat lines...) and move chat to its own window",
+      "combat lines...) and move chat to its own window"
+    ],
+    [
+      "/wares; B; or the Shop button next to their name)",
+      "/wares; B; or the Shop button next to their name)"
+    ],
+    [
+      "gold (also the Trade button next to your target).",
+      "gold (also the Trade button next to your target)."
+    ],
+    [
+      "a small chance to drop the card of what you slew,",
+      "a small chance to drop the card of what you slew,"
+    ],
+    [
+      "and your guild's. Put things in and take them out",
+      "and your guild's. Put things in and take them out"
+    ],
+    [
+      "in a town; Deposit All stores your whole backpack",
+      "in a town; Deposit All stores your whole backpack"
+    ],
+    [
+      "claimed land you stand on, or upgrade the one you",
+      "claimed land you stand on, or upgrade the one you"
+    ],
+    [
+      "cards you own and gather them one after another /",
+      "cards you own and gather them one after another /"
+    ],
+    [
+      "group shares one run of it; nobody else can get in",
+      "group shares one run of it; nobody else can get in"
+    ],
+    [
+      "inside (also /ar), once you have mastered it: land",
+      "inside (also /ar), once you have mastered it: land"
+    ],
+    [
+      "the killing blow on 100 of its creatures and 10 of",
+      "the killing blow on 100 of its creatures and 10 of"
+    ],
+    [
+      "Attack what? Pick a target or type /attack <name>.",
+      "攻击谁？请选择一个目标，或输入 /attack <名称>。"
+    ],
+    [
+      "gear with affixes is only sold one piece at a time)",
+      "gear with affixes is only sold one piece at a time)"
+    ],
+    [
+      "heal and take (M; also /meter reset, /meter report)",
+      "heal and take (M; also /meter reset, /meter report)"
+    ],
+    [
+      "enough of (usually 10) and be walked to the nearest",
+      "enough of (usually 10) and be walked to the nearest"
+    ],
+    [
+      "- while dead: come back in town, or in the zone you",
+      "- while dead: come back in town, or in the zone you"
+    ],
+    [
+      "/look, /examine <name> - look at someone in the room",
+      "/look, /examine <name> - look at someone in the room"
+    ],
+    [
+      "- auto-attack a mob (your target if no name; Ctrl+A)",
+      "- auto-attack a mob (your target if no name; Ctrl+A)"
+    ],
+    [
+      "your journal (J; or the Quest button next to a name)",
+      "your journal (J; or the Quest button next to a name)"
+    ],
+    [
+      "Without a target: your target, or yourself for heals",
+      "Without a target: your target, or yourself for heals"
+    ],
+    [
+      "/invite <name> - invite someone online to your group",
+      "/invite <name> - invite someone online to your group"
+    ],
+    [
+      "/leave - walk out of a dungeon, back to its entrance",
+      "/leave - walk out of a dungeon, back to its entrance"
+    ],
+    [
+      "- build the Guild Hall on claimed land you stand on,",
+      "- build the Guild Hall on claimed land you stand on,"
+    ],
+    [
+      "click it under Nodes). Needs the right tool equipped",
+      "click it under Nodes). Needs the right tool equipped"
+    ],
+    [
+      "- auto-run the dungeon you are at the entrance of or",
+      "- auto-run the dungeon you are at the entrance of or"
+    ],
+    [
+      "- the Auto-gather window (also /ag): pick nodes whose",
+      "- the Auto-gather window (also /ag): pick nodes whose"
+    ],
+    [
+      "/g <msg> - talk to your group, wherever its members are",
+      "/g <msg> - talk to your group, wherever its members are"
+    ],
+    [
+      "/follow <name> - walk after a group member in your room",
+      "/follow <name> - walk after a group member in your room"
+    ],
+    [
+      "open it: /ranks wealth, /ranks gathering, /ranks cards,",
+      "open it: /ranks wealth, /ranks gathering, /ranks cards,"
+    ],
+    [
+      "/guild - open your guild's window (roster, bank, perks)",
+      "/guild - open your guild's window (roster, bank, perks)"
+    ],
+    [
+      "/guild motd <text> - set the guild's message of the day",
+      "/guild motd <text> - set the guild's message of the day"
+    ],
+    [
+      "/wear, /wield <item> - put on an item from your backpack",
+      "/wear, /wield <item> - put on an item from your backpack"
+    ],
+    [
+      "/buy [n] <item> - buy from the trader, e.g. /buy 3 bread",
+      "/buy [n] <item> - buy from the trader, e.g. /buy 3 bread"
+    ],
+    [
+      "- answer a request to trade (/trade cancel: call it off)",
+      "- answer a request to trade (/trade cancel: call it off)"
+    ],
+    [
+      "/gu <msg> - talk to your guild, wherever its members are",
+      "/gu <msg> - talk to your guild, wherever its members are"
+    ],
+    [
+      "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。",
+      "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。"
+    ],
+    [
+      "/auto defensive - auto-grind only fights what attacks you",
+      "/auto defensive - auto-grind only fights what attacks you"
+    ],
+    [
+      "piece of gear, e.g. /sell all iron sword (also: /sellall;",
+      "piece of gear, e.g. /sell all iron sword (also: /sellall;"
+    ],
+    [
+      "/guild leave, /guild kick/promote/demote/transfer <name>)",
+      "/guild leave, /guild kick/promote/demote/transfer <name>)"
+    ],
+    [
+      "/level - you level up on your own when the bar fills; this",
+      "/level - you level up on your own when the bar fills; this"
+    ],
+    [
+      "- use a skill or spell (/c for short), e.g. /c blight rat.",
+      "- use a skill or spell (/c for short), e.g. /c blight rat."
+    ],
+    [
+      "- found a guild at a guild registrar (1,000 gold, level 5)",
+      "- found a guild at a guild registrar (1,000 gold, level 5)"
+    ],
+    [
+      "/dungeon - what the dungeon here is, or how far your run is",
+      "/dungeon - what the dungeon here is, or how far your run is"
+    ],
+    [
+      "Use Bash on what? Pick a target or type /cast bash <target>.",
+      "要对谁使用重击？请选择一个目标，或输入 /cast bash <目标>。"
+    ],
+    [
+      "/auto aggressive - auto-grind fights whatever is in the room",
+      "/auto aggressive - auto-grind fights whatever is in the room"
+    ],
+    [
+      "/claim - claim the cleared land you stand on for your guild,",
+      "/claim - claim the cleared land you stand on for your guild,"
+    ],
+    [
+      "Unknown command: /foobar. Type /help for a list of commands.",
+      "未知命令：/foobar。输入 /help 查看命令列表。"
+    ],
+    [
+      "Unknown command: /target. Type /help for a list of commands.",
+      "未知命令：/target。输入 /help 查看命令列表。"
+    ],
+    [
+      "/leave - walk out of a dungeon, or back to town from the gate",
+      "/leave - walk out of a dungeon, or back to town from the gate"
+    ],
+    [
+      "/offhand <item> - hold a second, light weapon in your off hand",
+      "/offhand <item> - hold a second, light weapon in your off hand"
+    ],
+    [
+      "/enter - go into the dungeon whose entrance you stand at. Your",
+      "/enter - go into the dungeon whose entrance you stand at. Your"
+    ],
+    [
+      "/target <name> - select a target (or Ctrl+1..5 for Room Targets)",
+      "/target <name> - select a target (or Ctrl+1..5 for Room Targets)"
+    ],
+    [
+      "/group - list your group (also: /group leave, /group kick <name>)",
+      "/group - list your group (also: /group leave, /group kick <name>)"
+    ],
+    [
+      "/guild perk <perk> - spend a perk point (also: /guild resetperks,",
+      "/guild perk <perk> - spend a perk point (also: /guild resetperks,"
+    ],
+    [
+      "Hotkeys shown are the defaults; change them with the Keys button.",
+      "Hotkeys shown are the defaults; change them with the Keys button."
+    ],
+    [
+      "1. Ass Cheek Echolocation <ACE> - level 10, prestige 1, 8 members",
+      "1. Ass Cheek Echolocation <ACE> - 10 级，威望 1，8 名成员"
+    ],
+    [
+      "/eat, /drink <item> - eat food or drink a potion from your backpack",
+      "/eat, /drink <item> - eat food or drink a potion from your backpack"
+    ],
+    [
+      "/hunt, /hunt stop - the Hunt window: pick creatures you have killed",
+      "/hunt, /hunt stop - the Hunt window: pick creatures you have killed"
+    ],
+    [
+      "点击一个栏位，然后按下想绑定的按键。按 Esc 取消。光标位于输入行时，普通按键不会触发快捷键；Ctrl 与 Alt 组合键仍会触发。",
+      "点击一个栏位，然后按下想绑定的按键。按 Esc 取消。光标位于输入行时，普通按键不会触发快捷键；Ctrl 与 Alt 组合键仍会触发。"
+    ],
+    [
+      "/meter (/dps) - open the damage meter: what you and your group deal,",
+      "/meter (/dps) - open the damage meter: what you and your group deal,"
+    ],
+    [
+      "/sell [n] <thing> - sell an item or material, e.g. /sell 5 copper ore",
+      "/sell [n] <thing> - sell an item or material, e.g. /sell 5 copper ore"
+    ],
+    [
+      "/trade <name> - ask someone in the room to trade items, materials and",
+      "/trade <name> - ask someone in the room to trade items, materials and"
+    ],
+    [
+      "/gather [name] - gather a tree, ore vein or dirt patch in the room (or",
+      "/gather [name] - gather a tree, ore vein or dirt patch in the room (or"
+    ],
+    [
+      "/auto [on|off] - auto-grind: fight for you and cast your rotation, until",
+      "/auto [on|off] - auto-grind: fight for you and cast your rotation, until"
+    ],
+    [
+      "/buy, /sell - open the shop of a trader in the room (also: /shop, /list,",
+      "/buy, /sell - open the shop of a trader in the room (also: /shop, /list,"
+    ],
+    [
+      "/storage (/stash) - your account storage, shared by all your characters,",
+      "/storage (/stash) - your account storage, shared by all your characters,"
+    ],
+    [
+      "/compound (/land) - go out to your guild's land from a town, or open its",
+      "/compound (/land) - go out to your guild's land from a town, or open its"
+    ],
+    [
+      "/display (/options) - choose what the log shows (hide room descriptions,",
+      "/display (/options) - choose what the log shows (hide room descriptions,"
+    ],
+    [
+      "/sell all <thing> - sell the whole stack, or every unworn plain copy of a",
+      "/sell all <thing> - sell the whole stack, or every unworn plain copy of a"
+    ],
+    [
+      "/leaderboard (/ranks) - who stands where in the realm (R). Name a board to",
+      "/leaderboard (/ranks) - who stands where in the realm (R). Name a board to"
+    ],
+    [
+      "/cards (/collection) - your album of collectible cards (K). Every kill has",
+      "/cards (/collection) - your album of collectible cards (K). Every kill has"
+    ],
+    [
+      "Commands start with /. Anything else you type goes to your default channel.",
+      "Commands start with /. Anything else you type goes to your default channel."
+    ],
+    [
+      "/teleport [town] (/tp) - go to a town's well, once you are far enough in its",
+      "/teleport [town] (/tp) - go to a town's well, once you are far enough in its"
+    ],
+    [
+      "/quest (/q, /journal) - open your quests: what the people here ask of you, and",
+      "/quest (/q, /journal) - open your quests: what the people here ask of you, and"
+    ],
+    [
+      "/guild invite <name> - invite someone online (also: /guild accept, /guild decline,",
+      "/guild invite <name> - invite someone online (also: /guild accept, /guild decline,"
+    ],
+    [
+      "Movement: /n, /s, /e, /w, /u, /d (or /north ... /down), arrow keys, PageUp/PageDown",
+      "Movement: /n, /s, /e, /w, /u, /d (or /north ... /down), arrow keys, PageUp/PageDown"
+    ],
+    [
+      "/guild deposit <gold> - put gold in the guild bank (officers: /guild withdraw <gold>)",
+      "/guild deposit <gold> - put gold in the guild bank (officers: /guild withdraw <gold>)"
+    ],
+    [
+      "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).",
+      "输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。"
+    ],
+    [
+      "Any stat Strength Constitution Agility Intelligence Wisdom Charisma Accuracy Dodge Crit chance Attack speed Damage Armor Block Parry Riposte Double attack Absor",
+      "Any stat Strength Constitution Agility Intelligence Wisdom Charisma Accuracy Dodge Crit chance Attack speed Damage Armor Block Parry Riposte Double attack Absor"
+    ]
+  ]
+}

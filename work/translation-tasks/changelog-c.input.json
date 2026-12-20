@@ -1,0 +1,927 @@
+{
+  "task": "changelog-c",
+  "goal": "Simplified Chinese (zh-CN) localization for Weirholt, a browser MMORPG.",
+  "style": "Natural, literary yet concise game Chinese. Faithful to meaning; no omissions, no summaries. Consistent terminology per docs/glossary.md and existing locales/zh-CN.json.",
+  "output": "Write only valid UTF-8 JSON to the assigned output file. Do not edit any shared project files.",
+  "instructions": [
+    "Translate every changelog entry title and every block into fluent Simplified Chinese, preserving the full meaning and exact numbers, levels, item/skill names and commands.",
+    "Keep the blocks array length, order and types unchanged. For type \"p\" return {\"type\":\"p\",\"text\":\"<Chinese>\"}; for type \"ul\" return {\"type\":\"ul\",\"items\":[\"...\",...]} with the same number and order of list items.",
+    "Use docs/glossary.md terms for classes, stats, locations and UI features. Keep literal commands such as /help, /look, /n, /cast fireball, /g unchanged inside the Chinese sentence.",
+    "Do not translate dates or index.",
+    "Output JSON shape: {\"entries\":{\"<index>\":{\"title\":\"...\",\"blocks\":[{\"type\":\"p\",\"text\":\"...\"},{\"type\":\"ul\",\"items\":[\"...\"]}]}}}",
+    "Do not omit, merge or summarize any entries/blocks/list items.",
+    "Return only the JSON file content written to your assigned path; reply with a short summary and any uncertain terms."
+  ],
+  "entries": [
+    {
+      "index": 92,
+      "date": "2026-11-22T02:43:16Z",
+      "category": "New",
+      "title": "The Fair Field and its tournaments",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "South of Hollowbrook, down Drovers' Lane, the Fair Field has a roped ring and a tournament board."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Set up a PvP tournament on the board: free for all, or a bracket of one-on-one fights. Pick a start on the quarter hour up to a week ahead, an entrance fee, and who may enter (levels and classes).",
+            "Enter by paying the fee. The winner takes the whole pot. Withdraw before the start, or call off your own tournament, and the fees go back.",
+            "Be standing at the Fair Field when your fight starts and you're called into the ring to fight it yourself. If you aren't there, a copy of you fights using your rotation.",
+            "Nobody dies in the ring and nothing is lost but the fee: no experience, gold, loot or training, and you come out with the health you went in with."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 93,
+      "date": "2026-11-22T02:03:24Z",
+      "category": "New",
+      "title": "Down the river: levels 9 to 20",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "There is a way round Hollowbrook's wall, a road beyond it, and at the end of the road a town with people in it."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Four new zones: the Low Road (levels 9-12), the Deep Workings under Rimefall Hollow (10-12), the Withy Fen (13-16) and the Old Race (16-18).",
+            "A new town, Sallowford, with an inn, a smith who sells gear up to level 20, and a guild registrar: guilds can be founded there.",
+            "Two new dungeons for a group of five. The Lower Works opens at level 16. The Underwell opens at level 19 and is much the longest run in the game, with four bosses.",
+            "Twenty-two new quests. The main thread starts with Brother Halvard once you have finished Clean to the Source, and he has a use for Ysane's Cup at last.",
+            "Thirty-four new creatures, each with a card, and three new card sets: The Low Road, The Quiet and Likenesses.",
+            "Stronger potions: the Greater Healing Potion and the Mana Potion."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 94,
+      "date": "2026-11-21T12:00:00Z",
+      "category": "Balance",
+      "title": "Cards drop more often",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Collectible cards are a little less rare: a kill now drops the creature's card 1 in 700 times, up from 1 in 1,000."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Everything else about cards is unchanged: the card still goes to whoever struck the killing blow, and a card you already own never drops again."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 95,
+      "date": "2026-11-21T12:00:00Z",
+      "category": "New",
+      "title": "Hirelings gather for you now",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Gathering has been rebuilt. You no longer mine, chop, fish or farm yourself: you take on hirelings and send them on expeditions while you play. The G key and the Expeditions button open the new window."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Your first hireling is free and you pick the trade: miner, woodcutter, angler or forager. Marta, Old Ysolde, Brother Halvard and Brannoc each have a quest that sends you another.",
+            "A hireling works where the ground suits the trade. Tamarack Reach has wood, fish and crops; Rimefall Hollow has ore. Deeper ground gives better materials and more trouble, and needs a higher-level hireling.",
+            "Pick a stance (Cautious, Balanced or Reckless) and a standing order. A run lasts until the bag is full or the hireling tires, between two and eight hours. Recall them early whenever you like, then claim the haul.",
+            "Now and then a hireling sends you a decision, with the exact odds on each choice. You have 45 minutes; after that the standing order decides.",
+            "If creatures harass a hireling, kill them in that zone for a faster run. A hireling captured on deep ground can be rescued by killing the captors, ransomed for gold, or left: after two hours the captors keep half the haul and let them go.",
+            "Hirelings level up from expeditions, have morale, and each has a quirk. Nobody dies. An injured or exhausted hireling rests for an hour or two, or sooner for a healing potion or gold.",
+            "The window's Stores tab shows your materials. The Gathering leaderboard is now Expeditions."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Because this replaces the old skills, everyone starts fresh: all materials, gathering levels and crafting levels have been reset, and farm plots are gone. Gold, gear, food and potions are untouched."
+        }
+      ]
+    },
+    {
+      "index": 96,
+      "date": "2026-11-21T02:52:44Z",
+      "category": "Balance",
+      "title": "Sitting on a level earns less experience",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Experience you hold past what your next level needs now slows down what you earn, until you level up."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "At 115% of what the level needs, kills and quests give half their experience.",
+            "Every 15% more halves it again: a quarter at 130%, an eighth at 145%, and so on.",
+            "Levelling up ends it at once. What you already hold is yours to keep and carries over as before.",
+            "The console says when a gain was cut, and the Character Sheet shows a warning by the experience bar.",
+            "Gold, loot and your guild's experience are not affected, and neither is anyone at the top level."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 97,
+      "date": "2026-11-21T01:43:39Z",
+      "category": "New",
+      "title": "Passives can have ranks too",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A passive can now be raised in rank like a skill or spell: each rank gives its bonus again, so a passive worth 3 armor is worth 9 at rank 3."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "How many ranks each skill, spell and passive has is now set one by one, so they no longer all stop at rank 5.",
+            "The Character Sheet shows each ability's rank and what a rank adds; Rank up appears when you have a point to spend.",
+            "A respec refunds the points spent on ranks, as before."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 98,
+      "date": "2026-11-21T00:54:31Z",
+      "category": "Balance",
+      "title": "Healing draws attention",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mobs now notice who is keeping their target alive."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Healing is threat. Every point of health a heal gives back counts for half a point of threat, with every mob that is fighting whoever was healed.",
+            "Heals over time are quieter. Each tick counts for half as much as a heal of the same size: a quarter of a point for each point of health.",
+            "Only health that was actually missing counts: topping up someone who is already full draws nothing.",
+            "Healing yourself counts with whatever is fighting you.",
+            "Restoring mana and casting buffs cause no threat."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A healer who out-heals what the tank is doing will find the mob turning on them, so tanks: keep hitting, and Taunt when it turns."
+        }
+      ]
+    },
+    {
+      "index": 99,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "New",
+      "title": "Mobs attack whoever threatens them most",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A mob used to stay on whoever hit it first. Now it keeps count of what everyone does to it and goes for the biggest threat."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Damage is threat. Weapon swings, spells, each tick of a damage over time and your spirits' blows all count for you.",
+            "It turns at 110%. Out-damage the one it is on by more than a tenth and it turns on you: the log says so.",
+            "Tanks hold it. The Warrior's Bash, Cleave and Whirlwind and the Paladin's Hammer Strike and Judgement count double; Shield Bash and Shield Slam count triple.",
+            "Assassins slip under it. Venom Strike, Twin Fangs and Assassinate count for three quarters.",
+            "Taunt and Challenge put you level with the top of its list and turn it at once. Keep hitting to hold it.",
+            "Walking out of the room wipes what it remembers of you. A guardian spirit still holds what it strikes, and a GyrthWyrm still only wants its quarry."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "A skill's tooltip says when it draws more or less attention than its damage."
+        }
+      ]
+    },
+    {
+      "index": 100,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "New",
+      "title": "Sell all of an item in one go",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Shops now take everything of one kind off your hands in a single sale."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "In a shop's Sell tab, every row you hold more than one of has an All button showing how many will go. Hover over it for the total.",
+            "For gear it sells every copy of that item in your backpack, so twenty crafted swords are one click (it asks first). What you are wearing is never sold.",
+            "Gear with affixes is safe: \"All\" only sweeps up the plain copies, and a special copy is only ever sold one piece at a time.",
+            "Stacks of food and potions and your materials sell whole, past the old limit of 100 a sale.",
+            "In the console, sell all <thing> (or sellall <thing>) does the same, e.g. sell all iron sword."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 101,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "Balance",
+      "title": "Constitution and Charisma now do something",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The two attributes that did nothing have a job."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Constitution: each point above 10 adds 2 maximum health. Every character with more than 10 is a little tougher from today, and gear that gives Constitution now counts.",
+            "Charisma: each point above 10 gives everything you summon 2% more health and 1% harder blows. Today that means the Spiritmancer's spirits; it will apply to the pet classes to come."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The attribute tooltips on the character sheet say what each adds for you."
+        }
+      ]
+    },
+    {
+      "index": 102,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "New",
+      "title": "Auto-grind stays on, with two stances",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Auto-grind no longer switches itself off. It stays on until you turn it off: through zone changes, death (it picks up again when you are back on your feet) and logging out and back in."
+        },
+        {
+          "type": "p",
+          "text": "It also has two stances, set with the switch above the Auto-grind button (or auto aggressive and auto defensive):"
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Aggressive fights whatever is in the room with you. This is how auto-grind worked before.",
+            "Defensive only fights what attacks you. Your rotation still runs, so heals and buffs are kept up, and a fight you start by hand is carried on."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 103,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "Interface",
+      "title": "The character sheet explains its numbers",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The character sheet now tells you what your numbers do."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Hover over an attribute (or tap it) to see what a point in it buys, what it adds for you right now and which of your abilities scale with it.",
+            "Every skill and spell has a \"How it adds up\" line. Open it to see what the ability does in your hands and what that is made of: its base, your level, the attribute it scales with, your proficiency, its rank and your critical chance."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 104,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "New",
+      "title": "Rotations can heal and buff your group",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Auto-grind can now look after the group you are fighting with, not just yourself."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Three new conditions in the rotation editor: A group member's health %, Seconds left on a group member of (an effect), and Group members here.",
+            "Your group is you and the members of your group in the room with you. Alone, it is just you, so the same rotation works solo.",
+            "A heal or buff for one ally is cast on the member those conditions find, the most hurt first. So: heal if a group member's health is below 50%, or keep a blessing up with \"seconds left on a group member of it = 0\".",
+            "Conditions about a group member in one rule are about the same member: \"health below 60% and no Renewal on them\" finds someone who is both.",
+            "Spells for the whole group work with the same conditions: they go off when anyone fits, and reach everyone.",
+            "A rule without a group condition still casts heals and buffs on you, as before."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 105,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "New",
+      "title": "Hollowbrook has gone quiet",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Something has changed in Hollowbrook. The houses are empty, the East Gate is barred and the old drain has been capped. Marta, Brannoc and Old Ysolde are still at their stalls, and a Brother Halvard is keeping the well."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "The West Gate is open. Beyond it lies Tamarack Reach, northern woods for levels 1 to 4: hares and grouse by the gate, wolves, bears and worse further in.",
+            "North of the Reach, under the ice, is Rimefall Hollow, for levels 5 to 8. The Hoarfrost Band has moved in.",
+            "A new dungeon for up to five, the Cold Cellars, opens from the lower floor of the Hollow at level 5.",
+            "Five new quests, from the shopkeepers and from Brother Halvard.",
+            "Three new card sets: Fur and Feather, Tooth and Antler and the Hoarfrost Band. They replace the three old sets, whose bonuses no longer apply. Cards you already hold stay in your album.",
+            "The Whispering Woods, the sewers and the Sunken Crypt are gone, along with their four quests. If you were part-way through one it has left your log; quests you had finished stay there. Anyone who was standing in those places wakes by the well.",
+            "Registrar Odalys has left town with the guild rolls. New guilds can't be founded until she turns up elsewhere. Existing guilds are not affected.",
+            "King Gyrth is still in town, as a guest, in the Royal Lodgings. He is not pleased with the welcome."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 106,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "Fix",
+      "title": "Auto-grind gives you a moment after you walk off mid-cast",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Walking out of a room in the middle of a cast loses the spell, as before. Now auto-grind also waits two seconds before it casts again, so it no longer starts the next spell the instant you arrive and you can keep walking."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "It only waits when your step interrupted a spell. Your weapon keeps swinging and auto-grind still picks its fights meanwhile.",
+            "Spells you cast by hand are not held back."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 107,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "New",
+      "title": "Spells take time to cast",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Spells no longer go off the instant you press the key: you cast them first, and they land when the cast is done."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "A cast bar above your abilities shows what you are casting and how far along it is. You can use nothing else until it finishes; your weapon keeps swinging.",
+            "Most spells take 1 to 2.5 seconds. Each one's cast time is on its tooltip and on the Character Sheet. Skills are still instant, and so are a few reflexes: Blink, Arcane Shield, Holy Bulwark and Aegis.",
+            "Mana is spent and the cooldown starts when the spell lands, not when you begin it.",
+            "Walking out of the room loses the spell, and so does your target dying or leaving before it lands. A lost cast costs no mana and no cooldown.",
+            "Auto-grind casts the same way, so a rotation of spells is a little slower than it was."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 108,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "New",
+      "title": "Collectible cards",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every creature in the realm now has a collectible card, and any kill might drop it."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "The chance is small: 1 in 1,000 per kill, for whoever struck the killing blow. The card goes straight into your album.",
+            "You can hold one card of each creature. Once you have it, it never drops for you again.",
+            "Open your album with the Cards button, the K key or by typing cards. It shows every card there is, the ones you have found and the ones still missing.",
+            "Some cards belong to a set. Own every card of a set and its bonus is yours for good: more health for the Vermin of the Undercity, damage and dodge for the Wilds of the Whispering Woods, critical chance and armor for the Court of the Drowned.",
+            "There is a new Cards leaderboard for the fullest albums: ranks cards."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 109,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "New",
+      "title": "Leaderboards",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "See who stands where in the realm: press Ranks (under the ability list), press R, or type leaderboard."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Level: the highest level, then the most experience.",
+            "Wealth: the most gold carried.",
+            "Gathering and Crafting: the most experience across those skills, with the levels added up.",
+            "Guilds: the greatest guilds, by prestige and then level."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Each board lists the top 25, with your own row marked. If you are further down, your place is shown under the list. Name a board to open it directly: ranks wealth, ranks gathering, ranks guilds."
+        }
+      ]
+    },
+    {
+      "index": 110,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "New",
+      "title": "A damage meter for you and your group",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "There is now a damage meter, for everyone who has ever wondered who is pulling their weight."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Open it with the Meter button, the M key or by typing meter (dps works too). It is a small window you can drag anywhere, and it keeps counting while it is closed.",
+            "It ranks you and the members of your group by damage done, with damage per second and each one's share. Switch it to Healing or to damage Taken with the buttons at the top.",
+            "Fight shows the fight you are in (or the last one); Overall adds up everything since you last reset it. A fight is over after five seconds with no blows.",
+            "Click a bar to see what the number is made of: weapon swings, each skill and spell, damage over time, and your spirits, with hits, crits and the biggest blow.",
+            "The megaphone reports the top of the meter to your group (or to the room if you are alone), and the arrows reset it. Also: meter report and meter reset.",
+            "It counts what happens in the zone you are in, so group members elsewhere in the world are not on it. A dungeon run is one zone: the whole party is."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 111,
+      "date": "2026-11-20T12:00:00Z",
+      "category": "New",
+      "title": "Trading between players",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You can now trade with other adventurers: items, materials and gold, in any mix."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Stand in the same room, target them and press Trade, or type trade <name>. They get a request to answer (the buttons, or trade accept and trade decline).",
+            "The trade window shows both offers side by side. Put things on the table from your backpack and your materials bag, and type how much gold you add. Take anything back with the x next to it.",
+            "Nothing changes hands until you both press Confirm, and then everything does at once. If either of you changes an offer, both confirmations are withdrawn, so you never agree to a deal you haven't seen.",
+            "Gear trades as it is: the very copy you found, with its magical properties. Worn gear must come off first.",
+            "Cancel at any time (the button, Escape or trade cancel). Walking out of the room or closing the game calls the trade off too."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 112,
+      "date": "2026-11-20T04:38:22Z",
+      "category": "New",
+      "title": "Auto-grind, with a rotation you write",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You can now hand the fighting over: turn on Auto-grind and your character fights whatever is in the room and casts for you, by rules you set."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "The Auto-grind button is under the action bar (or type auto, auto on, auto off). While it is on you attack what attacks you first, then anything else in the room, and move on to the next when one dies.",
+            "The Rotation button next to it (or type rotation) opens your rotation: a list of rules, most important first. Each rule is a skill or spell and the conditions for casting it. The first rule that is ready and whose conditions all hold is cast.",
+            "Conditions can look at your health or mana, your target's health, how many enemies are in the room or attacking you, how many spirits you have out, and how long an effect still has to run on your target or on you. So: Mend if my health is below 50%, Blight if it has less than 2 seconds left on the target, Drain otherwise.",
+            "A rule with no condition is cast whenever it is ready, so put emergencies at the top and your filler at the bottom.",
+            "Cooldowns, mana and the global cooldown apply exactly as when you press the keys yourself, and with no rotation at all you simply keep swinging.",
+            "Auto-grind stays in the room you are in. It turns off when you leave the zone or die, and it stops when you close the game: nobody grinds while away."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 113,
+      "date": "2026-11-20T04:00:11Z",
+      "category": "New",
+      "title": "Dungeons: the Sunken Crypt",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dungeons are here: places made for a full group of five, where your party gets a copy all to itself."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "The first is the Sunken Crypt, for level 4 and up. Its entrance is the Drowned Archway in the sewers under Hollowbrook, straight south of the ladder. Press Enter in Room Targets, or type enter.",
+            "Your group shares one run, and nobody else can get in. Go in without a group and you face it alone, which it was not built for.",
+            "The same kinds of creature wait inside every time, but how many of each is rolled afresh for every run. There is always a boss, marked Boss, and the run is cleared when the boss is dead.",
+            "Nothing in a dungeon comes back once it is dead. If your party is wiped out, the run waits ten minutes for you to return; a cleared run ends when the last of you walks out, and the next one is new.",
+            "Leave with the Leave button on the map or by typing leave: you come out at the entrance. Dying or logging out inside puts you there too.",
+            "Type dungeon at an entrance to read about it, or inside to see how far your run is."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 114,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "New",
+      "title": "Shopkeepers you can find, and quests",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The people of Hollowbrook have more to say for themselves."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Shops belong to their keepers now. Marta, Brannoc and Old Ysolde are listed under People in their stalls, each with a Shop button. Typing buy or sell (or pressing B) next to one opens their shop, and buy 3 bread or sell all copper ore still trade without a window.",
+            "Quests have arrived. Someone with a task for you shows a marker next to their name: press their Quest button, type quest, or press J to see what they ask, what it pays, and to accept it.",
+            "A quest can ask you to slay things, bring things or talk to someone. Kills count as you make them and show in the console; what you bring is taken when you hand the quest in. Gear with magical properties is never taken.",
+            "The quest window's Journal tab lists everything you're on, where to hand it in, and what you've finished. Open it anywhere with quest or J.",
+            "Start with Marta's Rat Catcher. It leads to two more errands around the market, and to Keep Them Down, which you can repeat every hour."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 115,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "New",
+      "title": "Guilds, the guild bank, perks and prestige",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Adventurers can now band together for good. Found a guild with Registrar Odalys in the Guild Registry, just east of the Throne Hall in Hollowbrook: it takes 1,000 gold and level 5 (guild create <TAG> <name>, or the form in the Guild tab while you stand with her)."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Invite anyone who is online with guild invite <name>; they answer with guild accept or guild decline. Your guild's tag shows next to your name, and gu <message> talks to the whole guild wherever its members are.",
+            "The Guild tab and the guild window (type guild) show the roster, the bank, the perks and the greatest guilds of the realm (guilds). Leaders promote members to officers; officers invite, kick, set the message of the day and withdraw from the bank.",
+            "The guild bank holds gold: guild deposit <gold> for everyone, guild withdraw <gold> for officers and the leader.",
+            "Guilds level up. Every kill a member makes earns the guild the same experience, and gold that lifts the bank to a new record earns 1 experience per 10 gold. Each level makes room for two more members and earns a perk point.",
+            "The leader spends perk points (guild perk <perk>) on more experience or gold from kills, or on damage, armor, accuracy, dodge and crit for every member, up to 10 points in each. A reset costs 500 gold from the bank.",
+            "Prestige: at level 20 the leader can start the guild over at level 1 with its perks cleared (guild prestige). In return it keeps a permanent star, 3 perk points that are never lost and room for 5 more members. The bank and the members stay, and the climb is steeper every time, up to 10 stars."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 116,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "New",
+      "title": "A Character Sheet window, and ranks for skills and spells",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Level Up button is now Character, and it opens your Character Sheet: level, attributes, proficiencies and every skill, spell and passive. Proficiencies have moved there from the side panel."
+        },
+        {
+          "type": "p",
+          "text": "Skills and spells now have ranks. Once you've learned one, spend more ability points on it to raise it, up to rank 5."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Each rank adds 10% power to abilities that do damage or heal.",
+            "Each rank adds 20% duration to buffs, debuffs and wards.",
+            "Abilities that do neither, such as Taunt and Purify, cool down 10% faster per rank instead.",
+            "Each ability shows its rank and what a rank adds; a Rank up button appears when you have a point to spend.",
+            "A respec refunds the points spent on ranks along with everything else."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 117,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "Balance",
+      "title": "An even shorter pause between steps",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The pause after each step is down to 0.1 seconds. Being pinned by a mob's attack still holds you for 2.5 seconds."
+        }
+      ]
+    },
+    {
+      "index": 118,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "New",
+      "title": "Weapon types, each with its own proficiency",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every weapon is now a sword, axe, mace, dagger, staff, spear or bow, and you train each type separately. Bare fists count too, as Unarmed."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Only auto-attack swings train a weapon, with the same chance as magic: 5% at first, shrinking as you improve.",
+            "Each level adds 0.1% damage to your swings and to weapon skills such as Bash and Cleave with that type of weapon.",
+            "Hover over your weapon on the character sheet to see its type."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 119,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "New",
+      "title": "Proficiencies: get better at what you use",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Your character now improves at the magic it casts, one proficiency for each thing a school does: Fire Damage, Holy Healing, Holy Damage, Poison Damage over Time, Poison Debuff and so on."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Every cast has a chance to raise the proficiency it used by a level: 5% at first, and a little less with every level. There is no top level.",
+            "Each level is worth 0.1%: more damage or healing, or a longer buff or debuff.",
+            "Your proficiencies are listed on the character sheet, and the console tells you when one goes up.",
+            "The Warrior's Weapon Training passive is gone, replaced by weapon proficiencies. If you had bought it, you have the ability point back."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 120,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "Interface",
+      "title": "Spend stat points in the Level Up window",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Stat points are spent in the Level Up window now, next to your abilities, and Respec lives there too. The character sheet still shows your attributes and points you to the window when you have points to spend; the Level Up badge counts both kinds of points."
+        }
+      ]
+    },
+    {
+      "index": 121,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "Interface",
+      "title": "A Level Up window for every skill, spell and passive",
+      "blocks": [
+        {
+          "type": "ul",
+          "items": [
+            "The abilities panel is now Active Abilities: just the skills and spells you can use, ready to click.",
+            "The Level Up button opens a window with your experience, the level-up itself, and every skill, spell and passive your class has, with what each costs, what it does and when it unlocks. Spend ability points there.",
+            "The button shows a badge while you have ability points to spend. Press L to open it (rebindable)."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 122,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "Balance",
+      "title": "A shorter pause between steps",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The pause after each step is down to 0.3 seconds, and it no longer fills the console when you move too soon: the movement pad's bar shows it. Being pinned by a mob's attack (2.5 seconds) still tells you."
+        }
+      ]
+    },
+    {
+      "index": 123,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "Balance",
+      "title": "Movement takes a moment; mobs can pin you",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You can no longer sprint through a zone in an instant."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Each step needs about three quarters of a second before the next.",
+            "When a mob attacks you, you're pinned for 2.5 seconds before you can move. Only the first attack after each step pins you, so you can always break away.",
+            "The movement pad dims while you wait and shows a bar that drains, amber when you're pinned.",
+            "Followers catch up with their leader as soon as they can move."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 124,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "Interface",
+      "title": "Cycle through targets from the keyboard",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Press to step to the next target in Room Targets and Shift+ for the previous one, mobs first, then players, wrapping around. Both keys can be rebound in Key bindings."
+        }
+      ]
+    },
+    {
+      "index": 125,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "New",
+      "title": "Stat and ability points: choose how your character grows",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Every level, level 1 included, gives you a stat point and an ability point."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Spend stat points to raise an attribute by 1.",
+            "Spend ability points to unlock skills, spells and passives your class has reached.",
+            "Every class knows one weapon skill for free: Bash, Staff Strike, Mend or Thorn Lash.",
+            "Changed your mind? A free respec refunds every point."
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Existing characters get all the points their level has earned and pick their abilities again; their attributes stay as they are."
+        }
+      ]
+    },
+    {
+      "index": 126,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "Fix",
+      "title": "Debuffs are one per target; Wither keeps its debuff",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Some debuffs are now one per target: a new cast replaces anyone else's copy instead of stacking. Ice Storm's slow and Wither's armour and accuracy break work this way. Damage over time still stacks across players."
+        },
+        {
+          "type": "p",
+          "text": "Wither's damage over time no longer wipes out its own debuff; both show as separate chips on the target."
+        }
+      ]
+    },
+    {
+      "index": 127,
+      "date": "2026-11-19T12:00:00Z",
+      "category": "Interface",
+      "title": "See DoTs and debuffs on mobs; Room Targets redesigned",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Room Targets shows each mob as a card with a level badge coloured by difficulty, a health bar with percent, and chips for the effects on it."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Your current target lists each effect's name and ticks left.",
+            "The same spell from several players stacks (x2, x3); other players' effects are dashed.",
+            "Timers count down and blink as they run out.",
+            "Better screen reader support: health bars, targets and tabs are labelled, and the Effects tab lists your own effects."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 128,
+      "date": "2026-11-18T12:00:00Z",
+      "category": "Balance",
+      "title": "Attack speed now matches your character sheet",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Swings used to lose a little time every attack waiting for the next combat tick, so a 500 ms swing really landed every 600 ms. Leftover time now carries over, so your attacks (and mobs' attacks) come exactly as fast as your stats say."
+        }
+      ]
+    },
+    {
+      "index": 129,
+      "date": "2026-11-18T12:00:00Z",
+      "category": "New",
+      "title": "The king reads out a proclamation with every bounty",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When King Gyrth declares a bounty, the whole hall hears it: \"Hear Our decree! A bounty is placed upon you for your insolence. Loose the GyrthWyrms!\""
+        }
+      ]
+    },
+    {
+      "index": 130,
+      "date": "2026-11-18T12:00:00Z",
+      "category": "New",
+      "title": "King Gyrth holds court",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Speak in the Throne Hall and King Gyrth answers. Mind your tongue: insult him and he puts a bounty on your head."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Waves of GyrthWyrms hunt you from room to room, and zone to zone, growing stronger each wave.",
+            "Outlast every wave to earn a pardon and some gold."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 131,
+      "date": "2026-11-16T12:00:00Z",
+      "category": "New",
+      "title": "Magic items with tiered affixes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dropped equipment can roll prefixes and suffixes, like a Sturdy Iron Helm of the Fox. Tougher mobs can roll higher, rarer tiers."
+        }
+      ]
+    },
+    {
+      "index": 132,
+      "date": "2026-11-14T12:00:00Z",
+      "category": "New",
+      "title": "Accounts use a username and password",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sign up with just a username and a password; the game never emails you. Repeated failed logins are slowed down to keep accounts safe."
+        }
+      ]
+    },
+    {
+      "index": 133,
+      "date": "2026-11-14T12:00:00Z",
+      "category": "New",
+      "title": "Groups and the follow command",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Team up with up to five players."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "invite, accept, decline, group leave and group kick.",
+            "Group chat, and your group's health and whereabouts in the Group tab.",
+            "Members share experience and gold from kills in their room.",
+            "follow <name> walks after a group member, even into other zones."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 134,
+      "date": "2026-11-14T12:00:00Z",
+      "category": "Balance",
+      "title": "Death sends you to Hell for a while",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A slain character waits in Hell for 30 seconds plus a second per level, then returns to the zone's spawn room with half health. Closing the tab doesn't skip the wait."
+        }
+      ]
+    },
+    {
+      "index": 135,
+      "date": "2026-11-14T12:00:00Z",
+      "category": "New",
+      "title": "Shops, loot, crafting, food and an action bar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Gold and gathered materials finally have somewhere to go."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Hollowbrook's market stalls have keepers: open a shop (B) or use list, buy and sell.",
+            "Mobs drop loot straight into your bags.",
+            "Smithing, woodworking and cooking turn materials into bars, gear and food (C).",
+            "Food and potions restore health and mana, and an action bar holds your abilities."
+          ]
+        }
+      ]
+    },
+    {
+      "index": 136,
+      "date": "2026-11-14T12:00:00Z",
+      "category": "New",
+      "title": "Gathering skills",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Gather materials from nodes around the world while you get on with other things. The gathering window floats over the game, and each gathering skill levels up as you use it."
+        }
+      ]
+    },
+    {
+      "index": 137,
+      "date": "2026-11-12T12:00:00Z",
+      "category": "New",
+      "title": "Rebindable hotkeys, the Dikles class, and working skills and spells",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Skills and spells now do what they say: damage, heals, buffs and effects over time."
+        },
+        {
+          "type": "ul",
+          "items": [
+            "Rebind your hotkeys from the game's keybindings window.",
+            "A new class joins the roster: the Dikles, who wither foes with lingering afflictions."
+          ]
+        }
+      ]
+    }
+  ]
+}

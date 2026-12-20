@@ -1,0 +1,116 @@
+{
+  "generatedAt": "2026-12-20T08:04:59.874Z",
+  "ok": true,
+  "coverage": {
+    "totalStrings": 6375,
+    "engineCovered": 5078,
+    "structuredChangelog": 1257,
+    "intentionalKeeps": 40,
+    "effectiveCovered": 6375,
+    "uncovered": 0,
+    "effectivePercent": 100,
+    "attributes": {
+      "total": 435,
+      "engineCovered": 435,
+      "intentionalKeeps": 0,
+      "uncovered": 0
+    },
+    "leftover": [],
+    "attributeLeftover": []
+  },
+  "domains": {
+    "items": {
+      "total": 723,
+      "name": 723,
+      "subtitle": 723,
+      "description": 723,
+      "missing": []
+    },
+    "quests": {
+      "total": 149,
+      "names": 149,
+      "descriptions": 149,
+      "givers": 149,
+      "places": 149,
+      "asksTotal": 233,
+      "asksCovered": 233,
+      "rewardsTotal": 419,
+      "rewardsCovered": 419
+    },
+    "recipes": {
+      "total": 81,
+      "fieldsTotal": 324,
+      "fieldsCovered": 324,
+      "missing": []
+    },
+    "changelog": {
+      "entries": 138,
+      "translatedEntries": 138,
+      "titles": 138,
+      "blocks": 260,
+      "paragraphs": 151,
+      "listItems": 481,
+      "missing": []
+    },
+    "cards": {
+      "total": 304,
+      "translated": 302,
+      "kept": 2,
+      "covered": 304,
+      "missing": []
+    },
+    "validationMessages": {
+      "total": 10,
+      "covered": 10,
+      "missing": []
+    },
+    "gameLogMessages": {
+      "total": 648,
+      "covered": 648,
+      "missing": []
+    }
+  },
+  "units": {
+    "uiStrings": {
+      "total": 6375,
+      "covered": 6375
+    },
+    "uiAttributes": {
+      "total": 435,
+      "covered": 435
+    },
+    "items": {
+      "total": 2169,
+      "covered": 2169
+    },
+    "quests": {
+      "total": 1248,
+      "covered": 1248
+    },
+    "recipes": {
+      "total": 324,
+      "covered": 324
+    },
+    "changelog": {
+      "total": 398,
+      "covered": 398
+    },
+    "cards": {
+      "total": 304,
+      "covered": 304
+    },
+    "validationMessages": {
+      "total": 10,
+      "covered": 10
+    },
+    "gameLogMessages": {
+      "total": 648,
+      "covered": 648
+    }
+  },
+  "overall": {
+    "totalUnits": 11911,
+    "coveredUnits": 11911,
+    "percent": 100
+  }
+}

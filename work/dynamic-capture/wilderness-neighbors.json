@@ -1,0 +1,105 @@
+{
+  "capturedAt": "2026-12-18T17:09:09.348Z",
+  "base": {
+    "zone": "Tamarack Reach",
+    "coords": "23, 10",
+    "scene": "Edge of the Reach",
+    "desc": "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west."
+  },
+  "out": [
+    {
+      "dir": "north",
+      "moved": true,
+      "zone": "Tamarack Reach",
+      "coords": "23, 9",
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "exits": [
+        "north",
+        "south",
+        "west"
+      ],
+      "targets": [],
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ],
+      "returned": true,
+      "returnLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "dir": "south",
+      "moved": true,
+      "zone": "Tamarack Reach",
+      "coords": "23, 11",
+      "scene": "Spruce Wood",
+      "desc": "Black spruce, close and dark, hung with old man's beard.",
+      "exits": [
+        "north",
+        "south",
+        "west"
+      ],
+      "targets": [],
+      "newLogs": [
+        "Black spruce, close and dark, hung with old man's beard.",
+        "Spruce Wood"
+      ],
+      "returned": true,
+      "returnLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "dir": "east",
+      "moved": true,
+      "zone": "Hollowbrook",
+      "coords": "0, 3",
+      "scene": "West Gate",
+      "desc": "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "targets": [],
+      "newLogs": [
+        "The gate stands open and unguarded, its hinges freshly oiled. Cart ruts run out through it toward the woods.",
+        "West Gate"
+      ],
+      "returned": true,
+      "returnLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    },
+    {
+      "dir": "west",
+      "moved": true,
+      "zone": "Tamarack Reach",
+      "coords": "22, 10",
+      "scene": "Cart Trail",
+      "desc": "Two deep ruts in frozen mud, heading west.",
+      "exits": [
+        "north",
+        "south",
+        "east",
+        "west"
+      ],
+      "targets": [],
+      "newLogs": [
+        "Two deep ruts in frozen mud, heading west.",
+        "Cart Trail"
+      ],
+      "returned": true,
+      "returnLogs": [
+        "The trail leaves the West Gate behind and goes in under the spruce. The ruts are deep and all of them point west.",
+        "Edge of the Reach"
+      ]
+    }
+  ]
+}

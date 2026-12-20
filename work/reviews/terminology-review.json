@@ -1,0 +1,1205 @@
+{
+  "summary": "审校范围：work/translations/items-a.json、items-b.json、items-c.json 各 241 条，共 723 件物品（名称、副标题、描述）；changelog-a.json、changelog-b.json、changelog-c.json 各 46 条，共 138 条更新日志（标题及块文本）。已对照 docs/glossary.md、locales/zh-CN.json（829 条现有界面译文）、extract/data/items.json 与 extract/data/changelog.json 的英文原文；仅审校，未改动任何翻译文件或词库。\n共记录 33 项术语冲突：包括同一专名、机构、职衔、地名或物种的跨册异译，中文同名碰撞（含同名物品与武器/怪物同名），物品正式名在更新日志中走样，以及 1 项与 docs/glossary.md 既定 Armor/armour→护甲 不符。conflicts 的 count 为对应英文词条已对齐译文段中的实际出现次数：同段重复按次计，专有词根的不同派生写法分别统计；桥守卫内含的“守卫”不计入单用的“守卫”。各条 examples 为“英文原文 / work/translations/…:JSON 路径”，路径指向实际含有该中文译法的译文段。\n已专项复核但未列为冲突：Tarn 的普通名词 a tarn 在 Corrie Staff 译“山湖”，而 Tarnholm、Tarnsteel、Tarn Gate、Tarn Pine 等专名一致用“暗湖”，属通名/专名分工；Melt-Sick 词族在唯一相关日志中稳定作“融疫者／融疫盗贼／融疫猎犬／融疫暴徒”。两者都建议入表固化。GyrthWyrm 本身均作“格尔斯龙”，冲突条目记录的是同根王名 Gyrth 在日志第 10 条另作“吉尔思”。Hoarfrost Band 的源句漏译与相邻译块重复见该条 reason，漏句因没有中文译名形式而不计入 variants。其余未单列的装备通名近义变体（如 Sabatons 的“甲靴／战靴”、Greaves 的“护胫／胫甲”）属可另行统一的文体层问题，不影响本报告列出的硬性专名冲突计数。",
+  "conflicts": [
+    {
+      "english": "Mender",
+      "variants": [
+        {
+          "zh": "缝补者",
+          "count": 2,
+          "examples": [
+            "A Mender's Satchel / work/translations/items-a.json:items.menders-satchel.name",
+            "The Menders make it for the wounded. / work/translations/items-a.json:items.downs-cordial.description"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "疗伤者",
+          "count": 4,
+          "examples": [
+            "The Mender's Lamp / work/translations/items-c.json:items.menders-lamp.name",
+            "the Menders carry between the beds / work/translations/items-c.json:items.menders-lamp.description",
+            "the Menders' hospice / work/translations/changelog-a.json:entries.7.blocks[1].items[1]",
+            "Menders heal and bless the soldiers round them / work/translations/changelog-a.json:entries.9.blocks[1].items[2]"
+          ],
+          "files": [
+            "work/translations/items-c.json",
+            "work/translations/changelog-a.json"
+          ]
+        }
+      ],
+      "recommended": "疗伤者",
+      "reason": "同一名称兼指照料伤者的团体及成员，各处语境都是战地救护、安养院病床护理。‘疗伤者’直白且已有 4 处，建议统一；‘缝补者’易被读成裁缝。A Mender's Satchel 可作‘疗伤者的挎包’。"
+    },
+    {
+      "english": "Kindler / Kindlers",
+      "variants": [
+        {
+          "zh": "司火师",
+          "count": 1,
+          "examples": [
+            "Battery Kindler's Staff / work/translations/items-a.json:items.battery-staff.name"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "燃火者",
+          "count": 1,
+          "examples": [
+            "Kindler's Staff / work/translations/items-b.json:items.kindlers-staff.name"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        },
+        {
+          "zh": "燃火会",
+          "count": 4,
+          "examples": [
+            "the Kindlers bow to whoever wears it / work/translations/items-c.json:items.abbess-hood.description",
+            "The Kindlers' Primer / work/translations/items-c.json:items.kindlers-primer.name",
+            "every Kindler learns from / work/translations/items-c.json:items.kindlers-primer.description"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        },
+        {
+          "zh": "纵火者",
+          "count": 4,
+          "examples": [
+            "Kindlers on the Tors shell the road / work/translations/changelog-a.json:entries.7.blocks[1].items[0]",
+            "the Kindler Abbess / work/translations/changelog-a.json:entries.7.blocks[1].items[2]",
+            "Kindlers throw burning stones at a room / work/translations/changelog-a.json:entries.9.blocks[1].items[2]"
+          ],
+          "files": [
+            "work/translations/changelog-a.json"
+          ]
+        }
+      ],
+      "recommended": "燃火者（个体）；燃火会（教团/组织）",
+      "reason": "Kindler(s) 逐处指同一教团的成员、职衔或集体。‘燃火者’适合个人称谓，‘燃火会’适合作为教团名；‘纵火者’在汉语是纵火罪犯的贬称，会误导阵营性质；‘司火师’像炉工职称，且 Battery 此处更可能指炮兵阵地/分队，不宜混入职名。"
+    },
+    {
+      "english": "Outrider / Outrider Captain",
+      "variants": [
+        {
+          "zh": "游骑兵",
+          "count": 2,
+          "examples": [
+            "Outrider's Lance / work/translations/items-b.json:items.outriders-lance.name",
+            "Outrider's Plumed Helm / work/translations/items-b.json:items.outriders-plumed-helm.name"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        },
+        {
+          "zh": "斥候",
+          "count": 1,
+          "examples": [
+            "The Outrider Captain's Sabre / work/translations/items-c.json:items.outrider-captains-sabre.name"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        }
+      ],
+      "recommended": "游骑兵；Outrider Captain→游骑兵队长",
+      "reason": "三件装备同指骑马的巡逻/突击单位：前两件明写 Outrider's 与马鬃盔缨、骑手；第三件仍是同一 Outrider 职名。‘斥候’偏徒步侦察兵，且把同一军名另起一套。统一作‘游骑兵’，队长衔随之统一为‘游骑兵队长’。"
+    },
+    {
+      "english": "First Brand",
+      "variants": [
+        {
+          "zh": "初烙",
+          "count": 2,
+          "examples": [
+            "Brandscale Greaves / work/translations/items-a.json:items.brandscale-greaves.name",
+            "Scales from the First Brand's flank / work/translations/items-a.json:items.brandscale-greaves.description"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "第一烙印",
+          "count": 1,
+          "examples": [
+            "Old Ninetines, Black Wat and the First Brand / work/translations/changelog-b.json:entries.60.blocks[1].items[2]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        }
+      ],
+      "recommended": "初烙",
+      "reason": "‘初烙’已用于同一巨兽的专属装备名‘初烙鳞胫甲’，简短、可作称号；‘第一烙印’像普通名词短语，且把专名拆成序数解释。日志、装备名统一用‘初烙’。"
+    },
+    {
+      "english": "Ash（树木／木材）",
+      "variants": [
+        {
+          "zh": "梣木",
+          "count": 11,
+          "examples": [
+            "Apprentice Staff / work/translations/items-a.json:items.apprentice-staff.description",
+            "Fell Ash Staff / work/translations/items-a.json:items.fell-ash-staff.name",
+            "Ash, eight feet, with a hook under the point. / work/translations/items-a.json:items.crown-boarding-pike.description"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "梣树",
+          "count": 1,
+          "examples": [
+            "an ash tree cut in the bezel / work/translations/items-a.json:items.ashmark-signet.description"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "白蜡木",
+          "count": 11,
+          "examples": [
+            "Hagg Iron Mace / work/translations/items-b.json:items.hagg-iron-mace.description",
+            "Kindler's Staff / work/translations/items-b.json:items.kindlers-staff.description",
+            "Outrider's Lance / work/translations/items-b.json:items.outriders-lance.description"
+          ],
+          "files": [
+            "work/translations/items-b.json",
+            "work/translations/items-c.json"
+          ]
+        },
+        {
+          "zh": "白蜡树",
+          "count": 2,
+          "examples": [
+            "A round shield, black with the ash tree in grey / work/translations/items-b.json:items.hasks-shield.description",
+            "with an ash tree worked in the guard / work/translations/items-c.json:items.outrider-captains-sabre.description"
+          ],
+          "files": [
+            "work/translations/items-b.json",
+            "work/translations/items-c.json"
+          ]
+        }
+      ],
+      "recommended": "白蜡木（木材）；白蜡树（树木）",
+      "reason": "两者同指 Fraxinus（ash）。‘梣’字生僻、易被误读，且全库前后约半数条目各用一套，玩家和维护者会误以为是两种木材；按易读原则统一为常见的‘白蜡木／白蜡树’。Ashmark、Ash Bridge、Ashwater 等专名中的‘灰／灰烬’不在本项调整范围。"
+    },
+    {
+      "english": "Ebbing",
+      "variants": [
+        {
+          "zh": "退潮镇",
+          "count": 1,
+          "examples": [
+            "Ebbing Eel Pie / work/translations/items-a.json:items.ebbing-eel-pie.name"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "埃宾",
+          "count": 2,
+          "examples": [
+            "Every staithe in Ebbing stands on its work. / work/translations/items-b.json:items.ebbing-pile-hammer.description",
+            "the river village of Ebbing / work/translations/changelog-a.json:entries.10.blocks[1].items[0]"
+          ],
+          "files": [
+            "work/translations/items-b.json",
+            "work/translations/changelog-a.json"
+          ]
+        }
+      ],
+      "recommended": "埃宾",
+      "reason": "Ebbing 是 Sallow 河畔村庄的专名，不能按动词‘退潮’意译，更不应补出行政级别‘镇’；日志明确写 river village of Ebbing，同册装备描述也已用音译‘埃宾’。Ebbing Eel Pie 改‘埃宾鳗鱼派’。另外 Eel Glaive 原名并无 Ebbing，现译‘退潮镇鳗鱼长戟’属据 slug 增译，应还原为‘鳗鱼长戟’；该额外误加不对应英文词条，未计入上列次数。"
+    },
+    {
+      "english": "Gyrth / GyrthWyrm",
+      "variants": [
+        {
+          "zh": "吉尔思",
+          "count": 1,
+          "examples": [
+            "King Gyrth has gone home to his palace in Crownhythe / work/translations/changelog-a.json:entries.10.blocks[1].items[5]"
+          ],
+          "files": [
+            "work/translations/changelog-a.json"
+          ]
+        },
+        {
+          "zh": "格尔斯",
+          "count": 7,
+          "examples": [
+            "a GyrthWyrm still only wants its quarry / work/translations/changelog-c.json:entries.99.blocks[1].items[5]",
+            "Loose the GyrthWyrms! / work/translations/changelog-c.json:entries.129.blocks[0].text",
+            "King Gyrth holds court / work/translations/changelog-c.json:entries.130.title",
+            "Waves of GyrthWyrms hunt you / work/translations/changelog-c.json:entries.130.blocks[1].items[0]"
+          ],
+          "files": [
+            "work/translations/changelog-c.json"
+          ]
+        }
+      ],
+      "recommended": "格尔斯；GyrthWyrm→格尔斯龙",
+      "reason": "国王名 Gyrth 在第 10 号日志被音译成‘吉尔思’，其余王名和 GyrthWyrm 词族均用‘格尔斯’。后者已稳定为格尔斯龙／格尔斯国王／格尔斯龙群；统一用‘格尔斯’，勿把同一王室专名拆成两套音译。"
+    },
+    {
+      "english": "Likeness / Likenesses",
+      "variants": [
+        {
+          "zh": "拟像",
+          "count": 2,
+          "examples": [
+            "Captain Ysane Coldhand, Brother Osric and the likenesses each have one / work/translations/changelog-b.json:entries.91.blocks[1].items[3]",
+            "The Low Road, The Quiet and Likenesses / work/translations/changelog-c.json:entries.93.blocks[1].items[4]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json",
+            "work/translations/changelog-c.json"
+          ]
+        },
+        {
+          "zh": "摹容",
+          "count": 1,
+          "examples": [
+            "Likeness Mask / work/translations/items-b.json:items.likeness-mask.name"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        }
+      ],
+      "recommended": "拟像；Likeness Mask→拟像面具",
+      "reason": "三处同源：Likenesses 既是水复制体首领的卡组名，也是其单体；Likeness Mask 是同种化形道具。日志用‘拟像’，装备独用生造词‘摹容’，割裂关联且不利图鉴与攻略检索。统一作‘拟像’。"
+    },
+    {
+      "english": "Old Ninetines",
+      "variants": [
+        {
+          "zh": "老九叉",
+          "count": 1,
+          "examples": [
+            "Three named creatures ... Old Ninetines, Black Wat and the First Brand / work/translations/changelog-b.json:entries.60.blocks[1].items[2]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        },
+        {
+          "zh": "老九十九",
+          "count": 1,
+          "examples": [
+            "cut from a tine Old Ninetines shed ten autumns ago / work/translations/items-b.json:items.harts-horn-ring.description"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        }
+      ],
+      "recommended": "老九叉",
+      "reason": "Old Ninetines 是具名雄鹿，名字源自 nine tines（九叉鹿角）；‘老九叉’保留双关且贴合物件来源，‘老九十九’把 tines 误读成数字。统一作‘老九叉’，戒指描述可写‘取自老九叉十年前脱落的角枝’。"
+    },
+    {
+      "english": "Black Wat",
+      "variants": [
+        {
+          "zh": "黑瓦特",
+          "count": 1,
+          "examples": [
+            "Three named creatures ... Old Ninetines, Black Wat and the First Brand / work/translations/changelog-b.json:entries.60.blocks[1].items[2]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        },
+        {
+          "zh": "黑沃特",
+          "count": 1,
+          "examples": [
+            "Black Wat's Coat / work/translations/items-a.json:items.black-wats-coat.name"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        }
+      ],
+      "recommended": "黑沃特",
+      "reason": "同一具名生物／人物 Black Wat，日志音译为‘黑瓦特’，装备名音译为‘黑沃特’。‘瓦特’易让玩家先想到功率单位，‘黑沃特’更便于当作称号辨识；建议统一黑沃特，Black Wat's Coat 保留‘黑沃特的外套’。"
+    },
+    {
+      "english": "Hythe（港区名）",
+      "variants": [
+        {
+          "zh": "王冠港",
+          "count": 2,
+          "examples": [
+            "Bearded Axe of the Hythe / work/translations/items-a.json:items.crown-bearded-axe.name",
+            "Every ship out of the Hythe carries a rack of them. / work/translations/items-a.json:items.crown-boarding-pike.description"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "海港",
+          "count": 3,
+          "examples": [
+            "Hythe Oysters / work/translations/items-b.json:items.crown-oysters.name",
+            "Hythe Pearl Ring / work/translations/items-b.json:items.crown-pearl-ring.name",
+            "A Hythe woman makes them by the dozen / work/translations/items-b.json:items.reed-weave-hood.description"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        },
+        {
+          "zh": "渡口",
+          "count": 2,
+          "examples": [
+            "Hythe Ring / work/translations/items-b.json:items.hythe-ring.name",
+            "Fennick's Hythe was full of them. / work/translations/items-b.json:items.hythe-ring.description"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        },
+        {
+          "zh": "港口",
+          "count": 1,
+          "examples": [
+            "notched every foot for sounding the Hythe at low water / work/translations/items-b.json:items.crown-harbourmasters-staff.description"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        }
+      ],
+      "recommended": "海港（王都港区）；Fennick's Hythe 可保留“芬尼克的渡口”",
+      "reason": "Hythe 本义为停泊处／港埠。多数实指王冠港的港区：宜统一为‘海港’，避免用‘王冠港’把港区当成整座王都，也避免在‘港口／海港’间摇摆。Fennick's Hythe 是摆渡人的渡口名，译‘芬尼克的渡口’可保留为局部通名，不算错译，但应与王都港区区分。"
+    },
+    {
+      "english": "Hospice",
+      "variants": [
+        {
+          "zh": "善堂",
+          "count": 2,
+          "examples": [
+            "Hospice Hammer / work/translations/items-b.json:items.hospice-hammer.name",
+            "Hospice Shield / work/translations/items-b.json:items.hospice-shield.name"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        },
+        {
+          "zh": "安养院",
+          "count": 2,
+          "examples": [
+            "The hospice keeps two, and lends one. / work/translations/items-c.json:items.switchback-blade.description",
+            "given to you by the Mother of the hospice / work/translations/items-c.json:items.menders-lamp.description"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        },
+        {
+          "zh": "收容所",
+          "count": 2,
+          "examples": [
+            "Down the Hospice Lane, the Menders' hospice is safe ground too. / work/translations/changelog-a.json:entries.7.blocks[1].items[1]"
+          ],
+          "files": [
+            "work/translations/changelog-a.json"
+          ]
+        },
+        {
+          "zh": "医所",
+          "count": 1,
+          "examples": [
+            "with the Hospice of the Coll halfway up / work/translations/changelog-a.json:entries.30.blocks[1].items[1]"
+          ],
+          "files": [
+            "work/translations/changelog-a.json"
+          ]
+        }
+      ],
+      "recommended": "安养院",
+      "reason": "Menders' hospice、高岭山腰的同名设施以及存放装备的院落都是同一类收容疗护机构。‘安养院’已用于病床与看护语境；‘收容所’易联想到强制收容，‘善堂’偏施舍赈济，‘医所’又过像诊所，四套名称应统一。"
+    },
+    {
+      "english": "Ice Pick Bruiser（物品） / Ice-Pick Bruisers（生物）",
+      "variants": [
+        {
+          "zh": "冰镐重锤",
+          "count": 1,
+          "examples": [
+            "Ice Pick Bruiser / work/translations/items-b.json:items.ice-pick-bruiser.name"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        },
+        {
+          "zh": "冰镐暴徒",
+          "count": 2,
+          "examples": [
+            "Ice Pick Bruiser (Warrior, level 7): a two-handed hammer / work/translations/changelog-b.json:entries.90.blocks[1].items[0]",
+            "Dropped by the Ice-Pick Bruisers of Rimefall Hollow. / work/translations/changelog-b.json:entries.90.blocks[1].items[0]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        }
+      ],
+      "recommended": "物品：冰镐重锤；生物：冰镐暴徒",
+      "reason": "第 90 号日志的 Ice Pick Bruiser 是新的圣骑士双手锤，译文却写成‘冰镐暴徒（战士，7 级）：双手锤……’，把物品名误作怪物名；同一段末尾‘由……冰镐暴徒掉落’中的暴徒才真正是冰镐生物。物品名册已明确作‘冰镐重锤’。保留‘冰镐暴徒’给 Ice-Pick Bruisers，把该日志第一处物品名改为‘冰镐重锤’，可消除同名武器与怪物的混淆。"
+    },
+    {
+      "english": "Bull Moose Femur",
+      "variants": [
+        {
+          "zh": "公驼鹿股骨",
+          "count": 1,
+          "examples": [
+            "Bull Moose Femur / work/translations/items-a.json:items.bull-moose-femur.name"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "公驼鹿腿骨",
+          "count": 1,
+          "examples": [
+            "Bull Moose Femur (Paladin, level 5): a one-handed hammer / work/translations/changelog-b.json:entries.90.blocks[1].items[1]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        }
+      ],
+      "recommended": "公驼鹿股骨",
+      "reason": "两处均指第 90 号日志新增的同一件圣骑士单手锤；物品名册正式作‘公驼鹿股骨’，股骨是 femur 的准确解剖名。日志‘腿骨’既与物品名不一致，也不如股骨精确。"
+    },
+    {
+      "english": "Miner's Pickaxe",
+      "variants": [
+        {
+          "zh": "矿工镐",
+          "count": 1,
+          "examples": [
+            "Miner's Pickaxe / work/translations/items-b.json:items.miners-pickaxe.name"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        },
+        {
+          "zh": "矿镐",
+          "count": 1,
+          "examples": [
+            "everyone now carries a Woodcutter's Axe, a Miner's Pickaxe and a Digger's Shovel / work/translations/changelog-b.json:entries.78.blocks[1].items[2]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        }
+      ],
+      "recommended": "矿工镐",
+      "reason": "第 78 号日志明确说它是工具槽中的同一件物品，物品名册作‘矿工镐’；日志缩成‘矿镐’会像泛指任意采矿镐，削弱其为固定物品名的身份。统一用‘矿工镐’。"
+    },
+    {
+      "english": "Digger's Shovel",
+      "variants": [
+        {
+          "zh": "挖掘工的铲子",
+          "count": 1,
+          "examples": [
+            "Digger's Shovel / work/translations/items-a.json:items.diggers-shovel.name"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "挖掘铲",
+          "count": 1,
+          "examples": [
+            "everyone now carries a Woodcutter's Axe, a Miner's Pickaxe and a Digger's Shovel / work/translations/changelog-b.json:entries.78.blocks[1].items[2]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        }
+      ],
+      "recommended": "挖掘工的铲子",
+      "reason": "第 78 号日志的 Digger's Shovel 是背包工具槽里的固定物品，物品名册作‘挖掘工的铲子’；日志改成‘挖掘铲’与正式物品名不一致，也把带工匠身份的专名泛化。统一用物品名。"
+    },
+    {
+      "english": "Keeper（守井人）",
+      "variants": [
+        {
+          "zh": "守井人",
+          "count": 2,
+          "examples": [
+            "Keeper's Ring / work/translations/items-b.json:items.keepers-ring.name",
+            "Keeper's Seal / work/translations/items-b.json:items.keepers-seal.name"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        },
+        {
+          "zh": "守护者",
+          "count": 1,
+          "examples": [
+            "A Keeper's Second Seal / work/translations/items-a.json:items.keepers-second-seal.name"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        }
+      ],
+      "recommended": "守井人",
+      "reason": "Keeper's Ring 与 Keeper's Seal 的图像都是俯视的水井／素环，均译‘守井人’；A Keeper's Second Seal 的描述与 Keeper's Seal 几乎逐字相同且明说是 Wystan 的印戒，却改成泛称‘守护者’。为保持物品系列与同一职名一致，应归回‘守井人’：《守井人的第二枚印戒》。"
+    },
+    {
+      "english": "Keeper of the King's Water（水政官）",
+      "variants": [
+        {
+          "zh": "水政官",
+          "count": 2,
+          "examples": [
+            "The Keeper's Gauge-Rod / work/translations/items-c.json:items.keepers-gauge-rod.name",
+            "over it a Keeper's chain of office in silver / work/translations/items-c.json:items.sub-priors-habit.description"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        },
+        {
+          "zh": "御水守护官",
+          "count": 1,
+          "examples": [
+            "the court's seal as Keeper of the King's Water / work/translations/items-c.json:items.sub-priors-seal.description"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        }
+      ],
+      "recommended": "水政官",
+      "reason": "同一王室水务职衔在相邻三件装备里出现三次：The Keeper's Gauge-Rod 与 The Sub-Prior's Habit 的描述都作‘水政官’，The Sub-Prior's Seal 却作‘御水守护官’。‘水政官’简练且像正式官职，建议统一；后者可改为‘水政官印信’。"
+    },
+    {
+      "english": "Arming Sword",
+      "variants": [
+        {
+          "zh": "骑士剑",
+          "count": 1,
+          "examples": [
+            "Crown Arming Sword / work/translations/items-a.json:items.crown-arming-sword.name"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "武装剑",
+          "count": 1,
+          "examples": [
+            "Muster Arming Sword / work/translations/items-b.json:items.muster-arming-sword.name"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        }
+      ],
+      "recommended": "武装剑",
+      "reason": "Arming Sword 是历史武器类型名，通常译‘武装剑’，也可覆盖王冠／军需等不同修饰版本；‘骑士剑’把武器类型绑定到骑士职阶，且仅此一处。Crown Arming Sword 可改‘王冠武装剑’，Muster Arming Sword 保留‘军需武装剑’。"
+    },
+    {
+      "english": "Postern",
+      "variants": [
+        {
+          "zh": "边门",
+          "count": 2,
+          "examples": [
+            "Postern Knife / work/translations/items-b.json:items.postern-knife.name",
+            "when they go out by the postern at night / work/translations/items-b.json:items.postern-knife.description"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        },
+        {
+          "zh": "后门",
+          "count": 4,
+          "examples": [
+            "The Postern Key / work/translations/items-c.json:items.postern-key.name",
+            "Get in by the postern at the end of their own trench / work/translations/changelog-a.json:entries.8.blocks[1].items[0]",
+            "come in by the postern (*Postern*) / work/translations/changelog-a.json:entries.8.blocks[1].items[1]"
+          ],
+          "files": [
+            "work/translations/items-c.json",
+            "work/translations/changelog-a.json"
+          ]
+        }
+      ],
+      "recommended": "边门",
+      "reason": "postern 是城墙或壕沟尽头供守军出入的隐蔽侧门，不是现代汉语中暗含作弊义的‘后门’。Postern Knife 已用‘边门’，统一到‘边门’更直观，也避免后门钥匙、*后门*传送名与边门短刀像两处不同地点。"
+    },
+    {
+      "english": "Bridge-Warden / the Warden（桥防职名）",
+      "variants": [
+        {
+          "zh": "桥戍官",
+          "count": 2,
+          "examples": [
+            "The Bridge-Warden's helm / work/translations/items-a.json:items.barricade-helm.description",
+            "The Warden wore it for luck. / work/translations/items-a.json:items.bridge-toll-ring.description"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "桥守卫",
+          "count": 1,
+          "examples": [
+            "The Bridge-Warden kept it oiled and kept it out of the rain / work/translations/items-c.json:items.wardens-glaive.description"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        },
+        {
+          "zh": "守卫",
+          "count": 2,
+          "examples": [
+            "The Warden's Blade / work/translations/items-c.json:items.wardens-blade.name",
+            "The Warden's Glaive / work/translations/items-c.json:items.wardens-glaive.name"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        }
+      ],
+      "recommended": "桥戍官",
+      "reason": "Barricade Helm、Bridge Toll Ring 与 The Warden's Glaive 的说明都指同一桥防长官：前面已有两次古雅凝练的‘桥戍官’，后面退成‘桥守卫’；The Warden's Blade／Glaive 的标题又只写泛称‘守卫’。桥戍官身份明确且不冗长，建议把桥守卫与单用守卫一并统一为桥戍官。"
+    },
+    {
+      "english": "Wardens' Lodge",
+      "variants": [
+        {
+          "zh": "守林人小屋",
+          "count": 3,
+          "examples": [
+            "The Poachers' Camp and the Wardens' Lodge in the King's Chase / work/translations/changelog-a.json:entries.41.blocks[1].items[3]",
+            "The Wardens' Lodge in the King's Chase has a better tanning rack and loom. / work/translations/changelog-a.json:entries.43.blocks[1].items[4]",
+            "The Wardens' Lodge in the King's Chase has a better sawpit and workbench / work/translations/changelog-a.json:entries.45.blocks[1].items[4]"
+          ],
+          "files": [
+            "work/translations/changelog-a.json"
+          ]
+        },
+        {
+          "zh": "守望者小屋",
+          "count": 2,
+          "examples": [
+            "from the Wardens' Lodge at the top to the Mother's Pit at the bottom / work/translations/changelog-b.json:entries.60.blocks[1].items[0]",
+            "At the Wardens' Lodge, Corwen Hale and Tamsin Reed have eleven quests / work/translations/changelog-b.json:entries.60.blocks[1].items[1]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        }
+      ],
+      "recommended": "守林人小屋",
+      "reason": "四篇更新日志都指国王猎场里的同一据点。‘守林人小屋’直接传达王室猎场看守者的职责，与赏金、草药、工匠台语境吻合，且已用三次；‘守望者小屋’空泛，易与泛称守护者/看守者混同。"
+    },
+    {
+      "english": "Wyrm / wyrms（普通名词）",
+      "variants": [
+        {
+          "zh": "蛟龙",
+          "count": 8,
+          "examples": [
+            "Pale wyrm-hide, unmarked from one end to the other. / work/translations/items-c.json:items.unbranded-hide-leggings.description",
+            "for turning a wyrm's head without getting in front of it / work/translations/items-c.json:items.wyrmkeepers-crook.description",
+            "a wyrm biting its own tail / work/translations/items-c.json:items.wyrmmasters-ring.description"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        },
+        {
+          "zh": "龙兽",
+          "count": 1,
+          "examples": [
+            "the royal forest where the King's wyrms are bred / work/translations/changelog-b.json:entries.60.blocks[0].text"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        }
+      ],
+      "recommended": "龙兽（普通名词）；GyrthWyrm 专名保留“格尔斯龙”",
+      "reason": "普通名词 wyrm/wyrms 在装备中一律作‘蛟龙’，更新日志又作‘龙兽’。‘蛟龙’在中文常指水中鳞龙，易误以为是水栖；此处是国王在猎场深坑里畜养的龙兽，宜统一用中性的‘龙兽’。Wyrmkeeper、Wyrmmaster 职名另见两条；GyrthWyrm 已固定为‘格尔斯龙’，不受影响。"
+    },
+    {
+      "english": "Wyrmkeeper",
+      "variants": [
+        {
+          "zh": "蛟龙看守",
+          "count": 2,
+          "examples": [
+            "Wyrmkeeper's Crook / work/translations/items-c.json:items.wyrmkeepers-crook.name",
+            "Wyrmkeeper's Gauntlets / work/translations/items-c.json:items.wyrmkeepers-gauntlets.name"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        },
+        {
+          "zh": "驯龙人",
+          "count": 1,
+          "examples": [
+            "A keeper's crook, for turning a wyrm's head / work/translations/items-c.json:items.wyrmkeepers-crook.description"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        }
+      ],
+      "recommended": "驯龙人",
+      "reason": "同一件 Wyrmkeeper's Crook：标题音译成‘蛟龙看守’，说明却已用更自然的‘驯龙人的牧杖’；Wyrmkeeper's Gauntlets 标题同样作‘蛟龙看守’。该职司是照料国王猎场龙兽的人，统一‘驯龙人’既贴合职能，也避免与上述物种名‘蛟龙’一起误导读成水栖生物。"
+    },
+    {
+      "english": "Wyrmmaster / Master of the King's Wyrms",
+      "variants": [
+        {
+          "zh": "御龙大师",
+          "count": 1,
+          "examples": [
+            "Wyrmmaster's Ring / work/translations/items-c.json:items.wyrmmasters-ring.name"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        },
+        {
+          "zh": "御龙总管",
+          "count": 1,
+          "examples": [
+            "The Master of the King's Wyrms wore it, and gave it away. / work/translations/items-c.json:items.wyrmmasters-ring.description"
+          ],
+          "files": [
+            "work/translations/items-c.json"
+          ]
+        }
+      ],
+      "recommended": "御龙总管",
+      "reason": "同一件戒指的标题与说明指同一人：标题 Wyrmmaster's Ring 作‘御龙大师’，说明 the Master of the King's Wyrms 作‘御龙总管’。这是王室的御龙官职，‘总管’比‘大师’更像职衔，也衔接‘驯龙人’的层级；建议统一御龙总管。"
+    },
+    {
+      "english": "Hartwood",
+      "variants": [
+        {
+          "zh": "哈特伍德",
+          "count": 2,
+          "examples": [
+            "under the Hartwood's oaks / work/translations/changelog-a.json:entries.41.blocks[1].items[2]",
+            "Old Oak in the Hartwood / work/translations/changelog-a.json:entries.45.blocks[1].items[3]"
+          ],
+          "files": [
+            "work/translations/changelog-a.json"
+          ]
+        },
+        {
+          "zh": "牡鹿林",
+          "count": 1,
+          "examples": [
+            "the Hartwood, the Coppice over the water, the Sinks and the Brood Scar / work/translations/changelog-b.json:entries.60.blocks[1].items[0]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        }
+      ],
+      "recommended": "牡鹿林",
+      "reason": "同一片森林在采集日志（41、45）被音译成‘哈特伍德’，在区域总览（60）又意译成‘牡鹿林’。Hart 是成年雄鹿，牡鹿林语义清楚，并与同段的牡鹿林、水上矮林、沉陷地、育巢裂谷等意译地名风格一致；音译名徒增记忆负担。"
+    },
+    {
+      "english": "Beaver Pond",
+      "variants": [
+        {
+          "zh": "河狸池",
+          "count": 2,
+          "examples": [
+            "pick Nettles in the Frosted Clearing and by the Beaver Pond / work/translations/changelog-a.json:entries.43.blocks[1].items[0]",
+            "dig Clay at Cold Creek and the Beaver Pond / work/translations/changelog-a.json:entries.44.blocks[1].items[1]"
+          ],
+          "files": [
+            "work/translations/changelog-a.json"
+          ]
+        },
+        {
+          "zh": "河狸塘",
+          "count": 1,
+          "examples": [
+            "beavers all over the Beaver Pond / work/translations/changelog-b.json:entries.70.blocks[1].items[0]"
+          ],
+          "files": [
+            "work/translations/changelog-b.json"
+          ]
+        }
+      ],
+      "recommended": "河狸池",
+      "reason": "三篇日志同指一处采集水域，前两篇用‘河狸池’，怪物游荡机制说明改用‘河狸塘’。池与塘虽近义，但作为固定地名不应换字；沿用出现两次且更通用的‘河狸池’。"
+    },
+    {
+      "english": "the Sallow（河名）",
+      "variants": [
+        {
+          "zh": "苍柳泽",
+          "count": 1,
+          "examples": [
+            "They have been in the Sallow and come out again. / work/translations/items-b.json:items.fenmans-boots.description"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        },
+        {
+          "zh": "苍柳河",
+          "count": 1,
+          "examples": [
+            "the King's city at the mouth of the Sallow / work/translations/changelog-a.json:entries.10.blocks[0].text"
+          ],
+          "files": [
+            "work/translations/changelog-a.json"
+          ]
+        }
+      ],
+      "recommended": "苍柳河",
+      "reason": "the Sallow 是注入王冠港的河名（日志第 10 条明言 mouth of the Sallow），应固定作‘苍柳河’。Fenman's Boots 却写成‘苍柳泽’，把河改成沼泽；虽然靴子涉水可以理解，专名仍须一致，建议改‘进过苍柳河，又从河里走了出来’。"
+    },
+    {
+      "english": "Marshal（军职）",
+      "variants": [
+        {
+          "zh": "执法官",
+          "count": 2,
+          "examples": [
+            "A Marshal's Baton / work/translations/items-a.json:items.marshals-baton.name",
+            "Marshal Tenley has three. / work/translations/items-a.json:items.marshals-baton.description"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        },
+        {
+          "zh": "元帅",
+          "count": 4,
+          "examples": [
+            "The Marshal chose. / work/translations/items-b.json:items.riverline-commendation.description",
+            "filled in by the Marshal / work/translations/items-c.json:items.kings-commission.description",
+            "the Marshal had made for those who went into the Margrave's camp / work/translations/items-c.json:items.vanguard-star.description",
+            "A bound book of the Marshal's orders / work/translations/items-c.json:items.vanguard-orders.description"
+          ],
+          "files": [
+            "work/translations/items-b.json",
+            "work/translations/items-c.json"
+          ]
+        }
+      ],
+      "recommended": "元帅",
+      "reason": "从军令簿、国王委任状、河防线嘉奖戒与先锋之星的互文看，the Marshal 是同一军队统帅职名，四处均作‘元帅’，且 Siege-Marshal 也作‘围城元帅’；唯独 A Marshal's Baton 的标题与 Marshal Tenley 作‘执法官’，把军职误读为治安法官/执行官。建议统一‘元帅’，该物品可作‘元帅的权杖/指挥杖’，人名作‘坦利元帅’。"
+    },
+    {
+      "english": "Hoarfrost（Band / Deserters）",
+      "variants": [
+        {
+          "zh": "白霜帮",
+          "count": 1,
+          "examples": [
+            "Tooth and Antler and the Hoarfrost Band. / work/translations/changelog-c.json:entries.105.blocks[1].items[4]"
+          ],
+          "files": [
+            "work/translations/changelog-c.json"
+          ]
+        },
+        {
+          "zh": "霜寒逃兵",
+          "count": 1,
+          "examples": [
+            "Toll in Silver asks for 20 Hoarfrost Deserters / work/translations/changelog-a.json:entries.34.blocks[0].items[3]"
+          ],
+          "files": [
+            "work/translations/changelog-a.json"
+          ]
+        }
+      ],
+      "recommended": "白霜帮（团伙与卡组）；白霜逃兵（Hoarfrost Deserters）",
+      "reason": "Hoarfrost 是同一雪原势力的命名词根，却在日志第 34 条作‘霜寒逃兵’、第 105 条卡组名作‘白霜帮’，容易让玩家以为是两股无关势力；统一词根‘白霜’。另：entries.105 的源句 ‘The Hoarfrost Band has moved in.’ 目前整句未译，且相邻的寒冰地窖说明被重复一次，应补‘白霜帮已经进驻。’并去重；漏句没有形成中文译名，故不计入 occurrence count。"
+    },
+    {
+      "english": "Armor / armour（名词）",
+      "variants": [
+        {
+          "zh": "护甲",
+          "count": 26,
+          "examples": [
+            "Cloudy Chest Armor Tincture / work/translations/items-a.json:items.cloudy-chest-armor-tincture.name",
+            "an ally gets +3 armor / work/translations/changelog-a.json:entries.5.blocks[1].items[8]"
+          ],
+          "files": [
+            "work/translations/items-a.json",
+            "work/translations/items-b.json",
+            "work/translations/changelog-a.json",
+            "work/translations/changelog-b.json",
+            "work/translations/changelog-c.json"
+          ]
+        },
+        {
+          "zh": "甲胄",
+          "count": 1,
+          "examples": [
+            "made to find the gaps in armour / work/translations/items-b.json:items.iron-stiletto.description"
+          ],
+          "files": [
+            "work/translations/items-b.json"
+          ]
+        }
+      ],
+      "recommended": "护甲",
+      "reason": "docs/glossary.md 明定 Armor/armour 统一译‘护甲’；绝大多数文本遵守，唯 iron-stiletto 用文雅异体‘甲胄’，应改‘护甲’。log126 的‘破甲’是 armour break 固定减益的构词缩略，属另一用法，建议保留，不列入本项变体；Cloudy … Armor Tincture 等物品名保持‘护甲’。"
+    },
+    {
+      "english": "Ram's Horn Helm / Tup's Horn Helm",
+      "variants": [
+        {
+          "zh": "公羊角盔",
+          "count": 2,
+          "examples": [
+            "Ram's Horn Helm / work/translations/items-b.json:items.rams-horn-helm.name",
+            "Tup's Horn Helm / work/translations/items-c.json:items.tups-horn-helm.name"
+          ],
+          "files": [
+            "work/translations/items-b.json",
+            "work/translations/items-c.json"
+          ]
+        }
+      ],
+      "recommended": "Ram's Horn Helm→公羊角盔；Tup's Horn Helm→种公羊角盔",
+      "reason": "两个不同英文物品被译成同一中文名‘公羊角盔’：27 级皮帽 Ram's Horn Helm 与 36 级头盔 Tup's Horn Helm。Tup 特指配种用公羊，不是 Ram 的随意同义词；给 Tup's Horn Helm 加‘种公羊’限定即可恢复列表、搜索与攻略中的可区分性。"
+    },
+    {
+      "english": "Eelskin Gloves（两件独立物品）",
+      "variants": [
+        {
+          "zh": "鳗鱼皮手套",
+          "count": 2,
+          "examples": [
+            "Eelskin Gloves / work/translations/items-a.json:items.eelskin-gloves.name",
+            "Eelskin Gloves / work/translations/items-a.json:items.ebbing-eelskin-gloves.name"
+          ],
+          "files": [
+            "work/translations/items-a.json"
+          ]
+        }
+      ],
+      "recommended": "鳗鱼皮手套（14 级）；埃宾鳗鱼皮手套（44 级 Ebbing 款）",
+      "reason": "英文原名本身重名：items.eelskin-gloves 与 items.ebbing-eelskin-gloves 都叫 Eelskin Gloves，但描述、等级（14／44）与 slug 指向两件不同物品。中文也同作‘鳗鱼皮手套’造成列表中同名碰撞；这不是错译，而是上游同名，建议保留原名并由 UI 等级区分，或在名称上用‘埃宾’限定 44 级款以利搜索、交易和攻略交流。"
+    }
+  ],
+  "glossaryAdditions": [
+    {
+      "en": "Mender",
+      "zh": "疗伤者"
+    },
+    {
+      "en": "Kindler",
+      "zh": "燃火者"
+    },
+    {
+      "en": "The Kindlers",
+      "zh": "燃火会"
+    },
+    {
+      "en": "Outrider",
+      "zh": "游骑兵"
+    },
+    {
+      "en": "Outrider Captain",
+      "zh": "游骑兵队长"
+    },
+    {
+      "en": "First Brand",
+      "zh": "初烙"
+    },
+    {
+      "en": "Ash (tree/wood)",
+      "zh": "白蜡树（树木）／白蜡木（木材）"
+    },
+    {
+      "en": "Ebbing",
+      "zh": "埃宾"
+    },
+    {
+      "en": "Gyrth",
+      "zh": "格尔斯"
+    },
+    {
+      "en": "GyrthWyrm",
+      "zh": "格尔斯龙"
+    },
+    {
+      "en": "The Melt-Sick",
+      "zh": "融疫者"
+    },
+    {
+      "en": "The Hoarfrost Band",
+      "zh": "白霜帮"
+    },
+    {
+      "en": "Hoarfrost Deserters",
+      "zh": "白霜逃兵"
+    },
+    {
+      "en": "Likenesses",
+      "zh": "拟像"
+    },
+    {
+      "en": "Likeness Mask",
+      "zh": "拟像面具"
+    },
+    {
+      "en": "Old Ninetines",
+      "zh": "老九叉"
+    },
+    {
+      "en": "Black Wat",
+      "zh": "黑沃特"
+    },
+    {
+      "en": "Hythe",
+      "zh": "海港（王都港区）"
+    },
+    {
+      "en": "Fennick's Hythe",
+      "zh": "芬尼克的渡口"
+    },
+    {
+      "en": "Hospice",
+      "zh": "安养院"
+    },
+    {
+      "en": "Ice Pick Bruiser (item)",
+      "zh": "冰镐重锤"
+    },
+    {
+      "en": "Ice-Pick Bruiser (creature)",
+      "zh": "冰镐暴徒"
+    },
+    {
+      "en": "Bull Moose Femur",
+      "zh": "公驼鹿股骨"
+    },
+    {
+      "en": "Miner's Pickaxe",
+      "zh": "矿工镐"
+    },
+    {
+      "en": "Digger's Shovel",
+      "zh": "挖掘工的铲子"
+    },
+    {
+      "en": "Keeper (well keeper)",
+      "zh": "守井人"
+    },
+    {
+      "en": "Keeper of the King's Water",
+      "zh": "水政官"
+    },
+    {
+      "en": "Arming Sword",
+      "zh": "武装剑"
+    },
+    {
+      "en": "Postern",
+      "zh": "边门"
+    },
+    {
+      "en": "Bridge-Warden",
+      "zh": "桥戍官"
+    },
+    {
+      "en": "Wardens' Lodge",
+      "zh": "守林人小屋"
+    },
+    {
+      "en": "Wyrm / wyrms",
+      "zh": "龙兽"
+    },
+    {
+      "en": "Wyrmkeeper",
+      "zh": "驯龙人"
+    },
+    {
+      "en": "Wyrmmaster / Master of the King's Wyrms",
+      "zh": "御龙总管"
+    },
+    {
+      "en": "Hartwood",
+      "zh": "牡鹿林"
+    },
+    {
+      "en": "Beaver Pond",
+      "zh": "河狸池"
+    },
+    {
+      "en": "The Sallow",
+      "zh": "苍柳河"
+    },
+    {
+      "en": "Marshal",
+      "zh": "元帅"
+    },
+    {
+      "en": "Tup",
+      "zh": "种公羊"
+    },
+    {
+      "en": "tarn (common noun)",
+      "zh": "山湖"
+    },
+    {
+      "en": "Tarnsteel",
+      "zh": "暗湖钢"
+    },
+    {
+      "en": "Tarn Gate",
+      "zh": "暗湖门"
+    },
+    {
+      "en": "Tarn Pine",
+      "zh": "暗湖松"
+    },
+    {
+      "en": "The Brede",
+      "zh": "布雷德河"
+    }
+  ]
+}

@@ -1,0 +1,550 @@
+{
+  "capturedAt": "2026-12-20T07:56:00.053Z",
+  "version": "1.0.21",
+  "cid": "634",
+  "mode": "Live Old Ysolde quest dialogue observed in Hollowbrook; v1.0.21 dialogue/scene/creature/slot/food/XP/gather strings verified by DOM injection on the real userscript-loaded page including toggle restore/re-localize.",
+  "errors": [],
+  "raw": {
+    "dialog": {
+      "text": "Old Ysolde: \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's asked for it back.\"",
+      "cls": "rounded-lg border border-base-content/10 bg-base-200/60 p-2.5 text-sm italic text-base-content/70",
+      "spanCls": "font-semibold not-italic text-base-content"
+    },
+    "inj": {
+      "ysolde": null,
+      "brannoc": null,
+      "scene": null,
+      "wolf": null,
+      "hands": null,
+      "fine": null,
+      "xp": null,
+      "fight": null,
+      "back": null,
+      "gather": null
+    }
+  },
+  "overlay": {
+    "base": {
+      "dialog": {
+        "text": "老伊索尔德： “法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”",
+        "cls": "rounded-lg border border-base-content/10 bg-base-200/60 p-2.5 text-sm italic text-base-content/70",
+        "spanCls": "font-semibold not-italic text-base-content"
+      },
+      "inj": {
+        "ysolde": null,
+        "brannoc": null,
+        "scene": null,
+        "wolf": null,
+        "hands": null,
+        "fine": null,
+        "xp": null,
+        "fight": null,
+        "back": null,
+        "gather": null
+      }
+    },
+    "injected": {
+      "dialog": {
+        "text": "老伊索尔德： “法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”",
+        "cls": "rounded-lg border border-base-content/10 bg-base-200/60 p-2.5 text-sm italic text-base-content/70",
+        "spanCls": "font-semibold not-italic text-base-content"
+      },
+      "inj": {
+        "ysolde": {
+          "text": "老伊索尔德： “树会自己结疤的，亲爱的。樵夫会很高兴的。拿着这个，这本来是那片林子会让他们损失的数目。”",
+          "cls": "rounded-lg bg-base-200 p-3 text-yellow-200",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "老伊索尔德："
+        },
+        "brannoc": {
+          "text": "布拉诺克： “不错，够尖。给，你不在的时候我做了这副。反正也没别人可送。”",
+          "cls": "rounded-lg bg-base-200 p-3 text-yellow-200",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "布拉诺克："
+        },
+        "scene": {
+          "text": "白杨林",
+          "cls": "font-semibold tracking-wide",
+          "children": 0,
+          "span": false,
+          "title": null,
+          "speaker": ""
+        },
+        "wolf": {
+          "text": "森林狼（3 级）。一头大灰狼，因寒冬将至而身形消瘦。它并非独自一只。",
+          "cls": "text-stone-200",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "森林狼（3 级）。一头大灰狼，因寒冬将至而身形消瘦。它并非独自一只。"
+        },
+        "hands": {
+          "text": "手部装备栏为空",
+          "cls": "text-stone-200",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "手部装备栏为空"
+        },
+        "fine": {
+          "text": "你的状态已经很好。把面包留到以后吧。",
+          "cls": "text-red-400",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "你的状态已经很好。把面包留到以后吧。"
+        },
+        "xp": {
+          "text": "挖掘 经验 +1",
+          "cls": "text-emerald-300",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "挖掘 经验 +1"
+        },
+        "fight": {
+          "text": "战斗打断了你的泥土坑采集工作。",
+          "cls": "text-amber-300",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "战斗打断了你的泥土坑采集工作。"
+        },
+        "back": {
+          "text": "你回到了泥土坑。",
+          "cls": "text-sky-300",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "你回到了泥土坑。"
+        },
+        "gather": {
+          "text": "采集进度条",
+          "cls": "tooltip",
+          "children": 0,
+          "span": false,
+          "title": "采集进度条：每次行动在进度条蓄满时产出。战斗会暂停它；离开房间则会中止它。",
+          "speaker": ""
+        }
+      }
+    }
+  },
+  "restored": {
+    "dialog": {
+      "text": "Old Ysolde: \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's asked for it back.\"",
+      "cls": "rounded-lg border border-base-content/10 bg-base-200/60 p-2.5 text-sm italic text-base-content/70",
+      "spanCls": "font-semibold not-italic text-base-content"
+    },
+    "inj": {
+      "ysolde": {
+        "text": "Old Ysolde: \"The trees will scar over, dear. The woodcutter will be glad of it. Take this, it's what the stand would have cost them.\"",
+        "cls": "rounded-lg bg-base-200 p-3 text-yellow-200",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "Old Ysolde:"
+      },
+      "brannoc": {
+        "text": "Brannoc: \"Good and sharp. Here, I made these up while you were gone. Nobody else to make them for.\"",
+        "cls": "rounded-lg bg-base-200 p-3 text-yellow-200",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "Brannoc:"
+      },
+      "scene": {
+        "text": "Aspen Stand",
+        "cls": "font-semibold tracking-wide",
+        "children": 0,
+        "span": false,
+        "title": null,
+        "speaker": ""
+      },
+      "wolf": {
+        "text": "A Timber Wolf (level 3). A big grey wolf, lean with the coming winter. It is not alone.",
+        "cls": "text-stone-200",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "A Timber Wolf (level 3). A big grey wolf, lean with the coming winter. It is not alone."
+      },
+      "hands": {
+        "text": "Nothing worn in your hands slot",
+        "cls": "text-stone-200",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "Nothing worn in your hands slot"
+      },
+      "fine": {
+        "text": "You're already in fine shape. Save the Bread for later.",
+        "cls": "text-red-400",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "You're already in fine shape. Save the Bread for later."
+      },
+      "xp": {
+        "text": "Digging XP +1",
+        "cls": "text-emerald-300",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "Digging XP +1"
+      },
+      "fight": {
+        "text": "The fight interrupts your dirt patch work.",
+        "cls": "text-amber-300",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "The fight interrupts your dirt patch work."
+      },
+      "back": {
+        "text": "You go back to the Dirt Patch.",
+        "cls": "text-sky-300",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "You go back to the Dirt Patch."
+      },
+      "gather": {
+        "text": "Gather bar",
+        "cls": "tooltip",
+        "children": 0,
+        "span": false,
+        "title": "Gather bar: each action yields when it is full. A fight pauses it; leaving the room stops it.",
+        "speaker": ""
+      }
+    }
+  },
+  "relocalized": {
+    "dialog": {
+      "text": "老伊索尔德： “法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”",
+      "cls": "rounded-lg border border-base-content/10 bg-base-200/60 p-2.5 text-sm italic text-base-content/70",
+      "spanCls": "font-semibold not-italic text-base-content"
+    },
+    "inj": {
+      "ysolde": {
+        "text": "老伊索尔德： “树会自己结疤的，亲爱的。樵夫会很高兴的。拿着这个，这本来是那片林子会让他们损失的数目。”",
+        "cls": "rounded-lg bg-base-200 p-3 text-yellow-200",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "老伊索尔德："
+      },
+      "brannoc": {
+        "text": "布拉诺克： “不错，够尖。给，你不在的时候我做了这副。反正也没别人可送。”",
+        "cls": "rounded-lg bg-base-200 p-3 text-yellow-200",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "布拉诺克："
+      },
+      "scene": {
+        "text": "白杨林",
+        "cls": "font-semibold tracking-wide",
+        "children": 0,
+        "span": false,
+        "title": null,
+        "speaker": ""
+      },
+      "wolf": {
+        "text": "森林狼（3 级）。一头大灰狼，因寒冬将至而身形消瘦。它并非独自一只。",
+        "cls": "text-stone-200",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "森林狼（3 级）。一头大灰狼，因寒冬将至而身形消瘦。它并非独自一只。"
+      },
+      "hands": {
+        "text": "手部装备栏为空",
+        "cls": "text-stone-200",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "手部装备栏为空"
+      },
+      "fine": {
+        "text": "你的状态已经很好。把面包留到以后吧。",
+        "cls": "text-red-400",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "你的状态已经很好。把面包留到以后吧。"
+      },
+      "xp": {
+        "text": "挖掘 经验 +1",
+        "cls": "text-emerald-300",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "挖掘 经验 +1"
+      },
+      "fight": {
+        "text": "战斗打断了你的泥土坑采集工作。",
+        "cls": "text-amber-300",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "战斗打断了你的泥土坑采集工作。"
+      },
+      "back": {
+        "text": "你回到了泥土坑。",
+        "cls": "text-sky-300",
+        "children": 1,
+        "span": true,
+        "title": null,
+        "speaker": "你回到了泥土坑。"
+      },
+      "gather": {
+        "text": "采集进度条",
+        "cls": "tooltip",
+        "children": 0,
+        "span": false,
+        "title": "采集进度条：每次行动在进度条蓄满时产出。战斗会暂停它；离开房间则会中止它。",
+        "speaker": ""
+      }
+    }
+  },
+  "checks": [
+    {
+      "name": "raw page has no userscript API",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "overlay API version is 1.0.21",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "overlay live Old Ysolde dialogue localized with speaker styles preserved",
+      "ok": true,
+      "detail": {
+        "text": "老伊索尔德： “法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”",
+        "cls": "rounded-lg border border-base-content/10 bg-base-200/60 p-2.5 text-sm italic text-base-content/70",
+        "spanCls": "font-semibold not-italic text-base-content"
+      }
+    },
+    {
+      "name": "overlay injected v1.0.21 strings localized with classes preserved",
+      "ok": true,
+      "detail": {
+        "ysolde": {
+          "text": "老伊索尔德： “树会自己结疤的，亲爱的。樵夫会很高兴的。拿着这个，这本来是那片林子会让他们损失的数目。”",
+          "cls": "rounded-lg bg-base-200 p-3 text-yellow-200",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "老伊索尔德："
+        },
+        "brannoc": {
+          "text": "布拉诺克： “不错，够尖。给，你不在的时候我做了这副。反正也没别人可送。”",
+          "cls": "rounded-lg bg-base-200 p-3 text-yellow-200",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "布拉诺克："
+        },
+        "scene": {
+          "text": "白杨林",
+          "cls": "font-semibold tracking-wide",
+          "children": 0,
+          "span": false,
+          "title": null,
+          "speaker": ""
+        },
+        "wolf": {
+          "text": "森林狼（3 级）。一头大灰狼，因寒冬将至而身形消瘦。它并非独自一只。",
+          "cls": "text-stone-200",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "森林狼（3 级）。一头大灰狼，因寒冬将至而身形消瘦。它并非独自一只。"
+        },
+        "hands": {
+          "text": "手部装备栏为空",
+          "cls": "text-stone-200",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "手部装备栏为空"
+        },
+        "fine": {
+          "text": "你的状态已经很好。把面包留到以后吧。",
+          "cls": "text-red-400",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "你的状态已经很好。把面包留到以后吧。"
+        },
+        "xp": {
+          "text": "挖掘 经验 +1",
+          "cls": "text-emerald-300",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "挖掘 经验 +1"
+        },
+        "fight": {
+          "text": "战斗打断了你的泥土坑采集工作。",
+          "cls": "text-amber-300",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "战斗打断了你的泥土坑采集工作。"
+        },
+        "back": {
+          "text": "你回到了泥土坑。",
+          "cls": "text-sky-300",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "你回到了泥土坑。"
+        },
+        "gather": {
+          "text": "采集进度条",
+          "cls": "tooltip",
+          "children": 0,
+          "span": false,
+          "title": "采集进度条：每次行动在进度条蓄满时产出。战斗会暂停它；离开房间则会中止它。",
+          "speaker": ""
+        }
+      }
+    },
+    {
+      "name": "overlay toggled off restores English dialogue and injected strings",
+      "ok": true,
+      "detail": {
+        "dialog": {
+          "text": "Old Ysolde: \"Staves, trinkets, things that hum at night. The stall was standing empty, dear, so I took it. Nobody's asked for it back.\"",
+          "cls": "rounded-lg border border-base-content/10 bg-base-200/60 p-2.5 text-sm italic text-base-content/70",
+          "spanCls": "font-semibold not-italic text-base-content"
+        },
+        "scene": {
+          "text": "Aspen Stand",
+          "cls": "font-semibold tracking-wide",
+          "children": 0,
+          "span": false,
+          "title": null,
+          "speaker": ""
+        },
+        "hands": {
+          "text": "Nothing worn in your hands slot",
+          "cls": "text-stone-200",
+          "children": 1,
+          "span": true,
+          "title": null,
+          "speaker": "Nothing worn in your hands slot"
+        },
+        "gather": {
+          "text": "Gather bar",
+          "cls": "tooltip",
+          "children": 0,
+          "span": false,
+          "title": "Gather bar: each action yields when it is full. A fight pauses it; leaving the room stops it.",
+          "speaker": ""
+        }
+      }
+    },
+    {
+      "name": "overlay toggled on re-localizes dialogue and injected strings",
+      "ok": true,
+      "detail": {
+        "dialog": {
+          "text": "老伊索尔德： “法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”",
+          "cls": "rounded-lg border border-base-content/10 bg-base-200/60 p-2.5 text-sm italic text-base-content/70",
+          "spanCls": "font-semibold not-italic text-base-content"
+        },
+        "inj": {
+          "ysolde": {
+            "text": "老伊索尔德： “树会自己结疤的，亲爱的。樵夫会很高兴的。拿着这个，这本来是那片林子会让他们损失的数目。”",
+            "cls": "rounded-lg bg-base-200 p-3 text-yellow-200",
+            "children": 1,
+            "span": true,
+            "title": null,
+            "speaker": "老伊索尔德："
+          },
+          "brannoc": {
+            "text": "布拉诺克： “不错，够尖。给，你不在的时候我做了这副。反正也没别人可送。”",
+            "cls": "rounded-lg bg-base-200 p-3 text-yellow-200",
+            "children": 1,
+            "span": true,
+            "title": null,
+            "speaker": "布拉诺克："
+          },
+          "scene": {
+            "text": "白杨林",
+            "cls": "font-semibold tracking-wide",
+            "children": 0,
+            "span": false,
+            "title": null,
+            "speaker": ""
+          },
+          "wolf": {
+            "text": "森林狼（3 级）。一头大灰狼，因寒冬将至而身形消瘦。它并非独自一只。",
+            "cls": "text-stone-200",
+            "children": 1,
+            "span": true,
+            "title": null,
+            "speaker": "森林狼（3 级）。一头大灰狼，因寒冬将至而身形消瘦。它并非独自一只。"
+          },
+          "hands": {
+            "text": "手部装备栏为空",
+            "cls": "text-stone-200",
+            "children": 1,
+            "span": true,
+            "title": null,
+            "speaker": "手部装备栏为空"
+          },
+          "fine": {
+            "text": "你的状态已经很好。把面包留到以后吧。",
+            "cls": "text-red-400",
+            "children": 1,
+            "span": true,
+            "title": null,
+            "speaker": "你的状态已经很好。把面包留到以后吧。"
+          },
+          "xp": {
+            "text": "挖掘 经验 +1",
+            "cls": "text-emerald-300",
+            "children": 1,
+            "span": true,
+            "title": null,
+            "speaker": "挖掘 经验 +1"
+          },
+          "fight": {
+            "text": "战斗打断了你的泥土坑采集工作。",
+            "cls": "text-amber-300",
+            "children": 1,
+            "span": true,
+            "title": null,
+            "speaker": "战斗打断了你的泥土坑采集工作。"
+          },
+          "back": {
+            "text": "你回到了泥土坑。",
+            "cls": "text-sky-300",
+            "children": 1,
+            "span": true,
+            "title": null,
+            "speaker": "你回到了泥土坑。"
+          },
+          "gather": {
+            "text": "采集进度条",
+            "cls": "tooltip",
+            "children": 0,
+            "span": false,
+            "title": "采集进度条：每次行动在进度条蓄满时产出。战斗会暂停它；离开房间则会中止它。",
+            "speaker": ""
+          }
+        }
+      }
+    }
+  ],
+  "ok": true
+}

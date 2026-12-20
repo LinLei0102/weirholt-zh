@@ -1,0 +1,12 @@
+import { chromium } from 'playwright-core';
+import fs from 'node:fs';
+const BASE='https://weirholt.com';const edge='C:/Program Files (x86)/Microsoft/Edge/Application/msedge.exe';
+const char=JSON.parse(fs.readFileSync('private/character.json','utf8'));const cid=(char.url.match(/id=(\d+)/)||[])[1];
+const browser=await chromium.launch({executablePath:edge,headless:true,args:['--no-sandbox','--disable-gpu']});
+const ctx=await browser.newContext({storageState:'private/session.json',viewport:{width:1440,height:1000}});const page=await ctx.newPage();
+const out={capturedAt:new Date().toISOString(),errors:[]};page.on('pageerror',e=>out.errors.push(e.message));
+await page.goto(BASE+'/play/'+cid,{waitUntil:'domcontentloaded',timeout:60000});await page.waitForSelector('[data-phx-main].phx-connected',{timeout:30000}).catch(()=>{});await page.waitForTimeout(2800);
+const data=await page.evaluate(()=>{const clean=s=>(s||'').replace(/\s+/g,' ').trim();const ns=document.querySelector('#next-step');const con=document.querySelector('#console');const vis=el=>!!(el&&(el.offsetWidth||el.offsetHeight||el.getClientRects().length));return {url:location.href,title:document.title,nextHtml:ns?.outerHTML||null,nextText:clean(ns?.innerText),nextVisible:vis(ns),nextButtons:[...(ns?.querySelectorAll('button')||[])].map(b=>({id:b.id,text:clean(b.innerText),title:b.title||null,aria:b.getAttribute('aria-label'),phx:b.getAttribute('phx-click'),phxVals:Object.fromEntries([...b.attributes].filter(a=>a.name.startsWith('phx-value')).map(a=>[a.name,a.value]))})),logTail:[...(con?.querySelectorAll('p')||[])].slice(-10).map(p=>clean(p.innerText)),bodyTail:clean(document.body.innerText).slice(-2800),topButtons:[...document.querySelectorAll('button')].filter(b=>vis(b)&&(b.id||b.title)).slice(0,90).map(b=>({id:b.id,text:clean(b.innerText).slice(0,60),title:b.title||null,phx:b.getAttribute('phx-click')}))};});
+out.data=data;fs.writeFileSync('work/dynamic-capture/v1014-raw.json',JSON.stringify(out,null,2));
+console.log(JSON.stringify({char:{id:cid,keys:Object.keys(char)},nextHtml:data.nextHtml,nextText:data.nextText,nextVisible:data.nextVisible,logTail:data.logTail,buttons:data.topButtons.filter(b=>/next-step|quest|attack|stop|grind|move|character|inventory/.test(b.id)),errors:out.errors},null,1));
+await browser.close();

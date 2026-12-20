@@ -1,0 +1,178 @@
+{
+  "capturedAt": "2026-12-19T02:56:33.095Z",
+  "timeline": [
+    {
+      "t": "2026-12-19T02:56:33.099Z",
+      "phase": "init",
+      "n": 12805,
+      "text": "Welcome to Weirholt, Wayfareradte."
+    },
+    {
+      "t": "2026-12-19T02:56:33.099Z",
+      "phase": "init",
+      "n": 12806,
+      "text": "Adventurers online: 2."
+    },
+    {
+      "t": "2026-12-19T02:56:33.099Z",
+      "phase": "init",
+      "n": 12807,
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "t": "2026-12-19T02:56:33.099Z",
+      "phase": "init",
+      "n": 12808,
+      "text": "Cold Creek"
+    },
+    {
+      "t": "2026-12-19T02:56:33.099Z",
+      "phase": "init",
+      "n": 12809,
+      "text": "Still black water, skinned with ice at the edges."
+    },
+    {
+      "t": "2026-12-19T02:56:33.638Z",
+      "phase": "click1",
+      "n": 12810,
+      "text": "You need Digging 10 to work this."
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 1,
+      "clickedAt": "2026-12-19T02:56:33.639Z",
+      "afterClickLogs": [
+        "You need Digging 10 to work this."
+      ],
+      "tail": "AYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou need Digging 10 to work this.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT",
+      "gather": [
+        {
+          "id": "node-19",
+          "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+          "title": "Digging: gives Sand. Click to gather.",
+          "value": "19",
+          "disabled": false
+        }
+      ],
+      "gatherAfter": [
+        {
+          "id": "node-19",
+          "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+          "title": "Digging: gives Sand. Click to gather.",
+          "value": "19",
+          "disabled": false
+        }
+      ],
+      "tailAfter": "AYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou need Digging 10 to work this.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT"
+    },
+    {
+      "attempt": 2,
+      "clickedAt": "2026-12-19T02:56:52.410Z",
+      "afterClickLogs": [],
+      "tail": "AYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou need Digging 10 to work this.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT",
+      "gather": [
+        {
+          "id": "node-19",
+          "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+          "title": "Digging: gives Sand. Click to gather.",
+          "value": "19",
+          "disabled": false
+        }
+      ],
+      "gatherAfter": [
+        {
+          "id": "node-19",
+          "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+          "title": "Digging: gives Sand. Click to gather.",
+          "value": "19",
+          "disabled": false
+        }
+      ],
+      "tailAfter": "AYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou need Digging 10 to work this.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT"
+    },
+    {
+      "attempt": 3,
+      "clickedAt": "2026-12-19T02:57:11.111Z",
+      "afterClickLogs": [],
+      "tail": "AYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou need Digging 10 to work this.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT",
+      "gather": [
+        {
+          "id": "node-19",
+          "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+          "title": "Digging: gives Sand. Click to gather.",
+          "value": "19",
+          "disabled": false
+        }
+      ],
+      "gatherAfter": [
+        {
+          "id": "node-19",
+          "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+          "title": "Digging: gives Sand. Click to gather.",
+          "value": "19",
+          "disabled": false
+        }
+      ],
+      "tailAfter": "Effects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou need Digging 10 to work this.×2\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT\n\nWe can't find the internet\n\nAttempting to reconnect "
+    }
+  ],
+  "initial": {
+    "scene": "Cold Creek",
+    "coords": "20, 9",
+    "gather": [
+      {
+        "id": "node-19",
+        "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+        "title": "Digging: gives Sand. Click to gather.",
+        "value": "19",
+        "disabled": false
+      }
+    ],
+    "tail": "h · 2 adventurers online\n\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT"
+  },
+  "final": {
+    "scene": "Cold Creek",
+    "coords": "20, 9",
+    "zone": "Tamarack Reach",
+    "logs": [
+      {
+        "n": 12805,
+        "text": "Welcome to Weirholt, Wayfareradte."
+      },
+      {
+        "n": 12806,
+        "text": "Adventurers online: 2."
+      },
+      {
+        "n": 12807,
+        "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+      },
+      {
+        "n": 12808,
+        "text": "Cold Creek"
+      },
+      {
+        "n": 12809,
+        "text": "Still black water, skinned with ice at the edges."
+      },
+      {
+        "n": 12810,
+        "text": "You need Digging 10 to work this.×2"
+      }
+    ],
+    "gather": [
+      {
+        "id": "node-19",
+        "text": "Sand Bar\nDIGGING\n Digging 10\n100/100",
+        "title": "Digging: gives Sand. Click to gather.",
+        "value": "19",
+        "disabled": false
+      }
+    ],
+    "tail": "Effects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou need Digging 10 to work this.×2\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT\n\nWe can't find the internet\n\nAttempting to reconnect ",
+    "body": "Weirholt\n· Wayfareradte\nRanks\nMeter\nTeleport\nMore\nLatency: 26335 ms\nUpdates\nNew\nWiki\nDiscord\nQuit\nVITALS: WAYFARERADTE\n66 / 66\n0 / 100\n13.33%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n28 (13.33%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n14\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nCold Creek\nnorth\nsouth\neast\nwest\n\nStill black water, skinned with ice at the edges.\n\nYou need Digging 10 to work this.×2\n\nCold Creek\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 2.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nTamarack Reach\n20, 9\n▶\n▼\nCold Creek\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nNODES\n1\nSand Bar\nDIGGING\n Digging 10\n100/100\nSTATIONS\n2\nKiln\nMASONRY\nCRAFT\nMason's Bench\nMASONRY\nCRAFT\n\nWe can't find the internet\n\nAttempting to reconnect ",
+    "skills": [],
+    "newLogs": []
+  }
+}

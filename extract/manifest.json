@@ -1,0 +1,168 @@
+{
+  "source": "https://weirholt.com",
+  "startedAt": "2026-12-18T14:28:13.989Z",
+  "finishedAt": "2026-12-18T14:28:21.477Z",
+  "counts": {
+    "pages": 13,
+    "assets": 5,
+    "itemSummaries": 723,
+    "itemDetailPages": 723,
+    "recipes": 81,
+    "recipeStations": 10,
+    "quests": 149,
+    "changelogEntries": 138,
+    "uniqueDomStrings": 4878,
+    "uniqueDomAttributes": 10
+  },
+  "assets": [
+    {
+      "url": "https://weirholt.com/favicon.ico",
+      "localPath": "site\\raw\\favicon.ico",
+      "bytes": 4665,
+      "sha256": "08b1219f76135adf255aedd0eda73311c38fde3e2e6b842a5608dcb63c62138f"
+    },
+    {
+      "url": "https://weirholt.com/images/favicon-8a54dd45355c459e0bdf55f1a217444c.svg?vsn=d",
+      "localPath": "site\\raw\\images\\favicon-8a54dd45355c459e0bdf55f1a217444c.svg",
+      "bytes": 616,
+      "sha256": "8bd027c94b9a900d6270a09bfbef9cfe25b6d7e8bf6502c25fac0e15ef309184"
+    },
+    {
+      "url": "https://weirholt.com/images/apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png?vsn=d",
+      "localPath": "site\\raw\\images\\apple-touch-icon-4463b03dfe2fe19ea71e7d36574d726c.png",
+      "bytes": 6587,
+      "sha256": "c498d510d534843e9a24425df16461e47263f664ca55559ec712a2f6bc8ca277"
+    },
+    {
+      "url": "https://weirholt.com/assets/css/app-0da2253e99492c69af8f837748c153f7.css?vsn=d",
+      "localPath": "site\\raw\\assets\\css\\app-0da2253e99492c69af8f837748c153f7.css",
+      "bytes": 364860,
+      "sha256": "624673f37ef62dfae7c9015f28a8baef6761c451024c4cc19c9262a54f3f4bba"
+    },
+    {
+      "url": "https://weirholt.com/assets/js/app-818495310f94009ad8ac8df0756abe88.js?vsn=d",
+      "localPath": "site\\raw\\assets\\js\\app-818495310f94009ad8ac8df0756abe88.js",
+      "bytes": 160672,
+      "sha256": "aad6c6cbbb345431636b41c85d923bc8992a5194c3b6e7e8248448dd192746ba"
+    }
+  ],
+  "pages": [
+    {
+      "url": "https://weirholt.com/",
+      "localPath": "site/raw/pages/index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 17209,
+      "sha256": "46e56d62e5f985bc404b712da80512783acf5ec2d301d1d4b99ac08c013c8e89"
+    },
+    {
+      "url": "https://weirholt.com/users/log-in",
+      "localPath": "site/raw/pages/users-log-in.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 17209,
+      "sha256": "1d73703064a2f401eda57095cf3b725446b5f56110f4885cf34b9d9cb097443b"
+    },
+    {
+      "url": "https://weirholt.com/users/register",
+      "localPath": "site/raw/pages/users-register.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 17027,
+      "sha256": "f8c7c7f01a907d9f20bbc14474a47bf8561a3870855067e872d3340a5c403290"
+    },
+    {
+      "url": "https://weirholt.com/wiki",
+      "localPath": "site/raw/pages/wiki-index.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 16995,
+      "sha256": "904022aca24287b6fc8d65173f654f9d7e6049caf4291a73da49b41ead3e9006"
+    },
+    {
+      "url": "https://weirholt.com/wiki/items",
+      "localPath": "site/raw/pages/wiki-items.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 1924951,
+      "sha256": "09824a1a55177d0d0e88d633c6684164678256837f6d9ecc3ec59657aaa7915b"
+    },
+    {
+      "url": "https://weirholt.com/wiki/recipes",
+      "localPath": "site/raw/pages/wiki-recipes.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 79228,
+      "sha256": "933a7c6d037cab43a2c534f84be0b2014abd5eaf866da4ef49dfcc008e875cf8"
+    },
+    {
+      "url": "https://weirholt.com/wiki/quests",
+      "localPath": "site/raw/pages/wiki-quests.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 396658,
+      "sha256": "f02d001b57ef23749331135909e01d11616a9aad6c97e1db06fcd111d608d53a"
+    },
+    {
+      "url": "https://weirholt.com/changelog",
+      "localPath": "site/raw/pages/changelog.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 271831,
+      "sha256": "d61b1736e083b4817b9daeb2c10b89cebc43e2c05ac06cd0e4e855aa7bdf689d"
+    },
+    {
+      "url": "https://weirholt.com/changelog?category=feature",
+      "localPath": "site/raw/pages/changelog-feature.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 199919,
+      "sha256": "d33b3078a776ecc9e702733cf413009efcd0d93868256a4d1826a1f04ffbde0f"
+    },
+    {
+      "url": "https://weirholt.com/changelog?category=balance",
+      "localPath": "site/raw/pages/changelog-balance.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 41129,
+      "sha256": "f6f140dd54b975142e7dae0b7b05c5a9d91dd573232fd042f5615ca33f27c2a2"
+    },
+    {
+      "url": "https://weirholt.com/changelog?category=fix",
+      "localPath": "site/raw/pages/changelog-fix.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 21404,
+      "sha256": "0ab111dc57747c9bb2e845c8b0894a70832033558d4f62235bb680aa072687e4"
+    },
+    {
+      "url": "https://weirholt.com/changelog?category=ui",
+      "localPath": "site/raw/pages/changelog-ui.html",
+      "status": 200,
+      "contentType": "text/html; charset=utf-8",
+      "bytes": 52080,
+      "sha256": "47d7d453bb21441395d3c59ba6fed3a1b3b646a4f6ed94ae63abd848cddf4a97"
+    },
+    {
+      "url": "https://weirholt.com/robots.txt",
+      "localPath": "site/raw/pages/robots.txt",
+      "status": 200,
+      "contentType": "text/plain",
+      "bytes": 203,
+      "sha256": "f994bfae2c1db1221ac049f1097776b444048e0b0a7705d33ea511b610bed115"
+    }
+  ],
+  "itemArchive": {
+    "rawDirectory": "site/raw/items",
+    "detailDirectory": "site/raw/details",
+    "count": 723
+  },
+  "knownMissingOnOrigin": [
+    {
+      "url": "https://weirholt.com/favicon-b973150a2c1888e8765163127335d40c.ico?vsn=d",
+      "status": 404,
+      "note": "Referenced by origin HTML but missing on origin"
+    }
+  ],
+  "failures": []
+}

@@ -1,0 +1,4056 @@
+{
+  "task": "items-b",
+  "goal": "Simplified Chinese (zh-CN) localization for Weirholt, a browser MMORPG.",
+  "style": "Natural, literary yet concise game Chinese. Faithful to meaning; no omissions, no summaries. Consistent terminology per docs/glossary.md and existing locales/zh-CN.json.",
+  "output": "Write only valid UTF-8 JSON to the assigned output file. Do not edit any shared project files.",
+  "instructions": [
+    "For every input item, translate name, subtitle and description into Simplified Chinese.",
+    "Keep numbers, percentages, signs and stat values exact; preserve game terms from docs/glossary.md.",
+    "subtitle format example: \"Sword · weapon · level 3 · two-handed\" -> \"剑 · 武器 · 3 级 · 双手\". Keep middle-dot separators.",
+    "If description is empty, output empty string.",
+    "Do not translate the slug.",
+    "Output JSON shape: {\"items\":{\"<slug>\":{\"name\":\"...\",\"subtitle\":\"...\",\"description\":\"...\"}}}",
+    "Return only the JSON file content written to your assigned path; reply with a short summary and any uncertain terms."
+  ],
+  "items": [
+    {
+      "slug": "fell-steel-greatsword",
+      "name": "Fell-Steel Greatsword",
+      "subtitle": "Sword · weapon · level 27 · two-handed",
+      "description": "A long plain blade, ground on Morwen's wheel until it would shave a fleece.",
+      "stats": {
+        "Damage": "28–42",
+        "Average damage": "35.0",
+        "Swing speed": "4.3s",
+        "Damage per second": "8.1",
+        "Required level": "27",
+        "Usable by": "All classes",
+        "Shop price": "2300 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2300 gold"
+      ]
+    },
+    {
+      "slug": "felted-habit",
+      "name": "Felted Habit",
+      "subtitle": "Chest · level 36",
+      "description": "A brother's habit, grey, felted so thick it stands up by itself.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "36",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2700 gold"
+      },
+      "sources": [
+        "Sold by Brother Aidan in The High Coll 2700 gold"
+      ]
+    },
+    {
+      "slug": "fen-leggings",
+      "name": "Fen Leggings",
+      "subtitle": "Legs · level 16",
+      "description": "Boar hide, waxed. The fen does not get in.",
+      "stats": {
+        "Armor": "5",
+        "Required level": "16",
+        "Usable by": "All classes",
+        "Shop price": "520 gold"
+      },
+      "sources": [
+        "Dropped by Fen Boar (level 15) 2%",
+        "Sold by Ansel Reeve in Sallowford 520 gold",
+        "Reward for Older Than the Mill from Hesper Nall level 16+"
+      ]
+    },
+    {
+      "slug": "fenmans-boots",
+      "name": "Fenman's Boots",
+      "subtitle": "Feet · level 12",
+      "description": "Greased to the knee. They have been in the Sallow and come out again.",
+      "stats": {
+        "Armor": "3",
+        "Required level": "12",
+        "Usable by": "All classes",
+        "Shop price": "240 gold"
+      },
+      "sources": [
+        "Sold by Ansel Reeve in Sallowford 240 gold",
+        "Reward for Toll in Silver from Hob level 11+"
+      ]
+    },
+    {
+      "slug": "ferry-captains-coat",
+      "name": "Ferry Captain's Coat",
+      "subtitle": "Chest · level 62",
+      "description": "A long blue coat with brass buttons, too fine for a ferry and too wet for a captain.",
+      "stats": {
+        "Armor": "22",
+        "Required level": "62",
+        "Usable by": "All classes",
+        "Shop price": "7000 gold"
+      },
+      "sources": [
+        "Dropped by The Ferry Captain (level 62) 25%"
+      ]
+    },
+    {
+      "slug": "ferrymans-staff",
+      "name": "Ferryman's Staff",
+      "subtitle": "Staff · weapon · level 58",
+      "description": "A ferry pole cut down to a man's height and shod with iron at both ends. It knows the bottom of the Brede better than you do.",
+      "stats": {
+        "Damage": "25–41",
+        "Average damage": "33.0",
+        "Swing speed": "3.9s",
+        "Damage per second": "8.5",
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "6000 gold"
+      },
+      "sources": [
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6000 gold"
+      ]
+    },
+    {
+      "slug": "field-clerks-cap",
+      "name": "Field Clerk's Cap",
+      "subtitle": "Head · level 75",
+      "description": "A black cap of the army's clerks, who write down everything and are listened to about nothing.",
+      "stats": {
+        "Armor": "9",
+        "Required level": "75",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "9640 gold"
+      },
+      "sources": [
+        "Dropped by Kindler of the Tors (level 78) 1.2%",
+        "Dropped by Novice of the School (level 79) 2%",
+        "Sold by Hewel Brannock in Coldharbour 9640 gold"
+      ]
+    },
+    {
+      "slug": "field-clerks-leggings",
+      "name": "Field Clerk's Leggings",
+      "subtitle": "Legs · level 76",
+      "description": "Wool leggings, warm, black, and too long.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "76",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "9860 gold"
+      },
+      "sources": [
+        "Sold by Hewel Brannock in Coldharbour 9860 gold"
+      ]
+    },
+    {
+      "slug": "field-clerks-mitts",
+      "name": "Field Clerk's Mitts",
+      "subtitle": "Hands · level 75",
+      "description": "Mitts with the right forefinger and thumb left bare for a pen.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "75",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "9640 gold"
+      },
+      "sources": [
+        "Dropped by Mender of the Reserve (level 75) 1.2%",
+        "Sold by Hewel Brannock in Coldharbour 9640 gold"
+      ]
+    },
+    {
+      "slug": "field-clerks-robe",
+      "name": "Field Clerk's Robe",
+      "subtitle": "Chest · level 77",
+      "description": "A long black robe with ink on the cuffs, lined with wool for the Ashmark nights.",
+      "stats": {
+        "Armor": "15",
+        "Required level": "77",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "10080 gold"
+      },
+      "sources": [
+        "Dropped by Mender of the Heath (level 78) 1%",
+        "Dropped by Mender of the Chapel (level 79) 2%",
+        "Sold by Hewel Brannock in Coldharbour 10080 gold"
+      ]
+    },
+    {
+      "slug": "field-clerks-shoes",
+      "name": "Field Clerk's Shoes",
+      "subtitle": "Feet · level 75",
+      "description": "Black shoes made for a palace floor, now walking across a country.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "75",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "9640 gold"
+      },
+      "sources": [
+        "Sold by Hewel Brannock in Coldharbour 9640 gold"
+      ]
+    },
+    {
+      "slug": "field-dressing",
+      "name": "Field Dressing",
+      "subtitle": "Food & potions · level 1",
+      "description": "Linen, a pad of lint and a twist of herbs, rolled tight. Lissa Rowe's own, and she rolls them while she talks.",
+      "stats": {
+        "Restores health": "420",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "480 gold"
+      },
+      "sources": [
+        "Dropped by Grey Mender (level 53) 30% · ×1–2",
+        "Dropped by Mender of the Line (level 57) 30% · ×1–2",
+        "Dropped by Mender of the Siege (level 64) 30% · ×1–2",
+        "Dropped by Mender of the Gap (level 70) 30% · ×1–2",
+        "Dropped by Mender of the Reserve (level 75) 30% · ×1–2",
+        "Dropped by Mender of the Heath (level 78) 30% · ×1–2",
+        "Sold by Lissa Rowe in Haysend Muster 480 gold",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 480 gold",
+        "Reward for Unanswered from Dame Rosamund Vell level 50+ · ×5",
+        "Reward for One Left Behind from Lissa Rowe level 53+ · ×5",
+        "Reward for Four Ways Over from Marshal Edda Tenley level 56+ · ×5"
+      ]
+    },
+    {
+      "slug": "fleece-lined-cap",
+      "name": "Fleece-Lined Cap",
+      "subtitle": "Head · level 26",
+      "description": "Leather outside, fleece in, and flaps to tie under the chin.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "26",
+        "Usable by": "All classes",
+        "Shop price": "1400 gold"
+      },
+      "sources": [
+        "Dropped by Peregrine (level 29) 1.2%",
+        "Sold by Morwen Hagg in Hagg End 1400 gold"
+      ]
+    },
+    {
+      "slug": "font-keepers-gloves",
+      "name": "Font-Keeper's Gloves",
+      "subtitle": "Hands · level 40",
+      "description": "Grey kid, soaked through and dry in the same moment.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "40",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2600 gold"
+      },
+      "sources": [
+        "Dropped by The Keeper of the Font (level 40) 30%"
+      ]
+    },
+    {
+      "slug": "foragers-reaping-hook",
+      "name": "Forager's Reaping Hook",
+      "subtitle": "Axe · weapon · level 54",
+      "description": "A harvest hook on a soldier's haft. It has done more reaping this month than fighting.",
+      "stats": {
+        "Damage": "36–53",
+        "Average damage": "44.5",
+        "Swing speed": "3.4s",
+        "Damage per second": "13.1",
+        "Required level": "54",
+        "Usable by": "All classes",
+        "Shop price": "5000 gold"
+      },
+      "sources": [
+        "Dropped by The Forage-Master (level 54) 25%"
+      ]
+    },
+    {
+      "slug": "ebbing-fowling-bow",
+      "name": "Fowler's Bow",
+      "subtitle": "Bow · weapon · level 46 · two-handed",
+      "description": "A yew bow for wildfowl on the levels, waxed against the wet. It has fed a great many households.",
+      "stats": {
+        "Damage": "42–63",
+        "Average damage": "52.5",
+        "Swing speed": "3.8s",
+        "Damage per second": "13.8",
+        "Required level": "46",
+        "Usable by": "All classes",
+        "Shop price": "3500 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 3500 gold"
+      ]
+    },
+    {
+      "slug": "sallow-run-dirk",
+      "name": "Free Trader's Dirk",
+      "subtitle": "Dagger · weapon · level 47",
+      "description": "A long knife with a brass hilt. Nobody asks where it came from.",
+      "stats": {
+        "Damage": "23–35",
+        "Average damage": "29.0",
+        "Swing speed": "2.1s",
+        "Damage per second": "13.8",
+        "Required level": "47",
+        "Usable by": "All classes",
+        "Shop price": "3500 gold"
+      },
+      "sources": [
+        "Sold by Nan Greve in The Sallow Levels 3500 gold"
+      ]
+    },
+    {
+      "slug": "sallow-free-traders-ring",
+      "name": "Free Trader's Ring",
+      "subtitle": "Ring · level 46",
+      "description": "A heavy silver ring with a lantern on it. Shown on a dark hard, it means you are expected.",
+      "stats": {
+        "Required level": "46",
+        "Usable by": "All classes",
+        "Shop price": "3300 gold"
+      },
+      "sources": [
+        "Reward for Contraband from Nan Greve level 46+"
+      ]
+    },
+    {
+      "slug": "fried-perch",
+      "name": "Fried Perch",
+      "subtitle": "Food & potions · level 1",
+      "description": "Golden and crunchy.",
+      "stats": {
+        "Restores health": "25",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "9 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "gallery-lantern",
+      "name": "Gallery Lantern",
+      "subtitle": "Off hand · level 36",
+      "description": "A horn lantern on a short pole, for the dark of the gallery. It never quite goes out.",
+      "stats": {
+        "Required level": "36",
+        "Usable by": "Mage, Priest, Dikles, Spiritmancer",
+        "Shop price": "2700 gold"
+      },
+      "sources": [
+        "Reward for The Gallery from Ida Garrow level 36+"
+      ]
+    },
+    {
+      "slug": "gate-captains-hauberk",
+      "name": "Gate Captain's Hauberk",
+      "subtitle": "Chest · level 38",
+      "description": "Grey mail under a grey surcoat, a ring stitched on the breast. Not a link is out of place.",
+      "stats": {
+        "Armor": "21",
+        "Required level": "38",
+        "Usable by": "Warrior, Paladin, Priest",
+        "Shop price": "3600 gold"
+      },
+      "sources": [
+        "Dropped by The Captain of the Gate (level 40) 25%"
+      ]
+    },
+    {
+      "slug": "gatehouse-shield",
+      "name": "Gatehouse Shield",
+      "subtitle": "Off hand · level 38",
+      "description": "Oak and tarnsteel, the Tarn Gate's ring painted on the face.",
+      "stats": {
+        "Armor": "20",
+        "Required level": "38",
+        "Usable by": "Paladin",
+        "Shop price": "2500 gold"
+      },
+      "sources": [
+        "Sold by Hild Garrow in Tarnholm 2500 gold"
+      ]
+    },
+    {
+      "slug": "gauntry-mutton-pie",
+      "name": "Gauntry Mutton Pie",
+      "subtitle": "Food & potions · level 1",
+      "description": "Downland mutton and onions under a crust as thick as a thumb. Meg's.",
+      "stats": {
+        "Restores health": "190",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "160 gold"
+      },
+      "sources": [
+        "Sold by Meg Gauntry in The Conduit Hills 160 gold",
+        "Reward for Fresh Horses from Meg Gauntry level 42+ · ×2"
+      ]
+    },
+    {
+      "slug": "goat-knife",
+      "name": "Goat Knife",
+      "subtitle": "Dagger · weapon · level 69",
+      "description": "A herdsman's knife from the high pastures, with a horn handle and a blade worn thin.",
+      "stats": {
+        "Damage": "35–52",
+        "Average damage": "43.5",
+        "Swing speed": "2.1s",
+        "Damage per second": "20.7",
+        "Required level": "69",
+        "Usable by": "All classes",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Dropped by Skirmisher of the Gap (level 71) 1%",
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "goatskin-boots",
+      "name": "Goatskin Boots",
+      "subtitle": "Feet · level 69",
+      "description": "Soft boots with goat-horn studs in the soles for scree.",
+      "stats": {
+        "Armor": "12",
+        "Required level": "69",
+        "Usable by": "All classes",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Dropped by Rearguard of the Host (level 68) 1%",
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "goatskin-cap",
+      "name": "Goatskin Cap",
+      "subtitle": "Head · level 69",
+      "description": "A cap of black goatskin with the hair on, for cold nights on the heights.",
+      "stats": {
+        "Armor": "13",
+        "Required level": "69",
+        "Usable by": "All classes",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Dropped by Skirmisher of the Gap (level 71) 1.2%",
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "goatskin-coat",
+      "name": "Goatskin Coat",
+      "subtitle": "Chest · level 71",
+      "description": "A herdsman's coat, hair inside, smelling of goat and woodsmoke. Warm as a fire.",
+      "stats": {
+        "Armor": "25",
+        "Required level": "71",
+        "Usable by": "All classes",
+        "Shop price": "8760 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8760 gold"
+      ]
+    },
+    {
+      "slug": "goatskin-gloves",
+      "name": "Goatskin Gloves",
+      "subtitle": "Hands · level 69",
+      "description": "Supple gloves with the fingertips cut off for a better grip.",
+      "stats": {
+        "Armor": "12",
+        "Required level": "69",
+        "Usable by": "All classes",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Dropped by Archer of the Heights (level 71) 1.2%",
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "goatskin-leggings",
+      "name": "Goatskin Leggings",
+      "subtitle": "Legs · level 70",
+      "description": "Leggings of goatskin bound with thongs from knee to ankle.",
+      "stats": {
+        "Armor": "19",
+        "Required level": "70",
+        "Usable by": "All classes",
+        "Shop price": "8540 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8540 gold"
+      ]
+    },
+    {
+      "slug": "granary-key-ring",
+      "name": "Granary Key Ring",
+      "subtitle": "Ring · level 54",
+      "description": "An iron ring with the Tithe Barn's key still on it. Nobody locks a barn with nothing in it.",
+      "stats": {
+        "Required level": "54",
+        "Usable by": "All classes",
+        "Shop price": "5000 gold"
+      },
+      "sources": [
+        "Dropped by The Forage-Master (level 54) 25%"
+      ]
+    },
+    {
+      "slug": "greater-healing-potion",
+      "name": "Greater Healing Potion",
+      "subtitle": "Food & potions · level 1",
+      "description": "A heavy flask, dark red and warm to hold.",
+      "stats": {
+        "Restores health": "160",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "160 gold"
+      },
+      "sources": [
+        "Dropped by Brother Osric (level 18) 100% · ×2–3",
+        "Dropped by Likeness of a Carter (level 19) 100% · ×1–2",
+        "Dropped by Likeness of a Householder (level 19) 10%",
+        "Dropped by Unfinished Likeness (level 19) 8%",
+        "Dropped by Likeness of a Gatekeeper (level 20) 100% · ×1–2",
+        "Dropped by Likeness of a Midwife (level 20) 25%",
+        "Dropped by Likeness of an Alderman (level 20) 100% · ×1–2",
+        "Dropped by The Guest in the Well (level 20) 100% · ×3–4",
+        "Dropped by Black Wat (level 22) 60% · ×1–2",
+        "Dropped by Brood Drake (level 25) 12%",
+        "Dropped by The First Brand (level 25) 60% · ×1–2",
+        "Dropped by The Pale Mother (level 27) 100% · ×2–3",
+        "Dropped by The Washfold Ram (level 27) 50% · ×1–2",
+        "Dropped by Quiet Leat-Keeper (level 28) 8%",
+        "Dropped by The Kestrel of the Leats (level 29) 60% · ×1–2",
+        "Dropped by Barrow-Walker (level 31) 7%",
+        "Dropped by The First Out (level 31) 60% · ×1–2",
+        "Dropped by Quiet Cave-Keeper (level 32) 8%",
+        "Dropped by Quiet Grey-Iron Smith (level 33) 8%",
+        "Dropped by The Bed-Raker (level 33) 60% · ×1–2",
+        "Dropped by The Founder (level 33) 60% · ×1–2",
+        "Dropped by Quiet Carter (level 35) 9%",
+        "Dropped by The Cart-Master (level 35) 60% · ×1–2",
+        "Dropped by The Eyrie Hen (level 35) 60% · ×1–2",
+        "Dropped by Shelter-Keeper (level 36) 12%",
+        "Dropped by The Old Tup (level 36) 60% · ×1–2",
+        "Dropped by Greymantle (level 37) 60% · ×1–2",
+        "Dropped by Frozen Carter (level 38) 14%",
+        "Dropped by The Lammergeier (level 38) 100% · ×1–2",
+        "Dropped by The Lead Carter (level 38) 100% · ×1–2",
+        "Dropped by Stone-Setter (level 39) 14%",
+        "Dropped by The Ring-Keeper (level 39) 100% · ×1–2",
+        "Dropped by Tarn Gate Warden (level 40) 16%",
+        "Dropped by The Captain of the Gate (level 40) 100% · ×2–3",
+        "Sold by Brother Aidan in The High Coll 160 gold",
+        "Sold by Dunstan Pell in Sallowford 160 gold",
+        "Sold by Goodman Hew in Clowder Fold 160 gold",
+        "Sold by Goodwife Orla in The King's Chase 160 gold",
+        "Sold by Ivo Hagg in Hagg End 160 gold",
+        "Sold by Jory Wheal in Tarnholm 160 gold",
+        "Sold by Wenna Lusk in Tarnholm 160 gold",
+        "Reward for What the Fen Drinks from Brother Tolan level 13+ · ×3",
+        "Reward for The Ring on the Arch from Brother Wystan level 16+ · ×3",
+        "Reward for Snares on the Rides from Tamsin Reed level 19+ · ×3",
+        "Reward for Three Works from Brother Wystan level 19+ · ×5",
+        "Reward for Where It Comes From from Brother Tolan level 25+ · ×3",
+        "Reward for The Leat Banks from Dafydd Lew level 27+ · ×3",
+        "Reward for Rows from Goodwife Annis level 30+ · ×4",
+        "Reward for Bats in the Swallets from Goodman Garth level 31+ · ×3",
+        "Reward for Shelter Stores from Brother Aidan level 36+ · ×3",
+        "Crafted at a Alchemy Bench (Alchemy) level 30"
+      ]
+    },
+    {
+      "slug": "greater-mana-potion",
+      "name": "Greater Mana Potion",
+      "subtitle": "Food & potions · level 1",
+      "description": "A flask of blue so deep it looks empty until it moves.",
+      "stats": {
+        "Restores mana": "120",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "320 gold"
+      },
+      "sources": [
+        "Dropped by Keeper at the Font (level 39) 12%",
+        "Dropped by Brother of the Choir (level 40) 15%",
+        "Dropped by Brother of the Quiet (level 40) 10%",
+        "Dropped by Quiet Conduit-Keeper (level 40) 8%",
+        "Dropped by Quiet Ostler (level 42) 8%",
+        "Dropped by Clear Thing (level 43) 12%",
+        "Dropped by Tap-Villager (level 45) 8%",
+        "Dropped by Garden Wight (level 48) 9%",
+        "Dropped by Grey Mender (level 53) 12%",
+        "Dropped by Kindler (level 55) 20%",
+        "Dropped by Mender of the Line (level 57) 13%",
+        "Dropped by Battery Kindler (level 58) 22%",
+        "Dropped by Kindler of the Line (level 61) 22%",
+        "Dropped by Mender of the Siege (level 64) 14%",
+        "Dropped by Kindler of the Great Battery (level 65) 24%",
+        "Dropped by Kindler of the Camp (level 67) 24%",
+        "Dropped by Kindler of the Heights (level 70) 24%",
+        "Dropped by Mender of the Gap (level 70) 15%",
+        "Dropped by Mender of the Reserve (level 75) 16%",
+        "Dropped by Kindler of the Tors (level 78) 25%",
+        "Dropped by Mender of the Heath (level 78) 16%",
+        "Sold by Abel Tolly in Saltreve 320 gold",
+        "Sold by Hewel Brannock in Coldharbour 320 gold",
+        "Sold by Jory Wheal in Tarnholm 320 gold",
+        "Sold by Kit Mallow in The Sallow Levels 320 gold",
+        "Sold by Lissa Rowe in Haysend Muster 320 gold",
+        "Sold by Meg Gauntry in The Conduit Hills 320 gold",
+        "Sold by Mercy Perrin in Crownhythe 320 gold",
+        "Sold by Nan Greve in The Sallow Levels 320 gold",
+        "Sold by Ned Ashby in Crownhythe 320 gold",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 320 gold",
+        "Sold by Wenna Lusk in Tarnholm 320 gold",
+        "Reward for The Gauger's Ledger from Brother Gamel level 41+ · ×3",
+        "Reward for Settling from Meg Gauntry level 43+ · ×3"
+      ]
+    },
+    {
+      "slug": "greenwood-jerkin",
+      "name": "Greenwood Jerkin",
+      "subtitle": "Chest · level 21",
+      "description": "A huntsman's jerkin in the King's green. The badge has been unpicked from the breast.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "21",
+        "Usable by": "All classes",
+        "Shop price": "880 gold"
+      },
+      "sources": [
+        "Dropped by Poacher Bowman (level 21) 2%",
+        "Reward for Black Wat from Tamsin Reed level 22+"
+      ]
+    },
+    {
+      "slug": "grey-iron-greatsword",
+      "name": "Grey Iron Greatsword",
+      "subtitle": "Sword · weapon · level 33 · two-handed",
+      "description": "A blade the colour of slate. It has never been sharpened and has never needed it.",
+      "stats": {
+        "Damage": "37–56",
+        "Average damage": "46.5",
+        "Swing speed": "4.3s",
+        "Damage per second": "10.8",
+        "Required level": "33",
+        "Usable by": "All classes",
+        "Shop price": "3400 gold"
+      },
+      "sources": [
+        "Dropped by The Founder (level 33) 25%"
+      ]
+    },
+    {
+      "slug": "grey-iron-hatchet",
+      "name": "Grey Iron Hatchet",
+      "subtitle": "Axe · weapon · level 12",
+      "description": "Brannoc drew it out of three mason's cramps. It took an edge at once and has not needed another.",
+      "stats": {
+        "Damage": "8–14",
+        "Average damage": "11.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "3.2",
+        "Required level": "12",
+        "Usable by": "All classes",
+        "Shop price": "420 gold"
+      },
+      "sources": [
+        "Reward for Dressed Stone from Brannoc level 11+"
+      ]
+    },
+    {
+      "slug": "grey-iron-mace",
+      "name": "Grey Iron Mace",
+      "subtitle": "Mace · weapon · level 33",
+      "description": "Grey iron, cast and not forged. There is no rust on it and there never will be.",
+      "stats": {
+        "Damage": "24–36",
+        "Average damage": "30.0",
+        "Swing speed": "3.7s",
+        "Damage per second": "8.1",
+        "Required level": "33",
+        "Usable by": "All classes",
+        "Shop price": "3300 gold"
+      },
+      "sources": [
+        "Dropped by Quiet Grey-Iron Smith (level 33) 1.2%",
+        "Reward for Grey Iron from Morwen Hagg level 32+"
+      ]
+    },
+    {
+      "slug": "greymantle-gloves",
+      "name": "Greymantle Gloves",
+      "subtitle": "Hands · level 37",
+      "description": "Grey fur with dark rosettes, soft as smoke and warm right through.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "37",
+        "Usable by": "All classes",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Dropped by Greymantle (level 37) 25%"
+      ]
+    },
+    {
+      "slug": "grilled-shrimp",
+      "name": "Grilled Shrimp",
+      "subtitle": "Food & potions · level 1",
+      "description": "A handful of shrimp, charred and salty.",
+      "stats": {
+        "Restores health": "15",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "5 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "grilled-trout",
+      "name": "Grilled Trout",
+      "subtitle": "Food & potions · level 1",
+      "description": "Flaky river trout with a squeeze of lemon.",
+      "stats": {
+        "Restores health": "40",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Sold by Dunstan Pell in Sallowford 20 gold"
+      ]
+    },
+    {
+      "slug": "crown-war-mace",
+      "name": "Guildhall War Mace",
+      "subtitle": "Mace · weapon · level 49",
+      "description": "Eight flanges on a steel haft, each one filed true. It was made for a procession, and it would serve.",
+      "stats": {
+        "Damage": "29–44",
+        "Average damage": "36.5",
+        "Swing speed": "3.7s",
+        "Damage per second": "9.9",
+        "Required level": "49",
+        "Usable by": "All classes",
+        "Shop price": "4000 gold"
+      },
+      "sources": [
+        "Sold by Osgar Venn in Crownhythe 4000 gold"
+      ]
+    },
+    {
+      "slug": "hagg-hammer",
+      "name": "Hagg Hammer",
+      "subtitle": "Hammer · weapon · level 27",
+      "description": "A smith's sledge given a longer haft. It still smells of the forge.",
+      "stats": {
+        "Damage": "17–26",
+        "Average damage": "21.5",
+        "Swing speed": "3.6s",
+        "Damage per second": "6.0",
+        "Required level": "27",
+        "Usable by": "All classes",
+        "Shop price": "2200 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2200 gold"
+      ]
+    },
+    {
+      "slug": "hagg-iron-helm",
+      "name": "Hagg Iron Helm",
+      "subtitle": "Head · level 30",
+      "description": "A round helm with a nasal, beaten out of one piece.",
+      "stats": {
+        "Armor": "9",
+        "Required level": "30",
+        "Usable by": "Warrior, Paladin, Priest",
+        "Shop price": "1900 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 1900 gold"
+      ]
+    },
+    {
+      "slug": "hagg-iron-mace",
+      "name": "Hagg Iron Mace",
+      "subtitle": "Mace · weapon · level 31",
+      "description": "Six iron flanges on an ash shaft. It is plain work and it will not break.",
+      "stats": {
+        "Damage": "21–32",
+        "Average damage": "26.5",
+        "Swing speed": "3.7s",
+        "Damage per second": "7.2",
+        "Required level": "31",
+        "Usable by": "All classes",
+        "Shop price": "2900 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2900 gold"
+      ]
+    },
+    {
+      "slug": "hagg-iron-sabatons",
+      "name": "Hagg Iron Sabatons",
+      "subtitle": "Feet · level 32",
+      "description": "Iron over the toe and instep, strapped on over a boot.",
+      "stats": {
+        "Armor": "9",
+        "Required level": "32",
+        "Usable by": "All classes",
+        "Shop price": "2000 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2000 gold"
+      ]
+    },
+    {
+      "slug": "hagg-mail-hauberk",
+      "name": "Hagg Mail Hauberk",
+      "subtitle": "Chest · level 30",
+      "description": "Riveted mail to the knee. Morwen made it one ring at a time, over a winter.",
+      "stats": {
+        "Armor": "16",
+        "Required level": "30",
+        "Usable by": "Warrior, Paladin, Priest",
+        "Shop price": "2200 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2200 gold"
+      ]
+    },
+    {
+      "slug": "hagg-forged-claymore",
+      "name": "Hagg-Forged Claymore",
+      "subtitle": "Sword · weapon · level 31 · two-handed",
+      "description": "Heavy at the point, the way the drovers liked them. The grip is wrapped in tarred cord.",
+      "stats": {
+        "Damage": "33–49",
+        "Average damage": "41.0",
+        "Swing speed": "4.3s",
+        "Damage per second": "9.5",
+        "Required level": "31",
+        "Usable by": "All classes",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 3000 gold"
+      ]
+    },
+    {
+      "slug": "hairpin-greaves",
+      "name": "Hairpin Greaves",
+      "subtitle": "Legs · level 70",
+      "description": "Greaves with deep knee-cops, worn by somebody who spent all summer walking up and down one hairpin.",
+      "stats": {
+        "Armor": "31",
+        "Required level": "70",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "8940 gold"
+      },
+      "sources": [
+        "Dropped by The Captain of the Lower Fort (level 70) 25%"
+      ]
+    },
+    {
+      "slug": "hanger-axe",
+      "name": "Hanger Axe",
+      "subtitle": "Axe · weapon · level 42",
+      "description": "A woodman's axe from Hanger Wood, ground to an edge for something other than beech.",
+      "stats": {
+        "Damage": "24–36",
+        "Average damage": "30.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "8.8",
+        "Required level": "42",
+        "Usable by": "All classes",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Sold by Cass Hobb in The Conduit Hills 3000 gold"
+      ]
+    },
+    {
+      "slug": "crown-harbourmasters-staff",
+      "name": "Harbourmaster's Staff",
+      "subtitle": "Staff · weapon · level 49",
+      "description": "Black oak shod with brass, notched every foot for sounding the Hythe at low water.",
+      "stats": {
+        "Damage": "20–33",
+        "Average damage": "26.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "6.8",
+        "Required level": "49",
+        "Usable by": "All classes",
+        "Shop price": "4000 gold"
+      },
+      "sources": [
+        "Sold by Osgar Venn in Crownhythe 4000 gold"
+      ]
+    },
+    {
+      "slug": "harls-mail",
+      "name": "Harl's Mail",
+      "subtitle": "Chest · level 12",
+      "description": "Good mail, well kept. Three weeks' wages would not have bought it.",
+      "stats": {
+        "Armor": "9",
+        "Required level": "12",
+        "Usable by": "All classes",
+        "Shop price": "380 gold"
+      },
+      "sources": [
+        "Dropped by Harl the Unpaid (level 12) 25%"
+      ]
+    },
+    {
+      "slug": "harts-horn-ring",
+      "name": "Hart's Horn Ring",
+      "subtitle": "Ring · level 20",
+      "description": "Polished antler, cut from a tine Old Ninetines shed ten autumns ago.",
+      "stats": {
+        "Required level": "20",
+        "Usable by": "All classes",
+        "Shop price": "900 gold"
+      },
+      "sources": [
+        "Dropped by Old Ninetines (level 20) 15%",
+        "Reward for Old Ninetines from Tamsin Reed level 20+"
+      ]
+    },
+    {
+      "slug": "hasks-shield",
+      "name": "Hask's Shieldwall Shield",
+      "subtitle": "Off hand · level 56",
+      "description": "A round shield, black with the ash tree in grey, the rim notched all round. It has stood in a line a great many times.",
+      "stats": {
+        "Armor": "30",
+        "Required level": "56",
+        "Usable by": "Paladin",
+        "Shop price": "5400 gold"
+      },
+      "sources": [
+        "Dropped by Sergeant Ulric Hask (level 56) 25%"
+      ]
+    },
+    {
+      "slug": "healing-potion",
+      "name": "Healing Potion",
+      "subtitle": "Food & potions · level 1",
+      "description": "A stoppered flask that glows a deep red.",
+      "stats": {
+        "Restores health": "80",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "70 gold"
+      },
+      "sources": [
+        "Dropped by Cellar Guard (level 6) 10%",
+        "Dropped by Drowned Acolyte (level 6) 12%",
+        "Dropped by Hired Sellsword (level 6) 10%",
+        "Dropped by Melt-Sick Bruiser (level 7) 12%",
+        "Dropped by Captain Ysane Coldhand (level 8) 100% · ×2–3",
+        "Dropped by Dask the Quartermaster (level 8) 50% · ×1–2",
+        "Dropped by Morvane the Drowned (level 8) 100% · ×2–3",
+        "Dropped by Hoarfrost Deserter (level 11) 12%",
+        "Dropped by Culvert Warden (level 12) 60% · ×1–2",
+        "Dropped by Harl the Unpaid (level 12) 60% · ×1–2",
+        "Dropped by Quiet Mill-Hand (level 16) 10%",
+        "Dropped by Gallery Catcher (level 17) 12%",
+        "Dropped by Quiet Eel-Catcher (level 17) 10%",
+        "Dropped by Tank-Standing Hand (level 17) 12%",
+        "Dropped by Poacher (level 20) 10%",
+        "Dropped by Poacher Bowman (level 21) 12%",
+        "Sold by Brother Aidan in The High Coll 70 gold",
+        "Sold by Dunstan Pell in Sallowford 70 gold",
+        "Sold by Goodwife Orla in The King's Chase 70 gold",
+        "Sold by Ivo Hagg in Hagg End 70 gold",
+        "Sold by Marta in Hollowbrook 70 gold",
+        "Sold by Wenna Lusk in Tarnholm 70 gold",
+        "Reward for Upstream from Brother Halvard level 4+ · ×3",
+        "Reward for Round the Wall from Brother Halvard level 9+ · ×3",
+        "Crafted at a Alchemy Bench (Alchemy) level 15"
+      ]
+    },
+    {
+      "slug": "palisade-helm",
+      "name": "Helm of the Palisade",
+      "subtitle": "Head · level 79",
+      "description": "A great helm with a black tree on the crest, made for standing in a gate.",
+      "stats": {
+        "Armor": "25",
+        "Required level": "79",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "10920 gold"
+      },
+      "sources": [
+        "Dropped by The Captain of the Palisade (level 78) 35%"
+      ]
+    },
+    {
+      "slug": "herbalists-pestle",
+      "name": "Herbalist's Pestle",
+      "subtitle": "Tool · pestle · level 1",
+      "description": "A stone mortar and a copper-shod pestle, stained green at the bottom.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "1 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 1 gold"
+      ]
+    },
+    {
+      "slug": "herbalists-sickle",
+      "name": "Herbalist's Sickle",
+      "subtitle": "Tool · sickle · level 1",
+      "description": "A small hooked blade on a bone handle, for cutting stems clean.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "1 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 1 gold"
+      ]
+    },
+    {
+      "slug": "hill-ash-staff",
+      "name": "Hill Ash Staff",
+      "subtitle": "Staff · weapon · level 42",
+      "description": "Ash from the downs, straight as the Conduit, shod with iron at the foot.",
+      "stats": {
+        "Damage": "17–28",
+        "Average damage": "22.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "5.8",
+        "Required level": "42",
+        "Usable by": "All classes",
+        "Shop price": "3100 gold"
+      },
+      "sources": [
+        "Sold by Cass Hobb in The Conduit Hills 3100 gold"
+      ]
+    },
+    {
+      "slug": "hill-spirit",
+      "name": "Hill Spirit",
+      "subtitle": "Food & potions · level 1",
+      "description": "A flask of the clear spirit the herdsmen make on the far side of the pass. One swallow and you can see the Ashmark.",
+      "stats": {
+        "Restores mana": "240",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "700 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 700 gold",
+        "Reward for Blankets from Hamo Dace level 68+",
+        "Reward for Hairpins from Hamo Dace level 68+ · ×3"
+      ]
+    },
+    {
+      "slug": "hill-iron-cuirass",
+      "name": "Hill-Iron Cuirass",
+      "subtitle": "Chest · level 43",
+      "description": "Breast and back, buckled at the shoulders. Made for a coach guard who never came.",
+      "stats": {
+        "Armor": "23",
+        "Required level": "43",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "3300 gold"
+      },
+      "sources": [
+        "Sold by Cass Hobb in The Conduit Hills 3300 gold"
+      ]
+    },
+    {
+      "slug": "hill-iron-gauntlets",
+      "name": "Hill-Iron Gauntlets",
+      "subtitle": "Hands · level 41",
+      "description": "Plated cuffs over leather gloves that smell of horse.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "41",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "2500 gold"
+      },
+      "sources": [
+        "Sold by Cass Hobb in The Conduit Hills 2500 gold"
+      ]
+    },
+    {
+      "slug": "hill-iron-greaves",
+      "name": "Hill-Iron Greaves",
+      "subtitle": "Legs · level 42",
+      "description": "Black iron from knee to ankle, laced behind.",
+      "stats": {
+        "Armor": "16",
+        "Required level": "42",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "2900 gold"
+      },
+      "sources": [
+        "Dropped by Clear Thing (level 43) 1.2%",
+        "Sold by Cass Hobb in The Conduit Hills 2900 gold"
+      ]
+    },
+    {
+      "slug": "hill-iron-helm",
+      "name": "Hill-Iron Helm",
+      "subtitle": "Head · level 41",
+      "description": "A plain pot helm, blacked against rust.",
+      "stats": {
+        "Armor": "12",
+        "Required level": "41",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "2600 gold"
+      },
+      "sources": [
+        "Sold by Cass Hobb in The Conduit Hills 2600 gold"
+      ]
+    },
+    {
+      "slug": "hill-iron-sabatons",
+      "name": "Hill-Iron Sabatons",
+      "subtitle": "Feet · level 41",
+      "description": "Riding boots with iron over the toe and the instep. Spurs extra.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "41",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "2400 gold"
+      },
+      "sources": [
+        "Dropped by Cutting Goat (level 42) 1.2%",
+        "Sold by Cass Hobb in The Conduit Hills 2400 gold"
+      ]
+    },
+    {
+      "slug": "hill-wool-hood",
+      "name": "Hill-Wool Hood",
+      "subtitle": "Head · level 69",
+      "description": "A hood of thick undyed wool from the high pastures, oiled against the rain.",
+      "stats": {
+        "Armor": "9",
+        "Required level": "69",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Dropped by Kindler of the Heights (level 70) 1.2%",
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "hill-wool-leggings",
+      "name": "Hill-Wool Leggings",
+      "subtitle": "Legs · level 70",
+      "description": "Thick leggings to the hip, for nights above the snowline.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "70",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "8540 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8540 gold"
+      ]
+    },
+    {
+      "slug": "hill-wool-mitts",
+      "name": "Hill-Wool Mitts",
+      "subtitle": "Hands · level 69",
+      "description": "Mitts of hill wool with a thumb and nothing else.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "69",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Dropped by Mender of the Gap (level 70) 1.2%",
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "hill-wool-robe",
+      "name": "Hill-Wool Robe",
+      "subtitle": "Chest · level 71",
+      "description": "A heavy robe of hill wool, felted so thick it could stand on its own on a windy ridge.",
+      "stats": {
+        "Armor": "14",
+        "Required level": "71",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "8760 gold"
+      },
+      "sources": [
+        "Dropped by Guard of the Gap Fort (level 73) 1%",
+        "Sold by Old Cobb in Saltreve 8760 gold"
+      ]
+    },
+    {
+      "slug": "hill-wool-shoes",
+      "name": "Hill-Wool Shoes",
+      "subtitle": "Feet · level 69",
+      "description": "Felt shoes inside leather overshoes, for the heights.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "69",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "hobnailed-boots",
+      "name": "Hobnailed Boots",
+      "subtitle": "Feet · level 35",
+      "description": "Heavy boots with iron studs in the soles. They bite on ice and ring on stone.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "35",
+        "Usable by": "All classes",
+        "Shop price": "2100 gold"
+      },
+      "sources": [
+        "Dropped by Frozen Carter (level 38) 1.5%",
+        "Sold by Brother Aidan in The High Coll 2100 gold"
+      ]
+    },
+    {
+      "slug": "holy-symbol",
+      "name": "Holy Symbol",
+      "subtitle": "Off hand · level 1",
+      "description": "A small silver sun on a leather cord.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "Priest",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Sold by Old Ysolde in Hollowbrook 20 gold",
+        "Starting gear for Priest"
+      ]
+    },
+    {
+      "slug": "horseshoe-nail-ring",
+      "name": "Horseshoe-Nail Ring",
+      "subtitle": "Ring · level 42",
+      "description": "A farrier's nail bent round into a ring, for luck on the road.",
+      "stats": {
+        "Required level": "42",
+        "Usable by": "All classes",
+        "Shop price": "2600 gold"
+      },
+      "sources": [
+        "Dropped by Highwayman (level 43) 1%",
+        "Sold by Jem Lockyer in The Conduit Hills 2600 gold"
+      ]
+    },
+    {
+      "slug": "hospice-hammer",
+      "name": "Hospice Hammer",
+      "subtitle": "Hammer · weapon · level 36",
+      "description": "The hammer for breaking the ice on the trough every morning. It has a lot of use in it.",
+      "stats": {
+        "Damage": "22–32",
+        "Average damage": "27.0",
+        "Swing speed": "3.6s",
+        "Damage per second": "7.5",
+        "Required level": "36",
+        "Usable by": "All classes",
+        "Shop price": "2800 gold"
+      },
+      "sources": [
+        "Sold by Brother Aidan in The High Coll 2800 gold"
+      ]
+    },
+    {
+      "slug": "hospice-shield",
+      "name": "Hospice Shield",
+      "subtitle": "Off hand · level 37",
+      "description": "Oak boards bound in iron, with a plain ring painted on the face.",
+      "stats": {
+        "Armor": "15",
+        "Required level": "37",
+        "Usable by": "Paladin",
+        "Shop price": "2900 gold"
+      },
+      "sources": [
+        "Dropped by Tarn Gate Warden (level 40) 1.5%",
+        "Sold by Brother Aidan in The High Coll 2900 gold"
+      ]
+    },
+    {
+      "slug": "howe-ring",
+      "name": "Howe Ring",
+      "subtitle": "Ring · level 30",
+      "description": "A ring of green bronze, older than anything else on the moor. It is cold.",
+      "stats": {
+        "Required level": "30",
+        "Usable by": "All classes",
+        "Shop price": "2000 gold"
+      },
+      "sources": [
+        "Dropped by Barrow-Walker (level 31) 1.5%",
+        "Reward for Thrown Outward from Goodwife Annis level 31+"
+      ]
+    },
+    {
+      "slug": "crown-oysters",
+      "name": "Hythe Oysters",
+      "subtitle": "Food & potions · level 1",
+      "description": "A dozen oysters off the Sea Wall, on ice, with a lemon. Eat them standing up, like everyone else.",
+      "stats": {
+        "Restores health": "220",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "180 gold"
+      },
+      "sources": [
+        "Sold by Nan Hollis in Crownhythe 180 gold",
+        "Sold by Ned Ashby in Crownhythe 180 gold",
+        "Reward for The Hythe Catch from Bet Cobble level 47+ · ×3"
+      ]
+    },
+    {
+      "slug": "crown-pearl-ring",
+      "name": "Hythe Pearl Ring",
+      "subtitle": "Ring · level 49",
+      "description": "A grey pearl from the oyster beds below the Sea Wall, in a plain gold claw.",
+      "stats": {
+        "Required level": "49",
+        "Usable by": "All classes",
+        "Shop price": "3900 gold"
+      },
+      "sources": [
+        "Sold by Jasper Quill in Crownhythe 3900 gold"
+      ]
+    },
+    {
+      "slug": "hythe-ring",
+      "name": "Hythe Ring",
+      "subtitle": "Ring · level 58",
+      "description": "A ring of horn, polished by a long time on somebody's finger. Fennick's Hythe was full of them.",
+      "stats": {
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "5900 gold"
+      },
+      "sources": [
+        "Dropped by Mender of the Line (level 57) 0.8%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5900 gold"
+      ]
+    },
+    {
+      "slug": "ice-pick-bruiser",
+      "name": "Ice Pick Bruiser",
+      "subtitle": "Hammer · weapon · level 7 · two-handed",
+      "description": "Two climber's picks wired head to head on one haft. Whatever it hits is slower to hit back.",
+      "stats": {
+        "Damage": "9–17",
+        "Average damage": "13.0",
+        "Swing speed": "4.3s",
+        "Damage per second": "3.0",
+        "Required level": "7",
+        "Usable by": "All classes",
+        "Shop price": "200 gold"
+      },
+      "sources": [
+        "Dropped by Ice-Pick Bruiser (level 7) 4%"
+      ]
+    },
+    {
+      "slug": "ice-fishers-knife",
+      "name": "Ice-Fisher's Knife",
+      "subtitle": "Dagger · weapon · level 38",
+      "description": "Thin and very sharp, for cutting holes in lake ice and what comes up through them.",
+      "stats": {
+        "Damage": "18–27",
+        "Average damage": "22.5",
+        "Swing speed": "2.0s",
+        "Damage per second": "11.3",
+        "Required level": "38",
+        "Usable by": "All classes",
+        "Shop price": "2500 gold"
+      },
+      "sources": [
+        "Sold by Hild Garrow in Tarnholm 2500 gold"
+      ]
+    },
+    {
+      "slug": "icefall-greaves",
+      "name": "Icefall Greaves",
+      "subtitle": "Legs · level 37",
+      "description": "Plates of dark iron, rimed white. The frost comes back however often you wipe it.",
+      "stats": {
+        "Armor": "14",
+        "Required level": "37",
+        "Usable by": "All classes",
+        "Shop price": "2900 gold"
+      },
+      "sources": [
+        "Reward for The Frozen Carters from Brother Aidan level 37+"
+      ]
+    },
+    {
+      "slug": "initiates-hammer",
+      "name": "Initiate's Hammer",
+      "subtitle": "Hammer · weapon · level 1",
+      "description": "A plain iron hammer, given with a vow and never given back.",
+      "stats": {
+        "Damage": "3–6",
+        "Average damage": "4.5",
+        "Swing speed": "3.7s",
+        "Damage per second": "1.2",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "15 gold"
+      },
+      "sources": [
+        "Starting gear for Paladin"
+      ]
+    },
+    {
+      "slug": "initiates-shield",
+      "name": "Initiate's Shield",
+      "subtitle": "Off hand · level 1",
+      "description": "A round shield painted with a rising sun, already well dented.",
+      "stats": {
+        "Armor": "3",
+        "Required level": "1",
+        "Usable by": "Paladin",
+        "Shop price": "12 gold"
+      },
+      "sources": [
+        "Starting gear for Paladin"
+      ]
+    },
+    {
+      "slug": "iron-axe",
+      "name": "Iron Axe",
+      "subtitle": "Tool · axe · level 1",
+      "description": "A felling axe with a iron head, hung on a pine haft.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 18"
+      ]
+    },
+    {
+      "slug": "iron-chisel",
+      "name": "Iron Chisel",
+      "subtitle": "Tool · chisel · level 1",
+      "description": "A iron chisel with a hardened edge. It rings when it strikes true.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 18"
+      ]
+    },
+    {
+      "slug": "iron-hammer",
+      "name": "Iron Hammer",
+      "subtitle": "Tool · hammer · level 1",
+      "description": "A iron smith's hammer, heavier in the face than it looks.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 18"
+      ]
+    },
+    {
+      "slug": "iron-hauberk",
+      "name": "Iron Hauberk",
+      "subtitle": "Chest · level 9",
+      "description": "A long coat of iron rings that reaches the knees.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "9",
+        "Usable by": "Warrior, Priest",
+        "Shop price": "260 gold"
+      },
+      "sources": [
+        "Dropped by Morvane the Drowned (level 8) 35%"
+      ]
+    },
+    {
+      "slug": "iron-helm",
+      "name": "Iron Helm",
+      "subtitle": "Head · level 5",
+      "description": "A dented iron helm. Only seasoned fighters can bear its weight.",
+      "stats": {
+        "Armor": "3",
+        "Required level": "5",
+        "Usable by": "Warrior, Priest",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Dropped by Drowned Acolyte (level 6) 4%",
+        "Dropped by Ice-Pick Bruiser (level 7) 3%",
+        "Dropped by Melt-Sick Bruiser (level 7) 4%",
+        "Sold by Brannoc in Hollowbrook 60 gold",
+        "Crafted at a Anvil (Smithing) level 22"
+      ]
+    },
+    {
+      "slug": "iron-knife",
+      "name": "Iron Knife",
+      "subtitle": "Tool · knife · level 1",
+      "description": "A iron skinning knife, thin and curved, that holds its edge.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 18"
+      ]
+    },
+    {
+      "slug": "iron-maul",
+      "name": "Iron Maul",
+      "subtitle": "Hammer · weapon · level 8",
+      "description": "It doesn't cut armour. It doesn't need to.",
+      "stats": {
+        "Damage": "6–11",
+        "Average damage": "8.5",
+        "Swing speed": "3.7s",
+        "Damage per second": "2.3",
+        "Required level": "8",
+        "Usable by": "All classes",
+        "Shop price": "190 gold"
+      },
+      "sources": [
+        "Dropped by Morvane the Drowned (level 8) 25%",
+        "Sold by Brannoc in Hollowbrook 190 gold"
+      ]
+    },
+    {
+      "slug": "iron-needle",
+      "name": "Iron Needle",
+      "subtitle": "Tool · needle · level 1",
+      "description": "A iron needle and awl in a case, for stitching hide and linen.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 18"
+      ]
+    },
+    {
+      "slug": "iron-pestle",
+      "name": "Iron Pestle",
+      "subtitle": "Tool · pestle · level 1",
+      "description": "A iron-shod pestle and a heavy mortar that never chips.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 18"
+      ]
+    },
+    {
+      "slug": "iron-pickaxe",
+      "name": "Iron Pickaxe",
+      "subtitle": "Tool · pickaxe · level 1",
+      "description": "A iron pick with a long point, for ore that won't come easily.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 18"
+      ]
+    },
+    {
+      "slug": "iron-saw",
+      "name": "Iron Saw",
+      "subtitle": "Tool · saw · level 1",
+      "description": "A iron saw blade in a hazel frame. It bites on the push.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 18"
+      ]
+    },
+    {
+      "slug": "iron-shovel",
+      "name": "Iron Shovel",
+      "subtitle": "Tool · shovel · level 1",
+      "description": "A iron blade on a pine shaft. It cuts frozen ground.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 18"
+      ]
+    },
+    {
+      "slug": "iron-sickle",
+      "name": "Iron Sickle",
+      "subtitle": "Tool · sickle · level 1",
+      "description": "A iron sickle with a fine serrated edge. Stems part at a touch.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Crafted at a Anvil (Smithing) level 18"
+      ]
+    },
+    {
+      "slug": "iron-stiletto",
+      "name": "Iron Stiletto",
+      "subtitle": "Dagger · weapon · level 4",
+      "description": "A needle of grey iron, made to find the gaps in armour.",
+      "stats": {
+        "Damage": "3–5",
+        "Average damage": "4.0",
+        "Swing speed": "2.4s",
+        "Damage per second": "1.7",
+        "Required level": "4",
+        "Usable by": "All classes",
+        "Shop price": "80 gold"
+      },
+      "sources": [
+        "Dropped by Bone Archer (level 5) 3%",
+        "Sold by Brannoc in Hollowbrook 80 gold"
+      ]
+    },
+    {
+      "slug": "iron-sword",
+      "name": "Iron Sword",
+      "subtitle": "Sword · weapon · level 8 · two-handed",
+      "description": "Plain, heavy and reliable. It will outlast you.",
+      "stats": {
+        "Damage": "10–19",
+        "Average damage": "14.5",
+        "Swing speed": "4.3s",
+        "Damage per second": "3.4",
+        "Required level": "8",
+        "Usable by": "All classes",
+        "Shop price": "180 gold"
+      },
+      "sources": [
+        "Dropped by Dask the Quartermaster (level 8) 10%",
+        "Dropped by Morvane the Drowned (level 8) 35%",
+        "Sold by Brannoc in Hollowbrook 180 gold",
+        "Crafted at a Anvil (Smithing) level 20"
+      ]
+    },
+    {
+      "slug": "keepers-ring",
+      "name": "Keeper's Ring",
+      "subtitle": "Ring · level 6",
+      "description": "A plain band of grey iron: a well, seen from above.",
+      "stats": {
+        "Required level": "6",
+        "Usable by": "All classes",
+        "Shop price": "160 gold"
+      },
+      "sources": [
+        "Reward for Clean to the Source from Brother Halvard level 5+"
+      ]
+    },
+    {
+      "slug": "keepers-seal",
+      "name": "Keeper's Seal",
+      "subtitle": "Ring · level 18",
+      "description": "Grey iron, a plain ring set in a plain ring. It has been worn a long time by somebody careful.",
+      "stats": {
+        "Required level": "18",
+        "Usable by": "All classes",
+        "Shop price": "700 gold"
+      },
+      "sources": [
+        "Reward for Seen To from Brother Wystan level 17+"
+      ]
+    },
+    {
+      "slug": "kennelmans-jerkin",
+      "name": "Kennelman's Jerkin",
+      "subtitle": "Chest · level 20",
+      "description": "Thick hide, scored all over by teeth that were only ever playing. Made to last a long day on the rides, and the night after it.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "20",
+        "Usable by": "All classes",
+        "Shop price": "850 gold"
+      },
+      "sources": [
+        "Reward for The Collars from Corwen Hale level 20+"
+      ]
+    },
+    {
+      "slug": "kestrels-eye",
+      "name": "Kestrel's Eye",
+      "subtitle": "Ring · level 29",
+      "description": "A ring of dark horn with a bright stone in it. It is never quite still.",
+      "stats": {
+        "Required level": "29",
+        "Usable by": "All classes",
+        "Shop price": "2000 gold"
+      },
+      "sources": [
+        "Dropped by The Kestrel of the Leats (level 29) 40%",
+        "Reward for The Kestrel from Ivo Hagg level 27+"
+      ]
+    },
+    {
+      "slug": "kindlers-staff",
+      "name": "Kindler's Staff",
+      "subtitle": "Staff · weapon · level 55",
+      "description": "Black ash, charred at the head and warm to hold. It does not cool down.",
+      "stats": {
+        "Damage": "24–39",
+        "Average damage": "31.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "8.1",
+        "Required level": "55",
+        "Usable by": "All classes",
+        "Shop price": "5000 gold"
+      },
+      "sources": [
+        "Dropped by Kindler (level 55) 1.5%"
+      ]
+    },
+    {
+      "slug": "kite-shield",
+      "name": "Kite Shield",
+      "subtitle": "Off hand · level 5",
+      "description": "Long enough to cover you from shoulder to shin.",
+      "stats": {
+        "Armor": "5",
+        "Required level": "5",
+        "Usable by": "Paladin",
+        "Shop price": "120 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 120 gold",
+        "Crafted at a Workbench (Carpentry) level 32"
+      ]
+    },
+    {
+      "slug": "knife-ridge-band",
+      "name": "Knife Ridge Band",
+      "subtitle": "Ring · level 38",
+      "description": "A ring of grey stone, chipped from the foot of a ring-stone and worn smooth.",
+      "stats": {
+        "Required level": "38",
+        "Usable by": "All classes",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Reward for The Knife Ridge from Brother Aidan level 38+"
+      ]
+    },
+    {
+      "slug": "sallow-lace-ring",
+      "name": "Lace-Runner's Ring",
+      "subtitle": "Ring · level 46",
+      "description": "A thin gold ring that came over the sea in a bale of lace, duty unpaid.",
+      "stats": {
+        "Required level": "46",
+        "Usable by": "All classes",
+        "Shop price": "3200 gold"
+      },
+      "sources": [
+        "Sold by Nan Greve in The Sallow Levels 3200 gold"
+      ]
+    },
+    {
+      "slug": "lake-wool-cowl",
+      "name": "Lake Wool Cowl",
+      "subtitle": "Head · level 37",
+      "description": "Undyed grey wool, close-knitted. It smells of woodsmoke.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "37",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "1900 gold"
+      },
+      "sources": [
+        "Sold by Tobias Fenn in Tarnholm 1900 gold"
+      ]
+    },
+    {
+      "slug": "lake-wool-leggings",
+      "name": "Lake Wool Leggings",
+      "subtitle": "Legs · level 37",
+      "description": "Thick and warm, darned at both knees by somebody careful.",
+      "stats": {
+        "Armor": "5",
+        "Required level": "37",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "1900 gold"
+      },
+      "sources": [
+        "Sold by Tobias Fenn in Tarnholm 1900 gold"
+      ]
+    },
+    {
+      "slug": "lake-wool-mitts",
+      "name": "Lake Wool Mitts",
+      "subtitle": "Hands · level 36",
+      "description": "Fingerless, for writing in a cold room.",
+      "stats": {
+        "Armor": "3",
+        "Required level": "36",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "1700 gold"
+      },
+      "sources": [
+        "Sold by Tobias Fenn in Tarnholm 1700 gold"
+      ]
+    },
+    {
+      "slug": "lake-wool-robe",
+      "name": "Lake Wool Robe",
+      "subtitle": "Chest · level 39",
+      "description": "Heavy grey wool to the ankle, the cut the brothers wear, without the ring.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "39",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2600 gold"
+      },
+      "sources": [
+        "Sold by Tobias Fenn in Tarnholm 2600 gold"
+      ]
+    },
+    {
+      "slug": "lake-wool-slippers",
+      "name": "Lake Wool Slippers",
+      "subtitle": "Feet · level 36",
+      "description": "Felted wool with a leather sole. They make no sound on stone.",
+      "stats": {
+        "Armor": "3",
+        "Required level": "36",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "1700 gold"
+      },
+      "sources": [
+        "Sold by Tobias Fenn in Tarnholm 1700 gold"
+      ]
+    },
+    {
+      "slug": "lamplighters-mace",
+      "name": "Lamplighter's Mace",
+      "subtitle": "Mace · weapon · level 37",
+      "description": "An iron lamp-hook with a heavy head, for reaching the high brackets.",
+      "stats": {
+        "Damage": "22–34",
+        "Average damage": "28.0",
+        "Swing speed": "3.7s",
+        "Damage per second": "7.6",
+        "Required level": "37",
+        "Usable by": "All classes",
+        "Shop price": "2400 gold"
+      },
+      "sources": [
+        "Sold by Hild Garrow in Tarnholm 2400 gold"
+      ]
+    },
+    {
+      "slug": "leat-spear",
+      "name": "Leat Spear",
+      "subtitle": "Spear · weapon · level 28",
+      "description": "A long iron point on an ash pole, the kind the keepers used to clear a leat.",
+      "stats": {
+        "Damage": "18–28",
+        "Average damage": "23.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "6.8",
+        "Required level": "28",
+        "Usable by": "All classes",
+        "Shop price": "2300 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2300 gold"
+      ]
+    },
+    {
+      "slug": "leat-keepers-boots",
+      "name": "Leat-Keeper's Boots",
+      "subtitle": "Feet · level 28",
+      "description": "Waxed boots to the thigh, for standing in a channel all day. They are dry inside.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "28",
+        "Usable by": "All classes",
+        "Shop price": "1600 gold"
+      },
+      "sources": [
+        "Dropped by Quiet Leat-Keeper (level 28) 1.5%",
+        "Reward for Nobody Lifts the Sluice from Ivo Hagg level 26+"
+      ]
+    },
+    {
+      "slug": "leat-keepers-roster",
+      "name": "Leat-Keeper's Roster",
+      "subtitle": "Off hand · level 28",
+      "description": "The bothy's duty roster: every keeper, his leat and his days. Against every name, in the same hand: called up to the Fount.",
+      "stats": {
+        "Required level": "28",
+        "Usable by": "Mage, Priest, Dikles, Spiritmancer",
+        "Shop price": "1600 gold"
+      },
+      "sources": [
+        "Reward for Hospital Corners from The Duty Roster level 28+"
+      ]
+    },
+    {
+      "slug": "leather-cap",
+      "name": "Leather Cap",
+      "subtitle": "Head · level 1",
+      "description": "Better than nothing.",
+      "stats": {
+        "Armor": "1",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "8 gold"
+      },
+      "sources": [
+        "Sold by Marta in Hollowbrook 8 gold",
+        "Crafted at a Tanning Rack (Leatherworking) level 6",
+        "Starting gear for Assassin, Dikles, Mage, Paladin, Priest, Spiritmancer, Warrior"
+      ]
+    },
+    {
+      "slug": "leather-gloves",
+      "name": "Leather Gloves",
+      "subtitle": "Hands · level 1",
+      "description": "Supple gloves, good for grip and for keeping splinters out.",
+      "stats": {
+        "Armor": "1",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Dropped by Bandit (level 4) 6%",
+        "Dropped by Crypt Ghoul (level 5) 4%",
+        "Sold by Marta in Hollowbrook 20 gold",
+        "Crafted at a Tanning Rack (Leatherworking) level 4"
+      ]
+    },
+    {
+      "slug": "leather-leggings",
+      "name": "Leather Leggings",
+      "subtitle": "Legs · level 1",
+      "description": "Thick leather that turns a bite or a bramble.",
+      "stats": {
+        "Armor": "2",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "35 gold"
+      },
+      "sources": [
+        "Sold by Marta in Hollowbrook 35 gold",
+        "Crafted at a Tanning Rack (Leatherworking) level 10"
+      ]
+    },
+    {
+      "slug": "likeness-mask",
+      "name": "Likeness Mask",
+      "subtitle": "Head · level 20",
+      "description": "A face of clear water, nobody's in particular. It fits.",
+      "stats": {
+        "Armor": "5",
+        "Required level": "20",
+        "Usable by": "All classes",
+        "Shop price": "900 gold"
+      },
+      "sources": [
+        "Dropped by The Guest in the Well (level 20) 30%"
+      ]
+    },
+    {
+      "slug": "line-sword",
+      "name": "Line Sword",
+      "subtitle": "Sword · weapon · level 58",
+      "description": "A soldier's sword with a leather grip gone dark from river water. Breck says a sword that's been in the Brede has been baptised. Breck says a great many things.",
+      "stats": {
+        "Damage": "35–51",
+        "Average damage": "43.0",
+        "Swing speed": "3.0s",
+        "Damage per second": "14.3",
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "5900 gold"
+      },
+      "sources": [
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5900 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-lock-gate-shield",
+      "name": "Lock-Gate Shield",
+      "subtitle": "Off hand · level 46",
+      "description": "Oak planking from an old lock gate, iron-bound. It has held back a whole river.",
+      "stats": {
+        "Armor": "23",
+        "Required level": "46",
+        "Usable by": "Paladin",
+        "Shop price": "3400 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 3400 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-lock-iron-cuirass",
+      "name": "Lock-Iron Cuirass",
+      "subtitle": "Chest · level 47",
+      "description": "Breast and back in black iron, made by the smith who makes the lock gates' straps.",
+      "stats": {
+        "Armor": "24",
+        "Required level": "47",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "3600 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 3600 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-lock-iron-gauntlets",
+      "name": "Lock-Iron Gauntlets",
+      "subtitle": "Hands · level 45",
+      "description": "Iron over the knuckles and greased leather in the palm, for working a windlass.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "45",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "2800 gold"
+      },
+      "sources": [
+        "Dropped by Exciseman (level 47) 1.2%",
+        "Sold by Dorcas Wherry in The Sallow Levels 2800 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-lock-iron-greaves",
+      "name": "Lock-Iron Greaves",
+      "subtitle": "Legs · level 46",
+      "description": "Black iron from knee to ankle. They have been in the river and come out again.",
+      "stats": {
+        "Armor": "17",
+        "Required level": "46",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "3200 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 3200 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-lock-iron-helm",
+      "name": "Lock-Iron Helm",
+      "subtitle": "Head · level 45",
+      "description": "A round iron helm, black-leaded against the damp.",
+      "stats": {
+        "Armor": "13",
+        "Required level": "45",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "2900 gold"
+      },
+      "sources": [
+        "Dropped by Palace Guard (level 48) 1.2%",
+        "Sold by Dorcas Wherry in The Sallow Levels 2900 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-lock-iron-sabatons",
+      "name": "Lock-Iron Sabatons",
+      "subtitle": "Feet · level 44",
+      "description": "Plated boots with hobnails, for a lock beam in the rain.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "44",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "2700 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 2700 gold"
+      ]
+    },
+    {
+      "slug": "sallow-lock-keepers-ring",
+      "name": "Lock-Keeper's Ring",
+      "subtitle": "Ring · level 44",
+      "description": "A brass ring with a lock key cut on the bezel. Sabine Coyle's mother's.",
+      "stats": {
+        "Required level": "44",
+        "Usable by": "All classes",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Reward for Ducks from Sabine Coyle level 44+"
+      ]
+    },
+    {
+      "slug": "long-rest-hauberk",
+      "name": "Long Rest Hauberk",
+      "subtitle": "Chest · level 40",
+      "description": "Mail to the knee, with a clean shirt folded inside it.",
+      "stats": {
+        "Armor": "23",
+        "Required level": "40",
+        "Usable by": "Warrior, Paladin, Priest",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Dropped by The Warden of the Long Rest (level 40) 30%"
+      ]
+    },
+    {
+      "slug": "malachys-crozier",
+      "name": "Malachy's Crozier",
+      "subtitle": "Staff · weapon · level 40",
+      "description": "A plain ash crook with a ring of grey iron at the turn. It was leant on, not carried.",
+      "stats": {
+        "Damage": "17–28",
+        "Average damage": "22.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "5.8",
+        "Required level": "40",
+        "Usable by": "All classes",
+        "Shop price": "3200 gold"
+      },
+      "sources": [
+        "Dropped by Prior Malachy (level 40) 25%"
+      ]
+    },
+    {
+      "slug": "mana-potion",
+      "name": "Mana Potion",
+      "subtitle": "Food & potions · level 1",
+      "description": "A flask of deep, slow blue.",
+      "stats": {
+        "Restores mana": "60",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "70 gold"
+      },
+      "sources": [
+        "Dropped by Likeness of a Child (level 19) 10%",
+        "Dropped by Likeness of a Midwife (level 20) 15%",
+        "Dropped by Quiet Leat-Keeper (level 28) 8%",
+        "Dropped by Swallow-Hole Bats (level 31) 8%",
+        "Dropped by Quiet Cave-Keeper (level 32) 8%",
+        "Dropped by Quiet Carter (level 35) 8%",
+        "Dropped by Stone-Setter (level 39) 10%",
+        "Dropped by The Ring-Keeper (level 39) 60% · ×1–2",
+        "Dropped by Tarn Gate Warden (level 40) 12%",
+        "Dropped by The Captain of the Gate (level 40) 60% · ×1–2",
+        "Sold by Brother Aidan in The High Coll 70 gold",
+        "Sold by Dunstan Pell in Sallowford 70 gold",
+        "Sold by Goodman Hew in Clowder Fold 70 gold",
+        "Sold by Goodwife Orla in The King's Chase 70 gold",
+        "Sold by Ivo Hagg in Hagg End 70 gold",
+        "Sold by Jory Wheal in Tarnholm 70 gold",
+        "Sold by Wenna Lusk in Tarnholm 70 gold",
+        "Reward for Bats in the Swallets from Goodman Garth level 31+ · ×3",
+        "Crafted at a Alchemy Bench (Alchemy) level 20"
+      ]
+    },
+    {
+      "slug": "maple-staff",
+      "name": "Maple Staff",
+      "subtitle": "Staff · weapon · level 12",
+      "description": "Red maple wound around an emerald heart.",
+      "stats": {
+        "Damage": "4–9",
+        "Average damage": "6.5",
+        "Swing speed": "3.9s",
+        "Damage per second": "1.7",
+        "Required level": "12",
+        "Usable by": "All classes",
+        "Shop price": "480 gold"
+      },
+      "sources": [
+        "Sold by Ansel Reeve in Sallowford 480 gold"
+      ]
+    },
+    {
+      "slug": "masons-chisel",
+      "name": "Mason's Chisel",
+      "subtitle": "Tool · chisel · level 1",
+      "description": "A broad copper chisel with a mushroomed head from years of the mallet.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "1 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 1 gold"
+      ]
+    },
+    {
+      "slug": "crown-signet-ring",
+      "name": "Merchant's Signet",
+      "subtitle": "Ring · level 48",
+      "description": "Gold, with a ship cut in the bezel. Half the Guildhall seals with one like it.",
+      "stats": {
+        "Required level": "48",
+        "Usable by": "All classes",
+        "Shop price": "3600 gold"
+      },
+      "sources": [
+        "Sold by Jasper Quill in Crownhythe 3600 gold"
+      ]
+    },
+    {
+      "slug": "miners-mittens",
+      "name": "Miner's Mittens",
+      "subtitle": "Hands · level 4",
+      "description": "Thick wool under a leather palm, warm enough to work a cold seam all day.",
+      "stats": {
+        "Armor": "2",
+        "Required level": "4",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Reward for A Pick for Hire from Brannoc level 4+"
+      ]
+    },
+    {
+      "slug": "miners-pickaxe",
+      "name": "Miner's Pickaxe",
+      "subtitle": "Tool · pickaxe · level 1",
+      "description": "An iron pick on a straight handle, for breaking ore out of rock.",
+      "stats": {
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "1 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 1 gold"
+      ]
+    },
+    {
+      "slug": "minor-healing-potion",
+      "name": "Minor Healing Potion",
+      "subtitle": "Food & potions · level 1",
+      "description": "A small vial of red liquid.",
+      "stats": {
+        "Restores health": "35",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": [
+        "Dropped by Sewer Rat (level 1) 4%",
+        "Dropped by Giant Rat (level 2) 6%",
+        "Dropped by Bandit (level 4) 15%",
+        "Dropped by Bone Archer (level 5) 15%",
+        "Dropped by Crypt Ghoul (level 5) 15%",
+        "Dropped by Hoarfrost Cutpurse (level 5) 15%",
+        "Dropped by Hoarfrost Lookout (level 5) 12%",
+        "Dropped by Melt-Sick Thief (level 6) 15%",
+        "Sold by Dunstan Pell in Sallowford 25 gold",
+        "Sold by Marta in Hollowbrook 25 gold",
+        "Crafted at a Alchemy Bench (Alchemy) level 1"
+      ]
+    },
+    {
+      "slug": "minor-mana-potion",
+      "name": "Minor Mana Potion",
+      "subtitle": "Food & potions · level 1",
+      "description": "A small vial of swirling blue.",
+      "stats": {
+        "Restores mana": "25",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "25 gold"
+      },
+      "sources": [
+        "Dropped by Hedge-Mage (level 7) 20%",
+        "Sold by Dunstan Pell in Sallowford 25 gold",
+        "Sold by Marta in Hollowbrook 25 gold",
+        "Sold by Old Ysolde in Hollowbrook 25 gold",
+        "Crafted at a Alchemy Bench (Alchemy) level 5"
+      ]
+    },
+    {
+      "slug": "mossweave-robe",
+      "name": "Mossweave Robe",
+      "subtitle": "Chest · level 1",
+      "description": "Soft green cloth that smells of rain and old forests.",
+      "stats": {
+        "Armor": "2",
+        "Required level": "1",
+        "Usable by": "Dikles",
+        "Shop price": "30 gold"
+      },
+      "sources": [
+        "Sold by Old Ysolde in Hollowbrook 30 gold",
+        "Starting gear for Dikles"
+      ]
+    },
+    {
+      "slug": "motherscale-hauberk",
+      "name": "Motherscale Hauberk",
+      "subtitle": "Chest · level 25",
+      "description": "Scales as broad as a hand, white as a peeled stick, and warm.",
+      "stats": {
+        "Armor": "14",
+        "Required level": "25",
+        "Usable by": "All classes",
+        "Shop price": "2000 gold"
+      },
+      "sources": [
+        "Dropped by The Pale Mother (level 27) 10%"
+      ]
+    },
+    {
+      "slug": "mountain-bow",
+      "name": "Mountain Bow",
+      "subtitle": "Bow · weapon · level 71 · two-handed",
+      "description": "A horn-and-sinew bow from the far side of the mountains, short enough to draw on a ledge.",
+      "stats": {
+        "Damage": "62–95",
+        "Average damage": "78.5",
+        "Swing speed": "3.8s",
+        "Damage per second": "20.7",
+        "Required level": "71",
+        "Usable by": "All classes",
+        "Shop price": "8760 gold"
+      },
+      "sources": [
+        "Dropped by Archer of the Heights (level 71) 1%",
+        "Sold by Old Cobb in Saltreve 8760 gold"
+      ]
+    },
+    {
+      "slug": "muster-arming-sword",
+      "name": "Muster Arming Sword",
+      "subtitle": "Sword · weapon · level 51",
+      "description": "A plain soldier's sword in a plain scabbard. Dunn has two hundred of them and has counted every one twice.",
+      "stats": {
+        "Damage": "30–44",
+        "Average damage": "37.0",
+        "Swing speed": "3.0s",
+        "Damage per second": "12.3",
+        "Required level": "51",
+        "Usable by": "All classes",
+        "Shop price": "4300 gold"
+      },
+      "sources": [
+        "Sold by Quartermaster Dunn in Haysend Muster 4300 gold"
+      ]
+    },
+    {
+      "slug": "muster-bill",
+      "name": "Muster Bill",
+      "subtitle": "Spear · weapon · level 52",
+      "description": "A hedging hook on an eight-foot pole, which is what a farmer brings to a muster. Dunn has had them sharpened.",
+      "stats": {
+        "Damage": "29–43",
+        "Average damage": "36.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "10.6",
+        "Required level": "52",
+        "Usable by": "All classes",
+        "Shop price": "4500 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Lancer (level 55) 1%",
+        "Sold by Quartermaster Dunn in Haysend Muster 4500 gold"
+      ]
+    },
+    {
+      "slug": "muster-plate-cuirass",
+      "name": "Muster Cuirass",
+      "subtitle": "Chest · level 53",
+      "description": "Breast and back from the Crownhythe armouries, still in the grease they were packed in.",
+      "stats": {
+        "Armor": "29",
+        "Required level": "53",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "4900 gold"
+      },
+      "sources": [
+        "Sold by Quartermaster Dunn in Haysend Muster 4900 gold"
+      ]
+    },
+    {
+      "slug": "muster-dirk",
+      "name": "Muster Dirk",
+      "subtitle": "Dagger · weapon · level 51",
+      "description": "A long knife for a short fight, and for cutting bread the rest of the time.",
+      "stats": {
+        "Damage": "25–37",
+        "Average damage": "31.0",
+        "Swing speed": "2.1s",
+        "Damage per second": "14.8",
+        "Required level": "51",
+        "Usable by": "All classes",
+        "Shop price": "4200 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Outrider (level 50) 1%",
+        "Sold by Quartermaster Dunn in Haysend Muster 4200 gold"
+      ]
+    },
+    {
+      "slug": "muster-felling-axe",
+      "name": "Muster Felling Axe",
+      "subtitle": "Axe · weapon · level 52",
+      "description": "Sent out for clearing a field of fire. It will clear other things.",
+      "stats": {
+        "Damage": "34–50",
+        "Average damage": "42.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "12.4",
+        "Required level": "52",
+        "Usable by": "All classes",
+        "Shop price": "4500 gold"
+      },
+      "sources": [
+        "Sold by Quartermaster Dunn in Haysend Muster 4500 gold"
+      ]
+    },
+    {
+      "slug": "muster-plate-gauntlets",
+      "name": "Muster Gauntlets",
+      "subtitle": "Hands · level 51",
+      "description": "Mitten gauntlets, steel over leather. Good for a pike, bad for buttons.",
+      "stats": {
+        "Armor": "12",
+        "Required level": "51",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "3900 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Markman (level 53) 1%",
+        "Sold by Quartermaster Dunn in Haysend Muster 3900 gold"
+      ]
+    },
+    {
+      "slug": "muster-greatsword",
+      "name": "Muster Greatsword",
+      "subtitle": "Sword · weapon · level 52 · two-handed",
+      "description": "Issue steel, two hands long, with the King's mark stamped at the ricasso and a number scratched under it. Somebody had it before you and gave it back.",
+      "stats": {
+        "Damage": "53–79",
+        "Average damage": "66.0",
+        "Swing speed": "4.3s",
+        "Damage per second": "15.3",
+        "Required level": "52",
+        "Usable by": "All classes",
+        "Shop price": "4700 gold"
+      },
+      "sources": [
+        "Sold by Quartermaster Dunn in Haysend Muster 4700 gold"
+      ]
+    },
+    {
+      "slug": "muster-plate-greaves",
+      "name": "Muster Greaves",
+      "subtitle": "Legs · level 52",
+      "description": "Plate from knee to ankle, buckled behind. They came in a cart with forty pairs of left ones and Dunn is still writing about it.",
+      "stats": {
+        "Armor": "21",
+        "Required level": "52",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "4300 gold"
+      },
+      "sources": [
+        "Dropped by Shieldwall Markman (level 55) 1.2%",
+        "Sold by Quartermaster Dunn in Haysend Muster 4300 gold"
+      ]
+    },
+    {
+      "slug": "muster-longbow",
+      "name": "Muster Longbow",
+      "subtitle": "Bow · weapon · level 52 · two-handed",
+      "description": "Yew, from the stock in the Old Chapel's loft, with a new string and a quiver of arrows fletched with goose.",
+      "stats": {
+        "Damage": "43–65",
+        "Average damage": "54.0",
+        "Swing speed": "3.8s",
+        "Damage per second": "14.2",
+        "Required level": "52",
+        "Usable by": "All classes",
+        "Shop price": "4600 gold"
+      },
+      "sources": [
+        "Sold by Quartermaster Dunn in Haysend Muster 4600 gold"
+      ]
+    },
+    {
+      "slug": "muster-pavise",
+      "name": "Muster Pavise",
+      "subtitle": "Off hand · level 52",
+      "description": "A tall shield to stand behind, the King's arms painted on the front and a prop on the back to stand it up with.",
+      "stats": {
+        "Armor": "28",
+        "Required level": "52",
+        "Usable by": "Paladin",
+        "Shop price": "4500 gold"
+      },
+      "sources": [
+        "Dropped by Shieldwall Markman (level 55) 0.8%",
+        "Sold by Quartermaster Dunn in Haysend Muster 4500 gold"
+      ]
+    },
+    {
+      "slug": "muster-plate-sabatons",
+      "name": "Muster Sabatons",
+      "subtitle": "Feet · level 51",
+      "description": "Steel over the toes on a pair of good boots. The boots are the important part.",
+      "stats": {
+        "Armor": "12",
+        "Required level": "51",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "3900 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Pikeman (level 56) 1.2%",
+        "Sold by Quartermaster Dunn in Haysend Muster 3900 gold"
+      ]
+    },
+    {
+      "slug": "muster-plate-helm",
+      "name": "Muster Sallet",
+      "subtitle": "Head · level 51",
+      "description": "A plain sallet with a tail to keep the rain off the neck. It has been painted the King's red, and the paint is coming off.",
+      "stats": {
+        "Armor": "15",
+        "Required level": "51",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "4000 gold"
+      },
+      "sources": [
+        "Sold by Quartermaster Dunn in Haysend Muster 4000 gold"
+      ]
+    },
+    {
+      "slug": "muster-stew",
+      "name": "Muster Stew",
+      "subtitle": "Food & potions · level 1",
+      "description": "From the big pot at the cookfires: barley, onion and whatever came in that day. Today it was a great deal of onion.",
+      "stats": {
+        "Restores health": "260",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "220 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Forager (level 52) 15%",
+        "Sold by Lissa Rowe in Haysend Muster 220 gold",
+        "Reward for Something for the Pot from Ada Ferrier level 50+ · ×3",
+        "Reward for Wait by the Cart from Ivy Mallory level 50+ · ×3",
+        "Reward for Foragers from Marshal Edda Tenley level 52+ · ×5",
+        "Reward for Riderless from Captain Odo Breck level 58+ · ×5"
+      ]
+    },
+    {
+      "slug": "muster-war-mace",
+      "name": "Muster War Mace",
+      "subtitle": "Mace · weapon · level 52",
+      "description": "Six flanges on an iron haft. The grip has been wrapped in somebody's bootlace.",
+      "stats": {
+        "Damage": "32–48",
+        "Average damage": "40.0",
+        "Swing speed": "3.7s",
+        "Damage per second": "10.8",
+        "Required level": "52",
+        "Usable by": "All classes",
+        "Shop price": "4500 gold"
+      },
+      "sources": [
+        "Sold by Quartermaster Dunn in Haysend Muster 4500 gold"
+      ]
+    },
+    {
+      "slug": "myrtle-smoked-venison",
+      "name": "Myrtle-Smoked Venison",
+      "subtitle": "Food & potions · level 1",
+      "description": "Venison smoked over bog myrtle. It smells of the fen and of resin.",
+      "stats": {
+        "Restores health": "90",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "40 gold"
+      },
+      "sources": [
+        "Crafted at a Hearth (Cooking) level 18"
+      ]
+    },
+    {
+      "slug": "navvys-pick",
+      "name": "Navvy's Pick",
+      "subtitle": "Axe · weapon · level 42",
+      "description": "A pick from the gangs that cut the Long Tunnel, left halfway, and found.",
+      "stats": {
+        "Damage": "26–38",
+        "Average damage": "32.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "9.4",
+        "Required level": "42",
+        "Usable by": "All classes",
+        "Shop price": "3300 gold"
+      },
+      "sources": [
+        "Dropped by The Thing in the Long Tunnel (level 42) 25%"
+      ]
+    },
+    {
+      "slug": "nettle-soup",
+      "name": "Nettle Soup",
+      "subtitle": "Food & potions · level 1",
+      "description": "Green and peppery, with a little meat in it.",
+      "stats": {
+        "Restores health": "25",
+        "Restores mana": "20",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "12 gold"
+      },
+      "sources": [
+        "Crafted at a Hearth (Cooking) level 5"
+      ]
+    },
+    {
+      "slug": "nightshade-kris",
+      "name": "Nightshade Kris",
+      "subtitle": "Dagger · weapon · level 12",
+      "description": "A wavy blade of blackened steel. It leaves wounds that are slow to close.",
+      "stats": {
+        "Damage": "6–9",
+        "Average damage": "7.5",
+        "Swing speed": "2.3s",
+        "Damage per second": "3.3",
+        "Required level": "12",
+        "Usable by": "All classes",
+        "Shop price": "450 gold"
+      },
+      "sources": [
+        "Sold by Ansel Reeve in Sallowford 450 gold",
+        "Sold by Brannoc in Hollowbrook 450 gold"
+      ]
+    },
+    {
+      "slug": "novice-robe",
+      "name": "Novice Robe",
+      "subtitle": "Chest · level 1",
+      "description": "A simple robe with deep pockets for reagents.",
+      "stats": {
+        "Armor": "1",
+        "Required level": "1",
+        "Usable by": "Mage",
+        "Shop price": "20 gold"
+      },
+      "sources": [
+        "Sold by Old Ysolde in Hollowbrook 20 gold",
+        "Crafted at a Loom (Tailoring) level 8",
+        "Starting gear for Mage"
+      ]
+    },
+    {
+      "slug": "oak-mace",
+      "name": "Oak Mace",
+      "subtitle": "Mace · weapon · level 1",
+      "description": "A heavy club of oak, banded with iron.",
+      "stats": {
+        "Damage": "2–5",
+        "Average damage": "3.5",
+        "Swing speed": "3.7s",
+        "Damage per second": "0.9",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "15 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 15 gold",
+        "Starting gear for Priest"
+      ]
+    },
+    {
+      "slug": "oak-shield",
+      "name": "Oak Shield",
+      "subtitle": "Off hand · level 10",
+      "description": "Heavy oak bound with iron. It has stopped worse than you.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "10",
+        "Usable by": "Paladin",
+        "Shop price": "220 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "oilskin-boots",
+      "name": "Oilskin Boots",
+      "subtitle": "Feet · level 36",
+      "description": "Thigh boots, folded down. The lake is very cold.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "36",
+        "Usable by": "All classes",
+        "Shop price": "1800 gold"
+      },
+      "sources": [
+        "Sold by Tobias Fenn in Tarnholm 1800 gold"
+      ]
+    },
+    {
+      "slug": "oilskin-breeches",
+      "name": "Oilskin Breeches",
+      "subtitle": "Legs · level 37",
+      "description": "Cut wide for wading. They creak.",
+      "stats": {
+        "Armor": "10",
+        "Required level": "37",
+        "Usable by": "All classes",
+        "Shop price": "2000 gold"
+      },
+      "sources": [
+        "Sold by Tobias Fenn in Tarnholm 2000 gold"
+      ]
+    },
+    {
+      "slug": "oilskin-gloves",
+      "name": "Oilskin Gloves",
+      "subtitle": "Hands · level 36",
+      "description": "Thin enough to tie a hook in.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "36",
+        "Usable by": "All classes",
+        "Shop price": "1800 gold"
+      },
+      "sources": [
+        "Sold by Tobias Fenn in Tarnholm 1800 gold"
+      ]
+    },
+    {
+      "slug": "oilskin-hood",
+      "name": "Oilskin Hood",
+      "subtitle": "Head · level 37",
+      "description": "A fisher's hood, waxed until it shines. Rain runs off it in strings.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "37",
+        "Usable by": "All classes",
+        "Shop price": "1900 gold"
+      },
+      "sources": [
+        "Sold by Tobias Fenn in Tarnholm 1900 gold"
+      ]
+    },
+    {
+      "slug": "oilskin-jack",
+      "name": "Oilskin Jack",
+      "subtitle": "Chest · level 59",
+      "description": "A jack of buff leather sewn over with oilskin, for a soldier who expects to go in the river.",
+      "stats": {
+        "Armor": "20",
+        "Required level": "59",
+        "Usable by": "All classes",
+        "Shop price": "6300 gold"
+      },
+      "sources": [
+        "Dropped by Ferry Guard (level 61) 1%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6300 gold"
+      ]
+    },
+    {
+      "slug": "oilskin-jerkin",
+      "name": "Oilskin Jerkin",
+      "subtitle": "Chest · level 38",
+      "description": "Stiff, black and smelling of fish oil. Nothing gets through it, wet or otherwise.",
+      "stats": {
+        "Armor": "13",
+        "Required level": "38",
+        "Usable by": "All classes",
+        "Shop price": "2300 gold"
+      },
+      "sources": [
+        "Sold by Tobias Fenn in Tarnholm 2300 gold"
+      ]
+    },
+    {
+      "slug": "onion-soup",
+      "name": "Onion Soup",
+      "subtitle": "Food & potions · level 1",
+      "description": "Sweet, warming and good for the mind.",
+      "stats": {
+        "Restores health": "20",
+        "Restores mana": "15",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "12 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "osier-shield",
+      "name": "Osier Shield",
+      "subtitle": "Off hand · level 18",
+      "description": "Willow wands woven tight over a steel boss. It is lighter than it has any right to be.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "18",
+        "Usable by": "Paladin",
+        "Shop price": "800 gold"
+      },
+      "sources": [
+        "Dropped by Likeness of a Gatekeeper (level 20) 15%",
+        "Sold by Ansel Reeve in Sallowford 800 gold"
+      ]
+    },
+    {
+      "slug": "osrics-habit",
+      "name": "Osric's Habit",
+      "subtitle": "Chest · level 18",
+      "description": "Grey wool, clean and dry. He sat in the water thirty days and it never took.",
+      "stats": {
+        "Armor": "9",
+        "Required level": "18",
+        "Usable by": "All classes",
+        "Shop price": "760 gold"
+      },
+      "sources": [
+        "Dropped by Brother Osric (level 18) 35%"
+      ]
+    },
+    {
+      "slug": "ostlers-knife",
+      "name": "Ostler's Knife",
+      "subtitle": "Dagger · weapon · level 41",
+      "description": "For cutting twine and picking stones out of hooves. Sharp enough for both.",
+      "stats": {
+        "Damage": "19–29",
+        "Average damage": "24.0",
+        "Swing speed": "2.0s",
+        "Damage per second": "12.0",
+        "Required level": "41",
+        "Usable by": "All classes",
+        "Shop price": "2900 gold"
+      },
+      "sources": [
+        "Dropped by Highwayman (level 43) 1.2%",
+        "Sold by Cass Hobb in The Conduit Hills 2900 gold"
+      ]
+    },
+    {
+      "slug": "outriders-lance",
+      "name": "Outrider's Lance",
+      "subtitle": "Spear · weapon · level 42",
+      "description": "Ash, with a pennon in the King's colours, faded to pink.",
+      "stats": {
+        "Damage": "24–36",
+        "Average damage": "30.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "8.8",
+        "Required level": "42",
+        "Usable by": "All classes",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Sold by Cass Hobb in The Conduit Hills 3000 gold"
+      ]
+    },
+    {
+      "slug": "outriders-plumed-helm",
+      "name": "Outrider's Plumed Helm",
+      "subtitle": "Head · level 51",
+      "description": "A light open helm with a grey horsehair plume, so the riders can find each other in the smoke.",
+      "stats": {
+        "Armor": "12",
+        "Required level": "51",
+        "Usable by": "All classes",
+        "Shop price": "4500 gold"
+      },
+      "sources": [
+        "Dropped by The Outrider Captain (level 51) 25%"
+      ]
+    },
+    {
+      "slug": "padded-jerkin",
+      "name": "Padded Jerkin",
+      "subtitle": "Chest · level 1",
+      "description": "Dark quilted cloth that makes no sound when you move.",
+      "stats": {
+        "Armor": "2",
+        "Required level": "1",
+        "Usable by": "Assassin",
+        "Shop price": "25 gold"
+      },
+      "sources": [
+        "Starting gear for Assassin"
+      ]
+    },
+    {
+      "slug": "pass-axe",
+      "name": "Pass Axe",
+      "subtitle": "Axe · weapon · level 70",
+      "description": "A long-bearded axe for hooking a shield down from above.",
+      "stats": {
+        "Damage": "48–72",
+        "Average damage": "60.0",
+        "Swing speed": "3.4s",
+        "Damage per second": "17.6",
+        "Required level": "70",
+        "Usable by": "All classes",
+        "Shop price": "8540 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8540 gold"
+      ]
+    },
+    {
+      "slug": "pass-cuirass",
+      "name": "Pass Cuirass",
+      "subtitle": "Chest · level 71",
+      "description": "A light breastplate with a deep groove for a rope to run in.",
+      "stats": {
+        "Armor": "42",
+        "Required level": "71",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "8760 gold"
+      },
+      "sources": [
+        "Dropped by Veteran of the Snowline (level 72) 1%",
+        "Sold by Old Cobb in Saltreve 8760 gold"
+      ]
+    },
+    {
+      "slug": "pass-gauntlets",
+      "name": "Pass Gauntlets",
+      "subtitle": "Hands · level 69",
+      "description": "Plate gauntlets with rough palms for a grip on rock.",
+      "stats": {
+        "Armor": "17",
+        "Required level": "69",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "pass-greatsword",
+      "name": "Pass Greatsword",
+      "subtitle": "Sword · weapon · level 71 · two-handed",
+      "description": "A long blade with a ricasso wrapped for a second grip, made for fighting uphill.",
+      "stats": {
+        "Damage": "77–115",
+        "Average damage": "96.0",
+        "Swing speed": "4.3s",
+        "Damage per second": "22.3",
+        "Required level": "71",
+        "Usable by": "All classes",
+        "Shop price": "8760 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8760 gold"
+      ]
+    },
+    {
+      "slug": "pass-greaves",
+      "name": "Pass Greaves",
+      "subtitle": "Legs · level 70",
+      "description": "Greaves articulated at the knee for climbing.",
+      "stats": {
+        "Armor": "30",
+        "Required level": "70",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "8540 gold"
+      },
+      "sources": [
+        "Dropped by Rearguard of the Host (level 68) 1%",
+        "Sold by Old Cobb in Saltreve 8540 gold"
+      ]
+    },
+    {
+      "slug": "pass-hauberk",
+      "name": "Pass Hauberk",
+      "subtitle": "Chest · level 37",
+      "description": "Mail over quilted wool. The rings are blackened so they don't freeze to the cloth.",
+      "stats": {
+        "Armor": "19",
+        "Required level": "37",
+        "Usable by": "Warrior, Paladin, Priest",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Dropped by Stone-Setter (level 39) 1.5%",
+        "Sold by Brother Aidan in The High Coll 3000 gold"
+      ]
+    },
+    {
+      "slug": "pass-helm",
+      "name": "Pass Helm",
+      "subtitle": "Head · level 69",
+      "description": "An open helm with a brim and cheek-plates, so you can see the ledges above you.",
+      "stats": {
+        "Armor": "21",
+        "Required level": "69",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Dropped by Guard of the Upper Forts (level 72) 1%",
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "pass-knife",
+      "name": "Pass Knife",
+      "subtitle": "Dagger · weapon · level 35",
+      "description": "A short, thick blade for cutting rope, harness and frozen bread.",
+      "stats": {
+        "Damage": "16–24",
+        "Average damage": "20.0",
+        "Swing speed": "2.1s",
+        "Damage per second": "9.5",
+        "Required level": "35",
+        "Usable by": "All classes",
+        "Shop price": "2600 gold"
+      },
+      "sources": [
+        "Sold by Brother Aidan in The High Coll 2600 gold"
+      ]
+    },
+    {
+      "slug": "pass-mace",
+      "name": "Pass Mace",
+      "subtitle": "Mace · weapon · level 70",
+      "description": "A mace with a spike on the end, for a man who has to climb with one hand.",
+      "stats": {
+        "Damage": "46–68",
+        "Average damage": "57.0",
+        "Swing speed": "3.7s",
+        "Damage per second": "15.4",
+        "Required level": "70",
+        "Usable by": "All classes",
+        "Shop price": "8540 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8540 gold"
+      ]
+    },
+    {
+      "slug": "pass-maul",
+      "name": "Pass Maul",
+      "subtitle": "Hammer · weapon · level 70",
+      "description": "A short maul for breaking in a fort door, or a fort.",
+      "stats": {
+        "Damage": "48–72",
+        "Average damage": "60.0",
+        "Swing speed": "3.6s",
+        "Damage per second": "16.7",
+        "Required level": "70",
+        "Usable by": "All classes",
+        "Shop price": "8540 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8540 gold"
+      ]
+    },
+    {
+      "slug": "pass-sabatons",
+      "name": "Pass Sabatons",
+      "subtitle": "Feet · level 69",
+      "description": "Steel toes on climbing boots, with nails in the soles.",
+      "stats": {
+        "Armor": "17",
+        "Required level": "69",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "pass-shield",
+      "name": "Pass Shield",
+      "subtitle": "Off hand · level 70",
+      "description": "A round shield, light, with a strap long enough to sling it on your back while you climb.",
+      "stats": {
+        "Armor": "40",
+        "Required level": "70",
+        "Usable by": "Paladin",
+        "Shop price": "8540 gold"
+      },
+      "sources": [
+        "Dropped by Guard of the Fort (level 69) 1%",
+        "Sold by Old Cobb in Saltreve 8540 gold"
+      ]
+    },
+    {
+      "slug": "pass-spear",
+      "name": "Pass Spear",
+      "subtitle": "Spear · weapon · level 70",
+      "description": "A boar spear with lugs, good on a slope where things come at you from above.",
+      "stats": {
+        "Damage": "41–62",
+        "Average damage": "51.5",
+        "Swing speed": "3.4s",
+        "Damage per second": "15.1",
+        "Required level": "70",
+        "Usable by": "All classes",
+        "Shop price": "8540 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8540 gold"
+      ]
+    },
+    {
+      "slug": "pass-sword",
+      "name": "Pass Sword",
+      "subtitle": "Sword · weapon · level 69",
+      "description": "A short broad sword for close work in a fort gate.",
+      "stats": {
+        "Damage": "43–62",
+        "Average damage": "52.5",
+        "Swing speed": "3.0s",
+        "Damage per second": "17.5",
+        "Required level": "69",
+        "Usable by": "All classes",
+        "Shop price": "8320 gold"
+      },
+      "sources": [
+        "Sold by Old Cobb in Saltreve 8320 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-pile-hammer",
+      "name": "Pile-Driver's Hammer",
+      "subtitle": "Hammer · weapon · level 46",
+      "description": "For driving oak piles into river mud. Every staithe in Ebbing stands on its work.",
+      "stats": {
+        "Damage": "31–47",
+        "Average damage": "39.0",
+        "Swing speed": "3.6s",
+        "Damage per second": "10.8",
+        "Required level": "46",
+        "Usable by": "All classes",
+        "Shop price": "3500 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 3500 gold"
+      ]
+    },
+    {
+      "slug": "pine-shield",
+      "name": "Pine Shield",
+      "subtitle": "Off hand · level 1",
+      "description": "Planks of pine, glued and banded. Light, if not very strong.",
+      "stats": {
+        "Armor": "2",
+        "Required level": "1",
+        "Usable by": "Paladin",
+        "Shop price": "25 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 25 gold",
+        "Crafted at a Workbench (Carpentry) level 10"
+      ]
+    },
+    {
+      "slug": "pine-staff",
+      "name": "Pine Staff",
+      "subtitle": "Staff · weapon · level 2",
+      "description": "A straight pine staff, still smelling of resin.",
+      "stats": {
+        "Damage": "2–5",
+        "Average damage": "3.5",
+        "Swing speed": "4.0s",
+        "Damage per second": "0.9",
+        "Required level": "2",
+        "Usable by": "All classes",
+        "Shop price": "40 gold"
+      },
+      "sources": [
+        "Sold by Old Ysolde in Hollowbrook 40 gold"
+      ]
+    },
+    {
+      "slug": "muster-maul",
+      "name": "Pioneer's Maul",
+      "subtitle": "Hammer · weapon · level 53",
+      "description": "For driving stakes for a palisade. The pioneers have not been told where the palisade is to go.",
+      "stats": {
+        "Damage": "34–50",
+        "Average damage": "42.0",
+        "Swing speed": "3.6s",
+        "Damage per second": "11.7",
+        "Required level": "53",
+        "Usable by": "All classes",
+        "Shop price": "4600 gold"
+      },
+      "sources": [
+        "Sold by Quartermaster Dunn in Haysend Muster 4600 gold"
+      ]
+    },
+    {
+      "slug": "poachers-hood",
+      "name": "Poacher's Hood",
+      "subtitle": "Head · level 20",
+      "description": "Brown wool, pulled well down. It has been worn by somebody who did not want to be seen.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "20",
+        "Usable by": "All classes",
+        "Shop price": "760 gold"
+      },
+      "sources": [
+        "Dropped by Poacher (level 20) 2%"
+      ]
+    },
+    {
+      "slug": "pond-glass-ring",
+      "name": "Pond-Glass Ring",
+      "subtitle": "Ring · level 44",
+      "description": "Clear glass in a band of lead. You can see through it, and nothing else.",
+      "stats": {
+        "Required level": "44",
+        "Usable by": "All classes",
+        "Shop price": "3400 gold"
+      },
+      "sources": [
+        "Dropped by The Settled (level 44) 25%"
+      ]
+    },
+    {
+      "slug": "pontoon-maul",
+      "name": "Pontoon Maul",
+      "subtitle": "Hammer · weapon · level 59",
+      "description": "For knocking pegs into a pontoon bridge. The pontoons are in Crownhythe. The maul came on ahead.",
+      "stats": {
+        "Damage": "39–58",
+        "Average damage": "48.5",
+        "Swing speed": "3.6s",
+        "Damage per second": "13.5",
+        "Required level": "59",
+        "Usable by": "All classes",
+        "Shop price": "6100 gold"
+      },
+      "sources": [
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6100 gold"
+      ]
+    },
+    {
+      "slug": "post-road-greatsword",
+      "name": "Post-Road Greatsword",
+      "subtitle": "Sword · weapon · level 42 · two-handed",
+      "description": "A coach guard's sword, long in the blade and plain in the hilt. Never drawn.",
+      "stats": {
+        "Damage": "44–66",
+        "Average damage": "55.0",
+        "Swing speed": "4.3s",
+        "Damage per second": "12.8",
+        "Required level": "42",
+        "Usable by": "All classes",
+        "Shop price": "3100 gold"
+      },
+      "sources": [
+        "Sold by Cass Hobb in The Conduit Hills 3100 gold"
+      ]
+    },
+    {
+      "slug": "postern-knife",
+      "name": "Postern Knife",
+      "subtitle": "Dagger · weapon · level 63",
+      "description": "A narrow knife of the kind the watch carry when they go out by the postern at night. It is blacked so it doesn't shine.",
+      "stats": {
+        "Damage": "32–47",
+        "Average damage": "39.5",
+        "Swing speed": "2.1s",
+        "Damage per second": "18.8",
+        "Required level": "63",
+        "Usable by": "All classes",
+        "Shop price": "7000 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Sapper (level 62) 0.8%",
+        "Sold by Armourer Galt in Saltreve 7000 gold"
+      ]
+    },
+    {
+      "slug": "posting-shield",
+      "name": "Posting Shield",
+      "subtitle": "Off hand · level 42",
+      "description": "A coach door's worth of oak, with the King's post-horn painted on it.",
+      "stats": {
+        "Armor": "21",
+        "Required level": "42",
+        "Usable by": "Paladin",
+        "Shop price": "3000 gold"
+      },
+      "sources": [
+        "Sold by Cass Hobb in The Conduit Hills 3000 gold"
+      ]
+    },
+    {
+      "slug": "postriders-cap",
+      "name": "Postrider's Cap",
+      "subtitle": "Head · level 41",
+      "description": "A leather cap with flaps for the ears and a brass horn on the front.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "41",
+        "Usable by": "All classes",
+        "Shop price": "2400 gold"
+      },
+      "sources": [
+        "Dropped by Post-Road Wolf (level 42) 1.2%",
+        "Sold by Jem Lockyer in The Conduit Hills 2400 gold"
+      ]
+    },
+    {
+      "slug": "postriders-coat",
+      "name": "Postrider's Coat",
+      "subtitle": "Chest · level 43",
+      "description": "Long, split behind for the saddle, with a pocket for letters. The pocket is empty.",
+      "stats": {
+        "Armor": "14",
+        "Required level": "43",
+        "Usable by": "All classes",
+        "Shop price": "3200 gold"
+      },
+      "sources": [
+        "Sold by Jem Lockyer in The Conduit Hills 3200 gold"
+      ]
+    },
+    {
+      "slug": "postriders-gloves",
+      "name": "Postrider's Gloves",
+      "subtitle": "Hands · level 41",
+      "description": "Worn through at the rein fingers and patched.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "41",
+        "Usable by": "All classes",
+        "Shop price": "2300 gold"
+      },
+      "sources": [
+        "Dropped by Tunnel Lurker (level 42) 1.2%",
+        "Sold by Jem Lockyer in The Conduit Hills 2300 gold"
+      ]
+    },
+    {
+      "slug": "ossuary-pouch",
+      "name": "Pouch of the Leat Bed",
+      "subtitle": "Off hand · level 32",
+      "description": "A leather pouch filled from the bed of a side channel. What is in it is small, smooth and pale, and is not pebbles.",
+      "stats": {
+        "Required level": "32",
+        "Usable by": "All classes"
+      },
+      "sources": [
+        "Dropped by The Bed-Raker (level 33) 100%"
+      ]
+    },
+    {
+      "slug": "pumpkin-pie",
+      "name": "Pumpkin Pie",
+      "subtitle": "Food & potions · level 1",
+      "description": "Spiced and sweet. Nobody stops at one slice.",
+      "stats": {
+        "Restores health": "60",
+        "Restores mana": "40",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "55 gold"
+      },
+      "sources": [
+        "Sold by Brother Aidan in The High Coll 55 gold",
+        "Sold by Dunstan Pell in Sallowford 55 gold",
+        "Sold by Goodwife Orla in The King's Chase 55 gold",
+        "Sold by Ivo Hagg in Hagg End 55 gold",
+        "Reward for Small Beer from Dunstan Pell level 12+ · ×3"
+      ]
+    },
+    {
+      "slug": "quartermasters-knife",
+      "name": "Quartermaster's Knife",
+      "subtitle": "Dagger · weapon · level 7",
+      "description": "Meant for cutting seals and sacking. It has cut other things.",
+      "stats": {
+        "Damage": "4–8",
+        "Average damage": "6.0",
+        "Swing speed": "2.4s",
+        "Damage per second": "2.5",
+        "Required level": "7",
+        "Usable by": "All classes",
+        "Shop price": "170 gold"
+      },
+      "sources": [
+        "Dropped by Dask the Quartermaster (level 8) 20%"
+      ]
+    },
+    {
+      "slug": "quilled-bracers",
+      "name": "Quilled Bracers",
+      "subtitle": "Hands · level 3",
+      "description": "Fox-lined leather, studded along the knuckles with porcupine quills.",
+      "stats": {
+        "Armor": "2",
+        "Required level": "3",
+        "Usable by": "All classes",
+        "Shop price": "45 gold"
+      },
+      "sources": [
+        "Reward for Quills and Pelts from Brannoc level 2+"
+      ]
+    },
+    {
+      "slug": "rakers-gloves",
+      "name": "Raker's Gloves",
+      "subtitle": "Hands · level 33",
+      "description": "Wet leather, worn through at the palms by a rake handle.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "33",
+        "Usable by": "All classes",
+        "Shop price": "2400 gold"
+      },
+      "sources": [
+        "Dropped by The Bed-Raker (level 33) 30%",
+        "Reward for The Bed of the Ossuary Leat from Morwen Hagg level 32+"
+      ]
+    },
+    {
+      "slug": "rams-horn-helm",
+      "name": "Ram's Horn Helm",
+      "subtitle": "Head · level 27",
+      "description": "A leather cap set with a ram's two curled horns. Heavier than it looks.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "27",
+        "Usable by": "All classes",
+        "Shop price": "1600 gold"
+      },
+      "sources": [
+        "Dropped by The Washfold Ram (level 27) 30%",
+        "Reward for The Washfold Ram from Dafydd Lew level 26+"
+      ]
+    },
+    {
+      "slug": "reed-band",
+      "name": "Reed Band",
+      "subtitle": "Ring · level 2",
+      "description": "Creek reed, plaited tight and dried hard. Whoever wears it gets their breath back a little sooner.",
+      "stats": {
+        "Required level": "2",
+        "Usable by": "All classes",
+        "Shop price": "30 gold"
+      },
+      "sources": [
+        "Reward for The Dammed Creek from Brother Halvard level 2+"
+      ]
+    },
+    {
+      "slug": "reed-knife",
+      "name": "Reed Knife",
+      "subtitle": "Dagger · weapon · level 58",
+      "description": "A thin hooked knife for cutting reed for thatch, very sharp, with a handle of bog oak.",
+      "stats": {
+        "Damage": "29–43",
+        "Average damage": "36.0",
+        "Swing speed": "2.1s",
+        "Damage per second": "17.1",
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "5900 gold"
+      },
+      "sources": [
+        "Dropped by Ashmark Reed-Rider (level 59) 1%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5900 gold"
+      ]
+    },
+    {
+      "slug": "reed-weave-hood",
+      "name": "Reed-Weave Hood",
+      "subtitle": "Head · level 58",
+      "description": "Wool lined, with an outer of woven reed that sheds rain. A Hythe woman makes them by the dozen and sells them to both sides.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "58",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "5600 gold"
+      },
+      "sources": [
+        "Dropped by Battery Kindler (level 58) 1.2%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5600 gold"
+      ]
+    },
+    {
+      "slug": "reed-weave-leggings",
+      "name": "Reed-Weave Leggings",
+      "subtitle": "Legs · level 58",
+      "description": "Wool leggings bound at the ankle against the mud.",
+      "stats": {
+        "Armor": "8",
+        "Required level": "58",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "5900 gold"
+      },
+      "sources": [
+        "Dropped by Ferry Guard (level 61) 1%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5900 gold"
+      ]
+    },
+    {
+      "slug": "reed-weave-mitts",
+      "name": "Reed-Weave Mitts",
+      "subtitle": "Hands · level 58",
+      "description": "Wool mitts with a reed cuff. Warm, and nearly dry.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "58",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "5500 gold"
+      },
+      "sources": [
+        "Dropped by Mender of the Line (level 57) 1.2%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5500 gold"
+      ]
+    },
+    {
+      "slug": "reed-weave-robe",
+      "name": "Reed-Weave Robe",
+      "subtitle": "Chest · level 59",
+      "description": "A long robe in two layers, wool and reed, that stands up on its own when you take it off.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "59",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "6300 gold"
+      },
+      "sources": [
+        "Dropped by Kindler of the Line (level 61) 1%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6300 gold"
+      ]
+    },
+    {
+      "slug": "reed-weave-shoes",
+      "name": "Reed-Weave Shoes",
+      "subtitle": "Feet · level 58",
+      "description": "Felt shoes with soles of plaited reed. Light, quiet, and no good at all in the Eel Fen.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "58",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "5500 gold"
+      },
+      "sources": [
+        "Dropped by Brede Heron (level 57) 1.2%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5500 gold"
+      ]
+    },
+    {
+      "slug": "riding-boots",
+      "name": "Riding Boots",
+      "subtitle": "Feet · level 41",
+      "description": "Tall boots, blacked, with the mud of the post road dried on the heels.",
+      "stats": {
+        "Armor": "7",
+        "Required level": "41",
+        "Usable by": "All classes",
+        "Shop price": "2300 gold"
+      },
+      "sources": [
+        "Dropped by Mountain Lynx (level 41) 1.2%",
+        "Sold by Jem Lockyer in The Conduit Hills 2300 gold"
+      ]
+    },
+    {
+      "slug": "riding-breeches",
+      "name": "Riding Breeches",
+      "subtitle": "Legs · level 42",
+      "description": "Buckskin, seated with leather. Four days to the city in them and you'd not feel it.",
+      "stats": {
+        "Armor": "11",
+        "Required level": "42",
+        "Usable by": "All classes",
+        "Shop price": "2600 gold"
+      },
+      "sources": [
+        "Dropped by Quiet Ostler (level 42) 1.2%",
+        "Sold by Jem Lockyer in The Conduit Hills 2600 gold"
+      ]
+    },
+    {
+      "slug": "ring-of-daylight",
+      "name": "Ring of Daylight",
+      "subtitle": "Ring · level 20",
+      "description": "A plain ring, the size the well mouth looks from the bottom.",
+      "stats": {
+        "Required level": "20",
+        "Usable by": "All classes",
+        "Shop price": "1100 gold"
+      },
+      "sources": [
+        "Dropped by The Guest in the Well (level 20) 30%"
+      ]
+    },
+    {
+      "slug": "choir-below-ring",
+      "name": "Ring of the Choir Below",
+      "subtitle": "Ring · level 49",
+      "description": "Twelve were cut for the choir at the Fount. This is a thirteenth, and plainer.",
+      "stats": {
+        "Required level": "49",
+        "Usable by": "All classes",
+        "Shop price": "4000 gold"
+      },
+      "sources": [
+        "Dropped by The Precentor (level 49) 25%"
+      ]
+    },
+    {
+      "slug": "stars-ring",
+      "name": "Ring of the Three Stars",
+      "subtitle": "Ring · level 64",
+      "description": "A silver ring with the town's three stars, given by the guilds to those who serve the town.",
+      "stats": {
+        "Required level": "64",
+        "Usable by": "All classes",
+        "Shop price": "7220 gold"
+      },
+      "sources": [
+        "Dropped by Mender of the Siege (level 64) 0.8%",
+        "Sold by Armourer Galt in Saltreve 7220 gold"
+      ]
+    },
+    {
+      "slug": "ring-keepers-maul",
+      "name": "Ring-Keeper's Maul",
+      "subtitle": "Mace · weapon · level 38",
+      "description": "A mason's maul, the head worn to a round. It has set every ring-stone on the ridge.",
+      "stats": {
+        "Damage": "26–38",
+        "Average damage": "32.0",
+        "Swing speed": "3.7s",
+        "Damage per second": "8.6",
+        "Required level": "38",
+        "Usable by": "All classes",
+        "Shop price": "3400 gold"
+      },
+      "sources": [
+        "Dropped by The Ring-Keeper (level 39) 25%"
+      ]
+    },
+    {
+      "slug": "ebbing-linen-cowl",
+      "name": "River Linen Cowl",
+      "subtitle": "Head · level 45",
+      "description": "Undyed linen, bleached on the meadows by the river. It is very white.",
+      "stats": {
+        "Armor": "5",
+        "Required level": "45",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2700 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 2700 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-linen-leggings",
+      "name": "River Linen Leggings",
+      "subtitle": "Legs · level 45",
+      "description": "Linen over wool, tied at the ankle to keep the mud out.",
+      "stats": {
+        "Armor": "6",
+        "Required level": "45",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2700 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 2700 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-linen-mitts",
+      "name": "River Linen Mitts",
+      "subtitle": "Hands · level 44",
+      "description": "Fingerless, for writing up a lock ledger in a cold office.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "44",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2500 gold"
+      },
+      "sources": [
+        "Dropped by Tap-Villager (level 45) 1.2%",
+        "Sold by Dorcas Wherry in The Sallow Levels 2500 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-linen-robe",
+      "name": "River Linen Robe",
+      "subtitle": "Chest · level 47",
+      "description": "Heavy linen to the ankle, quilted at the shoulders against the wind off the levels.",
+      "stats": {
+        "Armor": "9",
+        "Required level": "47",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "3600 gold"
+      },
+      "sources": [
+        "Dropped by Garden Wight (level 48) 1%",
+        "Sold by Dorcas Wherry in The Sallow Levels 3600 gold"
+      ]
+    },
+    {
+      "slug": "ebbing-linen-slippers",
+      "name": "River Linen Slippers",
+      "subtitle": "Feet · level 44",
+      "description": "Linen slippers with a cork sole. Not for the towpath.",
+      "stats": {
+        "Armor": "4",
+        "Required level": "44",
+        "Usable by": "Mage, Dikles, Spiritmancer",
+        "Shop price": "2500 gold"
+      },
+      "sources": [
+        "Sold by Dorcas Wherry in The Sallow Levels 2500 gold"
+      ]
+    },
+    {
+      "slug": "riverline-commendation",
+      "name": "Riverline Commendation",
+      "subtitle": "Ring · level 61",
+      "description": "A ring with the King's arms on it, sent out from Crownhythe in a box of fifty with a letter saying they were to go to the heroes of the river line. The Marshal chose.",
+      "stats": {
+        "Required level": "61",
+        "Usable by": "All classes",
+        "Shop price": "6800 gold"
+      },
+      "sources": [
+        "Reward for The Ferry from Captain Odo Breck level 61+"
+      ]
+    },
+    {
+      "slug": "riverline-cuirass",
+      "name": "Riverline Cuirass",
+      "subtitle": "Chest · level 59",
+      "description": "Breast and back, browned against rust, laced at the side. It has kept a man dry from the waist up for a whole week, which is a record on the Brede.",
+      "stats": {
+        "Armor": "33",
+        "Required level": "59",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "6400 gold"
+      },
+      "sources": [
+        "Dropped by Pikeman of the Line (level 60) 1%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6400 gold"
+      ]
+    },
+    {
+      "slug": "riverline-gauntlets",
+      "name": "Riverline Gauntlets",
+      "subtitle": "Hands · level 58",
+      "description": "Fingered gauntlets that will still let you undo a wet knot.",
+      "stats": {
+        "Armor": "14",
+        "Required level": "58",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "5600 gold"
+      },
+      "sources": [
+        "Dropped by Markman of the Line (level 57) 1.2%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5600 gold"
+      ]
+    },
+    {
+      "slug": "riverline-greatsword",
+      "name": "Riverline Greatsword",
+      "subtitle": "Sword · weapon · level 59 · two-handed",
+      "description": "A long blade with a ring of brass at the hilt, forged in Crownhythe for the river line and sent out in a cart with two hundred more. It has a number, and the number is crossed out.",
+      "stats": {
+        "Damage": "61–91",
+        "Average damage": "76.0",
+        "Swing speed": "4.3s",
+        "Damage per second": "17.7",
+        "Required level": "59",
+        "Usable by": "All classes",
+        "Shop price": "6200 gold"
+      },
+      "sources": [
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6200 gold"
+      ]
+    },
+    {
+      "slug": "riverline-greaves",
+      "name": "Riverline Greaves",
+      "subtitle": "Legs · level 58",
+      "description": "Greaves with drain holes punched in them by somebody who had been in the Brede.",
+      "stats": {
+        "Armor": "24",
+        "Required level": "58",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "6000 gold"
+      },
+      "sources": [
+        "Dropped by Shieldwall in the Ford (level 57) 1.2%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6000 gold"
+      ]
+    },
+    {
+      "slug": "riverline-mace",
+      "name": "Riverline Mace",
+      "subtitle": "Mace · weapon · level 58",
+      "description": "A flanged mace with a hook on the haft for hanging it off a saddle. The hook is for a horse Breck hasn't got.",
+      "stats": {
+        "Damage": "37–55",
+        "Average damage": "46.0",
+        "Swing speed": "3.7s",
+        "Damage per second": "12.4",
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "6000 gold"
+      },
+      "sources": [
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6000 gold"
+      ]
+    },
+    {
+      "slug": "riverline-pavise",
+      "name": "Riverline Pavise",
+      "subtitle": "Off hand · level 59",
+      "description": "A tall shield of willow and hide, light enough to float. Somebody tried it. It does.",
+      "stats": {
+        "Armor": "32",
+        "Required level": "59",
+        "Usable by": "Paladin",
+        "Shop price": "6200 gold"
+      },
+      "sources": [
+        "Dropped by Shieldwall in the Ford (level 57) 0.8%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 6200 gold"
+      ]
+    },
+    {
+      "slug": "riverline-ring",
+      "name": "Riverline Ring",
+      "subtitle": "Ring · level 58",
+      "description": "An iron ring stamped with a wavy line. Breck gives them out to those who've been over the river and back.",
+      "stats": {
+        "Required level": "58",
+        "Usable by": "All classes",
+        "Shop price": "5900 gold"
+      },
+      "sources": [
+        "Dropped by Markman of the Line (level 57) 0.8%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5900 gold"
+      ]
+    },
+    {
+      "slug": "riverline-sabatons",
+      "name": "Riverline Sabatons",
+      "subtitle": "Feet · level 58",
+      "description": "Steel over boots with the seams tarred. They squelch. Everything on the river line squelches.",
+      "stats": {
+        "Armor": "14",
+        "Required level": "58",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "5600 gold"
+      },
+      "sources": [
+        "Dropped by Markman at the Barricade (level 58) 1.2%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5600 gold"
+      ]
+    },
+    {
+      "slug": "riverline-sallet",
+      "name": "Riverline Sallet",
+      "subtitle": "Head · level 58",
+      "description": "A sallet with a brim to keep the rain off, which on the river line is all of the time.",
+      "stats": {
+        "Armor": "17",
+        "Required level": "58",
+        "Usable by": "Warrior, Priest, Paladin",
+        "Shop price": "5700 gold"
+      },
+      "sources": [
+        "Dropped by Knoll Guard (level 58) 1.2%",
+        "Sold by Sergeant Ama Holt in The Brede Crossings 5700 gold"
+      ]
+    },
+    {
+      "slug": "roast-meat",
+      "name": "Roast Meat",
+      "subtitle": "Food & potions · level 1",
+      "description": "A hunk of meat cooked over an open fire.",
+      "stats": {
+        "Restores health": "22",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "8 gold"
+      },
+      "sources": [
+        "Sold by Brother Aidan in The High Coll 8 gold",
+        "Sold by Dunstan Pell in Sallowford 8 gold",
+        "Sold by Goodwife Orla in The King's Chase 8 gold",
+        "Sold by Ivo Hagg in Hagg End 8 gold",
+        "Sold by Jory Wheal in Tarnholm 8 gold",
+        "Sold by Marta in Hollowbrook 8 gold",
+        "Sold by Meg Gauntry in The Conduit Hills 8 gold",
+        "Sold by Ned Ashby in Crownhythe 8 gold",
+        "Crafted at a Hearth (Cooking) level 1",
+        "Crafted at a Hearth (Cooking) level 8"
+      ]
+    },
+    {
+      "slug": "rowan-staff",
+      "name": "Rowan Staff",
+      "subtitle": "Staff · weapon · level 31",
+      "description": "Rowan, red-barked and straight. The drovers would not cut one. Morwen did.",
+      "stats": {
+        "Damage": "11–19",
+        "Average damage": "15.0",
+        "Swing speed": "3.9s",
+        "Damage per second": "3.8",
+        "Required level": "31",
+        "Usable by": "All classes",
+        "Shop price": "2900 gold"
+      },
+      "sources": [
+        "Sold by Morwen Hagg in Hagg End 2900 gold"
+      ]
+    },
+    {
+      "slug": "crown-healing-draught",
+      "name": "Royal Healing Draught",
+      "subtitle": "Food & potions · level 1",
+      "description": "A stoppered flask with the King's Apothecary's seal on the cork. It tastes of honey and iron.",
+      "stats": {
+        "Restores health": "380",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "420 gold"
+      },
+      "sources": [
+        "Dropped by Servant Below (level 48) 10%",
+        "Dropped by The Yeoman of the Cellar (level 48) 100% · ×1–2",
+        "Dropped by Yeoman Below (level 48) 12%",
+        "Dropped by A Clear Thing (level 49) 12%",
+        "Dropped by Brother Below (level 49) 8%",
+        "Dropped by The Precentor (level 49) 100% · ×1–2",
+        "Dropped by A Face in the Water (level 50) 15%",
+        "Dropped by Keeper of the Settling (level 50) 15%",
+        "Dropped by The Last of the Water (level 50) 100% · ×3–4",
+        "Dropped by The Sub-Prior (level 50) 100% · ×2–3",
+        "Sold by Mercy Perrin in Crownhythe 420 gold",
+        "Sold by Ned Ashby in Crownhythe 420 gold",
+        "Reward for Kind Answers from Brother Cuthbert level 47+ · ×5",
+        "Reward for The Water-Book from Brother Cuthbert level 47+ · ×2",
+        "Reward for Below Stairs from Dame Rosamund Vell level 48+ · ×3",
+        "Reward for The Undercroft from Dame Rosamund Vell level 48+ · ×5",
+        "Reward for Shut the Conduit from Brother Wystan level 50+ · ×5"
+      ]
+    },
+    {
+      "slug": "crown-mana-draught",
+      "name": "Royal Mana Draught",
+      "subtitle": "Food & potions · level 1",
+      "description": "Dark blue, in a flask cut like a jewel. Mercy Perrin will not say what is in it.",
+      "stats": {
+        "Restores mana": "160",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "420 gold"
+      },
+      "sources": [
+        "Dropped by Brother Below (level 49) 12%",
+        "Dropped by Voice of the Choir Below (level 49) 15%",
+        "Dropped by Keeper of the Settling (level 50) 10%",
+        "Sold by Mercy Perrin in Crownhythe 420 gold",
+        "Sold by Ned Ashby in Crownhythe 420 gold",
+        "Reward for Letters Never Sent from Dame Rosamund Vell level 48+ · ×5"
+      ]
+    },
+    {
+      "slug": "ruby-ring",
+      "name": "Ruby Ring",
+      "subtitle": "Ring · level 10",
+      "description": "A gold band set with a ruby that glows like an ember.",
+      "stats": {
+        "Required level": "10",
+        "Usable by": "All classes",
+        "Shop price": "520 gold"
+      },
+      "sources": []
+    },
+    {
+      "slug": "rusty-longsword",
+      "name": "Rusty Longsword",
+      "subtitle": "Sword · weapon · level 1 · two-handed",
+      "description": "Pitted with rust, but the edge still bites.",
+      "stats": {
+        "Damage": "5–12",
+        "Average damage": "8.5",
+        "Swing speed": "4.3s",
+        "Damage per second": "2.0",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "15 gold"
+      },
+      "sources": [
+        "Sold by Brannoc in Hollowbrook 15 gold",
+        "Starting gear for Warrior"
+      ]
+    },
+    {
+      "slug": "sallow-eel",
+      "name": "Sallow Eel",
+      "subtitle": "Food & potions · level 1",
+      "description": "A silver eel from the traps below the weir, as thick as your wrist. Good smoked, better in a pie.",
+      "stats": {
+        "Restores health": "180",
+        "Required level": "1",
+        "Usable by": "All classes",
+        "Shop price": "60 gold"
+      },
+      "sources": [
+        "Dropped by River Otter (level 44) 60% · ×1–2",
+        "Dropped by Sallow Pike (level 44) 30%"
+      ]
+    }
+  ]
+}

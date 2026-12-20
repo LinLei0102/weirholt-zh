@@ -1,0 +1,86 @@
+{
+  "logs": [
+    {
+      "id": "log-74750",
+      "cls": "font-semibold text-yellow-300",
+      "html": "<p id=\"log-74750\" class=\"font-semibold text-yellow-300\" data-phx-stream=\"1\"><span data-phx-id=\"m128-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Quest complete: Empty Larder!</span></p>",
+      "text": "Quest complete: Empty Larder!"
+    },
+    {
+      "id": "log-74748",
+      "cls": "text-yellow-200",
+      "html": "<p id=\"log-74748\" class=\"text-yellow-200\" data-phx-stream=\"1\"><span data-phx-id=\"m116-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"</span></p>",
+      "text": "Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\""
+    },
+    {
+      "id": "log-74747",
+      "cls": "font-semibold text-amber-300",
+      "html": "<p id=\"log-74747\" class=\"font-semibold text-amber-300\" data-phx-stream=\"1\"><span data-phx-id=\"m115-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Marta, Marta's General Goods, is here.</span></p>",
+      "text": "Marta, Marta's General Goods, is here."
+    },
+    {
+      "id": "log-74746",
+      "cls": "text-stone-300 lg:hidden",
+      "html": "<p id=\"log-74746\" class=\"text-stone-300 lg:hidden\" data-phx-stream=\"1\"><span data-phx-id=\"m114-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.</span></p>",
+      "text": "Shelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing."
+    },
+    {
+      "id": "log-74745",
+      "cls": "mt-2 font-bold text-white",
+      "html": "<p id=\"log-74745\" class=\"mt-2 font-bold text-white\" data-phx-stream=\"1\"><span data-phx-id=\"m113-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Marta's General Goods</span></p>",
+      "text": "Marta's General Goods"
+    },
+    {
+      "id": "log-74744",
+      "cls": "whitespace-pre-wrap text-sky-300",
+      "html": "<p id=\"log-74744\" class=\"whitespace-pre-wrap text-sky-300\" data-phx-stream=\"1\"><span data-phx-id=\"m60-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).</span></p>",
+      "text": "Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button)."
+    },
+    {
+      "id": "log-74743",
+      "cls": "font-semibold text-emerald-400",
+      "html": "<p id=\"log-74743\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m59-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Adventurers online: 1.</span></p>",
+      "text": "Adventurers online: 1."
+    },
+    {
+      "id": "log-74742",
+      "cls": "font-semibold text-emerald-400",
+      "html": "<p id=\"log-74742\" class=\"font-semibold text-emerald-400\" data-phx-stream=\"1\"><span data-phx-id=\"m58-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Welcome to Weirholt, Wayfareradte.</span></p>",
+      "text": "Welcome to Weirholt, Wayfareradte."
+    }
+  ],
+  "panel": "VITALS: WAYFARERADTE\n66 / 66\n0 / 100\n70.48%\nCHARACTER\nMain\nGuild\nEffects\nGroup\nLevel 2\nWarrior\nExp\n148 (70.48%)\nNext level\n210\n1 stat point to spend\nCHARACTER\nStrength\n16\nConstitution\n14\nAgility\n11\nIntelligence\n6\nWisdom\n7\nCharisma\n9\nDamage\n8 - 15\nArmor\n13\nWeapon\nRusty Longsword\nAtk Speed\n4.3s\nAccuracy\n74\nDodge\n10%\nCrit\n5%\nGold\n29\nMENU\nInventory\nCharacter\n2\npoints to spend\nQuests\nExamine\nNO SPELL EFFECTS\nMarta's General Goods\nsouth\n\nShelves of bread, jars and bottles crowd a narrow stall. Marta, the owner, misses nothing.\n\nNEXT\nBrannoc has work for you: look for the ! on the map.\nQuests\n\nYou receive 24 experience, 15 gold and 2 Bread.\n\nMarta says, \"That'll do for a week. There's only the few of us to feed, after all.\"\n\nQuest complete: Empty Larder!\n\nMarta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"\n\nMarta, Marta's General Goods, is here.\n\nMarta's General Goods\n\nType help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button).\n\nAdventurers online: 1.\n\nWelcome to Weirholt, Wayfareradte.\n\nGAINS THIS SESSION\n\nLoot, gold and experience add up here.\n\n1\nAttack\nStop\nAggressive\nDefensive\nAuto-grind\nOFF\nRotation\n1 ability point to spend\nskill:\nBash\n10 rage\nInput (default channel: say)\nSay\nBCast\nGroup\nGuild\nGAME MAP\nHollowbrook\n3, 0\n!\n!\n◀\n!\nMarta's General Goods\nN\nW\nE\nS\nU\nD\nNo Target\nROOM TARGETS\nSTATIONS\n1\nHearth\nCOOKING\nCRAFT\nPEOPLE\n1\nMarta\nMarta's General Goods\nShop",
+  "panelHtml": [
+    {
+      "tag": "P",
+      "cls": "text-yellow-200",
+      "html": "<p id=\"log-74751\" class=\"text-yellow-200\" data-phx-stream=\"1\"><span data-phx-id=\"m129-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Marta says, \"That'll do for a week. There's only the few of us to feed, after all.\"</span></p>"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "",
+      "html": "<span data-phx-id=\"m129-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Marta says, \"That'll do for a week. There's only the few of us to feed, after all.\"</span>"
+    },
+    {
+      "tag": "P",
+      "cls": "font-semibold text-yellow-300",
+      "html": "<p id=\"log-74750\" class=\"font-semibold text-yellow-300\" data-phx-stream=\"1\"><span data-phx-id=\"m128-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Quest complete: Empty Larder!</span></p>"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "",
+      "html": "<span data-phx-id=\"m128-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Quest complete: Empty Larder!</span>"
+    },
+    {
+      "tag": "P",
+      "cls": "text-yellow-200",
+      "html": "<p id=\"log-74748\" class=\"text-yellow-200\" data-phx-stream=\"1\"><span data-phx-id=\"m116-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"</span></p>"
+    },
+    {
+      "tag": "SPAN",
+      "cls": "",
+      "html": "<span data-phx-id=\"m116-phx-GPLmK4t9f7QtBDEi\" phx-r=\"\">Marta says, \"Bread, potions, gloves. I brew my own small beer and I'd drink that if I were you. What can I get you?\"</span>"
+    }
+  ],
+  "next": "\n    Brannoc has work for you: look for the ! on the map.\n  "
+}

@@ -1,0 +1,336 @@
+{
+  "capturedAt": "2026-12-19T10:54:01.100Z",
+  "characterId": "634",
+  "errors": [],
+  "warnings": [],
+  "zoneHeader": "Tamarack Reach",
+  "cardsOpened": true,
+  "cards": {
+    "options": [
+      {
+        "value": "",
+        "text": "All zones"
+      },
+      {
+        "value": "Rimefall Hollow",
+        "text": "Rimefall Hollow"
+      },
+      {
+        "value": "Tamarack Reach",
+        "text": "Tamarack Reach"
+      },
+      {
+        "value": "The Ashen Gap",
+        "text": "The Ashen Gap"
+      },
+      {
+        "value": "The Ashmark",
+        "text": "The Ashmark"
+      },
+      {
+        "value": "The Bracken Fells",
+        "text": "The Bracken Fells"
+      },
+      {
+        "value": "The Brede Crossings",
+        "text": "The Brede Crossings"
+      },
+      {
+        "value": "The Cold Cellars",
+        "text": "The Cold Cellars"
+      },
+      {
+        "value": "The Conduit Hills",
+        "text": "The Conduit Hills"
+      },
+      {
+        "value": "The Deep Workings",
+        "text": "The Deep Workings"
+      },
+      {
+        "value": "The Fallow March",
+        "text": "The Fallow March"
+      },
+      {
+        "value": "The Fount",
+        "text": "The Fount"
+      },
+      {
+        "value": "The High Coll",
+        "text": "The High Coll"
+      },
+      {
+        "value": "The King's Approach",
+        "text": "The King's Approach"
+      },
+      {
+        "value": "The King's Chase",
+        "text": "The King's Chase"
+      },
+      {
+        "value": "The King's Cistern",
+        "text": "The King's Cistern"
+      },
+      {
+        "value": "The Low Road",
+        "text": "The Low Road"
+      },
+      {
+        "value": "The Lower Works",
+        "text": "The Lower Works"
+      },
+      {
+        "value": "The Margrave's Camp",
+        "text": "The Margrave's Camp"
+      },
+      {
+        "value": "The Old Race",
+        "text": "The Old Race"
+      },
+      {
+        "value": "The Sallow Levels",
+        "text": "The Sallow Levels"
+      },
+      {
+        "value": "The Siege of Saltreve",
+        "text": "The Siege of Saltreve"
+      },
+      {
+        "value": "The Underwell",
+        "text": "The Underwell"
+      },
+      {
+        "value": "The Withy Fen",
+        "text": "The Withy Fen"
+      }
+    ],
+    "selected": "",
+    "rootId": "cards-zone",
+    "rootClass": null,
+    "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+    "asideHtml": "<form phx-r=\"\" id=\"cards-zone\" phx-change=\"cards_zone\" phx-submit=\"cards_zone\">\n  <label class=\"flex items-center gap-1.5 text-xs text-base-content/60\">\n    <span data-phx-id=\"m110-phx-GPKiSk6gyjf8vqjx\" phx-r=\"\" class=\"hero-map-pin-micro size-4 shrink-0\"></span> Zone\n    <select id=\"cards-zone-select\" name=\"zone\" class=\"min-w-0 max-w-56 rounded-md border border-base-content/20 bg-base-200 px-2 py-1 text-xs text-base-content transition hover:border-amber-400/50 focus:border-amber-400 focus:outline-none\">\n      <option value=\"\" selected=\"\">All zones</option>\n      <option value=\"Rimefall Hollow\">Rimefall Hollow</option><option value=\"Tamarack Reach\">Tamarack Reach</option><option value=\"The Ashen Gap\">The Ashen Gap</option><option value=\"The Ashmark\">The Ashmark</option><option value=\"The Bracken Fells\">The Bracken Fells</option><option value=\"The Brede Crossings\">The Brede Crossings</option><option value=\"The Cold Cellars\">The Cold Cellars</option><option value=\"The Conduit Hills\">The Conduit Hills</option><option value=\"The Deep Workings\">The Deep Workings</option><option value=\"The Fallow March\">The Fallow March</option><option value=\"The Fount\">The Fount</option><option value=\"The High Coll\">The High Coll</option><option value=\"The King's Approach\">The King's Approach</option><option value=\"The King's Chase\">The King's Chase</option><option value=\"The King's Cistern\">The King's Cistern</option><option value=\"The Low Road\">The Low Road</option><option value=\"The Lower Works\">The Lower Works</option><option value=\"The Margrave's Camp\">The Margrave's Camp</option><option value=\"The Old Race\">The Old Race</option><option value=\"The Sallow Levels\">The Sallow Levels</option><option value=\"The Siege of Saltreve\">The Siege of Saltreve</option><option value=\"The Underwell\">The Underwell</option><option value=\"The Withy Fen\">The Withy Fen</option>\n    </select>\n  </label>\n</form>"
+  },
+  "zoneCards": [
+    {
+      "value": "Rimefall Hollow",
+      "text": "Rimefall Hollow",
+      "snap": {
+        "selected": "Rimefall Hollow",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "Tamarack Reach",
+      "text": "Tamarack Reach",
+      "snap": {
+        "selected": "Tamarack Reach",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Ashen Gap",
+      "text": "The Ashen Gap",
+      "snap": {
+        "selected": "The Ashen Gap",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Ashmark",
+      "text": "The Ashmark",
+      "snap": {
+        "selected": "The Ashmark",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Bracken Fells",
+      "text": "The Bracken Fells",
+      "snap": {
+        "selected": "The Bracken Fells",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Brede Crossings",
+      "text": "The Brede Crossings",
+      "snap": {
+        "selected": "The Brede Crossings",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Cold Cellars",
+      "text": "The Cold Cellars",
+      "snap": {
+        "selected": "The Cold Cellars",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Conduit Hills",
+      "text": "The Conduit Hills",
+      "snap": {
+        "selected": "The Conduit Hills",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Deep Workings",
+      "text": "The Deep Workings",
+      "snap": {
+        "selected": "The Deep Workings",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Fallow March",
+      "text": "The Fallow March",
+      "snap": {
+        "selected": "The Fallow March",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Fount",
+      "text": "The Fount",
+      "snap": {
+        "selected": "The Fount",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The High Coll",
+      "text": "The High Coll",
+      "snap": {
+        "selected": "The High Coll",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The King's Approach",
+      "text": "The King's Approach",
+      "snap": {
+        "selected": "The King's Approach",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The King's Chase",
+      "text": "The King's Chase",
+      "snap": {
+        "selected": "The King's Chase",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The King's Cistern",
+      "text": "The King's Cistern",
+      "snap": {
+        "selected": "The King's Cistern",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Low Road",
+      "text": "The Low Road",
+      "snap": {
+        "selected": "The Low Road",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Lower Works",
+      "text": "The Lower Works",
+      "snap": {
+        "selected": "The Lower Works",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Margrave's Camp",
+      "text": "The Margrave's Camp",
+      "snap": {
+        "selected": "The Margrave's Camp",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Old Race",
+      "text": "The Old Race",
+      "snap": {
+        "selected": "The Old Race",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Sallow Levels",
+      "text": "The Sallow Levels",
+      "snap": {
+        "selected": "The Sallow Levels",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Siege of Saltreve",
+      "text": "The Siege of Saltreve",
+      "snap": {
+        "selected": "The Siege of Saltreve",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Underwell",
+      "text": "The Underwell",
+      "snap": {
+        "selected": "The Underwell",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    },
+    {
+      "value": "The Withy Fen",
+      "text": "The Withy Fen",
+      "snap": {
+        "selected": "The Withy Fen",
+        "text": "Zone All zones Rimefall Hollow Tamarack Reach The Ashen Gap The Ashmark The Bracken Fells The Brede Crossings The Cold Cellars The Conduit Hills The Deep Workings The Fallow March The Fount The High Coll The King's Approach The King's Chase The King's Cistern The Low Road The Lower Works The Margrave's Camp The Old Race The Sallow Levels The Siege of Saltreve The Underwell The Withy Fen",
+        "headings": []
+      }
+    }
+  ],
+  "huntOpened": true,
+  "hunt": {
+    "text": "Weirholt · Wayfareradte Ranks Meter Teleport More Latency: 1305 ms Updates New Wiki Discord Quit VITALS: WAYFARERADTE 66 / 66 0 / 100 59.05% CHARACTER Main Guild Effects Group Level 2 Warrior Exp 124 (59.05%) Next level 210 1 stat point to spend CHARACTER Strength 16 Constitution 14 Agility 11 Intelligence 6 Wisdom 7 Charisma 9 Damage 8 - 15 Armor 13 Weapon Rusty Longsword Atk Speed 4.3s Accuracy 74 Dodge 10% Crit 5% Gold 14 MENU Inventory Character 2 points to spend Quests Examine NO SPELL EFFECTS Spruce Wood north south east west Black spruce, close and dark, hung with old man's beard. The Snowshoe Hare wanders off to the west. A Snowshoe Hare is here. Spruce Wood Type help for a list of commands. Arrow keys and PageUp/PageDown move you (change hotkeys with the Keys button). Adventurers online: 2. Welcome to Weirholt, Wayfareradte. GAINS THIS SESSION Loot, gold and experience add up here. 1 Attack Stop Aggressive Defensive Auto-grind OFF Rotation 1 ability point to spend skill: Bash 10 rage Input (default channel: say) Say BCast Group Guild GAME MAP Tamarack Reach 21, 5 ▶ Spruce Wood N W E S U D No Target ROOM TARGETS Nobody else is here. Hunt Pick creatures you have killed enough of. The hunt walks you to the nearest one that is alive, across zones if need be, and starts the fight. It keeps to the open world. Auto-grind is off, so you'll only swing your weapon. Turn it on to fight with your rotation. Zone All zones Tamarack Reach 0 picked All None Snowshoe Hare Tamarack Reach 9/10 kills, 1 more to hunt it Lv 1 Spruce Grouse Tamarack Reach Lv 1 Red Fox Tamarack Reach 2/10 kills, 8 more to hunt it Lv 2 Close Start hunting",
+    "selects": [
+      {
+        "id": "hunt-zone-select",
+        "options": [
+          "All zones",
+          "Tamarack Reach"
+        ]
+      }
+    ],
+    "html": "<body data-phx-root-id=\"\">\n    <div id=\"phx-GPKiSk6gyjf8vqjx\" data-phx-main=\"\" data-phx-session=\"SFMyNTY.g2gDaAJhBnQAAAAIdwJpZG0AAAAUcGh4LUdQS2lTazZneWpmOHZxanh3B3Nlc3Npb250AAAAAHcEdmlld3cWRWxpeGlyLlJwZ1dlYi5HYW1lTGl2ZXcKcGFyZW50X3BpZHcDbmlsdwZyb3V0ZXJ3FEVsaXhpci5ScGdXZWIuUm91dGVydwhyb290X3BpZHcDbmlsdwlyb290X3ZpZXd3FkVsaXhpci5ScGdXZWIuR2FtZUxpdmV3EWxpdmVfc2Vzc2lvbl9uYW1ldxpyZXF1aXJlX2F1dGhlbnRpY2F0ZWRfdXNlcm4GAGTu742iAWIAAVGA.fn65JtsGF1HHYu4O30Bont35lDwANZc7j5S257eB5M4\" data-phx-static=\"SFMyNTY.g2gDaAJhBnQAAAADdwJpZG0AAAAUcGh4LUdQS2lTazZneWpmOHZxanh3BWZsYXNodAAAAAB3CmFzc2lnbl9uZXdsAAAAAXcNY3VycmVudF9zY29wZWpuBgBk7u-NogFiAAFRgA.v99uwTLvgrGJY5mU4ucC171lq6sz3mSBHOlSRAF9Wp4\" data-phx-root-id=\"phx-GPKiSk6gyjf8vqjx\" class=\"phx-connected\"><div phx-r=\"\" class=\"h-dvh overflow-hidden bg-base-300 text-base-content\">\n  \n  <div phx-r=\"\" id=\"client\" phx-hook=\"RpgWeb.GameLive.GameKeys\" data-bindings=\"{&quot;Ctrl+Digit4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;Numpad9&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyT&quot;:[&quot;teleport_toggle&quot;,{}],&quot;Digit4&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;4&quot;}],&quot;KeyB&quot;:[&quot;toggle_shop&quot;,{}],&quot;KeyK&quot;:[&quot;cards_toggle&quot;,{}],&quot;Digit1&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;1&quot;}],&quot;Numpad2&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;Ctrl+Numpad1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;ArrowLeft&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Numpad5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Ctrl+Numpad4&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:4}],&quot;KeyR&quot;:[&quot;ranks_toggle&quot;,{}],&quot;Enter&quot;:[&quot;client:focus_chat&quot;,{}],&quot;PageDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Digit6&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;6&quot;}],&quot;Ctrl+KeyA&quot;:[&quot;attack_target&quot;,{}],&quot;KeyI&quot;:[&quot;toggle_inventory&quot;,{}],&quot;Ctrl+Digit5&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:5}],&quot;Digit8&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;8&quot;}],&quot;Numpad4&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;west&quot;}],&quot;Ctrl+Digit1&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:1}],&quot;Digit3&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;3&quot;}],&quot;Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:1}],&quot;Numpad3&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;down&quot;}],&quot;Ctrl+Numpad2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;Ctrl+Digit3&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:3}],&quot;Numpad6&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;Shift+Backquote&quot;:[&quot;cycle_target&quot;,{&quot;step&quot;:-1}],&quot;ArrowUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;KeyL&quot;:[&quot;toggle_level_up&quot;,{}],&quot;ArrowDown&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;south&quot;}],&quot;KeyJ&quot;:[&quot;toggle_quests&quot;,{}],&quot;Digit2&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;2&quot;}],&quot;Digit7&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;7&quot;}],&quot;Ctrl+Digit2&quot;:[&quot;select_target_number&quot;,{&quot;n&quot;:2}],&quot;ArrowRight&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;east&quot;}],&quot;PageUp&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;up&quot;}],&quot;KeyM&quot;:[&quot;meter_toggle&quot;,{}],&quot;Numpad5&quot;:[&quot;command&quot;,{&quot;command&quot;:&quot;/look&quot;}],&quot;Numpad8&quot;:[&quot;move&quot;,{&quot;dir&quot;:&quot;north&quot;}],&quot;Digit5&quot;:[&quot;hotbar&quot;,{&quot;slot&quot;:&quot;5&quot;}]}\" data-capturing=\"false\" data-keys-open=\"false\" class=\"flex h-full flex-col gap-2 p-2 text-sm\">\n    <header phx-r=\"\" class=\"flex flex-wrap items-center justify-between gap-x-4 gap-y-1.5 rounded border border-base-content/10 bg-base-100 px-3 py-1.5\">\n  <div class=\"flex items-center gap-2 min-w-0\">\n    <svg phx-r=\"\" id=\"game-logo\" class=\"size-6 shrink-0 text-primary\" viewBox=\"0 0 32 32\" fill=\"none\" role=\"img\" aria-label=\"Weirholt\" xmlns=\"http://www.w3.org/2000/svg\" data-phx-id=\"m1-phx-GPKiSk6gyjf8vqjx\">\n  <path fill=\"currentColor\" d=\"M3 20.5C6.5 14.5 10.5 12 16 12s9.5 2.5 13 8.5Z\"></path>\n  <path fill=\"currentColor\" d=\"M11.5 4.5 15 13H8Z\"></path>\n  <path fill=\"currentColor\" d=\"M19.5 2 23.6 12.5h-8.2Z\"></path>\n  <path stroke=\"currentColor\" stroke-width=\"2.6\" stroke-linecap=\"round\" d=\"M3 23.5H29\"></path>\n  <path stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" d=\"M4.5 28.5q2.75-2.4 5.5 0t5.5 0t5.5 0t5.5 0\"></path>\n</svg>\n    <span id=\"game-brand\" class=\"font-semibold truncate max-lg:hidden\">Weirholt</span>\n    <span class=\"truncate text-base-content/50 max-lg:font-semibold max-lg:text-base-content\">\n      <span class=\"max-lg:hidden\">·</span> Wayfareradte\n    </span>\n  </div>\n  <nav id=\"game-tools\" aria-label=\"Windows\" class=\"flex items-center gap-1 max-lg:order-last max-lg:grid max-lg:w-full max-lg:grid-cols-4 max-lg:hidden\">\n    <button phx-r=\"\" id=\"leaderboard-button\" type=\"button\" phx-click=\"ranks_toggle\" title=\"The leaderboards: who stands where (R)\" class=\"btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10\" data-phx-id=\"m2-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-trophy-micro size-4\" data-phx-id=\"m3-phx-GPKiSk6gyjf8vqjx\"></span>\n  <span class=\"lg:max-xl:sr-only\">Ranks</span>\n</button>\n    <button phx-r=\"\" id=\"meter-button\" type=\"button\" phx-click=\"meter_toggle\" aria-pressed=\"false\" title=\"The damage meter: you and your group (M)\" class=\"btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10\" data-phx-id=\"m4-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-chart-bar-micro size-4\" data-phx-id=\"m5-phx-GPKiSk6gyjf8vqjx\"></span>\n  <span class=\"lg:max-xl:sr-only\">Meter</span>\n</button>\n    <button phx-r=\"\" id=\"teleport-button\" type=\"button\" phx-click=\"teleport_toggle\" title=\"Teleport to a town you have unlocked (T)\" class=\"btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10\" data-phx-id=\"m6-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-map-pin-micro size-4\" data-phx-id=\"m7-phx-GPKiSk6gyjf8vqjx\"></span>\n  <span class=\"lg:max-xl:sr-only\">Teleport</span>\n</button>\n    \n    <div id=\"game-tools-more\" phx-click-away=\"[[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]\" class=\"contents lg:relative lg:block\">\n      <button id=\"more-tools-button\" type=\"button\" aria-haspopup=\"true\" aria-controls=\"more-tools\" phx-click=\"[[&quot;toggle_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;,&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]\" class=\"btn btn-ghost btn-xs gap-1 border-base-content/10 transition duration-150 active:scale-95 max-lg:hidden\" title=\"More windows\">\n        <span phx-r=\"\" class=\"hero-ellipsis-horizontal-micro size-4\" data-phx-id=\"m8-phx-GPKiSk6gyjf8vqjx\"></span>\n        <span class=\"lg:max-xl:sr-only\">More</span>\n      </button>\n      <div id=\"more-tools\" class=\"contents lg:absolute lg:right-0 lg:top-full lg:z-40 lg:mt-1 lg:hidden lg:w-44 lg:flex-col lg:gap-0.5 lg:rounded-lg lg:border lg:border-base-content/10 lg:bg-base-100 lg:p-1 lg:shadow-xl\">\n        <button phx-r=\"\" id=\"cards-button\" type=\"button\" phx-click=\"[[&quot;push&quot;,{&quot;event&quot;:&quot;cards_toggle&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]\" title=\"Your collectible cards and their sets (K)\" class=\"btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0\" data-phx-id=\"m9-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-rectangle-stack-micro size-4\" data-phx-id=\"m10-phx-GPKiSk6gyjf8vqjx\"></span>\n  <span class=\"\">Cards</span>\n</button>\n        <button phx-r=\"\" id=\"storage-button\" type=\"button\" phx-click=\"[[&quot;push&quot;,{&quot;event&quot;:&quot;storage_toggle&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]\" title=\"Your account and guild storage (use it in a town)\" class=\"btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0\" data-phx-id=\"m11-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-archive-box-micro size-4\" data-phx-id=\"m12-phx-GPKiSk6gyjf8vqjx\"></span>\n  <span class=\"\">Storage</span>\n</button>\n        <button phx-r=\"\" id=\"compound-button\" type=\"button\" phx-click=\"[[&quot;push&quot;,{&quot;event&quot;:&quot;compound_button&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]\" title=\"Go out to your guild's land from a town, or see its map when you are there\" class=\"btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0\" data-phx-id=\"m13-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-flag-micro size-4\" data-phx-id=\"m14-phx-GPKiSk6gyjf8vqjx\"></span>\n  <span class=\"\">Compound</span>\n</button>\n        <button phx-r=\"\" id=\"hunt-button\" type=\"button\" phx-click=\"[[&quot;push&quot;,{&quot;event&quot;:&quot;hunt_toggle&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]\" title=\"Hunt the creatures you have killed enough of\" class=\"btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0\" data-phx-id=\"m15-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-viewfinder-circle-micro size-4\" data-phx-id=\"m16-phx-GPKiSk6gyjf8vqjx\"></span>\n  <span class=\"\">Hunt</span>\n</button>\n        <button phx-r=\"\" id=\"autogather-button\" type=\"button\" phx-click=\"[[&quot;push&quot;,{&quot;event&quot;:&quot;autogather_toggle&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]\" title=\"Gather the nodes whose cards you own, one after another\" class=\"btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0\" data-phx-id=\"m17-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-arrow-path-rounded-square-micro size-4\" data-phx-id=\"m18-phx-GPKiSk6gyjf8vqjx\"></span>\n  <span class=\"\">Auto-gather</span>\n</button>\n        <button phx-r=\"\" id=\"keybindings-button\" type=\"button\" phx-click=\"[[&quot;push&quot;,{&quot;event&quot;:&quot;open_keybindings&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]\" title=\"Change your hotkeys\" class=\"btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0\" data-phx-id=\"m19-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-command-line-micro size-4\" data-phx-id=\"m20-phx-GPKiSk6gyjf8vqjx\"></span>\n  <span class=\"\">Keys</span>\n</button>\n        <button phx-r=\"\" id=\"display-button\" type=\"button\" phx-click=\"[[&quot;push&quot;,{&quot;event&quot;:&quot;display_open&quot;}],[&quot;add_class&quot;,{&quot;names&quot;:[&quot;lg:hidden&quot;],&quot;to&quot;:&quot;#more-tools&quot;}],[&quot;remove_class&quot;,{&quot;names&quot;:[&quot;lg:flex&quot;],&quot;to&quot;:&quot;#more-tools&quot;}]]\" title=\"What the log shows, and the chat window\" class=\"btn btn-xs gap-1 transition duration-150 active:scale-95 btn-ghost border-base-content/10 lg:w-full lg:justify-start lg:border-0\" data-phx-id=\"m21-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-adjustments-horizontal-micro size-4\" data-phx-id=\"m22-phx-GPKiSk6gyjf8vqjx\"></span>\n  <span class=\"\">Display</span>\n</button>\n      </div>\n    </div>\n  </nav>\n  <div class=\"flex items-center gap-2\">\n    \n    <span id=\"latency\" phx-hook=\"RpgWeb.GameLive.TopBar.Latency\" phx-update=\"ignore\" class=\"whitespace-nowrap rounded bg-base-300 px-2 py-0.5 font-mono text-xs text-error\" title=\"Round trip time to the server\">Latency: 1305 ms</span>\n    \n    <a id=\"changelog-link\" href=\"/changelog\" target=\"_blank\" rel=\"noopener\" phx-click=\"[[&quot;hide&quot;,{&quot;to&quot;:&quot;#changelog-new-dot&quot;}]]\" class=\"btn btn-ghost btn-xs relative gap-1\" title=\"New updates since you last looked\">\n      <span phx-r=\"\" class=\"hero-newspaper-micro size-4\" data-phx-id=\"m23-phx-GPKiSk6gyjf8vqjx\"></span>\n      <span class=\"hidden sm:inline\">Updates</span>\n      <span id=\"changelog-new-dot\" class=\"absolute -right-0.5 -top-0.5 flex size-2.5\">\n        <span class=\"absolute inline-flex size-full animate-ping rounded-full bg-primary opacity-60 motion-reduce:animate-none\"></span>\n        <span class=\"relative inline-flex size-2.5 rounded-full bg-primary\"></span>\n        <span class=\"sr-only\">New</span>\n      </span>\n    </a>\n    \n    <a id=\"wiki-link\" href=\"/wiki/items\" target=\"_blank\" rel=\"noopener\" class=\"btn btn-ghost btn-xs gap-1\" title=\"Wiki: every item in the game\">\n      <span phx-r=\"\" class=\"hero-book-open-micro size-4\" data-phx-id=\"m24-phx-GPKiSk6gyjf8vqjx\"></span>\n      <span class=\"hidden sm:inline\">Wiki</span>\n    </a>\n    <a id=\"discord-link\" href=\"https://discord.gg/NApxc8FHG\" target=\"_blank\" rel=\"noopener noreferrer\" class=\"btn btn-ghost btn-xs gap-1\" title=\"Join the community on Discord\">\n      \n      <svg id=\"discord-logo\" class=\"size-4\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\">\n        <path d=\"M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z\"></path>\n      </svg>\n      <span class=\"hidden sm:inline\">Discord</span>\n    </a>\n    <a phx-r=\"\" href=\"/characters\" data-phx-link=\"redirect\" data-phx-link-state=\"push\" class=\"btn btn-xs\" data-phx-id=\"m25-phx-GPKiSk6gyjf8vqjx\">Quit</a>\n  </div>\n</header>\n \n\n    \n    \n    <div id=\"game-panels\" data-mobile-tab=\"fight\" class=\"flex min-h-0 flex-1 flex-col gap-3 overflow-y-auto pt-2 max-lg:[&amp;&gt;div&gt;*]:shrink-0 lg:grid lg:grid-cols-[15rem_minmax(0,1fr)_16rem] lg:gap-2 lg:overflow-hidden lg:pt-0\">\n      \n      <div phx-r=\"\" class=\"flex min-h-0 flex-col gap-3 pt-2 max-lg:contents lg:overflow-y-auto [&amp;&gt;*]:shrink-0\" data-phx-id=\"m28-phx-GPKiSk6gyjf8vqjx\">\n  <section phx-r=\"\" class=\"relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 max-lg:order-first\" data-phx-id=\"m29-phx-GPKiSk6gyjf8vqjx\">\n  <h2 class=\"absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60\">\n    Vitals: Wayfareradte\n  </h2>\n  \n    <div phx-r=\"\" class=\"grid grid-cols-3 gap-2 lg:grid-cols-1 lg:gap-1.5\">\n      <div phx-r=\"\" id=\"hp-bar\" class=\"flex items-center gap-2\" data-phx-id=\"m30-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-heart-solid size-4 shrink-0 text-red-500\" data-phx-id=\"m31-phx-GPKiSk6gyjf8vqjx\"></span>\n  <div class=\"relative h-4 flex-1 overflow-hidden rounded-sm border border-black/40 bg-base-300\">\n    <div class=\"h-full transition-[width] duration-300 bg-red-600\" style=\"width: 100%\">\n    </div>\n    \n    <span class=\"absolute inset-0 flex items-center justify-center text-[11px] font-semibold text-white [text-shadow:0_1px_1px_rgb(0_0_0)]\">\n      66 / 66\n    </span>\n  </div>\n</div>\n      <div phx-r=\"\" id=\"mp-bar\" title=\"Rage\" class=\"flex items-center gap-2\" data-phx-id=\"m32-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-fire-solid size-4 shrink-0 text-orange-400\" data-phx-id=\"m33-phx-GPKiSk6gyjf8vqjx\"></span>\n  <div class=\"relative h-4 flex-1 overflow-hidden rounded-sm border border-black/40 bg-base-300\">\n    <div class=\"h-full transition-[width] duration-300 bg-orange-700\" style=\"width: 0%\">\n    </div>\n    \n    <span class=\"absolute inset-0 flex items-center justify-center text-[11px] font-semibold text-white [text-shadow:0_1px_1px_rgb(0_0_0)]\">\n      0 / 100\n    </span>\n  </div>\n</div>\n      <div phx-r=\"\" id=\"xp-bar\" class=\"flex items-center gap-2\" data-phx-id=\"m34-phx-GPKiSk6gyjf8vqjx\">\n  <span phx-r=\"\" class=\"hero-star-solid size-4 shrink-0 text-amber-400\" data-phx-id=\"m35-phx-GPKiSk6gyjf8vqjx\"></span>\n  <div class=\"relative h-4 flex-1 overflow-hidden rounded-sm border border-black/40 bg-base-300\">\n    <div class=\"h-full transition-[width] duration-300 bg-amber-500\" style=\"width: 59.04761904761905%\">\n    </div>\n    \n    <span class=\"absolute inset-0 flex items-center justify-center text-[11px] font-semibold text-white [text-shadow:0_1px_1px_rgb(0_0_0)]\">\n      59.05%\n    </span>\n  </div>\n</div>\n    </div>\n  \n</section>\n\n  <section phx-r=\"\" class=\"relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 shrink-0 max-lg:hidden\" data-phx-id=\"m36-phx-GPKiSk6gyjf8vqjx\">\n  <h2 class=\"absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60\">\n    Character\n  </h2>\n  \n    <div phx-r=\"\" class=\"flex gap-0.5\" data-phx-id=\"m37-phx-GPKiSk6gyjf8vqjx\">\n  <button phx-click=\"stats_tab\" phx-value-tab=\"main\" class=\"btn btn-xs flex-1 px-1 btn-primary\" aria-pressed=\"true\">\n    Main\n  </button><button phx-click=\"stats_tab\" phx-value-tab=\"guild\" class=\"btn btn-xs flex-1 px-1 \" aria-pressed=\"false\">\n    Guild\n  </button><button phx-click=\"stats_tab\" phx-value-tab=\"effects\" class=\"btn btn-xs flex-1 px-1 \" aria-pressed=\"false\">\n    Effects\n  </button><button phx-click=\"stats_tab\" phx-value-tab=\"group\" class=\"btn btn-xs flex-1 px-1 \" aria-pressed=\"false\">\n    Group\n  </button>\n</div>\n    <div phx-r=\"\" id=\"character-sheet\" class=\"mt-2 rounded bg-black p-2 font-mono text-xs text-stone-200\">\n      <div class=\"space-y-2\">\n        <div>\n          <div class=\"font-bold text-white\">Level 2</div>\n\n          <div id=\"class-name\" class=\"text-stone-400\">Warrior</div>\n        </div>\n\n        <dl class=\"grid grid-cols-[auto_1fr] gap-x-3\">\n          <dt class=\"text-stone-400\">Exp</dt>\n\n          <dd>124 (59.05%)</dd>\n\n          <dt class=\"text-stone-400\">Next level</dt>\n\n          <dd>210</dd>\n        </dl>\n\n        <button id=\"stat-points-hint\" phx-click=\"open_level_up\" class=\"flex w-full items-center gap-1 rounded border border-amber-400/40 bg-amber-400/10 px-1.5 py-0.5 text-left text-amber-300 transition hover:bg-amber-400/20\">\n          <span phx-r=\"\" class=\"hero-sparkles-micro size-3\" data-phx-id=\"m38-phx-GPKiSk6gyjf8vqjx\"></span> 1 stat point to spend\n          <span class=\"ml-auto font-sans text-[10px] font-semibold uppercase tracking-wide\">\n            Character\n          </span>\n        </button>\n\n        <dl id=\"attributes\" class=\"grid grid-cols-[auto_1fr] gap-x-3\">\n          \n            <dt class=\"text-stone-400\">Strength</dt>\n\n            <dd>\n              <span class=\"\">16</span>\n              \n            </dd>\n          \n            <dt class=\"text-stone-400\">Constitution</dt>\n\n            <dd>\n              <span class=\"\">14</span>\n              \n            </dd>\n          \n            <dt class=\"text-stone-400\">Agility</dt>\n\n            <dd>\n              <span class=\"\">11</span>\n              \n            </dd>\n          \n            <dt class=\"text-stone-400\">Intelligence</dt>\n\n            <dd>\n              <span class=\"\">6</span>\n              \n            </dd>\n          \n            <dt class=\"text-stone-400\">Wisdom</dt>\n\n            <dd>\n              <span class=\"\">7</span>\n              \n            </dd>\n          \n            <dt class=\"text-stone-400\">Charisma</dt>\n\n            <dd>\n              <span class=\"\">9</span>\n              \n            </dd>\n          \n        </dl>\n\n        <dl id=\"combat-stats\" class=\"grid grid-cols-[auto_1fr] gap-x-3\">\n          <dt class=\"text-stone-400\">Damage</dt>\n\n          <dd>8 - 15</dd>\n\n          <dt class=\"text-stone-400\">Armor</dt>\n\n          <dd>13</dd>\n\n          \n\n          <dt class=\"text-stone-400\">Weapon</dt>\n\n          <dd id=\"weapon-name\" class=\"truncate\" title=\"Sword\">\n            Rusty Longsword\n          </dd>\n\n          <dt class=\"text-stone-400\">Atk Speed</dt>\n\n          <dd>4.3s</dd>\n\n          \n\n          <dt class=\"text-stone-400\">Accuracy</dt>\n\n          <dd>74</dd>\n\n          <dt class=\"text-stone-400\">Dodge</dt>\n\n          <dd>10%</dd>\n\n          <dt class=\"text-stone-400\">Crit</dt>\n\n          <dd>5%</dd>\n\n          \n\n          \n\n          \n\n          \n\n          \n        </dl>\n\n        <dl class=\"grid grid-cols-[auto_1fr] gap-x-3\">\n          <dt class=\"text-stone-400\">Gold</dt>\n\n          <dd class=\"text-amber-300\">14</dd>\n        </dl>\n      </div>\n\n      \n      \n\n      \n    </div>\n  \n</section>\n\n  <section phx-r=\"\" class=\"relative rounded border border-base-content/15 bg-base-100 px-2 pt-3.5 pb-2 max-lg:hidden\" data-phx-id=\"m39-phx-GPKiSk6gyjf8vqjx\">\n  <h2 class=\"absolute -top-2 left-2 rounded bg-base-100 px-1.5 text-[11px] font-semibold uppercase tracking-wide text-base-content/60\">\n    Menu\n  </h2>\n  \n    <div phx-r=\"\" id=\"menu-buttons\" class=\"grid grid-cols-2 gap-1\">\n      <button id=\"inventory-button\" phx-click=\"open_inventory\" class=\"btn btn-sm\">\n        <span phx-r=\"\" class=\"hero-briefcase-micro size-4\" data-phx-id=\"m40-phx-GPKiSk6gyjf8vqjx\"></span> Inventory\n      </button>\n\n      <button id=\"level-up-button\" phx-click=\"open_level_up\" class=\"btn btn-sm relative btn-accent\" title=\"Your character sheet: level up, attributes, proficiencies and every skill, spell and passive\">\n        <span phx-r=\"\" class=\"hero-user-micro size-4\" data-phx-id=\"m41-phx-GPKiSk6gyjf8vqjx\"></span> Character\n        <span id=\"level-up-points-badge\" class=\"absolute -top-1.5 -right-1.5 grid h-4 min-w-4 place-items-center rounded-full bg-amber-400 px-0.5 font-mono text-[10px] font-bold text-black\">\n          2 <span class=\"sr-only\">points to spend</span>\n        </span>\n      </button>\n\n      <button id=\"quests-button\" phx-click=\"open_quests\" class=\"btn btn-sm \" title=\"Your quests, and what the people here ask of you\">\n        <span phx-r=\"\" class=\"hero-book-open-micro size-4\" data-phx-id=\"m42-phx-GPKiSk6gyjf8vqjx\"></span> Quests\n      </button>\n\n      <button id=\"examine-button\" phx-click=\"examine_target\" disabled=\"\" class=\"btn btn-sm\" title=\"Look at your target\">\n        <span phx-r=\"\" class=\"hero-magnifying-glass-micro size-4\" data-phx-id=\"m43-phx-GPKiSk6gyjf8vqjx\"></span> Examine\n      </button>\n    </div>\n  \n</section>\n</div> \n      <div phx-r=\"\" class=\"flex min-h-0 flex-col gap-2 pt-2 max-lg:contents\">\n  \n  \n  \n  \n  \n  \n  <div id=\"spell-effects\" role=\"region\" aria-label=\"Your spell effects\" class=\"flex shrink-0 items-center gap-1.5 overflow-x-auto rounded border border-base-content/10 bg-base-100 px-2 h-7 max-lg:hidden\">\n    <span class=\"mx-auto text-xs uppercase tracking-[0.3em] text-base-content/30\">\n      No spell effects\n    </span>\n    \n  </div>\n\n  \n\n  <section phx-r=\"\" id=\"mobile-auto\" aria-label=\"Auto-grind\" class=\"overflow-hidden rounded-lg border bg-base-100 transition-colors duration-300 lg:hidden border-base-content/15\" data-phx-id=\"m44-phx-GPKiSk6gyjf8vqjx\">\n  <button id=\"mobile-auto-grind\" type=\"button\" phx-click=\"rotation_toggle_auto\" aria-pressed=\"false\" class=\"group flex h-14 w-full items-center gap-3 px-3 text-left transition duration-150 active:scale-[0.99] disabled:opacity-50 bg-base-200 active:bg-base-300\">\n    <span class=\"grid size-9 shrink-0 place-items-center rounded-full transition-colors duration-300 bg-base-300 text-base-content/60\">\n      <span phx-r=\"\" class=\"hero-arrow-path size-5\" data-phx-id=\"m45-phx-GPKiSk6gyjf8vqjx\"></span>\n    </span>\n    <span class=\"min-w-0 flex-1\">\n      <span class=\"block text-sm font-semibold leading-tight\">Auto-grind</span>\n      <span id=\"mobile-auto-status\" class=\"block truncate text-xs text-base-content/60\">\n        Tap to fight on your own\n      </span>\n    </span>\n    <span id=\"mobile-auto-state\" class=\"shrink-0 rounded-full px-2.5 py-1 font-mono text-[11px] font-bold uppercase tracking-wide transition-colors duration-300 bg-base-300 text-base-content/60\">\n      off\n    </span>\n  </button>\n\n  <div phx-r=\"\" id=\"mobile-auto-stance\" role=\"radiogroup\" aria-label=\"Auto-grind stance\" class=\"grid grid-cols-2 gap-0.5 rounded border border-base-content/15 bg-base-200 p-0.5 mx-3 my-2\" data-phx-id=\"m46-phx-GPKiSk6gyjf8vqjx\">\n  <button id=\"mobile-auto-stance-aggressive\" type=\"button\" role=\"radio\" aria-checked=\"true\" phx-click=\"rotation_stance\" phx-value-stance=\"aggressive\" title=\"Aggressive: fight whatever is in the room\" class=\"flex items-center justify-center gap-1 rounded-sm px-2 py-1 text-[11px] font-semibold transition duration-150 active:scale-[0.97] bg-error/20 text-error\">\n    <span phx-r=\"\" class=\"hero-fire-micro size-3.5\" data-phx-id=\"m47-phx-GPKiSk6gyjf8vqjx\"></span> Aggressive\n  </button><button id=\"mobile-auto-stance-defensive\" type=\"button\" role=\"radio\" aria-checked=\"false\" phx-click=\"rotation_stance\" phx-value-stance=\"defensive\" title=\"Defensive: only fight what attacks you\" class=\"flex items-center justify-center gap-1 rounded-sm px-2 py-1 text-[11px] font-semibold transition duration-150 active:scale-[0.97] text-base-content/50 hover:bg-base-300 hover:text-base-content\">\n    <span phx-r=\"\" class=\"hero-shield-check-micro size-3.5\" data-phx-id=\"m48-phx-GPKiSk6gyjf8vqjx\"></span> Defensive\n  </button>\n</div>\n\n  <div class=\"h-0.5 bg-base-300\" title=\"Global cooldown\">\n    \n  </div>\n\n  <div id=\"mobile-target\" class=\"px-3 pt-2 text-xs\">\n    \n      <p class=\"flex items-center gap-1.5 text-base-content/60\">\n        <span phx-r=\"\" class=\"hero-eye-micro size-3.5 shrink-0\" data-phx-id=\"m49-phx-GPKiSk6gyjf8vqjx\"></span>\n        Nothing to fight in this room.\n      </p>\n    \n  </div>\n\n  <div class=\"flex items-center gap-1.5 px-3 pt-2\">\n    <ol id=\"mobile-rotation\" aria-label=\"Your rotation, most important first\" class=\"flex min-w-0 flex-1 gap-1 overflow-x-auto [scrollbar-width:none]\">\n      <li class=\"py-1.5 text-xs italic text-base-content/50\">\n        No rotation: auto-grind only swings y"
+  }
+}

@@ -1,0 +1,41 @@
+name: Validate userscript and sync ScriptCat
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'userscript/weirholt-zh.user.js'
+      - 'userscript/build-info.json'
+      - 'tools/scriptcat-content.md'
+      - 'tools/scriptcat-sync.mjs'
+      - '.github/workflows/release-sync.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: scriptcat-release-sync
+  cancel-in-progress: false
+
+jobs:
+  validate-and-sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate release script syntax
+        run: node --check userscript/weirholt-zh.user.js
+      - name: Validate hook tooling syntax
+        run: |
+          node --check tools/pre-commit.mjs
+          node --check tools/pre-push.mjs
+          node --check tools/scriptcat-sync.mjs
+      - name: Sync main to ScriptCat
+        env:
+          SCRIPT_CAT_KEY: ${{ secrets.SCRIPT_CAT_KEY }}
+          SCRIPT_CAT_ID: '__SCRIPT_CAT_ID__'
+          SCRIPT_CAT_CHANGELOG: '自动同步自 GitHub main'
+        run: node tools/scriptcat-sync.mjs

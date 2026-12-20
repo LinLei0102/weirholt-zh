@@ -1,0 +1,310 @@
+{
+  "summary": "对 work/translations 的 723 件物品与 138 条更新日志做了全量审校：逐条对照英文原文与中文字段，并用脚本核对了条目覆盖、物品 subtitle/description 的等级与数字、更新日志段落/列表项的数量与顺序、正文数字，以及命令/代码词是否原样保留。覆盖率 723/723、138/138；段落与列表项数量、顺序均一致，数字和命令核对只发现 changelog-c:105 一处实质差异。\n共 37 条：high 1 条、medium 10 条、low 26 条。\n最优先：changelog-c:105 的列表第 2 项被误换成下一条“寒冰地窖”的重复译文，霜落谷（冰下、5–8 级）与白霜帮的信息全部丢失。其余 medium 包括：法师冰霜护甲的冻结时长漏译每阶成长；“升温”把“前 5 层享有施法加速/减耗”写成“最多叠加 5 层”造成层数上限歧义；全部 92 个 cloudy-* 酊剂名的无分隔名词直堆与误读风险；摆渡人双关丢失；青铜锯“最咬木”病句；隧工镐把“被落在半路”误写成开凿工程“半途而废”；Old Ninetines 误译且与其他条目不一致；gallery 在中世纪语境误作“画廊”；制作 Fine 品质译名与既定档位不一致；三只具名生物与物品页译名不统一。\nlow 主要是轻微误译、量词/搭配/机翻腔，以及跨条目、跨文件的专名统一（Ebbing、ash、Old Ninetines、Black Wat、First Brand、Gyrth、Kindlers、Menders、Word Downstream、Challenge 等）。其中 locale 的术语规范化已提前处理了一部分（如 埃宾、白蜡、九叉老鹿、格尔斯、司火者、医者）；本次仍按 work/translations 当前文本记录，若以 locale 为最终稿可优先处理 high/medium，若回写翻译源文件则需同步这些 low 项。\n本次只读审校，未修改任何翻译文件；low 项可按发布节奏取舍。",
+  "issues": [
+    {
+      "severity": "high",
+      "location": "changelog-c:105",
+      "original": "North of the Reach, under the ice, is Rimefall Hollow, for levels 5 to 8. The Hoarfrost Band has moved in.",
+      "translation": "新的地下城寒冰地窖最多可容纳五人，从霜落谷的下层即可进入，5 级开放。",
+      "issue": "blocks[1].items[1]（列表第 2 项）被误换成了下一条关于寒冰地窖的重复译文：原文介绍的是冰层之下、适合 5–8 级的霜落谷区域以及盘踞其中的白霜帮，这些信息全部丢失；下一项 blocks[1].items[2] 才是寒冰地窖。",
+      "suggestion": "落叶松原以北、冰层之下，便是霜落谷，适合 5 至 8 级。白霜帮已经盘踞于此。"
+    },
+    {
+      "severity": "medium",
+      "location": "changelog-a:15",
+      "original": "Frost Armor: with a mastery, 5 more armor a rank. With Ice Mastery, each blow that lands on you has a 3% chance a rank to freeze its striker for a quarter of a second a rank.",
+      "translation": "冰霜护甲：选择任一专精后，每阶 +5 护甲。选择冰霜专精时，每阶使每次命中你的攻击有 3% 的几率冰冻攻击者，并将其冻结四分之一秒。",
+      "issue": "blocks[4].items[6]（“其他新增或改动”第 7 项）。末尾 \"for a quarter of a second a rank\" 的第二个 a rank 被漏译：原文是每阶 3% 几率，并且冻结时长也随阶位增加（每阶四分之一秒）；译文把冻结时长写死为四分之一秒，只保留了几率随阶位增长。",
+      "suggestion": "冰霜护甲：选择任一专精后，每阶 +5 护甲。选择冰霜专精时，每次命中你的攻击有 3% 的几率将攻击者冻结四分之一秒；每提升一阶，几率再增加 3%、冻结时长再增加四分之一秒。"
+    },
+    {
+      "severity": "medium",
+      "location": "changelog-a:15",
+      "original": "Each fire crit gives a stack of Heating Up for 10 seconds, up to one a rank: +2% crit chance and +5% crit damage a stack. Each stack, up to 5, also makes Fireball and Pyroblast cast 15% faster and cost 10% less mana.",
+      "translation": "火焰专精：你的火焰法术伤害提高 13%，灼烧伤害也包括在内。每次火焰法术暴击都会给予一层持续 10 秒的“升温”，层数上限每阶多一层：每层 +2% 暴击率、+5% 暴击伤害。每层还会使火球术与炎爆术的施法速度提高 15%、法力消耗降低 10%，最多叠加 5 层。",
+      "issue": "blocks[1].items[0]（火焰专精）。句末“最多叠加 5 层”会被读成“升温”总层数上限为 5，与前半句“层数上限每阶多一层”（10 阶时最多 10 层）矛盾。原文 \"Each stack, up to 5\" 是说只有前 5 层享有施法加速与法力减耗，并不是层数上限。",
+      "suggestion": "……每层（最多计前 5 层）还会使火球术与炎爆术的施法速度提高 15%、法力消耗降低 10%。"
+    },
+    {
+      "severity": "medium",
+      "location": "items-c:crown-velvet-slippers",
+      "original": "Soft-soled, for galleries and long corridors. They make no sound at all.",
+      "translation": "软底便鞋，适合画廊与长廊里穿。走起来悄无声息。",
+      "issue": "description 首句。这里的 gallery 是宫殿/宅邸中的长廊、廊道，并非陈列艺术品的“画廊”（现代语境且不符中世纪宫廷）；同项目把 gallery-lantern、climbers-helm 中的 gallery 都译作“廊道”。",
+      "suggestion": "软底便鞋，适合在廊道与长廊里穿。走起来悄无声息。"
+    },
+    {
+      "severity": "medium",
+      "location": "changelog-b:48",
+      "original": "The more levels you have over a recipe, the faster you work, and the more often a batch turns out fine or better and gives a little extra.",
+      "translation": "你的等级高出配方要求越多，制作越快，一炉成品达到良好或更高品质、并额外多出一些产物的几率也越高。",
+      "issue": "blocks[1].items[4]（列表第 5 项）。changelog-a:42 已把制作品质定为“劣质、普通、精良（Fine，110%）、优良（Superior，120%）、杰作（Masterwork，135%）”；此处 \"fine or better\" 却译成“良好或更高品质”，与已定义的品质档位名不一致，玩家无法对应。",
+      "suggestion": "你的等级高出配方要求越多，制作越快，一炉成品达到精良或更高品质、并额外多出一些产物的几率也越高。"
+    },
+    {
+      "severity": "medium",
+      "location": "changelog-b:60",
+      "original": "Three named creatures are worth looking for: Old Ninetines, Black Wat and the First Brand.",
+      "translation": "三种具名生物值得寻找：老九叉、黑瓦特与第一烙印。",
+      "issue": "blocks[1].items[2]（列表第 3 项）。三个具名生物与物品条目的译名都不一致：Old Ninetines 在 items-b:harts-horn-ring 作“老鹿‘老九十九’”，Black Wat 在 items-a:black-wats-coat 作“黑沃特”，First Brand 在 items-a:brandscale-greaves 作“初烙”。同一个具名生物多名会妨碍玩家对应其掉落物；规范化词库已取“九叉老鹿、黑沃特、初印之龙”。",
+      "suggestion": "三种具名生物值得寻找：九叉老鹿、黑沃特与初印之龙。"
+    },
+    {
+      "severity": "medium",
+      "location": "items-a:ebbing-eelskin-boots",
+      "original": "Ferrymen wear nothing else.",
+      "translation": "摆渡人脚上只穿这个。",
+      "issue": "description 末句。“Ferrymen wear nothing else.”是“别的什么也不穿”的轻薄双关，暗示摆渡人除了这双靴子全身一丝不挂。译文加上原文没有的“脚上”，把它缩成“不穿别的鞋”，明确排除了这层冷幽默，笑点被译没。",
+      "suggestion": "摆渡人除了这个，什么都不穿。"
+    },
+    {
+      "severity": "medium",
+      "location": "items-a:cloudy-chest-hp5-tincture",
+      "original": "Cloudy Chest Health Every 5 Seconds Tincture",
+      "translation": "浑浊胸部每 5 秒回复生命酊剂",
+      "issue": "name。“浑浊胸部敏捷酊剂”式的名词直堆是生硬机翻腔：“浑浊胸部”连读像个病态短语，而“每 5 秒回复生命酊剂”又会被读成能回血的消耗药水；subtitle 与 description 表明它只是揉进胸甲、随机增减“每 5 秒生命回复”词条的酊剂。同一“浑浊+部位+属性+酊剂”的无分隔堆叠出现在全部 92 个 cloudy-* 酊剂名称中，建议统一修正。",
+      "suggestion": "name 改为“浑浊型胸部生命回复酊剂（每 5 秒）”；其他同组名称同法处理为“浑浊型……”（如“浑浊型胸部敏捷酊剂”“浑浊型主手武器伤害酊剂”）。"
+    },
+    {
+      "severity": "medium",
+      "location": "items-a:bronze-saw",
+      "original": "It bites on the push.",
+      "translation": "推出去时最咬木。",
+      "issue": "description 末句。原意是锯齿在向前推的行程上咬入木材。“最咬木”的搭配生硬，且“最”没有比较对象，是明显的生硬机翻腔。",
+      "suggestion": "往前推时，锯齿才咬进木头。"
+    },
+    {
+      "severity": "medium",
+      "location": "items-b:navvys-pick",
+      "original": "A pick from the gangs that cut the Long Tunnel, left halfway, and found.",
+      "translation": "来自开凿长隧道的那群工人，活计半途而废，镐却被人捡了回来。",
+      "issue": "description：原文 “left halfway, and found” 说的是这把镐被丢在半路、后来又被人找到；译文把“半途而废”安到了“活计”上，凭空加了“开凿工程半途而废”的情节（长隧道是任务中可通行的既有隧道）。",
+      "suggestion": "来自开凿长隧道的那群工人的一把镐，被落在半路，又被人捡了回来。"
+    },
+    {
+      "severity": "medium",
+      "location": "items-b:harts-horn-ring",
+      "original": "Polished antler, cut from a tine Old Ninetines shed ten autumns ago.",
+      "translation": "抛光鹿角，取自老鹿“老九十九”十个秋天前脱落的一根角枝。",
+      "issue": "description：名鹿 Old Ninetines 被误拆成“老九十九”。cards.json 中该生物译作“九叉老鹿”，changelog-b.json 作“老九叉”，均取“九叉鹿角”之意；此处与专名含义及既有译名均不一致。",
+      "suggestion": "抛光鹿角，取自九叉老鹿十个秋天前脱落的一根角枝。"
+    },
+    {
+      "severity": "low",
+      "location": "items-a:crown-bearded-axe",
+      "original": "A ship's axe, for cutting away a mast in a blow. The beard is long enough to hook a rope.",
+      "translation": "船用战斧，用来在风暴中砍断桅杆。斧刃下缘的长须长得足以钩住缆绳。",
+      "issue": "description。原文 \"in a blow\" 是“一下子/一斧（砍断）”，形容单次斧击之力；译文误读为“在风暴中”，原文并无风暴。",
+      "suggestion": "船用战斧，用来一下子砍断桅杆。斧刃下缘的长须长得足以钩住缆绳。"
+    },
+    {
+      "severity": "low",
+      "location": "items-a:black-wats-coat",
+      "original": "A verderer's coat, let out at the seams by a poor tailor for a broader man.",
+      "translation": "护林官的制服外套，由一位穷裁缝拆开缝线改宽，好给一位更魁梧的人穿。",
+      "issue": "description。这里的 \"a poor tailor\" 更可能是“手艺拙劣的裁缝”（把接缝改得很糟），而不是“贫穷的裁缝”；译成“穷裁缝”把原文对蹩脚改衣手艺的揶揄变成了经济状况描写。",
+      "suggestion": "护林官的制服外套，被一位手艺拙劣的裁缝拆开缝线改宽，好给一位更魁梧的人穿。"
+    },
+    {
+      "severity": "low",
+      "location": "items-a:ebbing-eel-pie",
+      "original": "Ebbing Eel Pie",
+      "translation": "退潮镇鳗鱼派",
+      "issue": "name。同一个小镇 Ebbing，在 changelog-a:10 与 items-b:ebbing-pile-hammer 中译作“埃宾”，此处（以及 items-a:ebbing-eel-glaive 的“退潮镇鳗鱼长戟”）却意译为“退潮镇”，玩家会以为是两个地方；规范化词库已统一为“埃宾”。",
+      "suggestion": "name 改为“埃宾鳗鱼派”；items-a:ebbing-eel-glaive 的 name 相应改为“埃宾鳗鱼长戟”。"
+    },
+    {
+      "severity": "low",
+      "location": "items-a:ashmark-signet",
+      "original": "Silver, with an ash tree cut in the bezel, and round it in small letters a family's name that means nothing here.",
+      "translation": "银质，戒面刻着一棵梣树，周围以细小的字环刻着一个在此地毫无意义的家族姓氏。",
+      "issue": "description。同一种 ash 在 items-a 多译作“梣/梣木”（如 ashwood-staff“梣木法杖”），items-b/c 多译作“白蜡/白蜡木”（如 hill-ash-staff“山白蜡木法杖”），同一材质出现两套名字，容易被当成两种木材；规范化词库已把该词统一为“白蜡”。",
+      "suggestion": "银质，戒面刻着一棵白蜡树，周围以细小的字环刻着一个在此地毫无意义的家族姓氏。items-a 中其余“梣/梣木”同类统一改为“白蜡/白蜡木”（共 13 处）。"
+    },
+    {
+      "severity": "low",
+      "location": "changelog-b:64",
+      "original": "Word Downstream points you to the ferryman",
+      "translation": "「顺流传言」指引你去找摆渡人",
+      "issue": "title 与 blocks[0].items[0]。同一个任务 Word Downstream 在 changelog-a:26 中译为「顺流传信」，此处标题和正文又译作「顺流传言」，同一任务出现两个名字；“传信”也更贴合任务内容。",
+      "suggestion": "title 改为“「顺流传信」指引你去找摆渡人”，正文中的「顺流传言」相应改为「顺流传信」。"
+    },
+    {
+      "severity": "low",
+      "location": "changelog-c:99",
+      "original": "Taunt and Challenge put you level with the top of its list and turn it at once.",
+      "translation": "嘲讽和挑衅会使你与仇恨列表首位持平，并立刻让它转向你。",
+      "issue": "blocks[1].items[4]（列表第 5 项）。Paladin 技能 Challenge 在 changelog-a:14 译为“挑战”（“挑战则迫使一个敌人攻击你”），此处却译成“挑衅”，同一技能两种叫法。",
+      "suggestion": "嘲讽和挑战会使你与仇恨列表首位持平，并立刻让它转向你。"
+    },
+    {
+      "severity": "low",
+      "location": "changelog-b:90",
+      "original": "Ice Pick Bruiser (Warrior, level 7): a two-handed hammer, 9-17 damage.",
+      "translation": "冰镐暴徒（战士，7 级）：双手锤，伤害 9-17。",
+      "issue": "blocks[1].items[0]。此处新掉落物品名“冰镐暴徒”与 items-b:ice-pick-bruiser 的 name“冰镐重锤”不一致（后者与怪物同名是原文特征，译文应保留该物品在物品页的名字）；同条下一项把 Bull Moose Femur 译作“公驼鹿腿骨”，而 items-a:bull-moose-femur 的 name 是“公驼鹿股骨”。词库已取“冰镐重锤”“公驼鹿股骨”。",
+      "suggestion": "冰镐重锤（战士，7 级）：双手锤，伤害 9-17。（同条下一项首词改为“公驼鹿股骨”。）"
+    },
+    {
+      "severity": "low",
+      "location": "changelog-a:10",
+      "original": "King Gyrth has gone home to his palace in Crownhythe, and A Royal Table went with him (now level 47).",
+      "translation": "吉尔思国王已经回到王冠港的王宫，「王室餐桌」也随他而去（现为 47 级）。",
+      "issue": "blocks[1].items[5]。同一位国王 King Gyrth 在 changelog-c:105、129、130 均译作“格尔斯国王”，此处却译作“吉尔思国王”；规范化词库已统一为“格尔斯”。",
+      "suggestion": "格尔斯国王已经回到王冠港的王宫，「王室餐桌」也随他而去（现为 47 级）。"
+    },
+    {
+      "severity": "low",
+      "location": "changelog-a:40",
+      "original": "The leader or an officer stands on claimed land and builds from the Compound window, or types workshop smithy.",
+      "translation": "会长或官员需站在已占领的领地上，从“营地”窗口建造，或输入 workshop smithy。",
+      "issue": "blocks[1].items[1]。Compound 作为公会领地界面/入口名，在本条译作“营地”窗口；但 changelog-b:73 标题与正文统一译作“公会领地/领地”，顶栏按钮也叫“领地”。同一个界面入口两种称呼，玩家难以对应。",
+      "suggestion": "会长或官员需站在已占领的领地上，从“领地”窗口建造，或输入 workshop smithy。"
+    },
+    {
+      "severity": "low",
+      "location": "changelog-b:78",
+      "original": "Four favours that used to win a hireling (Hands for the Harvest, The Girdled Pines, The Dammed Creek, A Pick for Hire) now pay gold.",
+      "translation": "过去会奖励雇佣兵的四项委托（《收获帮手》《环剥松林》《筑坝溪流》《受雇之镐》）现在改为支付金币。",
+      "issue": "blocks[1].items[8]（列表最后一项）。The Dammed Creek、A Pick for Hire 在 changelog-a:26 中分别译为「拦溪成坝」「受雇的镐子」，此处变成《筑坝溪流》《受雇之镐》，同一任务多种译名；另外 hireling 在 changelog-c:95 译为“佣工”，此处前文及本条却译作“雇佣兵”。",
+      "suggestion": "过去会奖励佣工的四项委托（《收获帮手》《环剥松林》《拦溪成坝》《受雇的镐子》）现在改为支付金币。"
+    },
+    {
+      "severity": "low",
+      "location": "changelog-a:7",
+      "original": "Kindlers on the Tors shell the road, riders charge from the Horse Commons, and the household holds the Ash Bridge shut.",
+      "translation": "预备队与侯府家臣据守此地：掌旗手为周围士兵施加祝福，突岩上的纵火者向道路投掷燃石，骑手从马场发起冲锋，侯府家臣则封死了灰桥。",
+      "issue": "blocks[1].items[0]。Kindlers 作为敌方教团/施法者专名，在 changelog-a:7、8、9 译作“纵火者”，items-c:abbess-hood、abbess-robe、kindlers-primer 译作“燃火会”，items-b:kindlers-staff 的名称是“燃火者法杖”，同条另有“纵火者女院长”；规范化词库已统一为“司火者/司火女院长”。",
+      "suggestion": "预备队与侯府家臣据守此地：掌旗手为周围士兵施加祝福，突岩上的司火者向道路投掷燃石，骑手从马场发起冲锋，侯府家臣则封死了灰桥。"
+    },
+    {
+      "severity": "low",
+      "location": "items-a:downs-cordial",
+      "original": "A cordial of wild thyme off the downs, sharp and sweet. The Menders make it for the wounded.",
+      "translation": "用丘陵上采来的野百里香酿成的甘露，辛冽而甘甜。缝补者们把它制来给伤者饮用。",
+      "issue": "description 末句。The Menders 这一医疗团体在 items-a 此处及 menders-satchel 译作“缝补者”，在 changelog-a:7、9 与 items-c:menders-lamp 译作“疗伤者”，同一团体三种名字；规范化词库已统一为“医者”。",
+      "suggestion": "用丘陵上采来的野百里香酿成的甘露，辛冽而甘甜。医者们把它制来给伤者饮用。"
+    },
+    {
+      "severity": "low",
+      "location": "changelog-c:92",
+      "original": "Pick a start on the quarter hour up to a week ahead, an entrance fee, and who may enter (levels and classes).",
+      "translation": "开赛时间可从未来一周内选择一刻钟的整点时刻，还需设定报名费，以及哪些玩家可以参赛（等级和职业）。",
+      "issue": "blocks[1].items[0]。“一刻钟的整点时刻”自相矛盾：整点是 xx:00，一刻钟（quarter hour）指每 15 分钟一个的可选时刻（xx:00、xx:15、xx:30、xx:45）。",
+      "suggestion": "开赛时间可在未来一周内按刻钟选择（每 15 分钟一个时刻），还需设定报名费，以及哪些玩家可以参赛（等级和职业）。"
+    },
+    {
+      "severity": "low",
+      "location": "items-a:crown-poniard",
+      "original": "Thin as a letter-opener and about as showy.",
+      "translation": "细得像拆信刀，也一样惹眼。",
+      "issue": "description 首句。“about as showy”是把宫廷匕首比作拆信刀的反讽：它像文具一样单薄，花哨程度也不过如此；“惹眼”却是正面褒义的显眼，把冷嘲译成了称赞，削弱了原文的揶揄腔。",
+      "suggestion": "细得像拆信刀，也一样花哨。"
+    },
+    {
+      "severity": "low",
+      "location": "items-a:ebbing-quant-staff",
+      "original": "It has felt the bottom of every reach on the river.",
+      "translation": "河上每一段宽阔的水域，它都曾探过底。",
+      "issue": "description 末句。river reach 指两处河弯之间的一段河道、水程，并无“宽阔”之意；译文增添了原文没有的形容词，把“每一河段”误写为“每一段宽阔的水域”。",
+      "suggestion": "这条河上的每一段河道，它都曾探过底。"
+    },
+    {
+      "severity": "low",
+      "location": "items-a:bridge-toll-ring",
+      "original": "A ring cut from a toll token, the King's head on one side and a bridge on the other.",
+      "translation": "以一枚通行税筹码改制的戒指，一面是国王的头像，一面是一座桥。",
+      "issue": "description 首句。toll token 是缴过桥税后作为凭证的金属税牌、代币，并非赌博下注的“筹码”；“筹码”会让玩家误解物品来历。",
+      "suggestion": "以一枚通行税代币改制的戒指，一面是国王的头像，一面是一座桥。"
+    },
+    {
+      "severity": "low",
+      "location": "items-a:crown-steel-helm",
+      "original": "A close helm with a brass crown on the brow.",
+      "translation": "贴头的钢盔，额前嵌着一顶黄铜王冠。",
+      "issue": "description 首句。close helm 是整体包覆头颈的封闭式头盔，是历史铠甲术语，重点并非“贴头”这一尺寸特征；译文把盔型译丢了。",
+      "suggestion": "一顶封闭式钢盔，额前嵌着一顶黄铜王冠。"
+    },
+    {
+      "severity": "low",
+      "location": "items-b:malachys-crozier",
+      "original": "Malachy's Crozier",
+      "translation": "马拉奇的牧杖",
+      "issue": "name：NPC Malachy 在 quests-b.json 中统一作“马拉基”（如“马拉基院长”），此处及 cards.json 作“马拉奇”，同一人物译名不一致。",
+      "suggestion": "马拉基的牧杖"
+    },
+    {
+      "severity": "low",
+      "location": "items-b:outriders-lance",
+      "original": "Ash, with a pennon in the King's colours, faded to pink.",
+      "translation": "白蜡木杆，配一面国王军色的三角旗，颜色已褪成粉红。",
+      "issue": "description：“国王军色”搭配生硬，是 the King's colours 的逐字硬译；原意是国王/王室的旗色。",
+      "suggestion": "白蜡木杆，配一面国王旗色的三角旗，已褪成粉红。"
+    },
+    {
+      "severity": "low",
+      "location": "items-b:pass-greatsword",
+      "original": "A long blade with a ricasso wrapped for a second grip, made for fighting uphill.",
+      "translation": "长剑剑根处缠有握裹，可作第二握位，专为从下往上仰攻而打造。",
+      "issue": "description：“缠有握裹”动宾搭配生硬，“握裹”不是通用名词，机翻腔明显；原意是剑根处缠了绑带或包覆层，可作第二握位。",
+      "suggestion": "长剑剑根处缠有绑带，可作第二握位，专为从下往上仰攻而打造。"
+    },
+    {
+      "severity": "low",
+      "location": "items-b:ebbing-linen-slippers",
+      "original": "Linen slippers with a cork sole. Not for the towpath.",
+      "translation": "亚麻拖鞋，软木鞋底。可不适合穿上纤道。",
+      "issue": "description：“不适合穿上纤道”把“穿（鞋）”和“上（纤道）”硬拼，搭配错误；原意是这双拖鞋不适合穿去纤道。",
+      "suggestion": "亚麻拖鞋，软木鞋底。可不适合穿去纤道。"
+    },
+    {
+      "severity": "low",
+      "location": "items-b:muster-longbow",
+      "original": "Yew, from the stock in the Old Chapel's loft, with a new string and a quiver of arrows fletched with goose.",
+      "translation": "紫杉木制，取自旧礼拜堂阁楼里的存料，配了新弓弦和一壶鹅羽箭。",
+      "issue": "description：quiver 是箭袋/箭筒，不是“壶”；“一壶鹅羽箭”量词生硬，机翻腔明显。",
+      "suggestion": "紫杉木制，取自旧礼拜堂阁楼里的存料，配了新弓弦和一袋鹅羽箭。"
+    },
+    {
+      "severity": "low",
+      "location": "items-b:ossuary-pouch",
+      "original": "A leather pouch filled from the bed of a side channel. What is in it is small, smooth and pale, and is not pebbles.",
+      "translation": "一件皮袋，里面装满了从支渠底捞起来的东西。它们又小又光滑又苍白，绝不是卵石。",
+      "issue": "description：量词“一件”与“皮袋”搭配不当，汉语通常说“一只皮袋”或“一个皮袋”。",
+      "suggestion": "一只皮袋，里面装满了从支渠底捞起来的东西。它们又小又光滑又苍白，绝不是卵石。"
+    },
+    {
+      "severity": "low",
+      "location": "items-b:riverline-greaves",
+      "original": "Greaves with drain holes punched in them by somebody who had been in the Brede.",
+      "translation": "护胫上被人凿了几只排水孔，凿孔的人肯定在布雷德河里泡过。",
+      "issue": "description：“排水孔”的量词应为“几个”，不是“几只”；“几只排水孔”搭配不当。",
+      "suggestion": "护胫上被人凿了几个排水孔，凿孔的人肯定在布雷德河里泡过。"
+    },
+    {
+      "severity": "low",
+      "location": "items-c:sallow-queens-cutlass",
+      "original": "A short curved sword with a gilt basket hilt, taken off a revenue cutter by the woman who wore it after.",
+      "translation": "它原是一位女士从缉私巡艇上夺来的，镀金的篮形护手，此后她便一直佩着它。",
+      "issue": "description。“镀金的篮形护手”作为独立名词短语夹在两个分句之间，结构悬空、读起来像病句；且先出现代词“它”再交代物品，语序倒置。",
+      "suggestion": "一把配镀金篮形护手的短弯刀，是一位女士从缉私艇上夺来的；此后她便一直佩着它。"
+    },
+    {
+      "severity": "low",
+      "location": "items-c:vanguard-dirk",
+      "original": "A long dirk with a brass guard, carried by the King's scouts in the Ashmark, where it is quiet and you want to stay quiet.",
+      "translation": "一把黄铜护手的长短匕，是国王的斥候在灰烬领的随身之物；那里万籁俱寂，而你也想保持安静。",
+      "issue": "description 首句。“黄铜护手的长短匕”名词堆叠生硬，“长短匕”不是正常说法，像把“长匕/短匕”拼错；dirk 是长匕首，并不“短”。",
+      "suggestion": "一把配黄铜护手的长匕，是国王的斥候在灰烬领的随身之物；那里万籁俱寂，而你也想保持安静。"
+    }
+  ],
+  "stats": {
+    "reviewedItems": 723,
+    "reviewedChangelogEntries": 138,
+    "issueCounts": {
+      "high": 1,
+      "medium": 10,
+      "low": 26
+    }
+  }
+}
