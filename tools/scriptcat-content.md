@@ -11,7 +11,7 @@
 - 支持 LiveView 动态渲染后的界面；输入框内玩家输入与命令保持原文；只翻译 `placeholder`、`title`、`aria-label`、`aria-valuetext`、`alt`、`optgroup label` 等展示属性。
 - 原生 `window.confirm` 对话框在显示前本地化提示文案，并保持浏览器原生确认/取消行为。
 - 脚本管理器菜单提供「切换中文 / 显示英文原文」「重新扫描当前页面」「查看汉化状态」。
-- 自动跟随 GitHub 仓库版更新（`@updateURL` / `@downloadURL` 指向本仓库 `main` 分支）。
+- 自动跟随 GitHub 仓库版更新（`@updateURL` / `@downloadURL` 指向本仓库 `main` 分支），推送到 `main` 后由 GitHub Webhook 自动同步到 ScriptCat 条目。
 
 ## 安装与使用
 
