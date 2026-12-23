@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-20T07:48:53.540Z",
+  "generatedAt": "2026-12-23T06:58:49.357Z",
   "ok": true,
   "checks": [
     {
       "name": "invalid username characters localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n17\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n只能使用字母、数字、下划线和连字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n只能使用字母、数字、下划线和连字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "short username localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n17\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n至少需要 3 个字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n至少需要 3 个字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "long username localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n17\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n最多只能有 20 个字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n最多只能有 20 个字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "short password localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n17\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n\n至少需要 8 个字符\n\n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n\n至少需要 8 个字符\n\n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "password mismatch localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n17\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n确认密码 \n\n两次输入的密码不一致\n\n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n确认密码 \n\n两次输入的密码不一致\n\n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "blank field message localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n17\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n不能为空\n\n密码 \n确认密码 \n\n两次输入的密码不一致\n\n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n不能为空\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "login failure message localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n17\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n在此设备上保持登录\n登录\n→\n\n初次到访？ 创建账号\n\n用户名或密码错误"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n在此设备上保持登录\n登录\n→\n\n初次到访？ 创建账号\n\n用户名或密码错误"
     },
     {
       "name": "logging-in button state localized",
@@ -51,7 +51,7 @@
     {
       "name": "duplicate username error localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n17\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n该用户名已被占用\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n该用户名已被占用\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "registering button state localized",
@@ -64,7 +64,7 @@
     {
       "name": "character class and location labels localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\nWayfindera4e1d29d\n角色\n设置\n退出登录\n你的角色\n\n选择一个角色进入世界，或创建新角色。\n\n1 / 7\nWayfareradte\n2 级 战士\n新建角色\nWayfareradte\n\n2 级 战士 · 幽溪镇\n\n进入游戏\n升至 3 级所需经验\n148 / 210\n生命\n38\n怒气\n100\n金币\n25\n未分配点数\n2\n进行中的任务\n\n目前没有进行中的任务。\n\n删除 Wayfareradte"
+      "detail": "维尔霍尔特\n百科\n更新日志\nWayfindera4e1d29d\n角色\n设置\n退出登录\n你的角色\n\n选择一个角色进入世界，或创建新角色。\n\n1 / 7\nWayfareradte\n2 级 战士\n新建角色\nWayfareradte\n\n2 级 战士 · 幽溪镇\n\n进入游戏\n升至 3 级所需经验\n148 / 210\n生命\n38\n怒气\n100\n金币\n25\n未分配点数\n2\n进行中的任务\n环剥松林\n删除 Wayfareradte"
     },
     {
       "name": "captured game log messages translated",
@@ -3326,11 +3326,52 @@
           "gatherClass": "tooltip"
         }
       }
+    },
+    {
+      "name": "v1.0.23 welcome-back flash messages localize",
+      "ok": true,
+      "detail": {
+        "exact": "欢迎回来！",
+        "bare": "欢迎回来",
+        "playerBang": "欢迎回来，Wayfareradte！",
+        "playerDot": "欢迎回来，Wayfareradte。"
+      }
+    },
+    {
+      "name": "v1.0.23 injected welcome-back alert toast localizes with icon and classes preserved",
+      "ok": true,
+      "detail": {
+        "toastText": "欢迎回来！",
+        "toastClass": "alert alert-info shadow-lg text-blue-100",
+        "toastSvg": true,
+        "playerText": "欢迎回来，Wayfareradte！",
+        "playerClass": "alert alert-info shadow-lg"
+      }
+    },
+    {
+      "name": "v1.0.23 welcome-back alert toast restores English and re-localizes on toggle",
+      "ok": true,
+      "detail": {
+        "restoredV123": {
+          "toastText": "Welcome back!",
+          "toastClass": "alert alert-info shadow-lg text-blue-100",
+          "toastSvg": true,
+          "playerText": "Welcome back, Wayfareradte!",
+          "playerClass": "alert alert-info shadow-lg"
+        },
+        "reV123": {
+          "toastText": "欢迎回来！",
+          "toastClass": "alert alert-info shadow-lg text-blue-100",
+          "toastSvg": true,
+          "playerText": "欢迎回来，Wayfareradte！",
+          "playerClass": "alert alert-info shadow-lg"
+        }
+      }
     }
   ],
   "errors": [],
   "summary": {
-    "checks": 105,
+    "checks": 108,
     "failed": 0,
     "errors": 0
   }

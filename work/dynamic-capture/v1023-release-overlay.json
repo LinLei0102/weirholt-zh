@@ -1,0 +1,46 @@
+{
+  "generatedAt": "2026-12-23T06:59:38.619Z",
+  "ok": true,
+  "liveHits": [],
+  "checks": [
+    {
+      "name": "overlay API version is 1.0.23",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "injected welcome-back toast localized with icon and classes preserved",
+      "ok": true,
+      "detail": {
+        "toast": "欢迎回来！",
+        "toastClass": "alert alert-info shadow-lg text-blue-100",
+        "toastSvg": true,
+        "player": "欢迎回来，Wayfareradte！",
+        "playerClass": "alert alert-info shadow-lg"
+      }
+    },
+    {
+      "name": "toggle off restores English toast",
+      "ok": true,
+      "detail": {
+        "toast": "Welcome back!",
+        "toastClass": "alert alert-info shadow-lg text-blue-100",
+        "toastSvg": true,
+        "player": "Welcome back, Wayfareradte!",
+        "playerClass": "alert alert-info shadow-lg"
+      }
+    },
+    {
+      "name": "toggle on re-applies Chinese toast",
+      "ok": true,
+      "detail": {
+        "toast": "欢迎回来！",
+        "toastClass": "alert alert-info shadow-lg text-blue-100",
+        "toastSvg": true,
+        "player": "欢迎回来，Wayfareradte！",
+        "playerClass": "alert alert-info shadow-lg"
+      }
+    }
+  ],
+  "errors": []
+}

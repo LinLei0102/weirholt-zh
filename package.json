@@ -1,6 +1,6 @@
 {
   "name": "weirholt-zh-localization",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "private": true,
   "type": "module",
   "description": "Weirholt site archive and reviewed Tampermonkey Simplified Chinese localization toolkit (100% semantic coverage)",

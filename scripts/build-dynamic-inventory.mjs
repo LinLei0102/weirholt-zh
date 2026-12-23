@@ -287,6 +287,10 @@ const derivedExamples=["The Porcupine is stunned for 2.5s!","The Snowshoe Hare i
     "You go back to the Copper Vein.",
     "Gather bar: each action yields when it is full. A fight pauses it; leaving the room stops it.",
     "Gather bar",
+    "Welcome back!",
+    "Welcome back",
+    "Welcome back, Wayfareradte!",
+    "Welcome back, Wayfareradte.",
     "Stunned",
     "STUNNED",
     "stunned"];

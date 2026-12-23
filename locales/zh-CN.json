@@ -1,7 +1,7 @@
 {
   "locale": "zh-CN",
   "name": "简体中文",
-  "version": "1.0.22",
+  "version": "1.0.23",
   "updatedAt": "2026-12-20",
   "status": "reviewed",
   "source": "https://weirholt.com",
@@ -638,6 +638,8 @@
     "say": "说",
     "Input (default channel:": "输入（默认频道：",
     "Welcome,": "欢迎，",
+    "Welcome back!": "欢迎回来！",
+    "Welcome back": "欢迎回来",
     "Tap to fight on your own": "点击后自动战斗",
     "Set up": "设置",
     "Nothing to fight in this room.": "这个房间里没有可战斗的目标。",
@@ -4416,6 +4418,16 @@
       "id": "welcome-world",
       "regex": "^Welcome to (维尔霍尔特|Weirholt), ([^.]+)\\.$",
       "replace": "欢迎来到维尔霍尔特，$2。"
+    },
+    {
+      "id": "welcome-back-player-bang",
+      "regex": "^Welcome back, ([^.!]+)!$",
+      "replace": "欢迎回来，$1！"
+    },
+    {
+      "id": "welcome-back-player-dot",
+      "regex": "^Welcome back, ([^.!]+)\\.$",
+      "replace": "欢迎回来，$1。"
     },
     {
       "id": "vitals-label",

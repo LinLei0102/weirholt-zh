@@ -648,6 +648,10 @@
     "You go back to the Copper Vein.",
     "Gather bar: each action yields when it is full. A fight pauses it; leaving the room stops it.",
     "Gather bar",
+    "Welcome back!",
+    "Welcome back",
+    "Welcome back, Wayfareradte!",
+    "Welcome back, Wayfareradte.",
     "Stunned",
     "STUNNED",
     "stunned"
@@ -656,6 +660,6 @@
     "capturedLines": 201,
     "roomNames": 20,
     "roomDescriptions": 20,
-    "derivedExamples": 447
+    "derivedExamples": 451
   }
 }

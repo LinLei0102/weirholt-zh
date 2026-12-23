@@ -1,8 +1,8 @@
 # 翻译进度与质量报告
 
-更新时间：2026-12-20（Asia/Shanghai）  
-版本：**v1.0.22（reviewed）**  
-结论：**可翻译语义单元 11911 / 11911 = 100% 有效覆盖；未覆盖 0。**
+更新时间：2026-12-23（Asia/Shanghai）  
+版本：**v1.0.23（reviewed）**  
+结论：**可翻译语义单元 11915 / 11915 = 100% 有效覆盖；未覆盖 0。**
 
 ## 1. 提取与内容规模
 
@@ -15,8 +15,8 @@
 | 任务 | 149 | 已结构化并翻译 |
 | 更新日志 | 138 条（260 个内容块，481 个列表项） | 已结构化并翻译 |
 | 登录后界面快照 | 25 个状态 | 已采集并校验 |
-| 精确翻译词条 | 4333 | 含子智能体批量译文、术语规范、质量修复与动态捕获文案 |
-| 动态正则规则 | 72 | 运行时忽略大小写、按顺序匹配 |
+| 精确翻译词条 | 4335 | 含子智能体批量译文、术语规范、质量修复与动态捕获文案 |
+| 动态正则规则 | 74 | 运行时忽略大小写、按顺序匹配 |
 | 结构化更新日志内容 | 138 条 | 由脚本嵌入并支持开关还原 |
 | 卡牌图鉴/生物/套装文案 | 304 条（302 译 + 2 有意保留） | 已覆盖 |
 
@@ -36,11 +36,11 @@
 | 更新日志条目 + 内容块 | 138 + 260 = 398 / 398 | 全部 138 条 |
 | 卡牌与图鉴字符串 | 304 / 304（含 2 条保留） | 304 |
 | 动态注册/登录校验提示与提交按钮状态 | 10 / 10 | 8 条校验错误 + 2 条提交中按钮状态 |
-| 动态游戏日志与实机房间文案 | 648 / 648 | 201 条实机捕获日志/房间文案 + 447 条派生模板变体 |
+| 动态游戏日志与实机房间文案 | 652 / 652 | 201 条实机捕获日志/房间文案 + 451 条派生模板变体 |
 | 界面叶子字符串 | 6375 / 6375 | 6375 |
 | 展示属性（ARIA/title/placeholder 等） | 435 / 435 | 435 |
 
-**所有语义单元合计：11911 / 11911 = 100.00%。**
+**所有语义单元合计：11915 / 11915 = 100.00%。**
 
 ### 2.2 叶子字符串构成（6375 条）
 
@@ -411,6 +411,14 @@
 - **ScriptCat**：通过 API 创建脚本条目 ID **9764**（<https://scriptcat.org/zh-CN/script-show-page/9764>），初始版本 1.0.22；`PUT /api/v2/scripts/9764/sync` 绑定 `sync_url` 为上述 raw 直链、`content_url` 为 `tools/scriptcat-content.md` raw 直链、`sync_mode: 1`（自动）。
 - **同步工具链**：新增 `tools/scriptcat-sync.mjs`（环境变量 `SCRIPT_CAT_KEY` 优先，否则从本机 Skill 发布手册读取；比对远程版本，落后才 `PUT /api/v2/scripts/9764/code`，错误日志打码）、`tools/pre-commit.mjs`、`tools/pre-push.mjs`、`.githooks/`、`.github/workflows/release-sync.yml`（push `main` 且脚本相关文件变动时用仓库 Secret `SCRIPT_CAT_KEY` 同步）、`tools/scriptcat-content.md` 与 `LICENSE`。Key/Secret 均不入库。
 - **构建产物**：最终 `userscript/weirholt-zh.user.js` v1.0.22，**541,994 字节**，SHA-256 `a2becc52236019bec090a4c0d634f6070730d9baa0fe95f18d7cd7185b220647`，`generatedAt: 2026-12-20T08:04:59.552Z`；词条 4333、规则 72、更新日志 138 不变，语义覆盖 11911/11911 = 100%，`verify.mjs` 31 项通过。
+### v1.0.23 补漏翻（重新登录欢迎提示）与 ScriptCat 审核复盘
+
+- **截图漏译**：蓝色提示条 `Welcome back!` 未翻译。
+- **词库与规则**：`locales/zh-CN.json` 精确词条 4333 → **4335**（`Welcome back!` → **欢迎回来！**、`Welcome back` → **欢迎回来**），动态规则 72 → **74**（`welcome-back-player-bang` / `welcome-back-player-dot`：`Welcome back, <name>!` → **欢迎回来，<name>！**、`Welcome back, <name>.` → **欢迎回来，<name>。**）；`scripts/build-dynamic-inventory.mjs` 追加 4 条派生样例，动态清单 648 → **652 = 201 实机捕获 + 451 派生**；语义覆盖 **11915/11915 = 100%**（叶子字符串 6375 = 5078 规则直接覆盖 + 1257 结构化更新日志 + 40 有意保留，展示属性 435/435）。
+- **回归验证**：`scripts/test-validation.mjs` 新增 `logT25` 纯文本断言与 `#wh-v123-wrap` 蓝色 alert DOM 注入（保留 `svg` 图标与 class）的译文、关闭还原英文、重开再次中文化断言，**108/108 通过，0 页面错误**；其余 content **20/20**、userscript **16/16**、gamePanels **17/17**，`scripts/verify.mjs` **31 项通过**。`scripts/probe-v1023-release.mjs` 在真实覆盖层页面验证同类提示条（`work/dynamic-capture/v1023-release-overlay.json`，`ok: true`，截图 `v1023-overlay-zh.png`）。**证据边界**：真实重连 flash 提示为瞬时消息，本次未自然捕获，采用真实页面 DOM 注入验证。
+- **ScriptCat 审核复盘**：12-20 16:06 创建条目 9764 后，16:11 收到站内通知 `script.audit.rejected`（`audit_id: 3984`），`params.reason` 为空、条目状态卡在 `status=3`（审核中、对外 404），管理日志仅有本人 `script_create`，属 AI 预审空原因误杀（与油猴中文网帖 10461/10464 同类现象）；随后条目自行恢复为 `status=1`（已发布），无需改元数据重提。检查时仍可读 `/api/v2/notifications` 与 `/api/v2/scripts/:id/audit-logs`（Bearer Key 即可）。
+- **构建产物**：最终 `userscript/weirholt-zh.user.js` v1.0.23，**542,265 字节**，SHA-256 `cc86af42ed5acd20f03111d24995377c2de0a34dd49c4ad658cd5a373245f757`，`generatedAt: 2026-12-23T06:58:13.039Z`；词条 4335、规则 74、更新日志 138。
+
 ## 6. 后续维护建议
 
 1. 游戏更新后运行提取脚本，用 `scripts/semantic-coverage.mjs` 查看是否有新未覆盖项；`verify.mjs` 会在覆盖率非 100% 时直接失败。

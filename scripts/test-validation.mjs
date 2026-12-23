@@ -606,6 +606,26 @@ try{
   await cp.evaluate(()=>window.__WEIRHOLT_ZH__.setEnabled(true)); await cp.waitForTimeout(500);
   const reV121=await snapV121();
   add('v1.0.21 injected dialogue, scene, creature, slot, food, XP, gather messages and gather bar tooltip restore English and re-localize on toggle',v121EnOk(restoredV121)&&restoredV121.ysoldeClass==='rounded-lg bg-base-200 p-3 text-yellow-200'&&restoredV121.ysoldeSpeakerClass==='font-semibold not-italic text-base-content'&&restoredV121.ysoldeSpeaker==='Old Ysolde:'&&restoredV121.examineClass==='text-stone-200'&&restoredV121.examineSpan&&restoredV121.examineChildren===1&&restoredV121.fineClass==='text-red-400'&&restoredV121.fineSpan&&v121ZhOk(reV121)&&reV121.ysoldeClass==='rounded-lg bg-base-200 p-3 text-yellow-200'&&reV121.ysoldeSpeaker==='老伊索尔德：'&&reV121.fineClass==='text-red-400'&&reV121.fineSpan&&reV121.gatherTitle==='采集进度条：每次行动在进度条蓄满时产出。战斗会暂停它；离开房间则会中止它。',{restoredV121,reV121});
+  await cp.evaluate(()=>{const wrap=document.createElement('div');wrap.id='wh-v123-wrap';wrap.innerHTML=[
+    "<div id='wh-v123-toast' class='alert alert-info shadow-lg text-blue-100'><svg class='h-5 w-5'></svg><span>Welcome back!</span></div>",
+    "<div id='wh-v123-toast-player' class='alert alert-info shadow-lg'><span>Welcome back, Wayfareradte!</span></div>"
+  ].join('');document.body.appendChild(wrap);});
+  const logT25=await cp.evaluate(()=>{const t=s=>window.__WEIRHOLT_ZH__.translateCore(s);return {
+    exact:t('Welcome back!'),
+    bare:t('Welcome back'),
+    playerBang:t('Welcome back, Wayfareradte!'),
+    playerDot:t('Welcome back, Wayfareradte.')
+  };});
+  add('v1.0.23 welcome-back flash messages localize',logT25.exact==='欢迎回来！'&&logT25.bare==='欢迎回来'&&logT25.playerBang==='欢迎回来，Wayfareradte！'&&logT25.playerDot==='欢迎回来，Wayfareradte。',logT25);
+  const snapV123=()=>cp.evaluate(()=>{const g=id=>document.querySelector('#'+id);const norm=s=>(s||'').replace(/\s+/g,' ').trim();const toast=g('wh-v123-toast'),player=g('wh-v123-toast-player');return {toastText:norm(toast?.textContent),toastClass:toast?.className||null,toastSvg:toast?.querySelector('svg')!==null,playerText:norm(player?.textContent),playerClass:player?.className||null};});
+  let dynV123Ok=true;try{await cp.waitForFunction(()=>document.querySelector('#wh-v123-toast')?.textContent.includes('欢迎回来！'),{timeout:4000});}catch(e){dynV123Ok=false;}
+  const dynV123=await snapV123();
+  add('v1.0.23 injected welcome-back alert toast localizes with icon and classes preserved',dynV123Ok&&dynV123.toastText==='欢迎回来！'&&dynV123.toastClass==='alert alert-info shadow-lg text-blue-100'&&dynV123.toastSvg&&dynV123.playerText==='欢迎回来，Wayfareradte！',dynV123);
+  await cp.evaluate(()=>window.__WEIRHOLT_ZH__.setEnabled(false)); await cp.waitForTimeout(400);
+  const restoredV123=await snapV123();
+  await cp.evaluate(()=>window.__WEIRHOLT_ZH__.setEnabled(true)); await cp.waitForTimeout(500);
+  const reV123=await snapV123();
+  add('v1.0.23 welcome-back alert toast restores English and re-localizes on toggle',restoredV123.toastText==='Welcome back!'&&restoredV123.playerText==='Welcome back, Wayfareradte!'&&restoredV123.toastClass==='alert alert-info shadow-lg text-blue-100'&&restoredV123.toastSvg&&reV123.toastText==='欢迎回来！'&&reV123.playerText==='欢迎回来，Wayfareradte！'&&reV123.toastClass==='alert alert-info shadow-lg text-blue-100',{restoredV123,reV123});
   await cp.screenshot({path:'screenshots/userscript-characters-dynamic-logs.png',fullPage:false}); await ctx2.close();
 }catch(e){errors.push('harness: '+e.stack);}
 await browser.close();
