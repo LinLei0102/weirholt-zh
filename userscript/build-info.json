@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-23T06:58:13.039Z",
+  "generatedAt": "2026-12-24T04:39:52.755Z",
   "locale": "zh-CN",
-  "version": "1.0.23",
-  "dictionaryEntries": 4335,
-  "patternRules": 74,
+  "version": "1.0.24",
+  "dictionaryEntries": 4339,
+  "patternRules": 75,
   "changelogEntries": 138,
   "output": "userscript/weirholt-zh.user.js",
-  "bytes": 542265,
-  "sha256": "cc86af42ed5acd20f03111d24995377c2de0a34dd49c4ad658cd5a373245f757"
+  "bytes": 543690,
+  "sha256": "ebf6dd3be21296f5159e752afccb78111ccb88eb83c989c19b90611b3131546f"
 }

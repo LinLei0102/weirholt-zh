@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:56:25.468Z",
+  "generatedAt": "2026-12-24T04:38:08.976Z",
   "cases": [
     {
       "name": "ranks",
@@ -7,17 +7,17 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
-        "textHits": 363,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
+        "textHits": 378,
         "attributeHits": 259,
         "scans": 2,
         "changelogHits": 0,
-        "textTracked": 172,
+        "textTracked": 187,
         "attrTracked": 132
       },
       "lang": "zh-CN",
-      "textTail": "GyrthFerguson <ACE>\n47 级 枯荣师\n\t47\n0 经验\n\n6\tGyrthSassyn <ACE>\n44 级 刺客\n\t44\n334 经验\n\n7\tSamoura\n35 级 刺客\n\t35\n9,641 经验\n\n8\tGyrthPriyst <ACE>\n30 级 牧师\n\t30\n4,121 经验\n\n9\tPain <ACE>\n27 级 刺客\n\t27\n2,150 经验\n\n10\t枯荣师 <ACE>\n27 级 枯荣师\n\t27\n1,164 经验\n\n11\tTemplar <ACE>\n27 级 圣骑士\n\t27\n1,096 经验\n\n12\tTestPaladin\n14 级 圣骑士\n\t14\n2,280 经验\n\n13\tTestPriest\n14 级 牧师\n\t14\n2,138 经验\n\n14\tTestAssassin\n14 级 刺客\n\t14\n2,131 经验\n\n15\tLinLei\n6 级 战士\n\t6\n244 经验\n\n16\tccn\n5 级 战士\n\t5\n562 经验\n\n17\tGityx\n3 级 战士\n\t3\n67 经验\n\n18\tWayfareradte\n2 级 战士\n\t2\n148 经验\n你是第 18 名。\n关闭"
+      "textTail": ">\n27 级 圣骑士\n\t27\n1,096 经验\n\n12\tWXD-\n15 级 圣骑士\n\t15\n2,139 经验\n\n13\tTestPaladin\n14 级 圣骑士\n\t14\n2,280 经验\n\n14\tTestPriest\n14 级 牧师\n\t14\n2,138 经验\n\n15\tTestAssassin\n14 级 刺客\n\t14\n2,131 经验\n\n16\tEVanD\n13 级 刺客\n\t13\n947 经验\n\n17\tDORA\n12 级 刺客\n\t12\n1,878 经验\n\n18\tDaFaShi\n12 级 法师\n\t12\n730 经验\n\n19\tPlayGo\n11 级 刺客\n\t11\n1,165 经验\n\n20\tpcrobot\n9 级 战士\n\t9\n1,165 经验\n\n21\tOgg\n9 级 通灵师\n\t9\n925 经验\n\n22\twwy\n9 级 枯荣师\n\t9\n28 经验\n\n23\tKey\n8 级 刺客\n\t8\n903 经验\n\n24\tgitho\n8 级 牧师\n\t8\n239 经验\n\n25\tTimtom\n6 级 圣骑士\n\t6\n343 经验\n\n⋮\n37\tWayfareradte\n2 级 战士\n\t2\n148 经验\n你是第 37 名。\n关闭"
     },
     {
       "name": "meter",
@@ -25,17 +25,17 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
-        "textHits": 316,
-        "attributeHits": 250,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
+        "textHits": 328,
+        "attributeHits": 260,
         "scans": 2,
         "changelogHits": 0,
         "textTracked": 130,
         "attrTracked": 128
       },
       "lang": "zh-CN",
-      "textTail": "分配\n任务\n查看\n无持续法术效果\n古玩摊\n北\n\n羽毛、骨头和磨光的石头垂挂在遮阳篷下。架子上有什么东西在滴答作响。\n\n下一步\n布拉诺克有活儿给你：在地图上寻找 ! 标记。\n任务\n\n老伊索尔德 说：“法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n伤害统计\n拖动以移动\n伤害\n治疗\n承受\n战斗\n总体\n尚未进入战斗\n还没有人造成伤害。"
+      "textTail": "分配\n任务\n查看\n无持续法术效果\n古玩摊\n北\n\n羽毛、骨头和磨光的石头垂挂在遮阳篷下。架子上有什么东西在滴答作响。\n\n下一步\n布拉诺克有活儿给你：在地图上寻找 ! 标记。\n任务\n\n老伊索尔德 说：“法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：8 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n伤害统计\n拖动以移动\n伤害\n治疗\n承受\n战斗\n总体\n尚未进入战斗\n还没有人造成伤害。"
     },
     {
       "name": "teleport",
@@ -43,17 +43,17 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
-        "textHits": 332,
-        "attributeHits": 241,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
+        "textHits": 347,
+        "attributeHits": 252,
         "scans": 2,
         "changelogHits": 0,
         "textTracked": 153,
         "attrTracked": 124
       },
       "lang": "zh-CN",
-      "textTail": "尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n传送至\n\n完成城镇的任务到一定程度后，便可在开放世界的任意地点返回该镇的泉井：战斗中或地下城内不可用，每 15 分钟一次。\n\n幽溪镇\n完成 清理源头 后解锁\n苍柳渡\n完成 清算 后解锁\n暗湖镇\n完成 越过巅峰 后解锁\n王冠港\n完成 善意回应 后解锁\n海森德营地\n完成 集结完毕 后解锁\n盐岸城\n完成 边门 后解锁\n寒港\n完成 贫瘠田野 后解锁\n或输入：teleport <城镇名>\n关闭"
+      "textTail": "尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：8 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n传送至\n\n完成城镇的任务到一定程度后，便可在开放世界的任意地点返回该镇的泉井：战斗中或地下城内不可用，每 15 分钟一次。\n\n幽溪镇\n完成 清理源头 后解锁\n苍柳渡\n完成 清算 后解锁\n暗湖镇\n完成 越过巅峰 后解锁\n王冠港\n完成 善意回应 后解锁\n海森德营地\n完成 集结完毕 后解锁\n盐岸城\n完成 边门 后解锁\n寒港\n完成 贫瘠田野 后解锁\n或输入：teleport <城镇名>\n关闭"
     },
     {
       "name": "inventory",
@@ -61,10 +61,10 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
-        "textHits": 392,
-        "attributeHits": 264,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
+        "textHits": 377,
+        "attributeHits": 253,
         "scans": 2,
         "changelogHits": 0,
         "textTracked": 198,
@@ -79,8 +79,8 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
         "textHits": 411,
         "attributeHits": 282,
         "scans": 2,
@@ -97,17 +97,17 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
-        "textHits": 328,
-        "attributeHits": 254,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
+        "textHits": 313,
+        "attributeHits": 243,
         "scans": 2,
         "changelogHits": 0,
         "textTracked": 134,
         "attrTracked": 126
       },
       "lang": "zh-CN",
-      "textTail": "\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n任务 · 老伊索尔德\n老伊索尔德\n日志\n\n老伊索尔德： “法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n进行中\n环剥松林\n2 级\n\n豪猪正在剥掉上好松树的树皮，伊索尔德认识的一位樵夫已经对那片松林死了心。把它们清剿干净，那片松林才又值得采伐。\n\n击杀豪猪\n0/5\n\n36 经验 · 20 金币\n\n击杀会在完成时计入；需上交的物品会在交任务时扣除。\n全部任务"
+      "textTail": "\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：9 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n任务 · 老伊索尔德\n老伊索尔德\n日志\n\n老伊索尔德： “法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n进行中\n环剥松林\n2 级\n\n豪猪正在剥掉上好松树的树皮，伊索尔德认识的一位樵夫已经对那片松林死了心。把它们清剿干净，那片松林才又值得采伐。\n\n击杀豪猪\n0/5\n\n36 经验 · 20 金币\n\n击杀会在完成时计入；需上交的物品会在交任务时扣除。\n全部任务"
     },
     {
       "name": "rotation",
@@ -115,17 +115,17 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
-        "textHits": 307,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
+        "textHits": 306,
         "attributeHits": 241,
         "scans": 2,
         "changelogHits": 0,
-        "textTracked": 128,
+        "textTracked": 127,
         "attrTracked": 124
       },
       "lang": "zh-CN",
-      "textTail": "方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n技能循环\n\n开启自动刷怪后，会从上到下施放第一条已就绪（已学会、冷却结束、怒气足够）且所有条件都满足的规则：目标是你正在战斗的敌人，或你自己。请把应急规则放在最前面。没有条件的规则一旦就绪就会施放。针对单个盟友的治疗或增益会作用于其“队伍成员”条件选中的队员（伤势最重者），你自己也算队伍成员。\n\n尚未设置规则：自动刷怪只会普通攻击。添加规则即可施放技能。\n\n添加规则\n对目标施放的效果会刷新持续时间而不会叠加：请用“剩余秒数”条件维持它。\n取消\n保存"
+      "textTail": "方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：9 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n技能循环\n\n开启自动刷怪后，会从上到下施放第一条已就绪（已学会、冷却结束、怒气足够）且所有条件都满足的规则：目标是你正在战斗的敌人，或你自己。请把应急规则放在最前面。没有条件的规则一旦就绪就会施放。针对单个盟友的治疗或增益会作用于其“队伍成员”条件选中的队员（伤势最重者），你自己也算队伍成员。\n\n尚未设置规则：自动刷怪只会普通攻击。添加规则即可施放技能。\n\n添加规则\n对目标施放的效果会刷新持续时间而不会叠加：请用“剩余秒数”条件维持它。\n取消\n保存"
     },
     {
       "name": "keys",
@@ -133,8 +133,8 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
         "textHits": 354,
         "attributeHits": 397,
         "scans": 2,
@@ -151,8 +151,8 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
         "textHits": 327,
         "attributeHits": 241,
         "scans": 2,
@@ -169,8 +169,8 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
         "textHits": 944,
         "attributeHits": 542,
         "scans": 2,
@@ -187,13 +187,13 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
-        "textHits": 387,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
+        "textHits": 386,
         "attributeHits": 245,
         "scans": 2,
         "changelogHits": 0,
-        "textTracked": 208,
+        "textTracked": 207,
         "attrTracked": 128
       },
       "lang": "zh-CN",
@@ -205,8 +205,8 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
         "textHits": 337,
         "attributeHits": 252,
         "scans": 2,
@@ -215,7 +215,7 @@
         "attrTracked": 124
       },
       "lang": "zh-CN",
-      "textTail": "\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n狩猎\n\n选择你已击杀足够数量的生物。狩猎会自动带你前往最近的存活目标，必要时跨区域，并开始战斗。仅在开放世界中生效。\n\n自动刷怪已关闭，你只会普通挥击。开启后才会按技能循环作战。\n\n区域\n全部区域\n落叶松原\n已选 0 个\n全部\n无\n雪鞋兔\n落叶松原\n已击杀 9/10，再击杀 1 只即可狩猎\n1 级\n云杉松鸡\n落叶松原\n1 级\n赤狐\n落叶松原\n已击杀 2/10，再击杀 8 只即可狩猎\n2 级\n关闭\n开始狩猎"
+      "textTail": "\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：9 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n狩猎\n\n选择你已击杀足够数量的生物。狩猎会自动带你前往最近的存活目标，必要时跨区域，并开始战斗。仅在开放世界中生效。\n\n自动刷怪已关闭，你只会普通挥击。开启后才会按技能循环作战。\n\n区域\n全部区域\n落叶松原\n已选 0 个\n全部\n无\n雪鞋兔\n落叶松原\n已击杀 9/10，再击杀 1 只即可狩猎\n1 级\n云杉松鸡\n落叶松原\n1 级\n赤狐\n落叶松原\n已击杀 2/10，再击杀 8 只即可狩猎\n2 级\n关闭\n开始狩猎"
     },
     {
       "name": "autogather",
@@ -223,28 +223,28 @@
       "missing": [],
       "stats": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 73,
-        "textHits": 320,
-        "attributeHits": 252,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
+        "textHits": 440,
+        "attributeHits": 409,
         "scans": 2,
         "changelogHits": 0,
-        "textTracked": 126,
+        "textTracked": 125,
         "attrTracked": 124
       },
       "lang": "zh-CN",
-      "textTail": "玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n自动采集\n\n选择你已拥有卡牌的采集点。自动采集会自动前往最近的可用节点，必要时跨区域，采到耗尽后继续下一个。战斗或死亡都不会中止，只有“停止”会。仅在开放世界中生效。\n\n你还没有任何节点卡牌。节点卡牌会解锁该类节点的自动采集：每次采集行动有 1/2000 的几率掉落。\n\n关闭\n开始自动采集"
+      "textTail": "玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：9 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务\n自动采集\n\n选择你已拥有卡牌的采集点。自动采集会自动前往最近的可用节点，必要时跨区域，采到耗尽后继续下一个。战斗或死亡都不会中止，只有“停止”会。仅在开放世界中生效。\n\n你还没有任何节点卡牌。节点卡牌会解锁该类节点的自动采集：每次采集行动有 1/2000 的几率掉落。\n\n关闭\n开始自动采集"
     },
     {
       "name": "stats-guild",
       "ok": true,
       "missing": [],
-      "textTail": "拉诺克有活儿给你：在地图上寻找 ! 标记。\n任务\n\n老伊索尔德 说：“法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务"
+      "textTail": "还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：9 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷怪\n关\n技能循环\n1 点技能可分配\n技能：\n重击\n10 怒气\n输入（默认频道： 说)\n说\n广播\n队伍\n公会\n游戏地图\n幽溪镇\n3, 6\n!\n!\n◀\n▼\n古玩摊\nN\nW\nE\nS\nU\nD\n无目标\n房间目标\n制作台\n1\n炼金台\n炼金术\n制作\n人物\n1\n任务进行中\n老伊索尔德\n古玩摊\n商店\n任务"
     },
     {
       "name": "stats-effects",
       "ok": true,
-      "textTail": "术效果\n古玩摊\n北\n\n羽毛、骨头和磨光的石头垂挂在遮阳篷下。架子上有什么东西在滴答作响。\n\n下一步\n布拉诺克有活儿给你：在地图上寻找 ! 标记。\n任务\n\n老伊索尔德 说：“法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：2 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷"
+      "textTail": "术效果\n古玩摊\n北\n\n羽毛、骨头和磨光的石头垂挂在遮阳篷下。架子上有什么东西在滴答作响。\n\n下一步\n布拉诺克有活儿给你：在地图上寻找 ! 标记。\n任务\n\n老伊索尔德 说：“法杖、小玩意儿，还有夜里会嗡嗡响的东西。亲爱的，这摊子一直空着，我就接手了。没人来讨回去过。”\n\n老伊索尔德（古玩摊）在这里。\n\n古玩摊\n\n输入 help 查看命令列表。方向键和 PageUp/PageDown 可移动（可在“按键”按钮中更改快捷键）。\n\n当前在线冒险者：9 人。\n\n欢迎来到维尔霍尔特，Wayfareradte。\n\n本次登录收获\n\n战利品、金币和经验会汇总在这里。\n\n1\n攻击\n停止\n进攻姿态\n防御姿态\n自动刷"
     },
     {
       "name": "bash-tooltip",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T06:58:50.164Z",
+  "generatedAt": "2026-12-24T04:37:44.754Z",
   "checks": [
     {
       "name": "items page has 723 rows",
@@ -105,8 +105,8 @@
       "ok": true,
       "detail": {
         "enabled": true,
-        "dictionaryEntries": 4335,
-        "patternRules": 74,
+        "dictionaryEntries": 4339,
+        "patternRules": 75,
         "textHits": 158,
         "attributeHits": 4,
         "scans": 2,

@@ -358,6 +358,20 @@
     if (rotationSavedBareMsg) return '技能循环已保存。';
     const learnedAbilityMsg = /^You have learned (.+)!$/.exec(text);
     if (learnedAbilityMsg) return '你已学会' + (translateCore(learnedAbilityMsg[1]) || learnedAbilityMsg[1]) + '！';
+    function abilityMetaPartZh(part) {
+      if (/^instant$/i.test(part)) return '瞬发';
+      const resource = /^(no|\d+) (rage|mana)$/i.exec(part);
+      if (resource) return resource[1].toLowerCase() === 'no' ? '无' + (resource[2].toLowerCase() === 'rage' ? '怒气' : '法力') : resource[1] + ' ' + (resource[2].toLowerCase() === 'rage' ? '怒气' : '法力');
+      const cast = /^(\d+(?:\.\d+)?)\s*(s|seconds?|m|min|minutes?) cast$/i.exec(part);
+      if (cast) return '施法 ' + cast[1] + (/^(m|min|minutes?)$/i.test(cast[2]) ? ' 分钟' : ' 秒');
+      const cooldown = /^(\d+(?:\.\d+)?)\s*(s|seconds?|m|min|minutes?) cooldown$/i.exec(part);
+      if (cooldown) return cooldown[1] + (/^(m|min|minutes?)$/i.test(cooldown[2]) ? ' 分钟' : ' 秒') + '冷却';
+      return null;
+    }
+    if (text.indexOf(' · ') !== -1 && /^(?:no|\d+) (?:rage|mana)$/i.test(text.split(' · ')[0])) {
+      const metaOut = text.split(' · ').map(abilityMetaPartZh);
+      if (metaOut.every(Boolean)) return metaOut.join(' · ');
+    }
     const learnedFooterMsg = /^Learned\. (.+?)\. Rank (\d+)\/(\d+)\.$/.exec(text);
     if (learnedFooterMsg) {
       const metaParts = learnedFooterMsg[1].split(', ').map(function (part) {

@@ -291,6 +291,13 @@ const derivedExamples=["The Porcupine is stunned for 2.5s!","The Snowshoe Hare i
     "Welcome back",
     "Welcome back, Wayfareradte!",
     "Welcome back, Wayfareradte.",
+    "Staff Strike",
+    "Meditate",
+    "no mana · Instant · 6s cooldown",
+    "no mana · Instant · 4s cooldown",
+    "no rage · Instant · 8s cooldown",
+    "A quick blow with your staff for 120% weapon damage.",
+    "A quick blow with your staff for 130% weapon damage.",
     "Stunned",
     "STUNNED",
     "stunned"];

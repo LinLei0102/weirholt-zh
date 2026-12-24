@@ -1,0 +1,63 @@
+{
+  "generatedAt": "2026-12-24T04:41:09.318Z",
+  "ok": true,
+  "checks": [
+    {
+      "name": "overlay API version is 1.0.24",
+      "ok": true,
+      "detail": null
+    },
+    {
+      "name": "real character sheet ability detail localized",
+      "ok": true,
+      "detail": {
+        "name": "重击",
+        "cost": "10 怒气 · 瞬发 · 10 秒冷却",
+        "rankInfo": "每阶：+10% 威力，+0.5 秒眩晕"
+      }
+    },
+    {
+      "name": "injected staff-strike ability detail localized with classes preserved",
+      "ok": true,
+      "detail": {
+        "name": "法杖打击",
+        "nameClass": "text-base font-semibold",
+        "cost": "无法力 · 瞬发 · 6 秒冷却",
+        "costClass": "font-mono text-xs text-base-content/60",
+        "desc": "用法杖快速一击，造成 120% 武器伤害。",
+        "rankInfo": "每阶：+10% 威力",
+        "status": "已学会",
+        "other": "冥想"
+      }
+    },
+    {
+      "name": "toggle off restores English ability detail",
+      "ok": true,
+      "detail": {
+        "name": "Staff Strike",
+        "nameClass": "text-base font-semibold",
+        "cost": "no mana · Instant · 6s cooldown",
+        "costClass": "font-mono text-xs text-base-content/60",
+        "desc": "A quick blow with your staff for 120% weapon damage.",
+        "rankInfo": "Each rank: +10% power",
+        "status": "Learned",
+        "other": "Meditate"
+      }
+    },
+    {
+      "name": "toggle on re-applies Chinese ability detail",
+      "ok": true,
+      "detail": {
+        "name": "法杖打击",
+        "nameClass": "text-base font-semibold",
+        "cost": "无法力 · 瞬发 · 6 秒冷却",
+        "costClass": "font-mono text-xs text-base-content/60",
+        "desc": "用法杖快速一击，造成 120% 武器伤害。",
+        "rankInfo": "每阶：+10% 威力",
+        "status": "已学会",
+        "other": "冥想"
+      }
+    }
+  ],
+  "errors": []
+}

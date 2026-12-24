@@ -626,6 +626,35 @@ try{
   await cp.evaluate(()=>window.__WEIRHOLT_ZH__.setEnabled(true)); await cp.waitForTimeout(500);
   const reV123=await snapV123();
   add('v1.0.23 welcome-back alert toast restores English and re-localizes on toggle',restoredV123.toastText==='Welcome back!'&&restoredV123.playerText==='Welcome back, Wayfareradte!'&&restoredV123.toastClass==='alert alert-info shadow-lg text-blue-100'&&restoredV123.toastSvg&&reV123.toastText==='欢迎回来！'&&reV123.playerText==='欢迎回来，Wayfareradte！'&&reV123.toastClass==='alert alert-info shadow-lg text-blue-100',{restoredV123,reV123});
+  await cp.evaluate(()=>{const wrap=document.createElement('div');wrap.id='wh-v124-wrap';wrap.innerHTML=[
+    "<div class='flex flex-wrap items-center gap-x-2 gap-y-1'><h4 id='wh-v124-name' class='text-base font-semibold'>Staff Strike</h4><span class='rounded bg-base-300 px-1 text-[10px] uppercase tracking-wide text-base-content/70'>skill</span><span id='wh-v124-rank' class='rounded px-1 font-mono text-[10px] bg-info/20 text-info'>Rank 2/5</span></div>",
+    "<p id='wh-v124-cost' class='font-mono text-xs text-base-content/60'>no mana · Instant · 6s cooldown</p>",
+    "<p id='wh-v124-desc' class='text-sm text-base-content/80'>A quick blow with your staff for 120% weapon damage.</p>",
+    "<p id='wh-v124-rank-info' class='text-xs text-info/80'>Each rank: +10% power</p>",
+    "<p id='wh-v124-status' class='text-xs font-medium text-base-content/60'>Learned</p>",
+    "<div id='wh-v124-other' class='text-sm'>Meditate</div>"
+  ].join('');document.body.appendChild(wrap);});
+  const logT26=await cp.evaluate(()=>{const t=s=>window.__WEIRHOLT_ZH__.translateCore(s);return {
+    staff:t('Staff Strike'),meditate:t('Meditate'),meta:t('no mana · Instant · 6s cooldown'),
+    desc:t('A quick blow with your staff for 120% weapon damage.'),
+    meta4:t('no mana · Instant · 4s cooldown'),metaRage:t('no rage · Instant · 8s cooldown'),
+    desc130:t('A quick blow with your staff for 130% weapon damage.')
+  };});
+  add('v1.0.24 skills & spells names, metadata and descriptions localize',logT26.staff==='法杖打击'&&logT26.meditate==='冥想'&&logT26.meta==='无法力 · 瞬发 · 6 秒冷却'&&logT26.desc==='用法杖快速一击，造成 120% 武器伤害。'&&logT26.meta4==='无法力 · 瞬发 · 4 秒冷却'&&logT26.metaRage==='无怒气 · 瞬发 · 8 秒冷却'&&logT26.desc130==='用法杖快速一击，造成 130% 武器伤害。',logT26);
+  const snapV124=()=>cp.evaluate(()=>{const g=id=>document.querySelector('#'+id);const norm=s=>(s||'').replace(/\s+/g,' ').trim();return {
+    name:norm(g('wh-v124-name')?.textContent),nameClass:g('wh-v124-name')?.className||null,
+    cost:norm(g('wh-v124-cost')?.textContent),costClass:g('wh-v124-cost')?.className||null,
+    desc:norm(g('wh-v124-desc')?.textContent),rankInfo:norm(g('wh-v124-rank-info')?.textContent),
+    status:norm(g('wh-v124-status')?.textContent),other:norm(g('wh-v124-other')?.textContent)
+  };});
+  let dynV124Ok=true;try{await cp.waitForFunction(()=>document.querySelector('#wh-v124-name')?.textContent.includes('法杖打击'),{timeout:4000});}catch(e){dynV124Ok=false;}
+  const dynV124=await snapV124();
+  add('v1.0.24 injected character-sheet ability detail localizes with classes preserved',dynV124Ok&&dynV124.name==='法杖打击'&&dynV124.nameClass==='text-base font-semibold'&&dynV124.cost==='无法力 · 瞬发 · 6 秒冷却'&&dynV124.costClass==='font-mono text-xs text-base-content/60'&&dynV124.desc==='用法杖快速一击，造成 120% 武器伤害。'&&dynV124.other==='冥想',dynV124);
+  await cp.evaluate(()=>window.__WEIRHOLT_ZH__.setEnabled(false)); await cp.waitForTimeout(400);
+  const restoredV124=await snapV124();
+  await cp.evaluate(()=>window.__WEIRHOLT_ZH__.setEnabled(true)); await cp.waitForTimeout(500);
+  const reV124=await snapV124();
+  add('v1.0.24 ability detail restores English and re-localizes on toggle',restoredV124.name==='Staff Strike'&&restoredV124.cost==='no mana · Instant · 6s cooldown'&&restoredV124.desc==='A quick blow with your staff for 120% weapon damage.'&&restoredV124.other==='Meditate'&&reV124.name==='法杖打击'&&reV124.cost==='无法力 · 瞬发 · 6 秒冷却'&&reV124.desc==='用法杖快速一击，造成 120% 武器伤害。',{restoredV124,reV124});
   await cp.screenshot({path:'screenshots/userscript-characters-dynamic-logs.png',fullPage:false}); await ctx2.close();
 }catch(e){errors.push('harness: '+e.stack);}
 await browser.close();

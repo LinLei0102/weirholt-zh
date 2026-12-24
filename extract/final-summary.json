@@ -1,6 +1,6 @@
 {
   "source": "https://weirholt.com",
-  "generatedAt": "2026-12-23T06:59:13.346Z",
+  "generatedAt": "2026-12-24T04:40:33.454Z",
   "counts": {
     "pages": 13,
     "assets": 5,
@@ -81,29 +81,29 @@
       "missing": []
     },
     "gameLogMessages": {
-      "total": 652,
-      "covered": 652,
+      "total": 659,
+      "covered": 659,
       "missing": []
     }
   },
   "overallCoverage": {
-    "totalUnits": 11915,
-    "coveredUnits": 11915,
+    "totalUnits": 11922,
+    "coveredUnits": 11922,
     "percent": 100
   },
   "locale": {
     "locale": "zh-CN",
-    "version": "1.0.23",
+    "version": "1.0.24",
     "status": "reviewed",
-    "entries": 4335,
-    "patterns": 74,
+    "entries": 4339,
+    "patterns": 75,
     "changelogEntries": 138
   },
   "userscript": {
     "path": "userscript/weirholt-zh.user.js",
-    "version": "1.0.23",
-    "bytes": 542265,
-    "sha256": "cc86af42ed5acd20f03111d24995377c2de0a34dd49c4ad658cd5a373245f757"
+    "version": "1.0.24",
+    "bytes": 543690,
+    "sha256": "ebf6dd3be21296f5159e752afccb78111ccb88eb83c989c19b90611b3131546f"
   },
   "testReports": {
     "userscript": {
@@ -133,7 +133,7 @@
     "validation": {
       "ok": true,
       "summary": {
-        "checks": 108,
+        "checks": 111,
         "failed": 0,
         "errors": 0
       }
@@ -305,8 +305,8 @@
       "name": "locale has complete dictionary/rules",
       "ok": true,
       "detail": {
-        "entries": 4335,
-        "patterns": 74
+        "entries": 4339,
+        "patterns": 75
       }
     },
     {
@@ -330,8 +330,8 @@
       "name": "semantic coverage is 100% of translatable units",
       "ok": true,
       "detail": {
-        "totalUnits": 11915,
-        "coveredUnits": 11915,
+        "totalUnits": 11922,
+        "coveredUnits": 11922,
         "percent": 100
       }
     },
@@ -385,8 +385,8 @@
           "missing": []
         },
         "gameLogMessages": {
-          "total": 652,
-          "covered": 652,
+          "total": 659,
+          "covered": 659,
           "missing": []
         }
       }
@@ -395,8 +395,8 @@
       "name": "userscript build hash matches build-info",
       "ok": true,
       "detail": {
-        "sha256": "cc86af42ed5acd20f03111d24995377c2de0a34dd49c4ad658cd5a373245f757",
-        "bytes": 542265
+        "sha256": "ebf6dd3be21296f5159e752afccb78111ccb88eb83c989c19b90611b3131546f",
+        "bytes": 543690
       }
     },
     {
@@ -409,13 +409,13 @@
       "ok": true,
       "detail": {
         "build": {
-          "entries": 4335,
-          "patterns": 74,
+          "entries": 4339,
+          "patterns": 75,
           "changelogEntries": 138
         },
         "locale": {
-          "entries": 4335,
-          "patterns": 74,
+          "entries": 4339,
+          "patterns": 75,
           "changelogEntries": 138
         }
       }
@@ -451,7 +451,7 @@
       "name": "validation message localization test report is green",
       "ok": true,
       "detail": {
-        "checks": 108,
+        "checks": 111,
         "failed": 0,
         "errors": 0
       }

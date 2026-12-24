@@ -1,41 +1,41 @@
 {
-  "generatedAt": "2026-12-23T06:58:49.357Z",
+  "generatedAt": "2026-12-24T04:40:32.878Z",
   "ok": true,
   "checks": [
     {
       "name": "invalid username characters localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n只能使用字母、数字、下划线和连字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n8\n冒险者\n103\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n只能使用字母、数字、下划线和连字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "short username localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n至少需要 3 个字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n8\n冒险者\n103\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n至少需要 3 个字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "long username localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n最多只能有 20 个字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n8\n冒险者\n103\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n最多只能有 20 个字符\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "short password localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n\n至少需要 8 个字符\n\n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n8\n冒险者\n103\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n\n至少需要 8 个字符\n\n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "password mismatch localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n确认密码 \n\n两次输入的密码不一致\n\n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n8\n冒险者\n103\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n确认密码 \n\n两次输入的密码不一致\n\n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "blank field message localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n1\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n不能为空\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n8\n冒险者\n103\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n不能为空\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "login failure message localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n在此设备上保持登录\n登录\n→\n\n初次到访？ 创建账号\n\n用户名或密码错误"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n7\n冒险者\n103\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n密码 \n在此设备上保持登录\n登录\n→\n\n初次到访？ 创建账号\n\n用户名或密码错误"
     },
     {
       "name": "logging-in button state localized",
@@ -51,7 +51,7 @@
     {
       "name": "duplicate username error localized",
       "ok": true,
-      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n0\n冒险者\n18\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n该用户名已被占用\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
+      "detail": "维尔霍尔特\n百科\n更新日志\n注册\n登录\n维尔霍尔特\n\n多人在线文字角色扮演游戏\n\n当前在线\n7\n冒险者\n103\n职业\n7\n最新消息\n界面\n加入我们的 Discord 社区\n平衡\n地底井将于 12 级开放\n功能\n训练你的伙伴\n登录\n注册\n用户名 \n\n该用户名已被占用\n\n密码 \n确认密码 \n创建账号\n\n无需邮箱：只需一个用户名和密码。"
     },
     {
       "name": "registering button state localized",
@@ -3367,11 +3367,64 @@
           "playerClass": "alert alert-info shadow-lg"
         }
       }
+    },
+    {
+      "name": "v1.0.24 skills & spells names, metadata and descriptions localize",
+      "ok": true,
+      "detail": {
+        "staff": "法杖打击",
+        "meditate": "冥想",
+        "meta": "无法力 · 瞬发 · 6 秒冷却",
+        "desc": "用法杖快速一击，造成 120% 武器伤害。",
+        "meta4": "无法力 · 瞬发 · 4 秒冷却",
+        "metaRage": "无怒气 · 瞬发 · 8 秒冷却",
+        "desc130": "用法杖快速一击，造成 130% 武器伤害。"
+      }
+    },
+    {
+      "name": "v1.0.24 injected character-sheet ability detail localizes with classes preserved",
+      "ok": true,
+      "detail": {
+        "name": "法杖打击",
+        "nameClass": "text-base font-semibold",
+        "cost": "无法力 · 瞬发 · 6 秒冷却",
+        "costClass": "font-mono text-xs text-base-content/60",
+        "desc": "用法杖快速一击，造成 120% 武器伤害。",
+        "rankInfo": "每阶：+10% 威力",
+        "status": "已学会",
+        "other": "冥想"
+      }
+    },
+    {
+      "name": "v1.0.24 ability detail restores English and re-localizes on toggle",
+      "ok": true,
+      "detail": {
+        "restoredV124": {
+          "name": "Staff Strike",
+          "nameClass": "text-base font-semibold",
+          "cost": "no mana · Instant · 6s cooldown",
+          "costClass": "font-mono text-xs text-base-content/60",
+          "desc": "A quick blow with your staff for 120% weapon damage.",
+          "rankInfo": "Each rank: +10% power",
+          "status": "Learned",
+          "other": "Meditate"
+        },
+        "reV124": {
+          "name": "法杖打击",
+          "nameClass": "text-base font-semibold",
+          "cost": "无法力 · 瞬发 · 6 秒冷却",
+          "costClass": "font-mono text-xs text-base-content/60",
+          "desc": "用法杖快速一击，造成 120% 武器伤害。",
+          "rankInfo": "每阶：+10% 威力",
+          "status": "已学会",
+          "other": "冥想"
+        }
+      }
     }
   ],
   "errors": [],
   "summary": {
-    "checks": 108,
+    "checks": 111,
     "failed": 0,
     "errors": 0
   }
